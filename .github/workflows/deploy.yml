@@ -19,6 +19,10 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
+      - name: Fetch production data and images from assets branch
+        run: |
+          git fetch origin assets
+          git checkout FETCH_HEAD -- src public
       - run: npm ci
       - run: npm run build
       - name: Publish dist to public branch
