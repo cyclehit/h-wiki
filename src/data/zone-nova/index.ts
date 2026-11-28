@@ -7,7 +7,9 @@ type TierList = Record<
 >
 
 const rootData = import.meta.glob('./*.json', { eager: true, import: 'default' })
-const localData = import.meta.glob('./local/*.json', { eager: true, import: 'default' })
+const localData = import.meta.env.DEV
+  ? import.meta.glob('./local/*.json', { eager: true, import: 'default' })
+  : {}
 
 function loadData<T>(filename: string): T {
   const rootPath = `./${filename}`
