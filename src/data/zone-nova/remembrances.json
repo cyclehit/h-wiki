@@ -1584,6 +1584,94 @@
     "createdAt": "2026-11-28T21:30:33.596176Z"
   },
   {
+    "id": "4060",
+    "name": "Drunk General",
+    "role": "Attacker",
+    "rarity": "SR",
+    "image": "RememFull_4060",
+    "baseStats": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474
+    },
+    "passive": {
+      "1": "Increases ATK by 23%.\nIncreases Pursue Damage dealt by the wearer by 27%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 25% of their Max HP. This effect can trigger at most once every 5 seconds.",
+      "2": "Increases ATK by 27%.\nIncreases Pursue Damage dealt by the wearer by 31%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 29% of their Max HP. This effect can trigger at most once every 5 seconds.",
+      "3": "Increases ATK by 31%.\nIncreases Pursue Damage dealt by the wearer by 36%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 33% of their Max HP. This effect can trigger at most once every 5 seconds.",
+      "4": "Increases ATK by 35%.\nIncreases Pursue Damage dealt by the wearer by 40%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 38% of their Max HP. This effect can trigger at most once every 5 seconds.",
+      "5": "Increases ATK by 39%.\nIncreases Pursue Damage dealt by the wearer by 45%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 42% of their Max HP. This effect can trigger at most once every 5 seconds."
+    },
+    "lore": "As night deepened, only a few dim lanterns flickered gently in the tranquil Japanese-style room. Pale moonlight filtered through the shoji doors, mingling with the subtly intoxicating aroma of sake. Scattered on the tatami mats were several sake cups and a half-empty sake pot. Ootakemaru's clothes were loosely draped, revealing large expanses of her fair skin. Her usual breathtaking sharpness and imposing presence had vanished entirely with the effects of the sake. She casually leaned forward, her fingertips holding a vermilion lacquered sake cup, challenging you to a drinking contest, completely unconcerned about the glimpse of skin beneath her clothes. You'd lost count of how many cups she'd drunk, only remembering that from a certain moment, the great demon before you had let down her guard. Her usually sharp pupils were now misty, her cheeks flushed a striking red, and her gaze was fixed on you directly and unabashedly. Just as you couldn't resist reaching out to snatch the wine cup from her hand, Ootakemaru not only didn't let go, but instead pulled the cup towards her chest, leaning towards you. \n\nMortal... you promised to stay with me until dawn tonight, you're not allowed to run away... \n\nHer voice was lower and hoarser than usual, her breath heavy with intoxication and warmth. Before she finished speaking, she narrowed her eyes slightly, a smile on her lips that was completely different from her usual demeanor, carrying a dangerous allure.",
+    "releaseOrder": "73",
+    "createdAt": "2026-11-28T23:33:02.165258Z"
+  },
+  {
+    "id": "4061",
+    "name": "Let's play with Suzuka",
+    "role": "Destroyer",
+    "rarity": "SR",
+    "image": "RememFull_4061",
+    "baseStats": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474
+    },
+    "passive": {
+      "1": "The wearer's ATK increases by 30% and all damage dealt increases by 12%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 12% Defense Penetration.",
+      "2": "The wearer's ATK increases by 35% and all damage dealt increases by 14%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 15% Defense Penetration.",
+      "3": "The wearer's ATK increases by 40% and all damage dealt increases by 16%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 18% Defense Penetration.",
+      "4": "The wearer's ATK increases by 50% and all damage dealt increases by 18%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 21% Defense Penetration.",
+      "5": "The wearer's ATK increases by 60% and all damage dealt increases by 24%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 24% Defense Penetration."
+    },
+    "lore": "The afternoon sun slanted in, warming the rush tatami mats with a hay-like scent. Dust motes floated slowly in the beams of light, and time seemed to stand still in the room. Then a soft chuckle broke the silence, and your gaze followed the sound, becoming fixed on her. Suzuka Gozen lay in the center of the room. Her thin, soft clothes, loosened from her recent light sleep, revealed a patch of warm, full white skin, rising and falling gently with her breath; beneath her skirt, her legs stretched out defenselessly, shimmering like porcelain in the soft light filtered through the paper door. She let out a soft, half-awake nasal sound, as if only now noticing your movement. Her eyelids lifted slightly, and her clear, affectionate eyes fell upon you. Oh...My lady, you've finally come? She smiled, a hint of reproach in her voice. You're always so busy, you're practically running around like a headless chicken. Today...you'd better make it up to me. Her tone was soft and gentle, almost like a coquettish plea, yet her words carried an undeniable air of dominance. Whatever you want to do, Suzuka will do it for you; or...if you want to do something for Suzuka, that's fine too. The important matters you had planned to discuss before entering, the complex thoughts weighing on your mind, all vanished the moment she looked up at you with a smile. This was supposed to be just a routine visit, but from the moment your gaze locked onto hers, there was no turning back.",
+    "releaseOrder": "74",
+    "createdAt": "2026-11-28T23:33:02.165260Z"
+  },
+  {
+    "id": "4062",
+    "name": "Crimson Invitation",
+    "role": "Tank",
+    "rarity": "SR",
+    "image": "RememFull_4062",
+    "baseStats": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690
+    },
+    "passive": {
+      "1": "Increases Defense by 34% and Max HP by 16%.\nWhen an enemy receives healing, gains a shield equal to 42% of own Defense. Receiving healing while having no shield can also trigger this effect.\nBoth triggers share a 3-second cooldown. Healing at full HP can also trigger this effect.",
+      "2": "Increases Defense by 40% and Max HP by 18%.\nWhen an enemy receives healing, gains a shield equal to 49% of own Defense. Receiving healing while having no shield can also trigger this effect.\nBoth triggers share a 3-second cooldown. Healing at full HP can also trigger this effect.",
+      "3": "Increases Defense by 46% and Max HP by 21%.\nWhen an enemy receives healing, gains a shield equal to 56% of own Defense. Receiving healing while having no shield can also trigger this effect.\nBoth triggers share a 3-second cooldown. Healing at full HP can also trigger this effect.",
+      "4": "Increases Defense by 51% and Max HP by 24%.\nWhen an enemy receives healing, gains a shield equal to 63% of own Defense. Receiving healing while having no shield can also trigger this effect.\nBoth triggers share a 3-second cooldown. Healing at full HP can also trigger this effect.",
+      "5": "Increases Defense by 57% and Max HP by 26%.\nWhen an enemy receives healing, gains a shield equal to 71% of own Defense. Receiving healing while having no shield can also trigger this effect.\nBoth triggers share a 3-second cooldown. Healing at full HP can also trigger this effect."
+    },
+    "lore": "Below the spiral staircase, the banquet hall was a cacophony of orchestral music and clinking glasses. Warm, golden light streamed from the brass chandeliers, filling the air with the rich aromas of perfume, cigars, and spirits. However, the moment your gaze swept past the surging crowd and landed on the platform, all the surrounding noise instantly faded into a blurred background murmur. Nahema leaned against the railing, looking down at you. Her deep red, fiery gown was bold and flamboyant, clinging tightly to her voluptuous and aggressive figure. The slit swayed wildly with each shift of her weight, revealing her long, slender, white legs; the deep neckline generously spilled out glimpses of her snow-white skin, a silent visual spectacle against the backdrop of red silk. She swirled the dark red wine in her goblet with one hand, her fingertips twirling almost imperceptibly along the cool rim. Her slightly narrowed crimson eyes held only a near-manic amusement, and an undisguised thirst for possession. Tonight's boring banquet needs a change of pace... The ladder is right in front of you; if you have the guts, climb it and conquer me. Once you've made it, whatever you want to do next... I'll play along. Even knowing full well that the top was an abyss of no return, under the gaze of that dazzling red dress and burning eyes, your reason had long since been burned away, and your feet involuntarily stepped towards her.",
+    "releaseOrder": "75",
+    "createdAt": "2026-11-28T23:33:02.165262Z"
+  },
+  {
+    "id": "4063",
+    "name": "Midnight Pact",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "RememFull_4063",
+    "baseStats": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600
+    },
+    "passive": {
+      "1": "Increases the wearer's ATK by 20% and all allies' Max HP and DEF by 20%.\nWhen the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.\n[Restful Sleep]: Reduces damage taken by 0.8% per stack, up to 15 stacks, with no time limit.",
+      "2": "Increases the wearer's ATK by 23% and all allies' Max HP and DEF by 24%.\nWhen the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.\n[Restful Sleep]: Reduces damage taken by 1.6% per stack, up to 15 stacks, with no time limit.",
+      "3": "Increases the wearer's ATK by 26.5% and all allies' Max HP and DEF by 28%.\nWhen the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.\n[Restful Sleep]: Reduces damage taken by 2.4% per stack, up to 15 stacks, with no time limit.",
+      "4": "Increases the wearer's ATK by 30% and all allies' Max HP and DEF by 32%.\nWhen the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.\n[Restful Sleep]: Reduces damage taken by 3.2% per stack, up to 15 stacks, with no time limit.",
+      "5": "Increases the wearer's ATK by 33.5% and all allies' Max HP and DEF by 40%.\nWhen the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.\n[Restful Sleep]: Reduces damage taken by 4% per stack, up to 15 stacks, with no time limit."
+    },
+    "lore": "It was late. A single warm bedside lamp cast long shadows across the wooden floor. The whole mansion had fallen silent, save for the faint, steady tick of the pendulum.\nYou opened the door to find Paimon completely off guard. She had sunk into the soft bed, curled up slightly with her knees bent and pressed together. She held a round plush toy tightly in both arms, half tucked between her chest and legs, as though someone might steal her treasure in the night.\nYou tiptoed to the bedside and reached to pull up the quilt that had slipped to her waist. Just before your fingers brushed the fabric, Paimon’s long lashes fluttered twice in the warm light.\nA soft, sleepy murmur broke the silence. Without opening her eyes, she nestled her cheek against the plush toy, a faint smile at the corner of her mouth.\n“Mmm… Commander, I could hear your footsteps through the door…”\nHer unhurried voice was as drowsy as ever, but the clarity and mischief in her words gave her away. She had never really fallen asleep. She hugged the plush toy a little closer, making no effort to hide how much she wanted you to stay.\n“I saved you a spot under the covers ages ago… If you don’t stay with me a little longer tonight, I’m not letting you leave so easily.”",
+    "releaseOrder": "76",
+    "createdAt": "2026-11-28T23:33:02.165264Z"
+  },
+  {
     "id": "8001",
     "name": "Christmas present",
     "role": "Attacker",
