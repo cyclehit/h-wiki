@@ -9,8 +9,10 @@ interface DataImageProps extends ImgHTMLAttributes<HTMLImageElement> {
 const base = import.meta.env.BASE_URL
 
 export default function DataImage({ image, type, onError, ...props }: DataImageProps) {
-  const source = `${base}placeholders/${image}.svg`
-  const fallback = `${base}placeholders/${type === 'character' ? 'character' : 'remembrance'}.svg`
+  const source = type === 'character'
+    ? `${base}zone-nova/characters/${image}.png`
+    : `${base}zone-nova/placeholders/${image}.svg`
+  const fallback = `${base}zone-nova/placeholders/${type === 'character' ? 'character' : 'remembrance'}.svg`
   const [failedSource, setFailedSource] = useState<string | null>(null)
   const usingFallback = failedSource === source
 

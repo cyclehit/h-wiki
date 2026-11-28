@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Plus, Search, X } from 'lucide-react'
-import characters from '../data/characters.json'
+import { characters } from '../data/zone-nova'
 import type { Character } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'

@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, BookOpen, Database, Wrench } from 'lucide-react'
-import characters from '../data/characters.json'
-import remembrances from '../data/remembrances.json'
+import { characters, remembrances } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
@@ -22,7 +21,7 @@ export default function ZoneNova() {
         <div className="section-heading"><span>{t('game.updates')}</span><small>{t('game.latestAdditions')}</small></div>
         <h3>{t('game.characters')}</h3>
         <div className="horizontal-list">
-          {[...chars].sort((a, b) => b.releaseDate.localeCompare(a.releaseDate)).slice(0, 3).map((char) => (
+          {[...chars].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 3).map((char) => (
             <Link className="portrait-card" key={char.id} to={`/zone-nova/characters/${char.id}`}>
               <DataImage image={char.image} type="character" alt={char.name} />
               <div><strong>{char.name}</strong><small>{char.role}</small></div>
@@ -31,7 +30,7 @@ export default function ZoneNova() {
         </div>
         <h3>{t('game.remembrances')}</h3>
         <div className="horizontal-list">
-          {[...remems].sort((a, b) => b.releaseDate.localeCompare(a.releaseDate)).slice(0, 3).map((item) => (
+          {[...remems].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 3).map((item) => (
             <Link className="portrait-card remembrance" key={item.id} to={`/zone-nova/remembrances/${item.id}`}>
               <DataImage image={item.image} type="remembrance" alt={item.name} />
               <div><strong>{item.name}</strong><small>{item.role}</small></div>
@@ -43,7 +42,7 @@ export default function ZoneNova() {
       <section className="content-section coming">
         <div className="section-heading"><span>{t('game.coming')}</span></div>
         <div className="coming-card">
-          <img src={`${base}placeholders/coming-soon.svg`} alt={t('game.upcomingCharacter')} />
+          <img src={`${base}zone-nova/placeholders/coming-soon.svg`} alt={t('game.upcomingCharacter')} />
           <div><span>{t('game.nextShadow')}</span><h3>{t('game.silva')}</h3><p>{t('game.revealPending')}</p></div>
         </div>
       </section>

@@ -1,9 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import characters from '../data/characters.json'
-import remembrances from '../data/remembrances.json'
-import tierList from '../data/tier-list.json'
+import { characters, remembrances, tierList } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import DataImage from '../components/DataImage'
 

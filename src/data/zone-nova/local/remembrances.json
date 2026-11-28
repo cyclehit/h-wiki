@@ -18,7 +18,7 @@
       "5": "Defense increases by 48%"
     },
     "lore": "No Story",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "1"
   },
   {
@@ -40,7 +40,7 @@
       "5": "Attack increases by 16%, Defense increases by 24%"
     },
     "lore": "No Story",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "2"
   },
   {
@@ -62,7 +62,7 @@
       "5": "Attack increases by 32%"
     },
     "lore": "No Story",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "3"
   },
   {
@@ -84,7 +84,7 @@
       "5": "Attack increases by 32%"
     },
     "lore": "No Story",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "4"
   },
   {
@@ -106,7 +106,7 @@
       "5": "Team damage increases by 20%"
     },
     "lore": "No Story",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "5"
   },
   {
@@ -128,7 +128,7 @@
       "5": "When attacking enemies with debuffs, damage increases by 32%"
     },
     "lore": "No Story",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "6"
   },
   {
@@ -150,7 +150,7 @@
       "5": "Healing increases by 40%"
     },
     "lore": "No Story",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "7"
   },
   {
@@ -172,7 +172,7 @@
       "5": "When there are fewer than 2 enemies on the field, Critical Damage increases by 72%"
     },
     "lore": "Despite her aunt-like age, our innocent and adorable Saya still harbors a dream of being a hero. Her favorite heroic pose is raising her hand and pointing to the sky, just like a hero's grand entrance in an anime, leading her robot to save the world.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "8"
   },
   {
@@ -194,7 +194,7 @@
       "5": "Healing increases by 30%, when healing a target with less than 50% max HP, their damage taken decreases by 8% for 10 seconds"
     },
     "lore": "In the stillness of the witching hour, Clara loves to slip into a stunning swimsuit and swim alone in her private pool, savoring a tranquil escape from responsibilities and burdens... “Achoo!!! Ugh~ I shouldn't have jumped into the water on such a chilly day!”",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "9"
   },
   {
@@ -216,7 +216,7 @@
       "5": "When casting an ULT, for each enemy on the field, ULT damage increases by 12%, stacks up to 5 times, lasts 5 seconds"
     },
     "lore": "This is Bastet, just waking up from a nap in the spellcraft class at Kemich Academy. Though a prodigy, she finds the classroom knowledge and techniques utterly childish. She can cast multiple spells effortlessly without chants, a gift of her lineage as the First Priestess. She even sees past family elders in her dreams, who are far more annoying than the teacher's droning, never letting her rest. “The teacher's back! Ugh, just a bit more sleep~ When will class end?”",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "10"
   },
   {
@@ -238,7 +238,7 @@
       "5": "When dealing Damage Over Time, the target's damage taken increases by 12% for 2 seconds"
     },
     "lore": "As the finest administrator of the Ancient Royal Capital, Shu works tirelessly 365 days a year, seemingly consumed by her duties, never seen resting or returning home. But in truth, Shu gets exhausted too. When her subordinates are out on tasks, she sneaks into a small secret chamber behind the grand hall to catch a quick nap.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "11"
   },
   {
@@ -260,7 +260,7 @@
       "5": "Damage Over Time Penetration increases by 36%"
     },
     "lore": "Rumors swirl that Tefnut keeps handsome, muscular male slaves in her “private chamber.” A servant who cleaned it described it as a battlefield, filled with various torture devices. No one has ever seen a living person crawl out, and eerie sounds echo from the room every night, sending chills down spines.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "12"
   },
   {
@@ -282,7 +282,7 @@
       "5": "Defense increases by 36%, after entering battle, all team members' damage taken decreases by 8%, identical skills do not stack"
     },
     "lore": "As the Knight of the Lake, Lancelot must regularly absorb the Blessing of the Lake Spirits, so every Sunday, she floats and soaks alone in the Spirit Lake. The process is lengthy, and in her meditative state, she often dozes off. To outsiders, a sleeping Lancelot looks like a humanoid corpse drifting on the lake. Kind-hearted villagers, unwilling to let her float, rush to fish her out. Embarrassed to wake up surrounded by onlookers, Lancelot pretends to have drowned. Over time, villagers jokingly call her the “Drowned Knight.”",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "13"
   },
   {
@@ -304,7 +304,7 @@
       "5": "HP increases by 24%, self Healing increases by 30%"
     },
     "lore": "Though Mordred often takes credit for her subordinates' research before the Queen, her ability to claim all the glory comes from her own cunning methods. You might think this seemingly lazy, arrogant brat is just lucky, but Mordred would tell you: even a sly rabbit has three burrows, and a wrecked ship still has three nails! Only the prepared can afford to be lazy and enjoy the spoils.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "14"
   },
   {
@@ -326,7 +326,7 @@
       "5": "Healing increases by 30%, when the healed target's HP is full, their damage increases by 24% for 10 seconds"
     },
     "lore": "Dressed in a bridal gown, Yuki-onna gracefully sits at the center of the stage. She scans the suitors one by one—either grotesque or far too old. If not for her father's persistent pleas, the delicate Yuki-onna wouldn't be here at all. Seeing her father's earnest expression, she reluctantly cooperates, sitting quietly to let him save face tonight. But deep down, she knows they've scoured all of Heikyo Castle with no suitable match. The remaining choices lie with the “grown-ups.”",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "15"
   },
   {
@@ -348,7 +348,7 @@
       "5": "After casting an ULT, team damage increases by 24% for 10 seconds; additionally, 50% chance to increase team Critical Damage by an extra 20% for 10 seconds"
     },
     "lore": "“Can't sleep? Here~ Here~” The alluring Zashiki-warashi pulls back the blanket, beckoning you with a warm, motherly smile. In the arms of this all-capable caretaker, you'll surely sleep as soundly as a baby.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "16"
   },
   {
@@ -370,7 +370,7 @@
       "5": "For each debuff on the attacked target, damage increases by 20%, stacks up to 3 times"
     },
     "lore": "Besides her decisive and ruthless tactics, Nini's stunning figure is equally “deadly.” In the army, she's nicknamed the “Flower of the Battlefield.” Her captivating silhouette leaves a lasting impression, even on enemy troops, some of whom defect to the Black Empire just to pursue her.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "17"
   },
   {
@@ -392,7 +392,7 @@
       "5": "After using an ULT, Normal Attack and Skill Damage increase by 60% for 10 seconds"
     },
     "lore": "During military academy training, Rose's fuller figure compared to her peers posed various “challenges.” Yet, with her wit and perseverance, she overcame these obstacles and earned the top honors in her class. Though she's surmounted many hurdles, watching her ever-evolving body strain against her uniform still gives Rose headaches and worries.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "18"
   },
   {
@@ -414,7 +414,7 @@
       "5": "After dealing Pursue Damage, Critical Rate increases by 36% for 10 seconds"
     },
     "lore": "As the master of Envy's Paradise, Leviathan's favorite attraction is undoubtedly the haunted house. The playful demon dresses as a perverse nurse, prowling the hospital zone. Spotting lovey-dovey couples clinging together, she's determined to “break the lovebirds apart.” Leviathan pounces on the men, unleashing a barrage of twisted banter and wielding various props to teach them a lesson, letting them feel the wrath of the Jealous Demon King.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "19"
   },
   {
@@ -436,7 +436,7 @@
       "5": "When a Supporter uses an ULT, self ULT damage increases by 60% for 10 seconds"
     },
     "lore": "You might think Mammon, who possesses the world's wealth, would indulge in endless riches. But that's a human perspective. To this ancient demon, “money” is mere scrap metal and paper. She's unbound by material desires, let alone power. So why does Mammon still covet this trash? It's the “value behind the money.” A single coin reveals humanity's weaknesses and flaws, proving the Creator's so-called “perfect” beings are mere ants. Sitting in a bar, she lures and deceives ignorant humans into ruin, as if slapping the Creator in the face. This is Mammon's revenge, her only method.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "20"
   },
   {
@@ -458,7 +458,7 @@
       "5": "ULT reduces the target's Energy Gain Efficiency by 18%"
     },
     "lore": "Belphegor awakens once more on a soft bed, gazing blankly around. A mirror reflects her disheveled state, but she silently adjusts her clothes and longs to crawl back to sleep. She no longer recalls why she slumbers, only that since choosing eternal sleep, she's forsaken this world. She prefers the dream realm over reality. Cast down as a demon, abandoned by the Creator, she once considered ending herself, but as an immortal, death is a farce. So she waits, using endless slumber to erode the world's time, awaiting its end to take her along.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "21"
   },
   {
@@ -480,7 +480,7 @@
       "5": "Attack increases by 40%, after the wearer casts an ULT, team ULT damage increases by 40% for 5 seconds"
     },
     "lore": "“Mmm~ Sugar, flour, butter, yeast... and chocolate! Yes! Everything's ready! Let's start!” Wearing only an apron, Naya grabs her tools and begins tinkering in the kitchen. Though she turns the place into a chaotic battlefield every time, Naya loves experimenting with old-world desserts. Ever since spotting gorgeous sweets in an antique magazine, her curious and gluttonous heart was fully awakened. On days off from training, she scours antique shops or storage vaults for vintage recipes. When she picks a day to bake, she holes up in the kitchen, with occasional explosive sounds echoing out. Her dedication stems from the “special someone” in her heart.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "22"
   },
   {
@@ -502,7 +502,7 @@
       "5": "ULT damage increases by 40%, for each enemy on the field, ULT damage increases by an additional 10%, up to 4 times"
     },
     "lore": "Old glass bottles and soda caps are Leila's favorite collectibles, but finding an intact soda bottle is incredibly difficult. In that era, few still made old-style sodas, and with their links to diseases and chronic illnesses, they were long banned as contraband. But a mere ban can't stop Leila's quest for joy. For those few bottles of “happy water,” she spares no expense, sending agents to scour the black market, with countless tycoons supplying this Shagai heiress. After training, Leila returns home, plays an old phonograph, and slips into a cold bathtub, secretly popping open a “prohibited” soda to indulge. Listening to elegant music and the fizz of bubbles, savoring the unique chemical sweetness, the chilling sensation and icy numbness transport her thoughts back to a bygone era.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "23"
   },
   {
@@ -524,7 +524,7 @@
       "5": "Defense increases by 60%, after using an ULT, the wearer's damage taken decreases by 10% for 5 seconds, Shield applied by ULT increases by 20%"
     },
     "lore": "When it comes to Penny's favorite thing—her one true love—it's her trainer, you. During her countless tests and training in the lab, you initiated telepathic conversations, her only window to the outside world. To you, those daily chats might seem trivial, but for Penny, trapped in darkness, they were the highlight she eagerly awaited. You, her friend, saved her. Now, trusted by the military, Penny can walk the streets with you, her horizons broadened. Yet, her devotion to you remains unwavering. You care for her like family and protect her like a brother. To Penny, you are her entire world, and she'd give everything for you.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "24"
   },
   {
@@ -546,7 +546,7 @@
       "5": "Critical Damage increases by 60%, after the wearer kills an enemy, Attack increases by 10% for the battle, stacks up to 4 times"
     },
     "lore": "You enter Commander Cynia's private quarters and see a disheveled, tight-clad woman with messy hair, standing on a sofa, singing with a wine bottle in hand. As usual, you tidy up the items strewn across the floor. Drunk, she wraps an arm around you, demanding you join her for a drink. You respectfully take a bottle of red wine and sit down. The inebriated commander launches into her daily rant, tearing into everyone from top brass to grunts. You quietly savor her “bitter complaints,” spending the whole night keeping her company through her loneliest, darkest hours.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "25"
   },
   {
@@ -568,7 +568,7 @@
       "5": "Attack increases by 40%, after a skill hits a target, applies one stack of [Corrosion], [Corrosion]: Deals 15% Chaos Damage every 2 seconds, stacks up to 5 times, lasts 10 seconds"
     },
     "lore": "After enduring millennia of trials and separations, Cleopatra, from the lowest beastman caste, seized the scepter of the God of Dominion and claimed her long-desired throne. This was a vengeful uprising of the downtrodden and a revolutionary reformation of the Kemich beastman tribe.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "26"
   },
   {
@@ -590,7 +590,7 @@
       "5": "Attack increases by 40%, when dealing Damage Over Time, the target's damage taken increases by 24% for 3 seconds"
     },
     "lore": "After a hectic day of rushing about, Horus finally returns to her cozy bed late at night. Gleefully, she opens a secretly smuggled sack, revealing vacuum-packed plush toys. She carefully unpacks and arranges them around her room. Unlike typical beastman quarters, even those of female peers like Bastet, Horus's room is uniquely “adorable.” She loves collecting cute trinkets—animal-shaped clay figures, handkerchiefs with charming patterns. Recently, she found a trove of cute plushies in some ruins but, fearing her odd hobby might be discovered, smuggled them home at midnight. Now, Horus reverts to a little girl, basking in the love of her plush companions.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "27"
   },
   {
@@ -612,7 +612,7 @@
       "5": "Healing increases by 50%, each time a target is healed, their Attack increases by 40% for 3 seconds"
     },
     "lore": "Colleagues working under Anubis notice their boss inexplicably staring at them for long periods while they work. No one dares slack off, burying themselves in tasks. Even after hours, Anubis's terrifying gaze follows them as they leave. Word spreads quickly through the Ancient Royal Capital, adding to her already eccentric reputation. Lower beastmen and slaves fear working with her, terrified a single misstep could cost their heads. In truth, Anubis is just zoning out, daydreaming. Frequent late-night work leaves her unable to nap in front of subordinates during the day, so she resorts to this. Little did she know, her sleep-deprived stare is more fearsome than the Reaper himself.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "28"
   },
   {
@@ -634,7 +634,7 @@
       "5": "Defense increases by 64%, after a successful Block, damage taken decreases by 10% for 5 seconds, grants a Shield equal to 30% of max HP upon entering battle"
     },
     "lore": "This is Guinevere's deepest fear, a recurring nightmare: the supreme queen, trapped in a simple birdcage. No matter how fiercely she struggles, she cannot break free. She knows where this cage comes from and why it binds her. It mocks her past as a “caged bird.” Though she escaped her original world and created her Avalon continent, it's merely a larger sandbox. She's never truly broken free to the vast world beyond. Thus, she wages endless wars to expand her domain, seeking to fill the void within, yet she cannot unravel this nightmare. She believes it's a curse of her lineage, fating her to eternal loneliness, swayed by the world.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "29"
   },
   {
@@ -656,7 +656,7 @@
       "5": "Attack increases by 40%, after a team Supporter uses an ULT, the wearer's ULT damage increases by 40% for 5 seconds"
     },
     "lore": "Arthur leads you to a basement, where dim torchlight reveals the outlines of strange devices. Bashfully, she turns your face to her, shedding her armor to reveal a tight bodysuit straining against her robust, curvaceous frame. Lying on the bed, she shyly takes your hand. Naturally, you straddle her, gazes locked in tender passion. Another “stormy” night begins…",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "30"
   },
   {
@@ -678,7 +678,7 @@
       "5": "Attack increases by 40%, when there is only one enemy on the field, ULT damage increases by 40%"
     },
     "lore": "As the chief knight of the Round Table, Merlin not only battles foreign enemies and guards the stronghold but is sometimes sent to deep forests to slay monsters. Her most hated foes are slimes—mindless, perverse goo in every sense. She can't bring much gear, as slimes devour metal, and they're only vulnerable to magic. Only Merlin knows the spells to eradicate these loathsome creatures, but even with all preparations, accidents still happen…",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "31"
   },
   {
@@ -700,7 +700,7 @@
       "5": "Healing increases by 50%, when casting a skill or ULT for 1/2/3 seconds, Healing increases by an additional 25/50/75%"
     },
     "lore": "In the dead of night, a blonde woman in a cloaked coat roams the city. Approach her, and she'll step before you, slowly lifting her cloak to reveal a hidden side. It's Joan, wearing sultry cow-patterned lingerie, donned secretly for a date to please you, her master. Joan adores risqué things and hopes to show you her truest self.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "32"
   },
   {
@@ -722,7 +722,7 @@
       "5": "HP increased by 40%, Healing Amount increased by 40%. When the wearer heals within 1 second, Healing Amount additionally increased by 40%"
     },
     "lore": "A beam of light crosses your vision as your bedmate, like a nurturing mother, gently coaxes you awake. Her soft, smooth touch glides over you, and she sneaks a kiss on your cheek. You slowly open your eyes, and she gazes contentedly at your groggy expression. Glancing at the “battlefield” of last night, you feel a twinge of embarrassment. Gaia rises, brushing back her hair as she bends, her voluptuous, graceful form and warm smile utterly enchanting.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "33"
   },
   {
@@ -744,7 +744,7 @@
       "5": "Critical Rate increased by 34%\nPursue Damage dealt by the wearer increases Critical Damage by 68%"
     },
     "lore": "On a sunny morning, with few visitors around, Zeus sneaks breakfast into a secret garden to visit some friends. She opens the box, and the aroma of pastries wafts out, soon attracting adorable birds. They perch naturally on her lap and shoulders. Zeus gently picks up a biscuit, feeding them by hand. Watching the birds peck eagerly, their cute antics melt her icy heart.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "34"
   },
   {
@@ -766,7 +766,7 @@
       "5": "Attack increases by 40%, when attacking targets affected by Damage Over Time, damage increases by 40%"
     },
     "lore": "After concluding court hearings, Hera returns to her cold, solitary chambers. Thinking of Apollo's frequent parties and banquets, she can't help but feel jealous. Yet, neither sociable nor glamorous, she can only retreat to her room, resigned to being the stern, unlikable figure.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "35"
   },
   {
@@ -788,7 +788,7 @@
       "5": "After entering battle, all team members' damage increases by 40%, Pursue Damage increases by an additional 40%, when the wearer's ULT consumes 8 or more energy, all team members' Energy Gain Efficiency increases by 100% for 10 seconds"
     },
     "lore": "The banquet party nears its end, and the last guests quietly depart. Yet Apollo lingers in the pool's depths, unwilling to leave, lying at the bottom. Gazing at the shimmering reflections on the water's surface and her slowly rising bubbles, she feels her loneliest. Guests and friends are mere passersby; she's never had true friends or family.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "36"
   },
   {
@@ -810,7 +810,7 @@
       "5": "Attack increases by 40%, when HP is below 50%, all damage increases by 40%"
     },
     "lore": "After a mission, the naive Artemis arrives at a turquoise lake. Under the scorching sun, sweating profusely, she recalls her childhood training, when she loved plunging into cool lakes with her master to beat the heat. Without a second thought, she strips off her gear and dives in, swimming carefree, oblivious to her surroundings—until some washerwomen arrive. They lock eyes, and Artemis's world freezes in awkward silence…",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "37"
   },
   {
@@ -832,7 +832,7 @@
       "5": "At the start of battle, all allied characters' damage increases by 40%, with Normal Attack damage additionally increased by 40%\n\nEvery 5 Normal Attack damages dealt by the wearer increases team Attack Power by 40%, lasting 5 seconds"
     },
     "lore": "Athena, always on covert missions, projects a cold, aloof demeanor, even shunned by other gods. Deep down, she yearns for connection, but her lack of social experience means her usual interrogative approach terrifies others from the outset. Seeking advice, she consults Apollo, only to find herself awkwardly asked to don sultry attire right then and there.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "38"
   },
   {
@@ -854,7 +854,7 @@
       "5": "Attack increases by 40%, when the wearer's ULT consumes 8 or more energy, damage increases by 40% for 10 seconds"
     },
     "lore": "In a secret garden, Aphrodite bathes, still clad in fabric. You might wonder why she bathes clothed. She's heard that garments add a tantalizing layer of allure to her already perfect form. Moreover, her natural fragrance infuses everything around her. As she washes in lake water, her scent seeps into her clothes, the stream, the soil, and even the plants, filling the entire area with a pervasive aroma.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "39"
   },
   {
@@ -876,7 +876,7 @@
       "5": "Increases critical hit rate by 34%. When other friendly units cast a Ultimate Skill, the wearer's damage increases by 24% for 5 seconds, and can be stacked up to 3 times."
     },
     "lore": "Idhela, the Lord of the Underworld, possessed boundless dark power, capable of instantly slaying all enemies. But upon witnessing the Second Lieutenant sacrifice himself to save another, a hazy memory lingered in her mind. Though unable to recall it, she felt compelled to kill him. Driven by her physical urges, she reveled in the pleasure of his physical intimacy. A chance encounter, a single battle, led to countless penetrations and extractions, countless exchanges of power and warmth. Originally unattainable by any human, a body more exquisite and flawless than white jade, how could a mere human touch it? Yet, forced to do so, only his invasions could evoke fragments of deep memories... Each experience brought back fleeting, tender fragments. Hela longed to capture them, but she could not. Only through repeated, in-depth conversations with him could these fleeting, yet inestimably precious, memories linger. She simply said, It feels so good~♡ But please don't be so quick every time... Can you...",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "40"
   },
   {
@@ -898,7 +898,7 @@
       "5": "Attack power increases by 40%, and all damage increases by 40% when casting an ultimate skill.\nAfter the equipped character casts an ultimate skill, gain 1 stack of [Charge]. After dealing damage to any target, consume [Charge] to apply 1 stack of [Final Flame].\n[Final Flame]: Deals 15% Blaze damage every 2 seconds, up to 5 stacks, lasting 10 seconds."
     },
     "lore": "This grim reaper, who usually seems ready to kill, silently pulls you like a small apple into the depths of her room, to the bathroom. Both of you, bare except for a small towel, step into the fragrant bath. As the towel, soaked with water, gradually becomes transparent, her usually concealed, proud, and curvaceous figure comes into view. Just as you’re captivated, you feel her intense gaze... fixed fiercely on you.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "41"
   },
   {
@@ -920,7 +920,7 @@
       "5": "Defense increases by 64%.\nWhen allied characters with a shield take damage, defense increases by 64%.\nAfter the equipped character deals damage over time to an enemy target, the target takes 15% increased damage for 5 seconds."
     },
     "lore": "On a dark, stormy night, you lie alone on a spacious bed, listening to the howling wind of winter snow and the pitch-black room. Your thin blanket gradually fails to cover you entirely, and it feels as if some unknown force is tugging at it. After battling countless nightmares and sweating profusely, you finally muster the courage to face your inner fear... only to find her standing before you, impeccable and unyielding.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "42"
   },
   {
@@ -942,7 +942,7 @@
       "5": "Attack increases by 40%, the last target hit by the wearer's ULT takes 24% increased damage"
     },
     "lore": "Loki strolls through the hollowed halls of a palace, dancing under scattered moonlight. Once a sacred gathering place for gods, it was reduced to ashes after the upheaval of Ragnarök. The glorious, hypocritical hall has collapsed, ushering in her family's dark era. Free from class constraints, Loki is now the true arbiter of order.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "43"
   },
   {
@@ -964,7 +964,7 @@
       "5": "Attack Power increased by 40%.\nUltimate Skill damage can apply 【Fate Blossom】, with each stack increasing damage taken by 3.6% for 10 seconds, up to 10 stacks."
     },
     "lore": "Whenever Frigga felt dejected, she loved to retreat alone into the quiet, deserted library, wandering among yellowed pages and the scent of ink, letting the words smooth the creases of her troubled heart. But recently, her secret garden has welcomed an uninvited guest—this new butler, holding her most cherished poetry collection. His slender fingers brushed over the passages she repeatedly savored, and familiar verses flowed from his lips, causing her heart to tremble like startled pages. From then on, in the dew-heavy corridors of the night, two candles stood side by side, their overlapping shadows clinging inseparably to the ancient bookshelves...",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "44"
   },
   {
@@ -986,7 +986,7 @@
       "5": "Critical Damage increases by 72%. \nFor each enemy unit present on the field, normal attack damage increases by 12%, up to a maximum of 4 times."
     },
     "lore": "As the steward of the Asgardian Mansion, you have long grown accustomed to navigating the mundane daily tasks and the unpredictable tempers of the goddesses. The most vexing among them is the capricious Goddess of Love—her demands are like sudden April showers, arriving without warning yet requiring immediate fulfillment. Other servants have fled due to her exacting nature, but you alone remain respectfully by her side, ever at her beck and call. When others whisper, speculating whether she holds some leverage over you to endure such servitude, you merely lower your gaze and remain silent. They could never understand that every late-night gesture of care, every dash through the rain for a dessert she casually mentioned, and every endured sharp word during her whims are all for that final moment of reward—a fleeting brush of her fingertips across the back of your hand, or the rare sight of her typically haughty bare feet lifted, revealing a fleeting glimpse of dependence and tenderness, a private reward for your cherished devotion...",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "45"
   },
   {
@@ -1008,7 +1008,7 @@
       "5": "Base Stats Boost: ATK +40%.\nPassive: After allies' Ultimate deals DMG, increases self Energy Recovery Rate by 200% (4s) and gains 1 stack of [Brilliance] (5s, max 50 stacks).\nEvery 5 stacks of [Brilliance] increases all allies' DMG by 9%."
     },
     "lore": "Is the water temperature to your liking, my husband...? A barrier has already been set up here. This is a Pure Land of Ultimate Bliss that belongs to just the two of us.   Tamamo-no-Mae had just finished bathing. Her bare toes lightly tapped the water's surface. Her damp long hair clung to her flushed skin, emanating an enchanting fragrance along with the steam. That strongest idol adored by thousands, the lord of the land of yōkai, was now like an obedient, devoted wife, wanting to please you and you alone.   You seemed to hear her sweet yet dangerous inner thoughts—you needn't think, and you are not permitted to leave. Her gaze, filled with a desire to dominate, was fixed on you affectionately, ready to utterly drain your body and mind with extreme tenderness and service.   Now, don't look elsewhere... Look at me... Your eyes, your heart, even every ounce of your energy, must belong to me…",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "46"
   },
   {
@@ -1030,7 +1030,7 @@
       "5": "Attack power increased by 40%; damage over time increased by 40%. When dealing damage over time, the enemy takes 24% more damage for 3 seconds. Damage dealt to enemies with shields is increased by 35%."
     },
     "lore": "The girl named Oni is completely open before you. The great general of the battlefield is now just a shy girl. She lies on the snow-white bedding, quietly gazing at you, as if asking—Can I really be like this? Her flawless beauty is dazzling in your eyes, even though she herself is indifferent to this beauty that rivals Tamamo-no-Mae's. Normally, she is the iron bulwark of Heikyo Castle, but now, having shed her heavy armor and the title of Leader of the Demons, she transforms her unreserved true nature entirely into her attachment to you. Besides Lady Tamamo-no-Mae, you are the only one who can make me show this expression... My lord. She may have come to your side following Tamamo-no-Mae, but in this small space, she only wants to be your woman.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "47"
   },
   {
@@ -1052,7 +1052,7 @@
       "5": "Attack power increased by 40%. When a Ultimate Skill deals damage, the target takes 36% more damage and receives 40% less healing for 5 seconds."
     },
     "lore": "Ibaraki-dōji looked at you, seemingly seeking your opinion. She examined her makeup in the mirror; the makeup of a peerless dancer was flawless, without a single imperfection. You looked at her from left to right, captivated by her exquisite features. She glanced at you out of the corner of her eye, a slight smile playing on her lips. Although she always saw herself as the third party in tragic love stories, indulging in the saccharine sweetness of romance literature, at this moment, in your eyes, she was the sole heroine. Who told you to move so vigorously just now… Hey, did my makeup smudge? Even after the passion, she still valued her appearance. The peerless dancer of Heikyo Castle must always be perfect.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "48"
   },
   {
@@ -1074,7 +1074,7 @@
       "5": "Healing increased by 35%. When healing a target with 'Damage Over Time' status, healing is increased by an additional 25%. If target HP is below 50%, grant continuous healing effect, restoring 9% of caster's ATK as HP per second for 3 seconds, max 1 stack."
     },
     "lore": "The lingering afterglow of their lovemaking hadn't yet faded; the air still held a sweet, cloying fragrance and an air of ambiguity. She, who held the power of life and death over the entire red-light district, lazily draped her outer robe over herself, and opened the paper door.\nDon't you think the moonlight is beautiful tonight? she asked softly, her voice husky and magnetic, her back to you. Yet, your gaze was already fixed on her. Moonlight poured down like quicksilver, perfectly outlining her full, rounded curves, especially her fair, smooth back, shimmering with a jade-like luster.\nWhen she turned her face, her eyes, shimmering with light, held a world-weary vicissitude and a detached acceptance of life's harsh realities. She was a beautiful yet deadly spider, weaving a web of sweetness and venom with gentleness, and you were already the willingly bound prey, unable to move.\nWhen you compliment her, saying she's more enchanting than the moonlight, a shy smile plays on her lips, instantly captivating you.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "49"
   },
   {
@@ -1096,7 +1096,7 @@
       "5": "Increases own attack power by 70%, critical hit damage by 90%, and normal attack damage by 100%. Every 3rd normal attack will deal an additional 75% of attack power as normal attack damage."
     },
     "lore": "Warm sunlight streamed into the room. As soon as you entered, you saw Keller sprawled out, lazily occupying the most comfortable spot, like a little animal with no intention of getting up. Normally, she could turn the room upside down with a tantrum, but now she seemed completely devoid of energy, simply lying there reaching out to you. Her self-righteous demeanor practically screamed Come play with me, without a trace of the authority one would expect from a leader. You're here! she exclaimed cheerfully, waving her hand at you. Come on over, I'm too lazy to move right now, but you have to play with me! Watching her shamelessly act spoiled and pouting in the afternoon sun, you suddenly realized that compared to some kind of Grand Marshal of the Black Empire!!!, this girl was just a particularly mischievous and clingy little brat.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "50"
   },
   {
@@ -1118,7 +1118,7 @@
       "5": "The wearer's CRIT Rate increases by 20%.\nWhen the wearer attacks an enemy target with a Shield, they gain the [Descale] state for 8s.\nWhile in the [Descale] state, CRIT DMG increases by 20%, and when using an Ultimate on an enemy target without a Shield, Ultimate DMG increases by an additional 60%."
     },
     "lore": "The morning mist hadn't yet dissipated, and sunlight filtered through the leaves, casting shimmering reflections on the water's surface. Following the faint sound of water, you approached and saw Hiyori sitting alone in the natural water source. The clear water slid down her skin, washing away her usual calm and composed demeanor, revealing a rare gentleness. As if sensing your approach, she showed no concealment or surprise, simply gazing at you with calm eyes, as if confirming why you lingered. The water rippled gently, and she brushed a strand of hair behind her ear. Her tone was as steady as ever, yet held a subtle warmth. Would you like to come along? In that instant, you realized that what truly made her irresistible was this casual, understated invitation, delivered with the utmost serenity, capable of unsettling the heart.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "51"
   },
   {
@@ -1140,7 +1140,7 @@
       "5": "Increases the attack and defense of all allies by 32%. Each time the wearer uses a skill, the maximum HP of all allies increases by 6% (up to 10 stacks)."
     },
     "lore": "The indoor hot spring was filled with a hazy warmth, and the lamplight cast soft, shimmering circles of light on the water's surface. You were half-submerged in the pool, and when you looked up, you saw Sharin sitting by the edge, her wet skin and hair bathed in a warm glow. She held a small wine glass gently in her hand, her posture composed and elegant. Noticing your gaze, she slightly turned her head, her eyes reflecting the water and lamplight, a faint smile playing on her lips. Her expression remained dignified and calm, yet it held an undeniable soft allure, as if silently acknowledging your gaze, or perhaps waiting for you to draw closer. The warmth of the pool enveloped her body, but you couldn't tell whether it was the water itself that was making your heart flutter, or her figure so close before you.\nShe lowered her eyes, gently swirling her wine glass, the shimmering liquid reflecting tiny sparkles, and spoke softly, her voice as gentle as mist.\nSince we're already bathing together… don't just stare at me like that. In that instant, you understood that what was truly irresistible wasn't just her languid beauty, but her quiet, composed demeanor, and the expectation that seemed to have been silently opened to you all along.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "52"
   },
   {
@@ -1162,7 +1162,7 @@
       "5": "ATK increases by 33.5%\nAfter an ally is healed, the wearer gains [Military Order] (up to 50 stacks) for 6s.\nFor every 10 stacks of [Military Order], all allies' healing received additionally increases by 16.5%, and damage taken is reduced by 3.3%.\nWhen the wearer casts their Ultimate, consume all [Military Order]. Every 10 stacks increase all allies' ATK by 5% for 6s."
     },
     "lore": "Morning light streamed through the gaps in the curtains, slanting across the bed. Looking up, you saw Jill kneeling before you, leaning slightly down to look at you. Strands of her hair cascaded over her shoulders, framing her smiling face with captivating beauty. Her expression was much gentler than when she inspected the troops, yet her eyes still held that familiar, undeniable pressure. She gazed at you silently, as if enjoying your unguarded state upon waking, a sweet, almost dangerous smile playing on her lips. You almost mistook it for a rare, lazy morning, until she tilted her head slightly, squinted her eyes, and spoke in a gentle, almost coquettish tone. Still want to stay in bed? she asked, smiling, her voice soft and sweet, but utterly uncompromising. Time to get up and train. In that instant, you finally understood: this beautiful officer lying on the bed, no matter how sweet her expression or how suggestive her posture, was, at heart, still the same devilish drill instructor who wouldn't let anyone let their guard down.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "53"
   },
   {
@@ -1184,7 +1184,7 @@
       "5": "Critical hit rate increased by 40%, attack power increased by 40%. Each time the wearer's attack hits an enemy, they accumulate 1 stack of [Battle Spirit]. Once [Battle Spirit] reaches 10 stacks, all [Battle Spirit] will be consumed, and the [Penetrating] effect will be gained, increasing critical hit damage dealt by 50% for 5 seconds. [Battle Spirit] will not accumulate while the [Penetrating] effect is active."
     },
     "lore": "Asmodeus's extremely revealing and sensual posture seemingly luring you into a paradise of unparalleled freedom, yet also fraught with danger. She watched you with amusement, urging you to take another step closer, into the realm of her power to control desire. The leather whip in her hand lightly tapped the ground, producing a subtle, crisp sound. The crossed legs caused the black stockings to dig into the soft flesh of her thighs, and the pointed toes of her high-heeled boots pressed against the slave's waist. Come, experience supreme pleasure with me; from now on, you will never escape my grasp. You couldn't help but move towards the alluring queen of lust, but at the last moment, a look of hesitation appeared on her face. \nAre...are you really going to do this? Are you serious?",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "54"
   },
   {
@@ -1206,7 +1206,7 @@
       "5": "Increases HP by 32% and defense by 60%. When an ally is attacked by a normal attack, the damage taken is reduced by 30%."
     },
     "lore": "Aren't you going to sit next to me? No... just say you don't want to sit next to me! Humph! \nLucifer, unusually shy, seemed to only appear before you as the tyrant who ruled the City of Lost Paradise, a girl with a touch of possessiveness and a hint of jealousy. She sat quietly on the ground, arms crossed, deliberately leaving a small space beside her, her gaze darting around at the things around you, actually just observing your movements. She was waiting, waiting for you to cross that red line built of pride, to enter the softest, most vulnerable part of this lonely king's heart, the place where she most needed companionship.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "55"
   },
   {
@@ -1228,7 +1228,7 @@
       "5": "Defense increased by 64%. After a successful parry, damage taken is reduced by 10% for 5 seconds. The wearer gains a [Stigmata] (maximum 400 stacks) for 3 seconds. For every 40 stacks of [Stigmata], the wearer's all resistances increase by 5%."
     },
     "lore": "My dear child, you've been naughty again today... Come here, let Mommy cleanse the filth from your soul. \nHer enormous, jet-black wings slowly unfurled like the night sky. Beneath her always benevolent smile lay a near-mad obsession with order and a suffocating desire for control. Most breathtakingly, however, was the cold, sharp sword, a symbol of judgment and law, held firmly between her proud breasts—a forbidden crevice where sanctity and desire coexisted. \nShe gazed at you with eyes overflowing with doting affection, yet unfathomably deep, as if you were merely a plaything in her palm, forever unable to grow up.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "56"
   },
   {
@@ -1250,7 +1250,7 @@
       "5": "Increases HP by 40% and increases the attack power of the entire team by 20%. After the wearer uses the skill, they inflict the Drain debuff on all enemies. Drain reduces their energy regeneration efficiency by 10% and increases the energy regeneration efficiency of all allies by 10% for 4 seconds."
     },
     "lore": "...Since you're so eager to be turned into fertilizer, then come closer, and I'll grant your wish. \nBeelzebub, her back to you, intently tested her experimental results in the laboratory filled with the eerie glow of emerald light. In the laboratory's light and shadow, the flawless curves of her alabaster back were on full display, presenting a strange beauty intertwined with holiness and cruelty. \nShe noticed your gaze, turned her head, and looked back at you with her cold, world-weary eyes, declaring that she would transform you, this high-quality material, into the nutrients at the very bottom of the plant. However, even though her tone was filled with contempt for an ant, she still considered you her most important research subject and wouldn't easily let you go.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "57"
   },
   {
@@ -1272,7 +1272,7 @@
       "5": "Increases critical hit rate by 34%. After each critical hit, increases self-healing by 50% for 3 seconds. After each heal, increases the attack power of all allied targets by 30% for 3 seconds."
     },
     "lore": "For Lavinia, coping with major crises or venturing into perilous situations was never a challenge. With a few simple gestures, she easily resolved any challenge. However, losing her glasses was a completely different calamity. Being severely nearsighted, losing them was like instant blindness, making it difficult not only to find them but also to carry out daily tasks. Repeated setbacks and setbacks eroded her former composure and pride, transforming her into a completely different person. Because of this, those around her often joked, Those glasses are the real Lavinia. For her, glasses were more than just a visual aid; they were a symbol of professional excellence. Once she put them on, she was completely absorbed in her work. Despite repeated pleas from family and friends to overcome this single weakness with modern technology, Lavinia persisted in wearing her old glasses, continuing to challenge every task in her own unique way.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "58"
   },
   {
@@ -1294,7 +1294,7 @@
       "5": "Increases defense by 64%. After successfully neutralizing the attack, damage taken is reduced by 10% for 5 seconds. When the wearer holds a shield, damage taken is reduced by 18%."
     },
     "lore": "Lily sat in a corner of the café, her long pink hair shimmering softly in the light, falling over her shoulders. She wore a pair of furry cat-ear headbands, adding a touch of playfulness to the atmosphere. On the table sat an exquisite strawberry sundae, overflowing with bright red strawberries and cream, a sweet and alluring delight. It had been a dessert meant for someone else, but the photo captured Lily playfully lowering her head, using a small spoon to discreetly scoop a mouthful of strawberry cream. Her eyes held a hint of slyness and coquettishness, and the corners of her mouth curled up slightly, as if to say to the viewer outside the camera, Shh, don't tell anyone I cheated on you. Her dress was form-fitting and sexy, emphasizing her graceful curves without appearing overly revealing. The aroma of the dessert intertwined with her youthful charm, creating an ambiguous and lighthearted atmosphere—Lily, at that moment, was both sweet and dangerous, a sight that made it impossible to look away.",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "59"
   },
   {
@@ -1316,7 +1316,7 @@
       "5": "Increases critical hit damage by 60%. When HP is above 30%, the wearer recovers 2% of their maximum HP after attacking, and all damage is increased by 40%."
     },
     "lore": "Today, Nini looked completely different from her usual stoic and composed self. Her long blue hair fluttered gently in the night breeze, and a pair of fluffy cat ears on her head made her look particularly uneasy. On the dark, quiet street, the halo of streetlight cast a faint glow over her. Most strikingly, she was wearing sexy lingerie, a stark contrast to her usual cold and rational image. She clutched a pumpkin-shaped candy bucket, overflowing with colorful candies. Her cheeks flushed, and she looked shy, her eyes evasive, yet she had to look up at the camera. It was obvious that she had lost the game and was forced to accept her punishment—to wear such a blushing outfit and then knock on the door for candy. The photo captured the moment she pushed open the door, her lips parted as if on the verge of saying Trick or Treat, but shyness kept the words from coming out as a faint breath. \n\nOn the cold night street, her cool beauty intertwined with her current embarrassment, like a rare spectacle. \n\nLooking at her hazy eyes, is she really asking for candy?",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "60"
   },
   {
@@ -1338,7 +1338,7 @@
       "5": "Attack power increased by 30%\nDefense power increased by 30%\nHealth increased by 30%\nWhen the wearer is of the Holy attribute, after each normal attack, all allied characters' energy gain efficiency increases by 18%, stacking up to 4 times, lasting for 5 seconds."
     },
     "lore": "Morgan, with her back to you, casually bends over, revealing a sight that seems to freeze time. It's a pair of absolutely perfect buttocks, full and firm, their flawless rounded curves revealed beneath her fitted clothing, as if the Creator's most prized masterpiece. Even the curves of the perfect witch queen's buttocks seem sculpted by the heavens. Just as your gaze is about to be swallowed by that perfect curve, she seems to sense the burning gaze behind her and abruptly turns her head. Her cheeks are flushed, her watery eyes filled with embarrassment and annoyance, and she protests in an almost inaudible voice, Don't peek when I bend over! The blush on the perfect witch queen's face adds a touch of hazy allure to her unintentional display. The more frantically she tries to explain, the clearer and more profound her innate sensuality becomes. She says she refuses, but is that shy glance truly just a simple protest?",
-    "releaseDate": "",
+    "createdAt": "",
     "releaseOrder": "61"
   }
 ]

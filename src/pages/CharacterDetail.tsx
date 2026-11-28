@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
-import characters from '../data/characters.json'
-import remembrances from '../data/remembrances.json'
+import { characters, remembrances } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import MarkdownPage from '../components/MarkdownPage'

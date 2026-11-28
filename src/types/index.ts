@@ -36,7 +36,7 @@ export interface Character {
   remembranceId: string | null
   lore: string
   guide: string
-  releaseDate: string
+  createdAt: string
   releaseOrder: string
 }
 
@@ -49,6 +49,6 @@ export interface Remembrance {
   baseStats: { hp: number; atk: number; def: number }
   passive: Record<string, string>
   lore: string
-  releaseDate: string
+  createdAt: string
   releaseOrder: string
 }

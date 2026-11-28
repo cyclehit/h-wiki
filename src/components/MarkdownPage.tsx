@@ -11,7 +11,7 @@ export default function MarkdownPage({ path }: { path: string }) {
     const loadContent = async () => {
       const language = i18n.resolvedLanguage ?? 'en'
       const fetchMarkdown = async (locale: string) => {
-        const response = await fetch(`${import.meta.env.BASE_URL}content/${locale}/${path}.md`)
+        const response = await fetch(`${import.meta.env.BASE_URL}zone-nova/content/${locale}/${path}.md`)
         if (!response.ok) return null
         return response.text()
       }
