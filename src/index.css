@@ -150,11 +150,11 @@ button { cursor: pointer; }
 .tier-list { display:flex; flex-direction:column; gap:20px; }
 .tier-role { border:1px solid var(--border); border-radius:10px; background:var(--panel); overflow:hidden; }
 .tier-role h2 { margin:0; padding:14px 16px; border-bottom:1px solid var(--border); }
-.tier-row { display:flex; height:96px; min-height:96px; border-bottom:1px solid var(--border); }
+.tier-row { display:flex; height:96px; min-height:110px; border-bottom:1px solid var(--border); }
 .tier-row:last-child { border-bottom:0; }
 .tier-rank { width:58px; display:grid; place-items:center; flex:none; font-size:20px; font-weight:950; color:#17110a; background:#777; }
-.rank-s { background:#f4c95d; } .rank-a { background:#8ed69d; } .rank-b { background:#7ab4dd; }
-.tier-items { display:flex; flex:1; min-width:0; align-items:center; gap:8px; flex-wrap:nowrap; overflow-x:auto; padding:8px; }
+.rank-ur { background:#f49c5d; } .rank-s { background:#f4c95d; } .rank-a { background:#8ed69d; } .rank-b { background:#7ab4dd; } .rank-c { background:#aa8bd4; }
+.tier-items { display:flex; flex:1; min-width:0; align-items:start; gap:8px; flex-wrap:nowrap; padding:8px; }
 .tier-character { display:flex; flex-direction:column; align-items:center; width:68px; gap:4px; }
 .tier-character img { width:58px; height:58px; object-fit:cover; border-radius:7px; }
 .tier-character span { max-width:68px; overflow:hidden; text-overflow:ellipsis; font-size:10px; }
@@ -201,7 +201,6 @@ button { cursor: pointer; }
 .tier-tabs button { border:0; border-radius:6px; padding:10px 16px; background:transparent; color:var(--muted); font-weight:750; }
 .tier-tabs button.active { background:var(--gold); color:#17110a; }
 .tier-edit-hint { margin:0 0 18px; color:var(--muted); font-size:12px; }
-.rank-ur { background:#f49c5d; }
 .talent-list { display:flex; flex-direction:column; gap:18px; }
 .talent-item { padding:18px; border:1px solid var(--border); border-radius:10px; background:var(--panel); }
 .talent-item h3 { margin:0 0 12px; font-size:16px; }

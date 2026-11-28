@@ -5,12 +5,12 @@ import characters from '../data/characters.json'
 import remembrances from '../data/remembrances.json'
 import tierList from '../data/tier-list.json'
 import type { Character, Remembrance } from '../types'
+import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
-const base = import.meta.env.BASE_URL
 type Category = keyof typeof tierList
-type Rank = 'UR' | 'S' | 'A' | 'B'
+type Rank = 'UR' | 'S' | 'A' | 'B' | 'C'
 
 export default function TierList() {
   const { t } = useTranslation()
@@ -51,7 +51,7 @@ export default function TierList() {
                       const remembrance = remems.find((item) => item.id === id)
                       return remembrance ? (
                         <Link to={`/zone-nova/remembrances/${remembrance.id}`} className="tier-character" key={id}>
-                          <img src={`${base}placeholders/${remembrance.image}.svg`} alt={remembrance.name} />
+                          <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
                           <span>{remembrance.name}</span>
                         </Link>
                       ) : null
@@ -59,7 +59,7 @@ export default function TierList() {
                     const character = chars.find((item) => item.id === id)
                     return character ? (
                       <Link to={`/zone-nova/characters/${character.id}`} className="tier-character" key={id}>
-                        <img src={`${base}placeholders/${character.image}.svg`} alt={character.name} />
+                        <DataImage image={character.image} type="character" alt={character.name} />
                         <span>{character.name}</span>
                       </Link>
                     ) : null

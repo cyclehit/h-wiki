@@ -3,9 +3,9 @@ import { Plus, Search, X } from 'lucide-react'
 import characters from '../data/characters.json'
 import type { Character } from '../types'
 import { useTranslation } from 'react-i18next'
+import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
-const base = import.meta.env.BASE_URL
 
 export default function TeamBuilding() {
   const { t } = useTranslation()
@@ -51,7 +51,7 @@ export default function TeamBuilding() {
             >
               {char ? (
                 <>
-                  <img src={`${base}placeholders/${char.image}.svg`} alt="" />
+                  <DataImage image={char.image} type="character" alt="" />
                   <strong>{char.name}</strong>
                 </>
               ) : (
@@ -77,7 +77,7 @@ export default function TeamBuilding() {
             const selected = team[selectedSlot]?.id === char.id
             return (
               <button className={`roster-card ${selected ? 'selected' : ''}`} key={char.id} onClick={() => addCharacter(char)}>
-                <img src={`${base}placeholders/${char.image}.svg`} alt={char.name} />
+                <DataImage image={char.image} type="character" alt={char.name} />
                 <div><strong>{char.name}</strong><small>{char.element} · {char.role}</small><small>{char.faction}</small></div>
               </button>
             )

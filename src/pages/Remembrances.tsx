@@ -6,9 +6,9 @@ import remembrances from '../data/remembrances.json'
 import type { Remembrance, SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
+import DataImage from '../components/DataImage'
 
 const rems = remembrances as Remembrance[]
-const base = import.meta.env.BASE_URL
 type RemembranceSortKey = 'name' | 'role' | 'rarity' | 'hp' | 'atk' | 'def' | 'releaseOrder'
 
 export default function Remembrances() {
@@ -89,7 +89,7 @@ export default function Remembrances() {
           <tbody>
             {sorted.map((item) => (
               <tr key={item.id}>
-                <td><Link className="table-character" to={`/zone-nova/remembrances/${item.id}`}><img src={`${base}placeholders/${item.image}.svg`} alt="" /><span>{item.name}</span></Link></td>
+                <td><Link className="table-character" to={`/zone-nova/remembrances/${item.id}`}><DataImage image={item.image} type="remembrance" alt="" /><span>{item.name}</span></Link></td>
                 <td>{item.role}</td>
                 <td><span className={`rarity ${item.rarity.toLowerCase()}`}>{item.rarity}</span></td>
                 <td>{item.baseStats.hp.toLocaleString()}</td>

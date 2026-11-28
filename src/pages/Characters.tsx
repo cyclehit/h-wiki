@@ -6,9 +6,9 @@ import characters from '../data/characters.json'
 import type { Character, SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
+import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
-const base = import.meta.env.BASE_URL
 type CharacterSortKey = 'name' | 'element' | 'rarity' | 'faction' | 'hp' | 'atk' | 'def' | 'critRate' | 'critDamage' | 'releaseOrder'
 
 export default function Characters() {
@@ -38,11 +38,11 @@ export default function Characters() {
       element: left.element,
       rarity: left.rarity,
       faction: left.faction,
-      hp: left.baseStats.hp,
-      atk: left.baseStats.atk,
-      def: left.baseStats.def,
-      critRate: left.baseStats.critRate,
-      critDamage: left.baseStats.critDamage,
+      hp: left.baseStats.min.hp,
+      atk: left.baseStats.min.atk,
+      def: left.baseStats.min.def,
+      critRate: left.baseStats.min.critRate,
+      critDamage: left.baseStats.min.critDamage,
       releaseOrder: left.releaseOrder,
     }
     const otherValues: Record<CharacterSortKey, string | number> = {
@@ -50,11 +50,11 @@ export default function Characters() {
       element: right.element,
       rarity: right.rarity,
       faction: right.faction,
-      hp: right.baseStats.hp,
-      atk: right.baseStats.atk,
-      def: right.baseStats.def,
-      critRate: right.baseStats.critRate,
-      critDamage: right.baseStats.critDamage,
+      hp: right.baseStats.min.hp,
+      atk: right.baseStats.min.atk,
+      def: right.baseStats.min.def,
+      critRate: right.baseStats.min.critRate,
+      critDamage: right.baseStats.min.critDamage,
       releaseOrder: right.releaseOrder,
     }
     const leftValue = values[sortKey]
@@ -116,15 +116,15 @@ export default function Characters() {
           <tbody>
             {sorted.map((char) => (
               <tr key={char.id}>
-                <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><img src={`${base}placeholders/${char.image}.svg`} alt="" /><span>{char.name}<small>{char.role}</small></span></Link></td>
+                <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><DataImage image={char.image} type="character" alt="" /><span>{char.name}<small>{char.role}</small></span></Link></td>
                 <td>{char.element}</td>
                 <td><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span></td>
                 <td>{char.faction}</td>
-                <td>{char.baseStats.hp.toLocaleString()}</td>
-                <td>{char.baseStats.atk.toLocaleString()}</td>
-                <td>{char.baseStats.def.toLocaleString()}</td>
-                <td>{char.baseStats.critRate}%</td>
-                <td>{char.baseStats.critDamage}%</td>
+                <td>{char.baseStats.min.hp.toLocaleString()} - {char.baseStats.max.hp.toLocaleString()}</td>
+                <td>{char.baseStats.min.atk.toLocaleString()} - {char.baseStats.max.atk.toLocaleString()}</td>
+                <td>{char.baseStats.min.def.toLocaleString()} - {char.baseStats.max.def.toLocaleString()}</td>
+                <td>{char.baseStats.min.critRate}% - {char.baseStats.max.critRate}%</td>
+                <td>{char.baseStats.min.critDamage}% - {char.baseStats.max.critDamage}%</td>
                 <td>{char.releaseOrder.toLowerCase() === 'event' ? t('common.event') : char.releaseOrder}</td>
               </tr>
             ))}

@@ -3,9 +3,9 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import remembrances from '../data/remembrances.json'
 import type { Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
+import DataImage from '../components/DataImage'
 
 const rems = remembrances as Remembrance[]
-const base = import.meta.env.BASE_URL
 
 export default function RemembranceDetail() {
   const { id } = useParams()
@@ -19,7 +19,7 @@ export default function RemembranceDetail() {
     <div className="page detail-page">
       <Link className="back-link" to="/zone-nova/remembrances">← {t('common.back')}</Link>
       <header className="character-header remembrance-header">
-        <img src={`${base}placeholders/${remembrance.image}.svg`} alt={remembrance.name} />
+        <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
         <div><span className={`rarity ${remembrance.rarity.toLowerCase()}`}>{remembrance.rarity}</span><h1>{remembrance.name}</h1></div>
       </header>
       <div className="attribute-bar">

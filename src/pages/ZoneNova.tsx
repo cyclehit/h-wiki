@@ -4,6 +4,7 @@ import characters from '../data/characters.json'
 import remembrances from '../data/remembrances.json'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
+import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
@@ -23,7 +24,7 @@ export default function ZoneNova() {
         <div className="horizontal-list">
           {[...chars].sort((a, b) => b.releaseDate.localeCompare(a.releaseDate)).slice(0, 3).map((char) => (
             <Link className="portrait-card" key={char.id} to={`/zone-nova/characters/${char.id}`}>
-              <img src={`${base}placeholders/${char.image}.svg`} alt={char.name} />
+              <DataImage image={char.image} type="character" alt={char.name} />
               <div><strong>{char.name}</strong><small>{char.role}</small></div>
             </Link>
           ))}
@@ -32,7 +33,7 @@ export default function ZoneNova() {
         <div className="horizontal-list">
           {[...remems].sort((a, b) => b.releaseDate.localeCompare(a.releaseDate)).slice(0, 3).map((item) => (
             <Link className="portrait-card remembrance" key={item.id} to={`/zone-nova/remembrances/${item.id}`}>
-              <img src={`${base}placeholders/${item.image}.svg`} alt={item.name} />
+              <DataImage image={item.image} type="remembrance" alt={item.name} />
               <div><strong>{item.name}</strong><small>{item.role}</small></div>
             </Link>
           ))}

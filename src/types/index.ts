@@ -1,9 +1,9 @@
 export type Rarity = 'R' | 'SR'
 export type Element = 'Fire' | 'Water' | 'Wind' | 'Light' | 'Dark'
-export type Role = 'DPS' | 'Tank' | 'Healer' | 'Support'
+export type Role = 'Attacker' | 'Destroyer' | 'Disruptor' | 'Healer' | 'Supporter' | 'Tank' | 'Warrior'
 export type SortDirection = 'asc' | 'desc'
 
-export interface BaseStats {
+export interface BaseStatValues {
   hp: number
   atk: number
   def: number
@@ -12,8 +12,13 @@ export interface BaseStats {
   critDamage: number
 }
 
+export interface BaseStats {
+  min: BaseStatValues
+  max: BaseStatValues
+}
+
 export interface Talent {
-  name: string
+  name: string | null
   levels: Record<string, string>
 }
 

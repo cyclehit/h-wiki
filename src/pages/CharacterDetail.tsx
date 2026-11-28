@@ -5,10 +5,14 @@ import remembrances from '../data/remembrances.json'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import MarkdownPage from '../components/MarkdownPage'
+import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
-const base = import.meta.env.BASE_URL
+
+function formatStatRange(min: number, max: number, suffix = '') {
+  return `${min.toLocaleString()}${suffix} - ${max.toLocaleString()}${suffix}`
+}
 
 function talentDescription(levels: Record<string, string>, level: number) {
   const exact = levels[String(level)]
@@ -43,7 +47,7 @@ export default function CharacterDetail() {
     <div className="page detail-page">
       <Link className="back-link" to="/zone-nova/characters">← {t('common.back')}</Link>
       <header className="character-header">
-        <img src={`${base}placeholders/${char.image}.svg`} alt={char.name} />
+        <DataImage image={char.image} type="character" alt={char.name} />
         <div><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span><h1>{char.name}</h1></div>
       </header>
       <div className="attribute-bar">
@@ -68,9 +72,12 @@ export default function CharacterDetail() {
             <h2>{t('character.baseStats')}</h2>
             <div className="stat-grid">
               {[
-                [t('common.hp'), char.baseStats.hp], [t('common.atk'), char.baseStats.atk], [t('common.def'), char.baseStats.def],
-                [t('common.energyRecovery'), char.baseStats.energyRecovery], [t('common.critRate'), `${char.baseStats.critRate}%`],
-                [t('common.critDamage'), `${char.baseStats.critDamage}%`],
+              [t('common.hp'), formatStatRange(char.baseStats.min.hp, char.baseStats.max.hp)],
+              [t('common.atk'), formatStatRange(char.baseStats.min.atk, char.baseStats.max.atk)],
+              [t('common.def'), formatStatRange(char.baseStats.min.def, char.baseStats.max.def)],
+              [t('common.energyRecovery'), formatStatRange(char.baseStats.min.energyRecovery, char.baseStats.max.energyRecovery)],
+              [t('common.critRate'), formatStatRange(char.baseStats.min.critRate, char.baseStats.max.critRate, '%')],
+              [t('common.critDamage'), formatStatRange(char.baseStats.min.critDamage, char.baseStats.max.critDamage, '%')],
               ].map(([label, value]) => <div className="stat" key={String(label)}><span>{label}</span><strong>{value}</strong></div>)}
             </div>
           </section>
@@ -116,7 +123,7 @@ export default function CharacterDetail() {
             <section className="detail-section">
               <h2>{t('character.remembrance')}</h2>
               <Link className="linked-remembrance" to={`/zone-nova/remembrances/${remembrance.id}`}>
-                <img src={`${base}placeholders/${remembrance.image}.svg`} alt={remembrance.name} />
+                <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
                 <div><h3>{remembrance.name}</h3><p>{remembrance.rarity} · {remembrance.role}</p></div>
               </Link>
             </section>
