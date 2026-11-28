@@ -4,6 +4,13 @@ on:
   push:
     tags:
       - 'v*'
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Git ref to build and publish
+        required: false
+        type: string
+        default: main
 
 permissions:
   contents: write
@@ -14,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ inputs.source_ref || github.ref }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
