@@ -77,7 +77,7 @@ export default function TeamBuilding() {
             const selected = team[selectedSlot]?.id === char.id
             return (
               <button className={`roster-card ${selected ? 'selected' : ''}`} key={char.id} onClick={() => addCharacter(char)}>
-                <DataImage image={char.image} type="character" alt={char.name} />
+                <DataImage image={char.image} type="character" variant="s" alt={char.name} />
                 <div><strong>{char.name}</strong><small>{char.element} · {char.role}</small><small>{char.faction}</small></div>
               </button>
             )

@@ -104,6 +104,7 @@ button { cursor: pointer; }
 .database-card p { margin:0; color:var(--muted); font-size:13px; }
 .rarity { display:inline-block; padding:3px 7px; border-radius:4px; font-size:10px; font-weight:900; letter-spacing:.08em; background:#3a2d42; color:#ddd5e4; }
 .rarity.sr { background:var(--gold); color:#17110a; }
+.data-image-s { image-rendering:auto; image-rendering:smooth; }
 
 .back-link { display:inline-block; margin-bottom:16px; color:var(--muted); font-size:13px; }
 .back-link:hover { color:var(--gold); }
@@ -137,16 +138,18 @@ button { cursor: pointer; }
 .awakening-list div { display:flex; align-items:center; gap:14px; min-height:58px; padding:10px 14px; border:1px solid var(--border); border-radius:8px; background:var(--panel); }
 .awakening-list span { width:32px; height:32px; display:grid; place-items:center; flex:none; border-radius:50%; background:var(--purple); color:var(--gold); font-weight:900; }
 .awakening-list p { margin:0; color:#d1ccd6; }
-.linked-remembrance { display:flex; align-items:center; gap:14px; max-width:420px; padding:10px; border:1px solid var(--border); border-radius:9px; background:var(--panel); }
-.linked-remembrance img { width:82px; height:82px; border-radius:7px; }
+.linked-remembrance { display:flex; align-items:flex-start; gap:14px; max-width:640px; padding:10px; border:1px solid var(--border); border-radius:9px; background:var(--panel); }
+.linked-remembrance img { width:164px; height:auto; aspect-ratio:3 / 4; flex:none; object-fit:cover; border-radius:7px; }
 .linked-remembrance h3 { margin:0 0 4px; }
 .linked-remembrance p { margin:0; color:var(--muted); }
+.linked-remembrance .linked-remembrance-passive { margin-top:10px; color:#bbb5c2; font-size:12px; line-height:1.5; white-space:pre-line; }
+.linked-remembrance-passive strong { display:block; margin-bottom:4px; color:var(--gold); }
 .lore { color:#bbb5c2; line-height:1.75; }
 .guide-empty { display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
 .guide-empty p { color:var(--muted); }
 .primary-button { display:inline-flex; padding:10px 14px; border-radius:7px; background:var(--gold); color:#17110a; font-weight:850; }
 
-.remembrance-header img { border-radius:50%; }
+.remembrance-header img { width:127.5px; height:170px; object-fit:cover; border-radius:14px; }
 .tier-list { display:flex; flex-direction:column; gap:20px; }
 .tier-role { border:1px solid var(--border); border-radius:10px; background:var(--panel); overflow:hidden; }
 .tier-role h2 { margin:0; padding:14px 16px; border-bottom:1px solid var(--border); }
@@ -236,6 +239,9 @@ button { cursor: pointer; }
   .database-grid { grid-template-columns:1fr; }
   .character-header { align-items:flex-end; }
   .character-header img { width:120px; height:120px; }
+  .remembrance-header img { width:90px; height:120px; }
+  .linked-remembrance { flex-direction:column; max-width:none; }
+  .linked-remembrance img { align-self:center; }
   .attribute-bar { grid-template-columns:repeat(2,1fr); }
   .attribute-bar div:nth-child(2) { border-right:0; }
   .attribute-bar div:nth-child(-n+2) { border-bottom:1px solid var(--border); }

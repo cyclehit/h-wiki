@@ -123,7 +123,14 @@ export default function CharacterDetail() {
               <h2>{t('character.remembrance')}</h2>
               <Link className="linked-remembrance" to={`/zone-nova/remembrances/${remembrance.id}`}>
                 <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
-                <div><h3>{remembrance.name}</h3><p>{remembrance.rarity} · {remembrance.role}</p></div>
+                <div>
+                  <h3>{remembrance.name}</h3>
+                  <p>{remembrance.rarity} · {remembrance.role}</p>
+                  <p className="linked-remembrance-passive">
+                    <strong>{t('remembrance.passive')} · Lv. 5</strong>
+                    {remembrance.passive['5']}
+                  </p>
+                </div>
               </Link>
             </section>
           )}

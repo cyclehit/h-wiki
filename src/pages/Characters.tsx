@@ -116,7 +116,7 @@ export default function Characters() {
           <tbody>
             {sorted.map((char) => (
               <tr key={char.id}>
-                <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><DataImage image={char.image} type="character" alt="" /><span>{char.name}<small>{char.role}</small></span></Link></td>
+                <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><DataImage image={char.image} type="character" variant="s" alt="" /><span>{char.name}<small>{char.role}</small></span></Link></td>
                 <td>{char.element}</td>
                 <td><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span></td>
                 <td>{char.faction}</td>

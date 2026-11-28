@@ -49,7 +49,7 @@ export default function TierList() {
                       const remembrance = remems.find((item) => item.id === id)
                       return remembrance ? (
                         <Link to={`/zone-nova/remembrances/${remembrance.id}`} className="tier-character" key={id}>
-                          <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
+                          <DataImage image={remembrance.image} type="remembrance" variant="s" alt={remembrance.name} />
                           <span>{remembrance.name}</span>
                         </Link>
                       ) : null
@@ -57,7 +57,7 @@ export default function TierList() {
                     const character = chars.find((item) => item.id === id)
                     return character ? (
                       <Link to={`/zone-nova/characters/${character.id}`} className="tier-character" key={id}>
-                        <DataImage image={character.image} type="character" alt={character.name} />
+                        <DataImage image={character.image} type="character" variant="s" alt={character.name} />
                         <span>{character.name}</span>
                       </Link>
                     ) : null

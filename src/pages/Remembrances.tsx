@@ -89,7 +89,7 @@ export default function Remembrances() {
           <tbody>
             {sorted.map((item) => (
               <tr key={item.id}>
-                <td><Link className="table-character" to={`/zone-nova/remembrances/${item.id}`}><DataImage image={item.image} type="remembrance" alt="" /><span>{item.name}</span></Link></td>
+                <td><Link className="table-character" to={`/zone-nova/remembrances/${item.id}`}><DataImage image={item.image} type="remembrance" variant="s" alt="" /><span>{item.name}</span></Link></td>
                 <td>{item.role}</td>
                 <td><span className={`rarity ${item.rarity.toLowerCase()}`}>{item.rarity}</span></td>
                 <td>{item.baseStats.hp.toLocaleString()}</td>
