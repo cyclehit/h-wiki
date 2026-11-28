@@ -1,0 +1,19 @@
+{
+  "pve": {
+    "DPS": { "UR": ["nova"], "S": [], "A": [], "B": [] },
+    "Healer": { "UR": [], "S": ["aurel"], "A": [], "B": [] },
+    "Tank": { "UR": [], "S": [], "A": ["titan"], "B": [] },
+    "Support": { "UR": [], "S": ["vesper"], "A": [], "B": [] }
+  },
+  "pvp": {
+    "DPS": { "UR": [], "S": ["nova"], "A": [], "B": [] },
+    "Healer": { "UR": [], "S": [], "A": ["aurel"], "B": [] },
+    "Tank": { "UR": [], "S": ["titan"], "A": [], "B": [] },
+    "Support": { "UR": ["vesper"], "S": [], "A": [], "B": [] }
+  },
+  "remembrances": {
+    "DPS": { "UR": ["solar-crown"], "S": [], "A": [], "B": [] },
+    "Healer": { "UR": [], "S": ["dawn-prayer"], "A": [], "B": [] },
+    "Tank": { "UR": [], "S": [], "A": ["storm-bastion"], "B": [] }
+  }
+}

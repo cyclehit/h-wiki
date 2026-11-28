@@ -1,0 +1,49 @@
+export type Rarity = 'R' | 'SR'
+export type Element = 'Fire' | 'Water' | 'Wind' | 'Light' | 'Dark'
+export type Role = 'DPS' | 'Tank' | 'Healer' | 'Support'
+export type SortDirection = 'asc' | 'desc'
+
+export interface BaseStats {
+  hp: number
+  atk: number
+  def: number
+  energyRecovery: number
+  critRate: number
+  critDamage: number
+}
+
+export interface Talent {
+  name: string
+  levels: Record<string, string>
+}
+
+export interface Character {
+  id: string
+  name: string
+  element: Element
+  faction: string
+  role: Role
+  rarity: Rarity
+  image: string
+  baseStats: BaseStats
+  talents: Record<string, Talent>
+  awakenings: Array<{ level: number; description: string }>
+  remembranceId: string | null
+  lore: string
+  guide: string
+  releaseDate: string
+  releaseOrder: string
+}
+
+export interface Remembrance {
+  id: string
+  name: string
+  role: Role
+  rarity: Rarity
+  image: string
+  baseStats: { hp: number; atk: number; def: number }
+  passive: Record<string, string>
+  lore: string
+  releaseDate: string
+  releaseOrder: string
+}

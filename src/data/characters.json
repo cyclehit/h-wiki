@@ -1,0 +1,326 @@
+[
+  {
+    "id": "nova",
+    "name": "Nova",
+    "element": "Fire",
+    "faction": "Star Vanguard",
+    "role": "DPS",
+    "rarity": "SR",
+    "image": "nova",
+    "baseStats": {
+      "hp": 9800,
+      "atk": 1450,
+      "def": 820,
+      "energyRecovery": 125,
+      "critRate": 12,
+      "critDamage": 150
+    },
+    "talents": {
+      "ultimate": {
+        "name": "Nova Burst",
+        "levels": {
+          "1": "Deals 320% ATK damage to enemies.",
+          "14": "Deals 520% ATK damage and inflicts Burn."
+        }
+      },
+      "auto": {
+        "name": "Solar Circuit",
+        "levels": {
+          "1": "Deals 180% ATK damage.",
+          "14": "Deals 290% ATK damage and restores 15 energy."
+        }
+      },
+      "passive": {
+        "name": "Flame Core",
+        "levels": {
+          "1": "Increases crit damage by 8%.",
+          "14": "Increases crit damage by 24%."
+        }
+      },
+      "basic": {
+        "name": "Pulse Shot",
+        "levels": {
+          "1": "Deals 100% ATK damage.",
+          "14": "Deals 145% ATK damage."
+        }
+      },
+      "combo": {
+        "name": "Afterglow",
+        "levels": {
+          "1": "Next skill deals 12% extra damage.",
+          "14": "Next skill deals 35% extra damage."
+        }
+      }
+    },
+    "awakenings": [
+      {
+        "level": 1,
+        "description": "Nova's attacks gain a small chance to inflict Burn."
+      },
+      {
+        "level": 2,
+        "description": "Solar Circuit restores additional energy."
+      },
+      {
+        "level": 3,
+        "description": "Ultimate damage is increased."
+      },
+      {
+        "level": 4,
+        "description": "Unlocks a stronger passive effect."
+      },
+      {
+        "level": 5,
+        "description": "Final awakening greatly increases burst damage."
+      }
+    ],
+    "remembranceId": "solar-crown",
+    "lore": "A frontline trailblazer whose solar blade has never been extinguished.",
+    "guide": "nova",
+    "releaseDate": "2026-11-20",
+    "releaseOrder": "4"
+  },
+  {
+    "id": "aurel",
+    "name": "Aurel",
+    "element": "Light",
+    "faction": "Dawn Choir",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "aurel",
+    "baseStats": {
+      "hp": 11200,
+      "atk": 920,
+      "def": 1050,
+      "energyRecovery": 140,
+      "critRate": 8,
+      "critDamage": 125
+    },
+    "talents": {
+      "ultimate": {
+        "name": "Radiant Hymn",
+        "levels": {
+          "1": "Restores 20% of max HP.",
+          "14": "Restores 38% of max HP and removes debuffs."
+        }
+      },
+      "auto": {
+        "name": "Lightwell",
+        "levels": {
+          "1": "Restores 8% HP over 5 seconds.",
+          "14": "Restores 16% HP over 5 seconds."
+        }
+      },
+      "passive": {
+        "name": "Grace",
+        "levels": {
+          "1": "Healing is increased by 8%.",
+          "14": "Healing is increased by 22%."
+        }
+      },
+      "basic": {
+        "name": "Lumen Staff",
+        "levels": {
+          "1": "Deals 80% ATK damage.",
+          "14": "Deals 120% ATK damage."
+        }
+      },
+      "combo": {
+        "name": "Dawn Chorus",
+        "levels": {
+          "1": "Reduces ally skill cooldown by 1.",
+          "14": "Reduces ally skill cooldown by 3."
+        }
+      }
+    },
+    "awakenings": [
+      {
+        "level": 1,
+        "description": "Lightwell gains a shield."
+      },
+      {
+        "level": 2,
+        "description": "Healing criticals become possible."
+      },
+      {
+        "level": 3,
+        "description": "Radiant Hymn has increased potency."
+      },
+      {
+        "level": 4,
+        "description": "Grace also increases DEF."
+      },
+      {
+        "level": 5,
+        "description": "The first fallen ally can revive once."
+      }
+    ],
+    "remembranceId": "dawn-prayer",
+    "lore": "A gentle guardian who carries fragments of the first sunrise.",
+    "guide": "aurel",
+    "releaseDate": "2026-11-10",
+    "releaseOrder": "3"
+  },
+  {
+    "id": "vesper",
+    "name": "Vesper",
+    "element": "Dark",
+    "faction": "Night Archive",
+    "role": "Support",
+    "rarity": "SR",
+    "image": "vesper",
+    "baseStats": {
+      "hp": 9000,
+      "atk": 1180,
+      "def": 910,
+      "energyRecovery": 155,
+      "critRate": 10,
+      "critDamage": 140
+    },
+    "talents": {
+      "ultimate": {
+        "name": "Black Eclipse",
+        "levels": {
+          "1": "Reduces enemy ATK by 8%.",
+          "14": "Reduces enemy ATK by 24% and DEF by 18%."
+        }
+      },
+      "auto": {
+        "name": "Silent Page",
+        "levels": {
+          "1": "Marks 1 target and increases damage taken by 8%.",
+          "14": "Marks 4 targets and increases damage taken by 24%."
+        }
+      },
+      "passive": {
+        "name": "Forbidden Ink",
+        "levels": {
+          "1": "Increases ally skill damage by 6%.",
+          "14": "Increases ally skill damage by 18%."
+        }
+      },
+      "basic": {
+        "name": "Ink Needle",
+        "levels": {
+          "1": "Deals 95% ATK damage.",
+          "14": "Deals 138% ATK damage."
+        }
+      },
+      "combo": {
+        "name": "Footnote",
+        "levels": {
+          "1": "Reduces 1 enemy's speed by 8%.",
+          "14": "Reduces 4 enemies' speed by 24%."
+        }
+      }
+    },
+    "awakenings": [
+      {
+        "level": 1,
+        "description": "Marked enemies take extra damage."
+      },
+      {
+        "level": 2,
+        "description": "Black Eclipse lasts longer."
+      },
+      {
+        "level": 3,
+        "description": "Silent Page restores energy."
+      },
+      {
+        "level": 4,
+        "description": "Forbidden Ink affects all allies."
+      },
+      {
+        "level": 5,
+        "description": "Marked enemies explode at defeat."
+      }
+    ],
+    "remembranceId": null,
+    "lore": "A scholar who seals dangerous memories beneath midnight ink.",
+    "guide": "vesper",
+    "releaseDate": "2026-10-28",
+    "releaseOrder": "2"
+  },
+  {
+    "id": "titan",
+    "name": "Titan",
+    "element": "Wind",
+    "faction": "Iron Pact",
+    "role": "Tank",
+    "rarity": "R",
+    "image": "titan",
+    "baseStats": {
+      "hp": 14500,
+      "atk": 760,
+      "def": 1380,
+      "energyRecovery": 110,
+      "critRate": 6,
+      "critDamage": 120
+    },
+    "talents": {
+      "ultimate": {
+        "name": "Fortress",
+        "levels": {
+          "1": "Raises DEF by 10% for 4 seconds.",
+          "14": "Raises DEF by 35% for 8 seconds and grants a shield."
+        }
+      },
+      "auto": {
+        "name": "Guard Break",
+        "levels": {
+          "1": "Taunts 1 enemy for 3 seconds.",
+          "14": "Taunts 4 enemies for 8 seconds."
+        }
+      },
+      "passive": {
+        "name": "Steel Will",
+        "levels": {
+          "1": "Reduces damage by 6%.",
+          "14": "Reduces damage by 18%."
+        }
+      },
+      "basic": {
+        "name": "Heavy Fist",
+        "levels": {
+          "1": "Deals 75% ATK damage.",
+          "14": "Deals 110% ATK damage."
+        }
+      },
+      "combo": {
+        "name": "Counterweight",
+        "levels": {
+          "1": "Counters after being hit for 80% ATK damage.",
+          "14": "Counters with an area attack for 180% ATK damage."
+        }
+      }
+    },
+    "awakenings": [
+      {
+        "level": 1,
+        "description": "Fortress grants a small shield."
+      },
+      {
+        "level": 2,
+        "description": "Taunts are more effective."
+      },
+      {
+        "level": 3,
+        "description": "Steel Will restores HP."
+      },
+      {
+        "level": 4,
+        "description": "Counterweight becomes area damage."
+      },
+      {
+        "level": 5,
+        "description": "Titan becomes immune to crowd control once per battle."
+      }
+    ],
+    "remembranceId": "storm-bastion",
+    "lore": "The shield of Iron Pact and a veteran of the last frontier war.",
+    "guide": "titan",
+    "releaseDate": "2026-10-15",
+    "releaseOrder": "1"
+  }
+]

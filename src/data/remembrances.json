@@ -1,0 +1,68 @@
+[
+  {
+    "id": "solar-crown",
+    "name": "Solar Crown",
+    "role": "DPS",
+    "rarity": "SR",
+    "image": "solar-crown",
+    "baseStats": {
+      "hp": 640,
+      "atk": 510,
+      "def": 290
+    },
+    "passive": {
+      "1": "After using an Ultimate, gain 8% ATK.",
+      "2": "After using an Ultimate, gain 12% ATK.",
+      "3": "After using an Ultimate, gain 16% ATK.",
+      "4": "After using an Ultimate, gain 20% ATK.",
+      "5": "After using an Ultimate, gain 28% ATK."
+    },
+    "lore": "A crown forged from the last ember of a fallen star.",
+    "releaseDate": "2026-11-20",
+    "releaseOrder": "3"
+  },
+  {
+    "id": "dawn-prayer",
+    "name": "Dawn Prayer",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "dawn-prayer",
+    "baseStats": {
+      "hp": 820,
+      "atk": 280,
+      "def": 390
+    },
+    "passive": {
+      "1": "Healing is increased by 6%.",
+      "2": "Healing is increased by 9%.",
+      "3": "Healing is increased by 12%.",
+      "4": "Healing is increased by 16%.",
+      "5": "Healing is increased by 22%."
+    },
+    "lore": "A ceremonial codex said to turn wishes into visible light.",
+    "releaseDate": "2026-11-10",
+    "releaseOrder": "2"
+  },
+  {
+    "id": "storm-bastion",
+    "name": "Storm Bastion",
+    "role": "Tank",
+    "rarity": "R",
+    "image": "storm-bastion",
+    "baseStats": {
+      "hp": 910,
+      "atk": 220,
+      "def": 520
+    },
+    "passive": {
+      "1": "Gain 5% damage reduction.",
+      "2": "Gain 7% damage reduction.",
+      "3": "Gain 9% damage reduction.",
+      "4": "Gain 12% damage reduction.",
+      "5": "Gain 16% damage reduction."
+    },
+    "lore": "An old shield that still remembers a thousand battles.",
+    "releaseDate": "2026-10-15",
+    "releaseOrder": "1"
+  }
+]
