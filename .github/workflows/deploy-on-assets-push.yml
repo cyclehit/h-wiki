@@ -1,0 +1,16 @@
+name: Deploy main after assets update
+
+on:
+  push:
+    branches:
+      - assets
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    uses: cyclehit/h-wiki/.github/workflows/deploy.yml@main
+    with:
+      source_ref: main
+    secrets: inherit
