@@ -1,5 +1,6 @@
 {
   "brand": "H Wiki",
+  "ageGate": {"eyebrow":"18+ NOTICE","title":"Age warning","message":"This wiki may contain explicit content, as the game it covers is intended for adults aged 18 and over.","accept":"I am 18 or older — Enter","decline":"I am under 18 — Leave"},
   "games": {"zoneNova":"Zone Nova","nova":"NOVA","zone":"ZONE"},
   "nav": {"home":"Home","updates":"Updates","guides":"Guides","database":"Database","characters":"Characters","remembrances":"Remembrances","beginner":"Beginner Guide","tier":"Tier List","tools":"Tools","teamBuilding":"Team Building","contribute":"Contribute"},
   "home": {"eyebrow":"WIKI NETWORK","title":"Choose your wiki","subtitle":"A focused knowledge base for your favorite games.","open":"Open wiki","gameDescription":"Characters · Remembrances · Guides","contributeTitle":"Help build the wiki","contributeText":"Share guides, data, corrections, and discoveries."},

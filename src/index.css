@@ -41,6 +41,17 @@ button { cursor: pointer; }
 .page h1 { margin:10px 0 24px; font-size:44px; line-height:1.05; letter-spacing:-.035em; }
 .page-intro { color:var(--muted); margin:-10px 0 28px; }
 
+.age-gate-page { min-height:100vh; display:grid; place-items:center; padding:24px; }
+.age-gate-card { width:min(520px,100%); padding:36px; border:1px solid var(--border); border-radius:14px; background:linear-gradient(145deg,#19141e,#100e14); box-shadow:0 20px 70px rgba(0,0,0,.4); }
+.age-gate-brand { display:flex; align-items:center; gap:10px; margin-bottom:28px; font-size:15px; font-weight:800; letter-spacing:.02em; }
+.age-gate-card h1 { margin:12px 0; font-size:36px; }
+.age-gate-card p { color:var(--muted); line-height:1.7; }
+.age-gate-actions { display:flex; flex-direction:column; gap:10px; margin-top:26px; }
+.age-gate-actions button { min-height:46px; padding:10px 14px; border:1px solid var(--border); border-radius:7px; font-weight:750; }
+.age-gate-accept { background:var(--gold); color:#17110a; }
+.age-gate-decline { background:transparent; color:#ddd8e3; }
+.age-gate-actions button:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+
 .hero-home { padding:64px 0 44px; border-bottom:1px solid var(--border); }
 .hero-home h1 { margin:14px 0 10px; max-width:700px; font-size:62px; }
 .hero-home p { color:var(--muted); font-size:18px; }

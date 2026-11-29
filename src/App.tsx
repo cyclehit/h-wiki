@@ -1,5 +1,7 @@
+import { useState } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
+import AgeWarning from './pages/AgeWarning'
 import Home from './pages/Home'
 import Contribute from './pages/Contribute'
 import ZoneNova from './pages/ZoneNova'
@@ -11,7 +13,27 @@ import Remembrances from './pages/Remembrances'
 import RemembranceDetail from './pages/RemembranceDetail'
 import TeamBuilding from './pages/TeamBuilding'
 
+const ageAcceptedStorageKey = 'h-wiki-age-18-accepted'
+
 export default function App() {
+  const [ageAccepted, setAgeAccepted] = useState(
+    () => localStorage.getItem(ageAcceptedStorageKey) === 'true',
+  )
+
+  const acceptAgeWarning = () => {
+    localStorage.setItem(ageAcceptedStorageKey, 'true')
+    setAgeAccepted(true)
+  }
+
+  if (!ageAccepted) {
+    return (
+      <AgeWarning
+        onAccept={acceptAgeWarning}
+        onDecline={() => window.location.assign('about:blank')}
+      />
+    )
+  }
+
   return (
     <Routes>
       <Route element={<Layout />}>
