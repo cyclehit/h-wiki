@@ -61,7 +61,6 @@ export default function TierList() {
                       </Link>
                     ) : null
                   })}
-                  {ids.length === 0 && <span className="empty-tier">{t('common.noEntries')}</span>}
                 </div>
               </div>
             ))}
