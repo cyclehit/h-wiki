@@ -73,7 +73,10 @@ export default function ZoneNova() {
 
       <section className="content-section">
         <div className="section-heading"><span><Wrench size={18} /> {t('game.tools')}</span></div>
-        <Link className="action-card" to="/zone-nova/tools/team-building"><span>{t('game.team')}</span><ArrowRight size={18} /></Link>
+        <div className="action-grid">
+          <Link className="action-card" to="/zone-nova/tools/team-building"><span>{t('game.team')}</span><ArrowRight size={18} /></Link>
+          <Link className="action-card" to="/zone-nova/tools/tier-list-maker"><span>{t('tierMaker.title')}</span><ArrowRight size={18} /></Link>
+        </div>
       </section>
     </div>
   )

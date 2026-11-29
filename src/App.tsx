@@ -12,6 +12,7 @@ import CharacterDetail from './pages/CharacterDetail'
 import Remembrances from './pages/Remembrances'
 import RemembranceDetail from './pages/RemembranceDetail'
 import TeamBuilding from './pages/TeamBuilding'
+import TierListMaker from './pages/TierListMaker'
 
 const ageAcceptedStorageKey = 'h-wiki-age-18-accepted'
 
@@ -47,6 +48,7 @@ export default function App() {
         <Route path="/zone-nova/remembrances" element={<Remembrances />} />
         <Route path="/zone-nova/remembrances/:id" element={<RemembranceDetail />} />
         <Route path="/zone-nova/tools/team-building" element={<TeamBuilding />} />
+        <Route path="/zone-nova/tools/tier-list-maker" element={<TierListMaker />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>

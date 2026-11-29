@@ -35,6 +35,7 @@ export default function Layout() {
               <NavLink to="/zone-nova/guides/beginner" onClick={close}><span className="nav-spacer" />{t('nav.beginner')}</NavLink>
               <span className="nav-category"><Wrench size={15} />{t('nav.tools')}</span>
               <NavLink to="/zone-nova/tools/team-building" onClick={close}><span className="nav-spacer" />{t('nav.teamBuilding')}</NavLink>
+              <NavLink to="/zone-nova/tools/tier-list-maker" onClick={close}><span className="nav-spacer" />{t('nav.tierListMaker')}</NavLink>
             </>
           )}
           <NavLink to="/contribute" onClick={close}><HeartHandshake size={18} />{t('nav.contribute')}</NavLink>
