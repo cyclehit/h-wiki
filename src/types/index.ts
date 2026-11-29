@@ -37,7 +37,7 @@ export interface Character {
   lore: string
   guide: string
   createdAt: string
-  releaseOrder: string
+  releaseOrder: number
 }
 
 export interface Remembrance {
@@ -50,5 +50,5 @@ export interface Remembrance {
   passive: Record<string, string>
   lore: string
   createdAt: string
-  releaseOrder: string
+  releaseOrder: number
 }

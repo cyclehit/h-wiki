@@ -28,3 +28,4 @@ dist-ssr
 src/data/zone-nova/*.json
 public/zone-nova/characters
 public/zone-nova/remembrances
+public/zone-nova/icons

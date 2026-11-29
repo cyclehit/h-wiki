@@ -95,7 +95,7 @@ export default function Remembrances() {
                 <td>{item.baseStats.hp.toLocaleString()}</td>
                 <td>{item.baseStats.atk.toLocaleString()}</td>
                 <td>{item.baseStats.def.toLocaleString()}</td>
-                <td>{item.releaseOrder.toLowerCase() === 'event' ? t('common.event') : item.releaseOrder}</td>
+                <td>{item.releaseOrder}</td>
               </tr>
             ))}
             {sorted.length === 0 && <tr><td className="no-results" colSpan={7}>{t('common.noResults')}</td></tr>}

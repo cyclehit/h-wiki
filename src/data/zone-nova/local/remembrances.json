@@ -9,7 +9,7 @@
     "passive": { "1": "Attack increases by 6%.", "2": "Attack increases by 8%.", "3": "Attack increases by 10%.", "4": "Attack increases by 12%.", "5": "Attack increases by 15%." },
     "lore": "A keepsake that burns brighter when its bearer takes the lead.",
     "createdAt": "",
-    "releaseOrder": "1"
+    "releaseOrder": 1
   },
   {
     "id": "9102",
@@ -21,7 +21,7 @@
     "passive": { "1": "Healing increases by 4%.", "2": "Healing increases by 5%.", "3": "Healing increases by 6%.", "4": "Healing increases by 8%.", "5": "Healing increases by 10%." },
     "lore": "A small bell said to calm even the roughest waters.",
     "createdAt": "",
-    "releaseOrder": "2"
+    "releaseOrder": 2
   },
   {
     "id": "9103",
@@ -33,7 +33,7 @@
     "passive": { "1": "Debuff accuracy increases by 3%.", "2": "Debuff accuracy increases by 4%.", "3": "Debuff accuracy increases by 5%.", "4": "Debuff accuracy increases by 7%.", "5": "Debuff accuracy increases by 9%." },
     "lore": "An old map whose shifting paths leave pursuers disoriented.",
     "createdAt": "",
-    "releaseOrder": "3"
+    "releaseOrder": 3
   },
   {
     "id": "9104",
@@ -45,7 +45,7 @@
     "passive": { "1": "Defense increases by 6%.", "2": "Defense increases by 8%.", "3": "Defense increases by 10%.", "4": "Defense increases by 12%.", "5": "Defense increases by 15%." },
     "lore": "A polished crest carried by generations of guardians.",
     "createdAt": "",
-    "releaseOrder": "4"
+    "releaseOrder": 4
   },
   {
     "id": "9105",
@@ -57,7 +57,7 @@
     "passive": { "1": "Damage against weakened targets increases by 5%.", "2": "Damage against weakened targets increases by 6%.", "3": "Damage against weakened targets increases by 8%.", "4": "Damage against weakened targets increases by 10%.", "5": "Damage against weakened targets increases by 12%." },
     "lore": "A dark crystal that rewards decisive attacks.",
     "createdAt": "",
-    "releaseOrder": "5"
+    "releaseOrder": 5
   },
   {
     "id": "9106",
@@ -69,7 +69,7 @@
     "passive": { "1": "Buff duration increases by 1 turn.", "2": "Ally attack increases by 2%.", "3": "Ally attack increases by 4%.", "4": "Ally attack increases by 6%.", "5": "Ally attack increases by 8%." },
     "lore": "A compass that always points toward the ally who needs help most.",
     "createdAt": "",
-    "releaseOrder": "6"
+    "releaseOrder": 6
   },
   {
     "id": "9107",
@@ -81,7 +81,7 @@
     "passive": { "1": "Attack increases by 4%.", "2": "Attack increases by 5%.", "3": "Attack increases by 6%.", "4": "Attack increases by 8%.", "5": "Attack increases by 10%." },
     "lore": "A braided token symbolizing the balance of strength and patience.",
     "createdAt": "",
-    "releaseOrder": "7"
+    "releaseOrder": 7
   },
   {
     "id": "9108",
@@ -93,6 +93,6 @@
     "passive": { "1": "Critical damage increases by 4%.", "2": "Critical damage increases by 5%.", "3": "Critical damage increases by 6%.", "4": "Critical damage increases by 8%.", "5": "Critical damage increases by 10%." },
     "lore": "A lens that focuses scattered starlight into a single beam.",
     "createdAt": "",
-    "releaseOrder": "8"
+    "releaseOrder": 8
   }
 ]

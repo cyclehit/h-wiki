@@ -125,7 +125,7 @@ export default function Characters() {
                 <td>{char.baseStats.min.def.toLocaleString()} - {char.baseStats.max.def.toLocaleString()}</td>
                 <td>{char.baseStats.min.critRate}% - {char.baseStats.max.critRate}%</td>
                 <td>{char.baseStats.min.critDamage}% - {char.baseStats.max.critDamage}%</td>
-                <td>{char.releaseOrder.toLowerCase() === 'event' ? t('common.event') : char.releaseOrder}</td>
+                <td>{char.releaseOrder}</td>
               </tr>
             ))}
             {sorted.length === 0 && <tr><td className="no-results" colSpan={10}>{t('common.noResults')}</td></tr>}
