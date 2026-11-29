@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
-import { BookOpen, Menu, Sparkles, Users, Wrench, X, Home as HomeIcon, HeartHandshake } from 'lucide-react'
+import { BookOpen, Menu, Sparkles, Users, Wrench, X, HeartHandshake } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
 export default function Layout() {
@@ -24,7 +24,6 @@ export default function Layout() {
           <button className="close-menu" onClick={close} aria-label={t('common.closeMenu')}><X size={20} /></button>
         </div>
         <nav className="main-nav">
-          <NavLink to="/" onClick={close}><HomeIcon size={18} />{t('nav.home')}</NavLink>
           {inGame && (
             <>
               <NavLink to="/zone-nova" onClick={close}><Sparkles size={18} />{t('games.zoneNova')}</NavLink>

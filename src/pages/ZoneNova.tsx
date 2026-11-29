@@ -8,13 +8,15 @@ import UpcomingCharacterImage from '../components/UpcomingCharacterImage'
 
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
+const base = import.meta.env.BASE_URL
 
 export default function ZoneNova() {
   const { t } = useTranslation()
   return (
     <div className="page game-page">
       <header className="game-header">
-        <div className="game-logo large"><span>{t('games.nova')}</span><small>{t('games.zone')}</small></div>
+        <img className="game-logo large" src={`${base}zone-nova/game/ZoneNova_ICON_EN.png`} alt={t('games.zoneNova')} />
+        <p className="game-description">{t('game.synopsis')}</p>
       </header>
 
       <section className="content-section">

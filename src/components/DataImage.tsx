@@ -17,7 +17,11 @@ export default function DataImage({ image, type, variant = 'normal', onError, cl
   const [failedSources, setFailedSources] = useState<string[]>([])
   const source = [variantSource, normalSource].find((candidate) => !failedSources.includes(candidate)) ?? fallback
   const usingFallback = source === fallback
-  const imageClassName = [className, variant === 's' ? 'data-image-s' : ''].filter(Boolean).join(' ')
+  const imageClassName = [
+    type === 'character' ? 'character-image' : '',
+    className,
+    variant === 's' ? 'data-image-s' : '',
+  ].filter(Boolean).join(' ')
 
   const handleError = (event: SyntheticEvent<HTMLImageElement>) => {
     onError?.(event)

@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, GitPullRequest } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
+const base = import.meta.env.BASE_URL
+
 export default function Home() {
   const { t } = useTranslation()
   return (
@@ -13,7 +15,7 @@ export default function Home() {
       </header>
       <section className="game-grid">
         <Link className="game-card zone-card" to="/zone-nova">
-          <div className="game-logo"><span>{t('games.nova')}</span><small>{t('games.zone')}</small></div>
+          <img className="game-logo" src={`${base}zone-nova/game/ZoneNova_ICON_EN.png`} alt={t('games.zoneNova')} />
           <div>
             <h2>{t('games.zoneNova')}</h2>
             <p>{t('home.gameDescription')}</p>

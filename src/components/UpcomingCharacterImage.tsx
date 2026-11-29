@@ -13,5 +13,5 @@ export default function UpcomingCharacterImage({ filename, name }: UpcomingChara
     ? `${base}zone-nova/placeholders/coming-soon.svg`
     : `${base}zone-nova/icons/${filename}.png`
 
-  return <img src={source} alt={name} onError={() => setFailed(true)} />
+  return <img className="character-image" src={source} alt={name} onError={() => setFailed(true)} />
 }
