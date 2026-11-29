@@ -176,6 +176,23 @@ button { cursor: pointer; }
 .team-slot .slot-selected-label { color:var(--gold); font-size:10px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; }
 .team-slot img { width:112px; height:112px; object-fit:cover; border-radius:8px; }
 .team-slot strong { color:#fff; }
+.slot-character-details { display:flex; flex-direction:column; align-items:center; gap:4px; }
+.slot-character-details small { color:var(--muted); font-size:11px; text-align:center; }
+.active-combos { margin:-12px 0 30px; }
+.active-combos-toggle { display:flex; align-items:center; gap:10px; width:100%; margin-bottom:12px; padding:0; border:0; background:transparent; color:#fff; text-align:left; }
+.active-combos-toggle > span { font-size:18px; font-weight:750; }
+.active-combos-toggle small { margin-left:auto; color:var(--muted); font-size:11px; }
+.active-combos-toggle svg { color:var(--gold); transition:transform .2s; }
+.active-combos-toggle svg.expanded { transform:rotate(180deg); }
+.no-active-combos { margin:0; color:var(--muted); font-size:13px; }
+.active-combo-list { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:10px; }
+.active-combo-card { padding:14px; border:1px solid var(--border); border-radius:9px; background:var(--panel); }
+.active-combo-heading { display:flex; align-items:center; gap:10px; }
+.active-combo-heading img { width:48px; height:48px; object-fit:cover; border-radius:6px; }
+.active-combo-heading div { display:flex; flex-direction:column; gap:4px; }
+.active-combo-heading small { color:var(--muted); }
+.combo-trigger-active { color:var(--gold); font-weight:800; }
+.active-combo-card p { margin:12px 0 0; color:#d1ccd6; font-size:13px; line-height:1.55; white-space:pre-line; }
 .remove-character { position:absolute; z-index:2; top:7px; right:7px; width:26px; height:26px; display:grid; place-items:center; border:0; border-radius:50%; background:#281f2d; color:#fff; }
 .roster { padding-top:24px; border-top:1px solid var(--border); }
 .roster h2 { margin:0 0 14px; }

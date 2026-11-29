@@ -15,7 +15,8 @@
     },
     "talents": {
       "basic": { "name": "Spark Slash", "levels": { "1": "Deals 55% Attack as Fire damage.", "14": "Deals 120% Attack as Fire damage." } },
-      "ultimate": { "name": "Solar Burst", "levels": { "1": "Deals 220% Attack as Fire damage.", "14": "Deals 480% Attack as Fire damage." } }
+      "ultimate": { "name": "Solar Burst", "levels": { "1": "Deals 220% Attack as Fire damage.", "14": "Deals 480% Attack as Fire damage." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Ember Ward] characters or 2 [Fire] characters:\nMock combo passive for Aster." } }
     },
     "awakenings": [{ "level": 1, "description": "Increases Fire damage by 10%." }],
     "remembranceId": "9101",
@@ -40,7 +41,8 @@
     },
     "talents": {
       "basic": { "name": "Gentle Current", "levels": { "1": "Deals 45% Attack as Water damage.", "14": "Deals 100% Attack as Water damage." } },
-      "ultimate": { "name": "Tidal Renewal", "levels": { "1": "Restores 8% of an ally's HP.", "14": "Restores 20% of an ally's HP." } }
+      "ultimate": { "name": "Tidal Renewal", "levels": { "1": "Restores 8% of an ally's HP.", "14": "Restores 20% of an ally's HP." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Tidemark] characters or 2 [Water] characters:\nMock combo passive for Mira." } }
     },
     "awakenings": [{ "level": 1, "description": "Healing received by allies increases by 5%." }],
     "remembranceId": "9102",
@@ -65,7 +67,8 @@
     },
     "talents": {
       "basic": { "name": "Crosswind", "levels": { "1": "Deals 50% Attack as Wind damage.", "14": "Deals 110% Attack as Wind damage." } },
-      "ultimate": { "name": "Gale Trap", "levels": { "1": "Reduces the target's speed by 5%.", "14": "Reduces the target's speed by 15%." } }
+      "ultimate": { "name": "Gale Trap", "levels": { "1": "Reduces the target's speed by 5%.", "14": "Reduces the target's speed by 15%." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Verdant Circle] characters or 2 [Wind] characters:\nMock combo passive for Quill." } }
     },
     "awakenings": [{ "level": 1, "description": "Debuffs last 1 additional turn." }],
     "remembranceId": "9103",
@@ -90,7 +93,8 @@
     },
     "talents": {
       "basic": { "name": "Radiant Guard", "levels": { "1": "Deals 40% Attack as Light damage.", "14": "Deals 90% Attack as Light damage." } },
-      "ultimate": { "name": "Dawn Wall", "levels": { "1": "Raises an ally's defense by 10%.", "14": "Raises an ally's defense by 25%." } }
+      "ultimate": { "name": "Dawn Wall", "levels": { "1": "Raises an ally's defense by 10%.", "14": "Raises an ally's defense by 25%." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Astral Court] characters or 2 [Light] characters:\nMock combo passive for Sol." } }
     },
     "awakenings": [{ "level": 1, "description": "Maximum HP increases by 8%." }],
     "remembranceId": "9104",
@@ -115,7 +119,8 @@
     },
     "talents": {
       "basic": { "name": "Night Edge", "levels": { "1": "Deals 60% Attack as Dark damage.", "14": "Deals 130% Attack as Dark damage." } },
-      "ultimate": { "name": "Eclipse", "levels": { "1": "Deals 240% Attack as Dark damage.", "14": "Deals 520% Attack as Dark damage." } }
+      "ultimate": { "name": "Eclipse", "levels": { "1": "Deals 240% Attack as Dark damage.", "14": "Deals 520% Attack as Dark damage." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Ember Ward] characters or 2 [Dark] characters:\nMock combo passive for Nyx." } }
     },
     "awakenings": [{ "level": 1, "description": "Deals 10% more damage to weakened enemies." }],
     "remembranceId": "9105",
@@ -140,7 +145,8 @@
     },
     "talents": {
       "basic": { "name": "Tidecall", "levels": { "1": "Deals 48% Attack as Water damage.", "14": "Deals 105% Attack as Water damage." } },
-      "ultimate": { "name": "Shared Current", "levels": { "1": "Increases allies' attack by 5%.", "14": "Increases allies' attack by 15%." } }
+      "ultimate": { "name": "Shared Current", "levels": { "1": "Increases allies' attack by 5%.", "14": "Increases allies' attack by 15%." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Tidemark] characters or 2 [Water] characters:\nMock combo passive for Pax." } }
     },
     "awakenings": [{ "level": 1, "description": "Buffs granted to allies last 1 additional turn." }],
     "remembranceId": "9106",
@@ -165,7 +171,8 @@
     },
     "talents": {
       "basic": { "name": "Bramble Strike", "levels": { "1": "Deals 52% Attack as Wind damage.", "14": "Deals 115% Attack as Wind damage." } },
-      "ultimate": { "name": "Wild Growth", "levels": { "1": "Deals 200% Attack as Wind damage.", "14": "Deals 440% Attack as Wind damage." } }
+      "ultimate": { "name": "Wild Growth", "levels": { "1": "Deals 200% Attack as Wind damage.", "14": "Deals 440% Attack as Wind damage." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Verdant Circle] characters or 2 [Wind] characters:\nMock combo passive for Fern." } }
     },
     "awakenings": [{ "level": 1, "description": "Defense increases by 5% while above half HP." }],
     "remembranceId": "9107",
@@ -190,7 +197,8 @@
     },
     "talents": {
       "basic": { "name": "Beacon Shot", "levels": { "1": "Deals 53% Attack as Fire damage.", "14": "Deals 118% Attack as Fire damage." } },
-      "ultimate": { "name": "Starfall", "levels": { "1": "Deals 210% Attack as Fire damage.", "14": "Deals 460% Attack as Fire damage." } }
+      "ultimate": { "name": "Starfall", "levels": { "1": "Deals 210% Attack as Fire damage.", "14": "Deals 460% Attack as Fire damage." } },
+      "combo": { "name": null, "levels": { "1": "Triggers with 2 [Astral Court] characters or 2 [Fire] characters:\nMock combo passive for Lumen." } }
     },
     "awakenings": [{ "level": 1, "description": "Critical rate increases by 3%." }],
     "remembranceId": "9108",
