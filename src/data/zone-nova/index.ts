@@ -1,4 +1,4 @@
-import type { Character, Remembrance } from '../../types'
+import type { Character, Remembrance, UpcomingCharacter } from '../../types'
 
 type TierRank = 'UR' | 'S' | 'A' | 'B' | 'C'
 type TierList = Record<
@@ -25,4 +25,5 @@ function loadData<T>(filename: string): T {
 
 export const characters = loadData<Character[]>('characters.json')
 export const remembrances = loadData<Remembrance[]>('remembrances.json')
+export const upcomingCharacters = loadData<UpcomingCharacter[]>('upcoming-characters.json')
 export const tierList = loadData<TierList>('tier-list.json')

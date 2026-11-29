@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, BookOpen, Database, Wrench } from 'lucide-react'
-import { characters, remembrances } from '../data/zone-nova'
+import { characters, remembrances, upcomingCharacters } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
+import UpcomingCharacterImage from '../components/UpcomingCharacterImage'
 
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
-const base = import.meta.env.BASE_URL
 
 export default function ZoneNova() {
   const { t } = useTranslation()
@@ -39,13 +39,19 @@ export default function ZoneNova() {
         </div>
       </section>
 
-      <section className="content-section coming">
-        <div className="section-heading"><span>{t('game.coming')}</span></div>
-        <div className="coming-card">
-          <img src={`${base}zone-nova/placeholders/coming-soon.svg`} alt={t('game.upcomingCharacter')} />
-          <div><span>{t('game.nextShadow')}</span><h3>{t('game.silva')}</h3><p>{t('game.revealPending')}</p></div>
-        </div>
-      </section>
+      {upcomingCharacters.length > 0 && (
+        <section className="content-section coming">
+          <div className="section-heading"><span>{t('game.coming')}</span></div>
+          <div className="upcoming-list">
+            {upcomingCharacters.map((character) => (
+              <div className="coming-card" key={character.id}>
+                <UpcomingCharacterImage filename={character.filename} name={character.name} />
+                <div><span>{t('game.upcomingCharacter')}</span><h3>{character.name}</h3></div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="content-section">
         <div className="section-heading"><span><BookOpen size={18} /> {t('game.guides')}</span></div>

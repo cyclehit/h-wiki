@@ -52,3 +52,10 @@ export interface Remembrance {
   createdAt: string
   releaseOrder: number
 }
+
+export interface UpcomingCharacter {
+  id: string
+  name: string
+  filename: string
+  createdAt: string
+}
