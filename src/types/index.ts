@@ -20,6 +20,8 @@ export interface BaseStats {
 export interface Talent {
   name: string | null
   levels: Record<string, string>
+  cooldown?: number
+  energyCost?: number
 }
 
 export interface Character {

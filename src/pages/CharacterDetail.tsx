@@ -8,6 +8,7 @@ import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
+const talentOrder = ['ultimate', 'auto', 'passive', 'combo', 'basic']
 
 function formatStat(value: number, suffix = '') {
   return `${value.toLocaleString()}${suffix}`
@@ -90,7 +91,10 @@ export default function CharacterDetail() {
                     type="button"
                     key={level}
                     aria-pressed={talentLevel === level}
-                    className={talentLevel === level ? 'active' : ''}
+                    className={[
+                      talentLevel === level ? 'active' : '',
+                      level >= 11 ? 'high-level' : '',
+                    ].filter(Boolean).join(' ')}
                     onClick={() => setTalentLevel(level)}
                   >
                     {level}
@@ -99,9 +103,23 @@ export default function CharacterDetail() {
               </div>
             </div>
             <div className="talent-list">
-              {Object.entries(char.talents).map(([key, talent]) => (
+              {Object.entries(char.talents)
+                .sort(([left], [right]) => {
+                  const leftIndex = talentOrder.indexOf(left)
+                  const rightIndex = talentOrder.indexOf(right)
+                  return (leftIndex === -1 ? talentOrder.length : leftIndex) -
+                    (rightIndex === -1 ? talentOrder.length : rightIndex)
+                })
+                .map(([key, talent]) => (
                 <article className="talent-item" key={key}>
-                  <h3>{talent.name}</h3>
+                  <span className="talent-kind">{t(`character.talentTypes.${key}.label`)}</span>
+                  <h3>{talent.name ?? t(`character.talentTypes.${key}.label`)}</h3>
+                  {(talent.cooldown !== undefined || talent.energyCost !== undefined) && (
+                    <div className="talent-meta">
+                      {talent.cooldown !== undefined && <span>{t('character.cooldown')}: {talent.cooldown}</span>}
+                      {talent.energyCost !== undefined && <span>{t('character.energyCost')}: {talent.energyCost}</span>}
+                    </div>
+                  )}
                   <div className="talent-description">
                     <span>{t('common.level')} {talentLevel}</span>
                     <p>{talentDescription(talent.levels, talentLevel)}</p>
