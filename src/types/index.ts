@@ -38,6 +38,8 @@ export interface Character {
   guide: string
   createdAt: string
   releaseOrder: number
+  isEvent: boolean
+  expectedSteamReleaseDate: string
 }
 
 export interface Remembrance {
@@ -51,6 +53,8 @@ export interface Remembrance {
   lore: string
   createdAt: string
   releaseOrder: number
+  isEvent: boolean
+  expectedSteamReleaseDate: string
 }
 
 export interface UpcomingCharacter {

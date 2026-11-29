@@ -9,7 +9,7 @@ import { compareReleaseOrders } from '../utils/releaseOrder'
 import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
-type CharacterSortKey = 'name' | 'element' | 'rarity' | 'faction' | 'hp' | 'atk' | 'def' | 'critRate' | 'critDamage' | 'releaseOrder'
+type CharacterSortKey = 'name' | 'element' | 'rarity' | 'faction' | 'hp' | 'atk' | 'def' | 'critRate' | 'critDamage' | 'expectedSteamReleaseDate' | 'releaseOrder'
 
 export default function Characters() {
   const { t } = useTranslation()
@@ -43,6 +43,7 @@ export default function Characters() {
       def: left.baseStats.max.def,
       critRate: left.baseStats.max.critRate,
       critDamage: left.baseStats.max.critDamage,
+      expectedSteamReleaseDate: left.expectedSteamReleaseDate,
       releaseOrder: left.releaseOrder,
     }
     const otherValues: Record<CharacterSortKey, string | number> = {
@@ -55,6 +56,7 @@ export default function Characters() {
       def: right.baseStats.max.def,
       critRate: right.baseStats.max.critRate,
       critDamage: right.baseStats.max.critDamage,
+      expectedSteamReleaseDate: right.expectedSteamReleaseDate,
       releaseOrder: right.releaseOrder,
     }
     const leftValue = values[sortKey]
@@ -72,7 +74,7 @@ export default function Characters() {
       return
     }
     setSortKey(key)
-    setSortDirection(key === 'releaseOrder' ? 'desc' : 'asc')
+    setSortDirection('desc')
   }
 
   return (
@@ -111,6 +113,7 @@ export default function Characters() {
             <SortableHeader label={t('common.def')} sortKey="def" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
             <SortableHeader label={t('common.critRate')} sortKey="critRate" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
             <SortableHeader label={t('common.critDamage')} sortKey="critDamage" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
+            <SortableHeader label={t('common.expectedSteamReleaseDate')} sortKey="expectedSteamReleaseDate" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
             <SortableHeader label={t('common.releaseOrder')} sortKey="releaseOrder" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
           </tr></thead>
           <tbody>
@@ -118,17 +121,18 @@ export default function Characters() {
               <tr key={char.id}>
                 <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><DataImage image={char.image} type="character" variant="s" alt="" /><span>{char.name}<small>{char.role}</small></span></Link></td>
                 <td>{char.element}</td>
-                <td><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span></td>
+                <td><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>{char.isEvent && <span className="event-tag">{t('common.event')}</span>}</td>
                 <td>{char.faction}</td>
                 <td>{char.baseStats.max.hp.toLocaleString()}</td>
                 <td>{char.baseStats.max.atk.toLocaleString()}</td>
                 <td>{char.baseStats.max.def.toLocaleString()}</td>
                 <td>{char.baseStats.max.critRate}%</td>
                 <td>{char.baseStats.max.critDamage}%</td>
+                <td>{new Date(char.expectedSteamReleaseDate).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' })}</td>
                 <td>{char.releaseOrder}</td>
               </tr>
             ))}
-            {sorted.length === 0 && <tr><td className="no-results" colSpan={10}>{t('common.noResults')}</td></tr>}
+            {sorted.length === 0 && <tr><td className="no-results" colSpan={11}>{t('common.noResults')}</td></tr>}
           </tbody>
         </table>
       </div>

@@ -6,6 +6,8 @@
     "faction": "Ember Ward",
     "role": "Attacker",
     "rarity": "SR",
+    "isEvent": true,
+    "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
     "image": "MockCharacter_9001",
     "baseStats": {
       "min": { "hp": 4200, "atk": 680, "def": 390, "energyRecovery": 0.25, "critRate": 5, "critDamage": 50 },
@@ -29,6 +31,8 @@
     "faction": "Tidemark",
     "role": "Healer",
     "rarity": "R",
+    "isEvent": false,
+    "expectedSteamReleaseDate": "2026-10-27T12:00:00Z",
     "image": "MockCharacter_9002",
     "baseStats": {
       "min": { "hp": 5100, "atk": 490, "def": 520, "energyRecovery": 0.3, "critRate": 0, "critDamage": 50 },
@@ -52,6 +56,8 @@
     "faction": "Verdant Circle",
     "role": "Disruptor",
     "rarity": "SR",
+    "isEvent": true,
+    "expectedSteamReleaseDate": "2026-11-03T12:00:00Z",
     "image": "MockCharacter_9003",
     "baseStats": {
       "min": { "hp": 4600, "atk": 610, "def": 430, "energyRecovery": 0.28, "critRate": 3, "critDamage": 50 },
@@ -75,6 +81,8 @@
     "faction": "Astral Court",
     "role": "Tank",
     "rarity": "R",
+    "isEvent": false,
+    "expectedSteamReleaseDate": "2026-11-10T12:00:00Z",
     "image": "MockCharacter_9004",
     "baseStats": {
       "min": { "hp": 6200, "atk": 430, "def": 650, "energyRecovery": 0.2, "critRate": 0, "critDamage": 50 },
@@ -98,6 +106,8 @@
     "faction": "Ember Ward",
     "role": "Destroyer",
     "rarity": "SR",
+    "isEvent": true,
+    "expectedSteamReleaseDate": "2026-11-17T12:00:00Z",
     "image": "MockCharacter_9005",
     "baseStats": {
       "min": { "hp": 4400, "atk": 720, "def": 380, "energyRecovery": 0.25, "critRate": 6, "critDamage": 55 },
@@ -121,6 +131,8 @@
     "faction": "Tidemark",
     "role": "Supporter",
     "rarity": "SR",
+    "isEvent": false,
+    "expectedSteamReleaseDate": "2026-11-24T12:00:00Z",
     "image": "MockCharacter_9006",
     "baseStats": {
       "min": { "hp": 5000, "atk": 540, "def": 510, "energyRecovery": 0.32, "critRate": 1, "critDamage": 50 },
@@ -144,6 +156,8 @@
     "faction": "Verdant Circle",
     "role": "Warrior",
     "rarity": "R",
+    "isEvent": false,
+    "expectedSteamReleaseDate": "2026-12-01T12:00:00Z",
     "image": "MockCharacter_9007",
     "baseStats": {
       "min": { "hp": 4900, "atk": 590, "def": 500, "energyRecovery": 0.24, "critRate": 2, "critDamage": 50 },
@@ -167,6 +181,8 @@
     "faction": "Astral Court",
     "role": "Attacker",
     "rarity": "R",
+    "isEvent": true,
+    "expectedSteamReleaseDate": "2026-12-08T12:00:00Z",
     "image": "MockCharacter_9008",
     "baseStats": {
       "min": { "hp": 4700, "atk": 620, "def": 420, "energyRecovery": 0.26, "critRate": 4, "critDamage": 50 },

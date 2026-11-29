@@ -105,6 +105,7 @@ button { cursor: pointer; }
 .database-card p { margin:0; color:var(--muted); font-size:13px; }
 .rarity { display:inline-block; padding:3px 7px; border-radius:4px; font-size:10px; font-weight:900; letter-spacing:.08em; background:#3a2d42; color:#ddd5e4; }
 .rarity.sr { background:var(--gold); color:#17110a; }
+.event-tag { display:inline-block; margin-left:6px; padding:3px 7px; border-radius:4px; background:var(--purple-light); color:#e7c6ff; font-size:10px; font-weight:800; letter-spacing:.04em; }
 .data-image-s { image-rendering:auto; image-rendering:smooth; }
 
 .back-link { display:inline-block; margin-bottom:16px; color:var(--muted); font-size:13px; }
