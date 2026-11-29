@@ -9,8 +9,8 @@ import DataImage from '../components/DataImage'
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
 
-function formatStatRange(min: number, max: number, suffix = '') {
-  return `${min.toLocaleString()}${suffix} - ${max.toLocaleString()}${suffix}`
+function formatStat(value: number, suffix = '') {
+  return `${value.toLocaleString()}${suffix}`
 }
 
 function talentDescription(levels: Record<string, string>, level: number) {
@@ -71,12 +71,12 @@ export default function CharacterDetail() {
             <h2>{t('character.baseStats')}</h2>
             <div className="stat-grid">
               {[
-              [t('common.hp'), formatStatRange(char.baseStats.min.hp, char.baseStats.max.hp)],
-              [t('common.atk'), formatStatRange(char.baseStats.min.atk, char.baseStats.max.atk)],
-              [t('common.def'), formatStatRange(char.baseStats.min.def, char.baseStats.max.def)],
-              [t('common.energyRecovery'), formatStatRange(char.baseStats.min.energyRecovery, char.baseStats.max.energyRecovery)],
-              [t('common.critRate'), formatStatRange(char.baseStats.min.critRate, char.baseStats.max.critRate, '%')],
-              [t('common.critDamage'), formatStatRange(char.baseStats.min.critDamage, char.baseStats.max.critDamage, '%')],
+              [t('common.hp'), formatStat(char.baseStats.max.hp)],
+              [t('common.atk'), formatStat(char.baseStats.max.atk)],
+              [t('common.def'), formatStat(char.baseStats.max.def)],
+              [t('common.energyRecovery'), formatStat(char.baseStats.max.energyRecovery)],
+              [t('common.critRate'), formatStat(char.baseStats.max.critRate, '%')],
+              [t('common.critDamage'), formatStat(char.baseStats.max.critDamage, '%')],
               ].map(([label, value]) => <div className="stat" key={String(label)}><span>{label}</span><strong>{value}</strong></div>)}
             </div>
           </section>

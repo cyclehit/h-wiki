@@ -38,11 +38,11 @@ export default function Characters() {
       element: left.element,
       rarity: left.rarity,
       faction: left.faction,
-      hp: left.baseStats.min.hp,
-      atk: left.baseStats.min.atk,
-      def: left.baseStats.min.def,
-      critRate: left.baseStats.min.critRate,
-      critDamage: left.baseStats.min.critDamage,
+      hp: left.baseStats.max.hp,
+      atk: left.baseStats.max.atk,
+      def: left.baseStats.max.def,
+      critRate: left.baseStats.max.critRate,
+      critDamage: left.baseStats.max.critDamage,
       releaseOrder: left.releaseOrder,
     }
     const otherValues: Record<CharacterSortKey, string | number> = {
@@ -50,11 +50,11 @@ export default function Characters() {
       element: right.element,
       rarity: right.rarity,
       faction: right.faction,
-      hp: right.baseStats.min.hp,
-      atk: right.baseStats.min.atk,
-      def: right.baseStats.min.def,
-      critRate: right.baseStats.min.critRate,
-      critDamage: right.baseStats.min.critDamage,
+      hp: right.baseStats.max.hp,
+      atk: right.baseStats.max.atk,
+      def: right.baseStats.max.def,
+      critRate: right.baseStats.max.critRate,
+      critDamage: right.baseStats.max.critDamage,
       releaseOrder: right.releaseOrder,
     }
     const leftValue = values[sortKey]
@@ -120,11 +120,11 @@ export default function Characters() {
                 <td>{char.element}</td>
                 <td><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span></td>
                 <td>{char.faction}</td>
-                <td>{char.baseStats.min.hp.toLocaleString()} - {char.baseStats.max.hp.toLocaleString()}</td>
-                <td>{char.baseStats.min.atk.toLocaleString()} - {char.baseStats.max.atk.toLocaleString()}</td>
-                <td>{char.baseStats.min.def.toLocaleString()} - {char.baseStats.max.def.toLocaleString()}</td>
-                <td>{char.baseStats.min.critRate}% - {char.baseStats.max.critRate}%</td>
-                <td>{char.baseStats.min.critDamage}% - {char.baseStats.max.critDamage}%</td>
+                <td>{char.baseStats.max.hp.toLocaleString()}</td>
+                <td>{char.baseStats.max.atk.toLocaleString()}</td>
+                <td>{char.baseStats.max.def.toLocaleString()}</td>
+                <td>{char.baseStats.max.critRate}%</td>
+                <td>{char.baseStats.max.critDamage}%</td>
                 <td>{char.releaseOrder}</td>
               </tr>
             ))}
