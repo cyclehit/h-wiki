@@ -1,18 +1,7 @@
 # Beginner Guide
 
-Welcome to Zone Nova. This guide is written in Markdown and can be edited without changing the application code.
+This article is still under construction. I've been playing the Steam version of Zone Nova and have learned a lot about the early game that I plan to share here.
 
-## Team building
+In the meantime, you can find a complete guide on the official Zone Nova Discord:
 
-Start with one frontline character, one healer or support, and one reliable damage dealer.
-
-## Progression
-
-- Prioritize your main DPS
-- Improve defensive stats on your tank
-- Upgrade Awakening levels consistently
-- Save premium resources for limited banners
-
-## Contribute
-
-If you know a better strategy, open a Pull Request or help maintain the wiki.
+[Join the Zone Nova Discord](https://discord.gg/3MpBNjNMC4)
