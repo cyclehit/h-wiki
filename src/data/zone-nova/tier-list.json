@@ -1,29 +1,29 @@
 {
-  "pve": {
-    "Attacker": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Destroyer": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Disruptor": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Healer": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Supporter": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Tank": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Warrior": { "UR": [], "S": [], "A": [], "B": [], "C": [] }
-  },
-  "pvp": {
-    "Attacker": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Destroyer": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Disruptor": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Healer": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Supporter": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Tank": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Warrior": { "UR": [], "S": [], "A": [], "B": [], "C": [] }
-  },
-  "remembrances": {
-    "Attacker": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Destroyer": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Disruptor": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Healer": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Supporter": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Tank": { "UR": [], "S": [], "A": [], "B": [], "C": [] },
-    "Warrior": { "UR": [], "S": [], "A": [], "B": [], "C": [] }
-  }
+  "pvp": [
+    { "role": "Attacker", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Destroyer", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Disruptor", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Healer", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Supporter", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Tank", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Warrior", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } }
+  ],
+  "pve": [
+    { "role": "Attacker", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Destroyer", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Disruptor", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Healer", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Supporter", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Tank", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Warrior", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } }
+  ],
+  "remembrances": [
+    { "role": "Attacker", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Destroyer", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Disruptor", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Healer", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Supporter", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Tank", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } },
+    { "role": "Warrior", "ranks": { "UR": [], "S": [], "A": [], "B": [], "C": [] } }
+  ]
 }
