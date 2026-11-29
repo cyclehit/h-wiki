@@ -8,12 +8,11 @@ import DataImage from '../components/DataImage'
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
 type Category = keyof typeof tierList
-type Rank = 'UR' | 'S' | 'A' | 'B' | 'C'
 
 export default function TierList() {
   const { t } = useTranslation()
-  const [category, setCategory] = useState<Category>('pve')
-  const rankings = tierList[category] as Record<string, Record<Rank, string[]>>
+  const [category, setCategory] = useState<Category>('pvp')
+  const rankings = tierList[category]
   const remembranceMode = category === 'remembrances'
 
   return (
@@ -22,7 +21,7 @@ export default function TierList() {
       <h1>{t('game.tier')}</h1>
       <p className="page-intro">{t('common.tierDescription')}</p>
       <div className="tier-tabs" role="tablist" aria-label={t('game.tier')}>
-        {(['pve', 'pvp', 'remembrances'] as Category[]).map((item) => (
+        {(Object.keys(tierList) as Category[]).map((item) => (
           <button
             type="button"
             role="tab"
@@ -37,7 +36,7 @@ export default function TierList() {
       </div>
       <p className="tier-edit-hint">{t('common.editTierList')}</p>
       <div className="tier-list">
-        {Object.entries(rankings).map(([role, ranks]) => (
+        {rankings.map(({ role, ranks }) => (
           <section className="tier-role" key={role}>
             <h2>{role}</h2>
             {Object.entries(ranks).map(([rank, ids]) => (

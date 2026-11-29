@@ -1,9 +1,10 @@
 import type { Character, Remembrance, UpcomingCharacter } from '../../types'
 
 type TierRank = 'UR' | 'S' | 'A' | 'B' | 'C'
+type TierCategory = 'pve' | 'pvp' | 'remembrances'
 type TierList = Record<
-  'pve' | 'pvp' | 'remembrances',
-  Record<string, Record<TierRank, string[]>>
+  TierCategory,
+  { role: string; ranks: Record<TierRank, string[]> }[]
 >
 
 const rootData = import.meta.glob('./*.json', { eager: true, import: 'default' })
