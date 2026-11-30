@@ -1,5 +1,4 @@
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { characters, remembrances, tierList } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
@@ -11,9 +10,21 @@ type Category = keyof typeof tierList
 
 export default function TierList() {
   const { t } = useTranslation()
-  const [category, setCategory] = useState<Category>('pvp')
+  const [searchParams, setSearchParams] = useSearchParams()
+  const requestedCategory = (
+    searchParams.get('tab') ??
+    searchParams.get('category') ??
+    searchParams.get('mode')
+  )?.toLowerCase()
+  const category: Category = requestedCategory && requestedCategory in tierList
+    ? requestedCategory as Category
+    : 'pvp'
   const rankings = tierList[category]
   const remembranceMode = category === 'remembrances'
+
+  const selectCategory = (nextCategory: Category) => {
+    setSearchParams({ tab: nextCategory })
+  }
 
   return (
     <div className="page">
@@ -28,7 +39,7 @@ export default function TierList() {
             aria-selected={category === item}
             className={category === item ? 'active' : ''}
             key={item}
-            onClick={() => setCategory(item)}
+            onClick={() => selectCategory(item)}
           >
             {t(`common.${item}`)}
           </button>
