@@ -45,7 +45,6 @@ export default function TierList() {
           </button>
         ))}
       </div>
-      <p className="tier-edit-hint">{t('common.editTierList')}</p>
       <div className="tier-list">
         {rankings.map(({ role, ranks }) => (
           <section className="tier-role" key={role}>

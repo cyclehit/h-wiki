@@ -106,6 +106,18 @@ button { cursor: pointer; }
 .search-box input { width:100%; border:0; outline:0; background:transparent; color:#fff; }
 .toolbar select { height:44px; min-width:150px; padding:0 10px; border:1px solid var(--border); border-radius:8px; background:var(--panel); color:#ddd8e3; }
 .clear-button { height:44px; padding:0 12px; border:1px solid var(--border); border-radius:8px; background:transparent; color:var(--gold); }
+.team-storage-notice { margin:-8px 0 18px; color:var(--muted); font-size:13px; }
+.team-storage-notice { color:#f4c95d; }
+.team-manager { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+.team-tabs { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.team-tab-group { display:inline-flex; align-items:stretch; }
+.team-tab, .team-add-button { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:40px; padding:0 12px; border:1px solid var(--border); border-radius:8px; background:var(--panel); color:#ddd8e3; }
+.team-tab-group .team-tab { border-radius:8px 0 0 8px; }
+.team-tab-remove { display:grid; width:34px; min-height:40px; place-items:center; border:1px solid var(--border); border-left:0; border-radius:0 8px 8px 0; background:var(--panel); color:var(--muted); }
+.team-tab-remove:hover { color:#fff; }
+.team-tab.active { border-color:var(--gold); color:var(--gold); }
+.team-add-button { background:transparent; color:var(--gold); }
+.team-clear-button { display:inline-flex; flex:none; align-items:center; gap:6px; }
 .database-grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; }
 .database-card { display:flex; flex-direction:column; border:1px solid var(--border); border-radius:12px; background:var(--panel); overflow:hidden; }
 .database-card:hover { border-color:rgba(244,201,93,.42); transform:translateY(-2px); }
@@ -234,7 +246,6 @@ button { cursor: pointer; }
 .tier-tabs { display:flex; gap:6px; padding:5px; margin-bottom:12px; width:max-content; max-width:100%; border:1px solid var(--border); border-radius:9px; background:var(--panel); }
 .tier-tabs button { border:0; border-radius:6px; padding:10px 16px; background:transparent; color:var(--muted); font-weight:750; }
 .tier-tabs button.active { background:var(--gold); color:#17110a; }
-.tier-edit-hint { margin:0 0 18px; color:var(--muted); font-size:12px; }
 .tier-maker-heading { display:flex; align-items:center; justify-content:space-between; gap:20px; }
 .tier-maker-heading h1 { margin-bottom:18px; }
 .tier-maker-heading .page-intro { margin-bottom:20px; }
@@ -357,6 +368,8 @@ button { cursor: pointer; }
   .stat-grid, .stat-grid.three { grid-template-columns:repeat(2,1fr); }
   .talent-tabs { display:grid; grid-template-columns:1fr 1fr; }
   .team-slots { grid-template-columns:repeat(2,1fr); }
+  .team-manager { align-items:stretch; flex-direction:column; }
+  .team-clear-button { align-self:flex-start; }
   .team-slot { min-height:150px; }
   .team-slot img { width:88px; height:88px; }
   .team-roster-grid { grid-template-columns:1fr; }

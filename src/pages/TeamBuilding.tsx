@@ -1,21 +1,118 @@
 import { useMemo, useState } from 'react'
-import { ChevronDown, Plus, Search, X } from 'lucide-react'
+import { ChevronDown, HardDrive, Plus, Search, Trash2, X } from 'lucide-react'
 import { characters } from '../data/zone-nova'
 import type { Character } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
+const storageKey = 'h-wiki-team-building-v1'
+const characterById = new Map(chars.map((char) => [char.id, char]))
+const emptyTeam = () => [null, null, null, null] as (Character | null)[]
+
+type Team = { id: number; slots: (Character | null)[] }
+type SavedTeam = { id: number; slots: (string | null)[] }
+type TeamState = { teams: Team[]; activeTeamId: number }
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value)
+}
+
+function loadTeams(): { state: TeamState; notice: string } {
+  const defaults = { teams: [{ id: 1, slots: emptyTeam() }], activeTeamId: 1 }
+
+  try {
+    const stored = localStorage.getItem(storageKey)
+    if (!stored) return { state: defaults, notice: '' }
+
+    const parsed: unknown = JSON.parse(stored)
+    if (
+      !isRecord(parsed) ||
+      !Array.isArray(parsed.teams) ||
+      typeof parsed.activeTeamId !== 'number' ||
+      !Number.isInteger(parsed.activeTeamId)
+    ) {
+      return { state: defaults, notice: 'team.loadError' }
+    }
+
+    const ids = new Set<number>()
+    const teams: Team[] = []
+    for (const savedTeam of parsed.teams) {
+      if (
+        !isRecord(savedTeam) ||
+        typeof savedTeam.id !== 'number' ||
+        !Number.isInteger(savedTeam.id) ||
+        savedTeam.id < 1 ||
+        ids.has(savedTeam.id) ||
+        !Array.isArray(savedTeam.slots) ||
+        savedTeam.slots.length !== 4
+      ) {
+        return { state: defaults, notice: 'team.loadError' }
+      }
+
+      const teamId = savedTeam.id
+      const slots: (Character | null)[] = []
+      const characterIds = new Set<string>()
+      for (const id of savedTeam.slots) {
+        if (id === null) {
+          slots.push(null)
+        } else if (typeof id === 'string' && characterById.has(id) && !characterIds.has(id)) {
+          slots.push(characterById.get(id) ?? null)
+          characterIds.add(id)
+        } else {
+          return { state: defaults, notice: 'team.loadError' }
+        }
+      }
+
+      ids.add(teamId)
+      teams.push({ id: teamId, slots })
+    }
+
+    if (!teams.length || !ids.has(parsed.activeTeamId)) {
+      return { state: defaults, notice: 'team.loadError' }
+    }
+
+    return {
+      state: { teams, activeTeamId: parsed.activeTeamId },
+      notice: '',
+    }
+  } catch {
+    return { state: defaults, notice: 'team.loadError' }
+  }
+}
 
 export default function TeamBuilding() {
   const { t } = useTranslation()
-  const [team, setTeam] = useState<(Character | null)[]>([null, null, null, null])
+  const [initialState] = useState(loadTeams)
+  const [teams, setTeams] = useState(initialState.state.teams)
+  const [activeTeamId, setActiveTeamId] = useState(initialState.state.activeTeamId)
   const [selectedSlot, setSelectedSlot] = useState(0)
   const [combosOpen, setCombosOpen] = useState(true)
   const [search, setSearch] = useState('')
   const [element, setElement] = useState('')
   const [faction, setFaction] = useState('')
   const [role, setRole] = useState('')
+  const [storageNotice, setStorageNotice] = useState(initialState.notice)
+  const activeTeam = teams.find(({ id }) => id === activeTeamId) ?? teams[0]
+  const team = activeTeam.slots
+
+  const saveTeams = (nextTeams: Team[], nextActiveTeamId: number) => {
+    setTeams(nextTeams)
+    setActiveTeamId(nextActiveTeamId)
+    try {
+      const savedTeams: SavedTeam[] = nextTeams.map(({ id, slots }) => ({
+        id,
+        slots: slots.map((char) => char?.id ?? null),
+      }))
+      localStorage.setItem(storageKey, JSON.stringify({
+        teams: savedTeams,
+        activeTeamId: nextActiveTeamId,
+      }))
+      setStorageNotice('')
+    } catch {
+      setStorageNotice('team.saveError')
+    }
+  }
 
   const filtered = useMemo(() => chars.filter((char) =>
     [char.name, char.element, char.faction].some((value) => value.toLowerCase().includes(search.toLowerCase())) &&
@@ -60,17 +157,77 @@ export default function TeamBuilding() {
     })
     const nextEmptySlot = nextTeam.findIndex((item) => item === null)
 
-    setTeam(nextTeam)
+    saveTeams(teams.map((item) => item.id === activeTeamId ? { ...item, slots: nextTeam } : item), activeTeamId)
     setSelectedSlot(nextEmptySlot === -1 ? targetSlot : nextEmptySlot)
   }
 
-  const clear = () => { setSearch(''); setElement(''); setFaction(''); setRole('') }
+  const addTeam = () => {
+    const id = Math.max(...teams.map((item) => item.id), 0) + 1
+    saveTeams([...teams, { id, slots: emptyTeam() }], id)
+    setSelectedSlot(0)
+  }
+
+  const removeTeam = (id: number) => {
+    if (teams.length <= 1) return
+
+    const removedIndex = teams.findIndex((item) => item.id === id)
+    const nextTeams = teams.filter((item) => item.id !== id)
+    const nextActiveTeamId = activeTeamId === id
+      ? nextTeams[Math.max(0, removedIndex - 1)].id
+      : activeTeamId
+    saveTeams(nextTeams, nextActiveTeamId)
+    if (activeTeamId === id) setSelectedSlot(0)
+  }
+
+  const clearTeam = () => {
+    saveTeams(teams.map((item) => item.id === activeTeamId ? { ...item, slots: emptyTeam() } : item), activeTeamId)
+    setSelectedSlot(0)
+  }
+
+  const clearFilters = () => { setSearch(''); setElement(''); setFaction(''); setRole('') }
 
   return (
     <div className="page team-page">
       <span className="eyebrow">{t('common.zoneNova')}</span>
       <h1>{t('team.title')}</h1>
       <p className="page-intro">{t('team.subtitle')}</p>
+      <p className="maker-cache-note"><HardDrive size={15} />{t('team.cacheNote')}</p>
+      {storageNotice && <p className="team-storage-notice" role="status">{t(storageNotice)}</p>}
+      <div className="team-manager">
+        <div className="team-tabs" role="group" aria-label={t('team.savedTeams')}>
+          {teams.map(({ id }) => (
+            <div className="team-tab-group" key={id}>
+              <button
+                type="button"
+                className={`team-tab ${activeTeamId === id ? 'active' : ''}`}
+                aria-pressed={activeTeamId === id}
+                onClick={() => {
+                  saveTeams(teams, id)
+                  setSelectedSlot(0)
+                }}
+              >
+                {t('team.teamNumber', { number: id })}
+              </button>
+              {teams.length > 1 && (
+                <button
+                  type="button"
+                  className="team-tab-remove"
+                  aria-label={t('team.removeTeam', { number: id })}
+                  onClick={() => removeTeam(id)}
+                >
+                  <X size={14} />
+                </button>
+              )}
+            </div>
+          ))}
+          <button type="button" className="team-add-button" onClick={addTeam}>
+            <Plus size={16} /> {t('team.addTeam')}
+          </button>
+        </div>
+        <button type="button" className="clear-button team-clear-button" onClick={clearTeam}>
+          <Trash2 size={15} /> {t('team.clearTeam')}
+        </button>
+      </div>
       <section className="team-slots">
         {team.map((char, index) => (
           <div
@@ -98,7 +255,8 @@ export default function TeamBuilding() {
               {selectedSlot === index && <small className="slot-selected-label">{t('team.selectedSlot')} {index + 1}</small>}
             </button>
             {char && <button className="remove-character" onClick={() => {
-              setTeam((old) => old.map((item, itemIndex) => itemIndex === index ? null : item))
+              const nextTeam = team.map((item, itemIndex) => itemIndex === index ? null : item)
+              saveTeams(teams.map((item) => item.id === activeTeamId ? { ...item, slots: nextTeam } : item), activeTeamId)
               const firstEmptySlot = team.findIndex((item, itemIndex) => itemIndex === index || item === null)
               setSelectedSlot(firstEmptySlot)
             }} aria-label={`${t('common.remove')} ${char.name}`}><X size={14} /></button>}
@@ -146,7 +304,7 @@ export default function TeamBuilding() {
           <select value={element} onChange={(event) => setElement(event.target.value)}><option value="">{t('common.allElements')}</option>{[...new Set(chars.map((item) => item.element))].map((item) => <option key={item}>{item}</option>)}</select>
           <select value={faction} onChange={(event) => setFaction(event.target.value)}><option value="">{t('common.allFactions')}</option>{[...new Set(chars.map((item) => item.faction))].map((item) => <option key={item}>{item}</option>)}</select>
           <select value={role} onChange={(event) => setRole(event.target.value)}><option value="">{t('common.allRoles')}</option>{[...new Set(chars.map((item) => item.role))].map((item) => <option key={item}>{item}</option>)}</select>
-          {(search || element || faction || role) && <button className="clear-button" onClick={clear}>{t('common.clear')}</button>}
+          {(search || element || faction || role) && <button className="clear-button" onClick={clearFilters}>{t('common.clear')}</button>}
         </div>
         <div className="team-roster-grid">
           {filtered.map((char) => {
