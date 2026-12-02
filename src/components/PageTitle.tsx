@@ -8,7 +8,6 @@ interface PageTitleProps {
 }
 
 const staticPageTitles: Record<string, string> = {
-  '/': 'home.title',
   '/contribute': 'nav.contribute',
   '/zone-nova': 'games.zoneNova',
   '/zone-nova/guides/beginner': 'nav.beginner',
@@ -30,7 +29,7 @@ export default function PageTitle({ ageAccepted }: PageTitleProps) {
     }
 
     let pageTitle: string
-    const pathname = location.pathname
+    const pathname = location.pathname.replace(/\/+$/, '') || '/'
 
     const staticTitleKey = Object.entries(staticPageTitles)
       .find(([route]) => route === pathname)?.[1]
@@ -47,10 +46,12 @@ export default function PageTitle({ ageAccepted }: PageTitleProps) {
         ? remembrances.find((item) => item.id === decodeURIComponent(remembranceId))
         : undefined
 
-      pageTitle = character?.name ?? remembrance?.name ?? t('home.title')
+      pageTitle = character?.name ?? remembrance?.name ?? t('brand')
     }
 
-    document.title = `${pageTitle} - ${t('brand')}`
+    document.title = pathname === '/' || pageTitle === t('brand')
+      ? pageTitle
+      : `${pageTitle} - ${t('brand')}`
   }, [ageAccepted, i18n.language, location.pathname, t])
 
   return null

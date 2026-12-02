@@ -10,7 +10,6 @@ export default function Home() {
     <div className="page home-page">
       <header className="hero-home">
         <span className="eyebrow">{t('home.eyebrow')}</span>
-        <h1>{t('home.title')}</h1>
         <p>{t('home.subtitle')}</p>
       </header>
       <section className="game-grid">
