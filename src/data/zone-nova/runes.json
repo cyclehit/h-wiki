@@ -3,6 +3,7 @@
     {
       "id": "101",
       "name": "Alpha [Attack]",
+      "image": "item_icon_rune_01",
       "bonuses": {
         "2": "Attack increases by 8%",
         "4": "Normal Attack damage increases by 30%"
@@ -11,6 +12,7 @@
     {
       "id": "102",
       "name": "Beth [Crit]",
+      "image": "item_icon_rune_02",
       "bonuses": {
         "2": "Critical Rate increases by 6%",
         "4": "When HP is above 80%, Critical Damage increases by 24%"
@@ -19,6 +21,7 @@
     {
       "id": "103",
       "name": "Gimel [DOT]",
+      "image": "item_icon_rune_03",
       "bonuses": {
         "2": "Damage Over Time increased by 20%",
         "4": "After dealing Damage Over Time, own Attack Power increases by 2%, stacking up to 10 times, lasting 5 seconds"
@@ -27,6 +30,7 @@
     {
       "id": "104",
       "name": "Daleth [Healing]",
+      "image": "item_icon_rune_04",
       "bonuses": {
         "2": "Healing effect increases by 10%",
         "4": "At battle start, instantly gain 1 energy"
@@ -35,6 +39,7 @@
     {
       "id": "105",
       "name": "Epsilon [Attack]",
+      "image": "item_icon_rune_05",
       "bonuses": {
         "2": "Attack increases by 8%",
         "4": "After casting an ULT, team damage increases by 10% for 10 seconds, identical passive effects do not stack"
@@ -43,6 +48,7 @@
     {
       "id": "106",
       "name": "Poki [Def]",
+      "image": "item_icon_rune_06",
       "bonuses": {
         "2": "Defense increases by 12%",
         "4": "Shield effect increases by 20%"
@@ -51,6 +57,7 @@
     {
       "id": "107",
       "name": "Zane [HP]",
+      "image": "item_icon_rune_07",
       "bonuses": {
         "2": "HP increases by 8%",
         "4": "After casting an ULT, self damage taken decreases by 5% for 10 seconds"
@@ -59,6 +66,7 @@
     {
       "id": "108",
       "name": "Het [Pursue]",
+      "image": "item_icon_rune_08",
       "bonuses": {
         "2": "Pursue Damage increased by 20%",
         "4": "After dealing Pursue Damage, critical rate increases by 15%, lasting 10 seconds"
@@ -67,6 +75,7 @@
     {
       "id": "109",
       "name": "Iota [Vulnerability]",
+      "image": "item_icon_rune_09",
       "bonuses": {
         "2": "Attack Power increased by 8%",
         "4": "When the wearer is a 【Disruptor】, dealing damage with an Ultimate Skill increases the target’s damage taken by 10% for 5 seconds. This passive effect cannot stack."
@@ -75,6 +84,7 @@
     {
       "id": "110",
       "name": "Kappa [Energy]",
+      "image": "item_icon_rune_10",
       "bonuses": {
         "2": "Defense increased by 12%",
         "4": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled."
@@ -83,6 +93,7 @@
     {
       "id": "111",
       "name": "Kryos [Frost Damage]",
+      "image": "item_icon_rune_11",
       "bonuses": {
         "2": "Frost damage increased by 10%.",
         "4": "For every 10% reduction in normal attack cooldown, Frost damage is increased by 4% and critical hit damage is increased by 3.6% when attacking, up to a maximum of 5 stacks."
@@ -91,6 +102,7 @@
     {
       "id": "112",
       "name": "Anemos [Storm Damage]",
+      "image": "item_icon_rune_12",
       "bonuses": {
         "2": "Storm damage increased by 10%.",
         "4": "After dealing storm attribute skill damage, the user's storm damage is increased by 4%, and the target's defense is reduced by 6% for 5 seconds, stacking up to 5 times."
@@ -99,6 +111,7 @@
     {
       "id": "113",
       "name": "Hepha [Blaze Damage]",
+      "image": "item_icon_rune_13",
       "bonuses": {
         "2": "Blaze damage increased by 10%.",
         "4": "When dealing blaze attribute ultimate skill damage, critical rate is increased by 12% and attack power is increased by 16%."
@@ -107,6 +120,7 @@
     {
       "id": "114",
       "name": "Skota [Chaos Damage]",
+      "image": "item_icon_rune_14",
       "bonuses": {
         "2": "Chaos damage increased by 10%.",
         "4": "Attack power increased by 12%. Chaos resistance penetration increased by 12% during the release of the ultimate skill. This effect can only be triggered once every 5 seconds."
@@ -115,6 +129,7 @@
     {
       "id": "115",
       "name": "Aether [Holy Damage]",
+      "image": "item_icon_rune_26",
       "bonuses": {
         "2": "Holy damage increases by 10%.",
         "4": "When dealing Holy damage, increases own Holy damage by 1% and penetration by 0.5% for 3.5 seconds, stacking up to 20 times."
@@ -123,6 +138,7 @@
     {
       "id": "116",
       "name": "Harmonia [Support Boost]",
+      "image": "item_icon_rune_16",
       "bonuses": {
         "2": "Attack increases by 8%.",
         "4": "Attack increases by 50%. After entering battle, Attack decreases by 5% every 5 seconds, up to a maximum decrease of 50%. If the wearer is a Supporter, at the start of battle they also transfer 10% of their current Attack to the other allied unit on the field with the highest Attack."
