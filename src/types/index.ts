@@ -44,6 +44,23 @@ export interface Character {
   expectedSteamReleaseDate: string
 }
 
+export interface CharacterGuide {
+  characterId: string
+  name: string
+  generatedAt: string
+  version: number
+  playstyle: string
+  skillPriority: Array<{
+    skill: string
+    priority: number
+    reason: string
+  }>
+  recommendedStats: BaseStatValues
+  runeMainStats: Record<string, string[]>
+  runeSubStatsPriority: string[]
+  investmentNotes: Record<string, string>
+}
+
 export interface Remembrance {
   id: string
   name: string

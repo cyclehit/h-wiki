@@ -7,9 +7,9 @@ Guides, corrections, game data, and discoveries are all welcome. You can contrib
 Guide content lives in the [Zone Nova guides folder](https://github.com/cyclehit/h-wiki/tree/main/public/zone-nova/content/en/guides).
 
 - General guides go in `public/zone-nova/content/en/guides/`, as Markdown (`.md`) files.
-- Character guides go in `public/zone-nova/content/en/guides/characters/`.
+- Character guide data goes in `src/data/zone-nova/guides/characters/` as JSON files named with the character ID.
 
-For a character guide, open the character's page and use the ID at the end of its URL as the filename. For example, a character page ending in `/characters/3001` uses the file `public/zone-nova/content/en/guides/characters/3001.md`. The guide will be connected to the character by that ID.
+For example, the guide for a character page ending in `/characters/3001` is `src/data/zone-nova/guides/characters/3001.json`. The guide is connected to its character by the ID.
 
 ## Other ways to help
 

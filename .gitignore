@@ -26,6 +26,9 @@ dist-ssr
 
 # External Data
 src/data/zone-nova/*.json
+src/data/zone-nova/guides/*.json
+src/data/zone-nova/guides/characters/*.json
 public/zone-nova/characters
+public/zone-nova/runes
 public/zone-nova/remembrances
 public/zone-nova/icons

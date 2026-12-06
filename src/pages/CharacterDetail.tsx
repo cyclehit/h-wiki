@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { characters, remembrances } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
-import MarkdownPage from '../components/MarkdownPage'
 import DataImage from '../components/DataImage'
+
+const CharacterGuide = lazy(() => import('../components/CharacterGuide'))
 
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
@@ -62,9 +63,13 @@ export default function CharacterDetail() {
       </div>
       {tab === 'guide' ? (
         <section className="detail-section guide-empty">
-          <p>{t('character.noGuide')}</p>
-          <Link className="primary-button" to="/contribute">{t('character.contribute')}</Link>
-          <MarkdownPage path={`guides/characters/${char.guide}`} />
+          <Suspense fallback={<div role="status">Loading guide...</div>}>
+            <CharacterGuide
+              character={char}
+              noGuideText={t('character.noGuide')}
+              contributeText={t('character.contribute')}
+            />
+          </Suspense>
         </section>
       ) : (
         <>
