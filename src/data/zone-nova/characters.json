@@ -8943,7 +8943,7 @@
         "cooldown": 5.0
       },
       "passive": {
-        "name": "Winter Blade",
+        "name": "Cold Moon Flowing Light",
         "levels": {
           "1": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 3% and healing received 2%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 4% for 10 seconds, up to 10 stacks.",
           "2": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 3.3% and healing received 2.2%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 4.4% for 10 seconds, up to 10 stacks.",
@@ -11429,5 +11429,166 @@
     "isEvent": false,
     "expectedSteamReleaseDate": "2027-08-10T12:00:00Z",
     "createdAt": "2026-11-28T13:10:00Z"
+  },
+  {
+    "id": "4064",
+    "name": "Yua",
+    "element": "Holy",
+    "faction": "Monochrome Realm",
+    "role": "Disruptor",
+    "rarity": "SR",
+    "image": "CharIcon_4064",
+    "baseStats": {
+      "min": {
+        "hp": 6000,
+        "atk": 600,
+        "def": 600,
+        "energyRecovery": 0.25,
+        "critRate": 0,
+        "critDamage": 50
+      },
+      "max": {
+        "hp": 10044,
+        "atk": 956,
+        "def": 672,
+        "energyRecovery": 0.25,
+        "critRate": 0,
+        "critDamage": 50
+      }
+    },
+    "talents": {
+      "basic": {
+        "name": "I Know This One!",
+        "levels": {
+          "1": "Deals Holy damage equal to 55% of Yua's ATK to the nearest enemy.",
+          "2": "Deals Holy damage equal to 60% of Yua's ATK to the nearest enemy.",
+          "3": "Deals Holy damage equal to 65% of Yua's ATK to the nearest enemy.",
+          "4": "Deals Holy damage equal to 70% of Yua's ATK to the nearest enemy.",
+          "5": "Deals Holy damage equal to 75% of Yua's ATK to the nearest enemy.",
+          "6": "Deals Holy damage equal to 80% of Yua's ATK to the nearest enemy.",
+          "7": "Deals Holy damage equal to 85% of Yua's ATK to the nearest enemy.",
+          "8": "Deals Holy damage equal to 90% of Yua's ATK to the nearest enemy.",
+          "9": "Deals Holy damage equal to 95% of Yua's ATK to the nearest enemy.",
+          "10": "Deals Holy damage equal to 100% of Yua's ATK to the nearest enemy.",
+          "11": "Deals Holy damage equal to 105% of Yua's ATK to the nearest enemy.",
+          "12": "Deals Holy damage equal to 110% of Yua's ATK to the nearest enemy.",
+          "13": "Deals Holy damage equal to 115% of Yua's ATK to the nearest enemy.",
+          "14": "Deals Holy damage equal to 120% of Yua's ATK to the nearest enemy."
+        },
+        "cooldown": 2.0
+      },
+      "auto": {
+        "name": "Hey, Wait a Sec!",
+        "levels": {
+          "1": "Deals Holy damage equal to 130% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 15% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "2": "Deals Holy damage equal to 140% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 16.1% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "3": "Deals Holy damage equal to 150% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 17.2% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "4": "Deals Holy damage equal to 160% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 18.3% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "5": "Deals Holy damage equal to 170% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 19.4% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "6": "Deals Holy damage equal to 180% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 20.6% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "7": "Deals Holy damage equal to 190% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 21.7% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "8": "Deals Holy damage equal to 200% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 22.8% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "9": "Deals Holy damage equal to 210% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 23.9% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "10": "Deals Holy damage equal to 220% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 25% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "11": "Deals Holy damage equal to 230% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 26.1% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "12": "Deals Holy damage equal to 240% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 27.2% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "13": "Deals Holy damage equal to 250% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 28.3% for 4 seconds. Reapplying it refreshes the duration without stacking.",
+          "14": "Deals Holy damage equal to 260% of Yua's ATK to all enemies within a 2.5-meter radius of the enemy with the highest ATK and prevents them from casting Character Skills for 1.5 seconds.\nApplies [False Start Warning] to each enemy hit.\n[False Start Warning] reduces damage dealt by 29.4% for 4 seconds. Reapplying it refreshes the duration without stacking."
+        },
+        "cooldown": 6.0
+      },
+      "ultimate": {
+        "name": "No False Starts!",
+        "levels": {
+          "1": "Deals Holy damage equal to 215% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "2": "Deals Holy damage equal to 231.1% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "3": "Deals Holy damage equal to 247.2% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "4": "Deals Holy damage equal to 263.3% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "5": "Deals Holy damage equal to 279.4% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "6": "Deals Holy damage equal to 295.6% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "7": "Deals Holy damage equal to 311.7% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "8": "Deals Holy damage equal to 327.8% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "9": "Deals Holy damage equal to 343.9% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "10": "Deals Holy damage equal to 360% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "11": "Deals Holy damage equal to 376.1% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "12": "Deals Holy damage equal to 392.2% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "13": "Deals Holy damage equal to 408.3% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds.",
+          "14": "Deals Holy damage equal to 424.4% of Yua's ATK to all enemies and prevents them from casting Ultimate Skills for 4 seconds."
+        },
+        "energyCost": 3.0,
+        "cooldown": 6.0
+      },
+      "passive": {
+        "name": "Now You Can't Cheat!",
+        "levels": {
+          "1": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 18% and their Ultimate Skill damage multiplier reduced by 45%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 75% each. Reapplying it refreshes the duration.",
+          "2": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 19.3% and their Ultimate Skill damage multiplier reduced by 48.3%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 80.6% each. Reapplying it refreshes the duration.",
+          "3": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 20.7% and their Ultimate Skill damage multiplier reduced by 51.7%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 86.1% each. Reapplying it refreshes the duration.",
+          "4": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 22% and their Ultimate Skill damage multiplier reduced by 55%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 91.7% each. Reapplying it refreshes the duration.",
+          "5": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 23.3% and their Ultimate Skill damage multiplier reduced by 58.3%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 97.2% each. Reapplying it refreshes the duration.",
+          "6": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 24.7% and their Ultimate Skill damage multiplier reduced by 61.7%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 102.8% each. Reapplying it refreshes the duration.",
+          "7": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 26% and their Ultimate Skill damage multiplier reduced by 65%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 108.3% each. Reapplying it refreshes the duration.",
+          "8": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 27.3% and their Ultimate Skill damage multiplier reduced by 68.3%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 113.9% each. Reapplying it refreshes the duration.",
+          "9": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 28.7% and their Ultimate Skill damage multiplier reduced by 71.7%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 119.4% each. Reapplying it refreshes the duration.",
+          "10": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 30% and their Ultimate Skill damage multiplier reduced by 75%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 125% each. Reapplying it refreshes the duration.",
+          "11": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 31.3% and their Ultimate Skill damage multiplier reduced by 78.3%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 130.6% each. Reapplying it refreshes the duration.",
+          "12": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 32.7% and their Ultimate Skill damage multiplier reduced by 81.7%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 136.1% each. Reapplying it refreshes the duration.",
+          "13": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 34% and their Ultimate Skill damage multiplier reduced by 85%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 141.7% each. Reapplying it refreshes the duration.",
+          "14": "While Yua is alive, enemies at or below 30% HP with a death prevention effect have their Skill damage multiplier reduced by 35.3% and their Ultimate Skill damage multiplier reduced by 88.3%.\nWhen an enemy character with a death prevention effect begins casting an Ultimate Skill, Yua applies [Ultimate Disruption] to that character for 5 seconds. Each enemy character can receive this effect up to 1 times per battle.\n[Ultimate Disruption] reduces the affected character’s damage, healing, and shield multipliers by 147.2% each. Reapplying it refreshes the duration."
+        }
+      },
+      "combo": {
+        "name": null,
+        "levels": {
+          "1": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "2": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "3": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "4": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "5": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "6": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "7": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "8": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "9": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "10": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "11": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "12": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "13": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%.",
+          "14": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Holy] characters:\nIncreases Yua's Max HP by 30%.\nAt the start of battle, for every 9000 Max HP Yua has, all enemies' Ultimate damage multiplier decreases by 7%, up to 35%."
+        }
+      }
+    },
+    "awakenings": [
+      {
+        "level": 1,
+        "description": "[False Start Warning] also reduces the target's Defense Penetration Rate by 60%.\nWhile Yua is alive, if the enemy team casts a total of 2 Ultimate Skills within 4 seconds, she applies [False Start Warning] to the character who casts the second one. This effect can trigger only once every 12 seconds."
+      },
+      {
+        "level": 2,
+        "description": "[Now You Can't Cheat!] can apply [Ultimate Disruption] to each enemy character twice per battle, up from once."
+      },
+      {
+        "level": 3,
+        "description": "Increases the levels of [Normal Attack], [Skill], [Ultimate Skill], and [Passive] by 2."
+      },
+      {
+        "level": 4,
+        "description": "[Hey, Wait a Sec!] now prevents enemies from casting Character Skills for 3 seconds, up from 1.5 seconds."
+      },
+      {
+        "level": 5,
+        "description": "Increases the levels of [Normal Attack], [Skill], [Ultimate Skill], and [Passive] by 2."
+      },
+      {
+        "level": 6,
+        "description": "While Yua is alive, she applies [Weak Spot] to enemies at or below 30% HP who have a death prevention effect. Marks already applied remain in effect after Yua leaves battle.\n[Weak Spot] is consumed when the target loses its last death prevention effect, reducing its All Elemental Resistance by 30% for 4 seconds. This reduction can trigger only once every 10 seconds per enemy."
+      }
+    ],
+    "remembranceId": "4064",
+    "lore": "Yua has always been completely drawn to unfamiliar things. She wants to try anything she's never eaten before, pick up and examine any unfamiliar gadgets, and always ask questions when she hears others talking about things they've never encountered. For her, not knowing isn't something to be afraid of; rather, it means there's something new to learn.",
+    "guide": "4064",
+    "releaseOrder": 45,
+    "isEvent": false,
+    "expectedSteamReleaseDate": "2027-08-17T12:00:00Z",
+    "createdAt": "2026-12-08T13:00:48.521146Z"
   }
 ]
