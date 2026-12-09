@@ -87,6 +87,9 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             <p>Top rune set synergies for this character.</p>
           </div>
         </div>
+        {runeGroups.every((group) => group.recommendations.length === 0) && (
+          <p>No rune set recommendations available yet.</p>
+        )}
         {runeGroups.filter((group) => group.recommendations.length > 0).map((group) => (
           <div className="rune-recommendation-group" key={group.title}>
             <h4>{group.title}</h4>
@@ -145,6 +148,9 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             <p>Options compatible with this character's role.</p>
           </div>
         </div>
+        {remembranceGroups.every((group) => group.recommendations.length === 0) && (
+          <p>No Remembrance recommendations available yet.</p>
+        )}
         {remembranceGroups.filter((group) => group.recommendations.length > 0).map((group) => (
           <div className="remembrance-recommendation-group" key={group.title}>
             <h4>{group.title}</h4>

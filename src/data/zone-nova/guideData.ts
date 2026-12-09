@@ -67,11 +67,10 @@ export interface CharacterGuideDisplayData {
 
 function groupRecommendations<T extends { score: number }>(
   recommendations: T[],
-  characterId: string,
 ): RecommendationGroups<T> {
   const sorted = [...recommendations].sort((a, b) => b.score - a.score)
   if (sorted.length === 0) {
-    throw new Error(`No guide recommendations found for character ${characterId}`)
+    return { highSynergy: [], other: [], highSynergyIsFallback: false }
   }
 
   const qualifying = sorted.filter(({ score }) => score >= HIGH_SYNERGY_THRESHOLD)
@@ -100,7 +99,7 @@ function getRuneSetRecommendations(characterId: string) {
     return [{ runeSet, score: synergy.score }]
   })
 
-  return groupRecommendations(recommendations, characterId)
+  return groupRecommendations(recommendations)
 }
 
 function getRemembranceRecommendations(character: Character) {
@@ -114,7 +113,7 @@ function getRemembranceRecommendations(character: Character) {
     return [{ remembrance, score: synergy.score }]
   })
 
-  return groupRecommendations(recommendations, character.id)
+  return groupRecommendations(recommendations)
 }
 
 export function getCharacterGuideDisplayData(character: Character): CharacterGuideDisplayData | null {
