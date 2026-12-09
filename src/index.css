@@ -84,7 +84,7 @@ button { cursor: pointer; }
 .portrait-card div { display:flex; flex-direction:column; gap:5px; }
 .portrait-card small { color:var(--muted); }
 .coming-card { display:flex; align-items:center; gap:22px; min-height:170px; padding:16px 28px; border:1px solid var(--border); border-radius:12px; background:linear-gradient(90deg, #18101e, #0f0d12); }
-.coming-card img { width:130px; height:130px; border-radius:10px; }
+.coming-card img { width:130px; height:auto; max-height:150px; border-radius:10px; }
 .coming-card span { color:var(--gold); font-size:10px; letter-spacing:.18em; }
 .coming-card h3 { font-size:26px; margin:5px 0; }
 .coming-card p { color:var(--muted); margin:0; }
@@ -451,5 +451,5 @@ button { cursor: pointer; }
   .maker-tier-entry > img { width:46px; height:46px; }
   .maker-section-heading { align-items:start; }
   .coming-card { padding:14px; }
-  .coming-card img { width:100px; height:100px; }
+  .coming-card img { width:100px; max-height:130px; }
 }
