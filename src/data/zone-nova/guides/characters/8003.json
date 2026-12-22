@@ -3,12 +3,12 @@
   "name": "Reina",
   "generatedAt": "2026-12-22T11:28:00Z",
   "version": 1,
-  "playstyle": "Chaos Attacker who specializes in single-target burst and Pursue follow-ups. Her first Ultimate targets the enemy with the highest ATK and removes [Absolute Defense] before its main hit; it and enhanced Ultimates apply [Broken Seal], which increases Pursue damage taken. Pursues from the first Ultimate require the target to survive at the stated HP thresholds, and each can trigger only once per battle. Night Bell stacks enable an enhanced Ultimate and Echo follow-ups; A1 starts her with two Night Bell stacks. Her combo requires 2 Safir or 2 Chaos and grants 20% ATK and 10% CRIT Rate, plus Normal Attack/Pursue damage per 500 ATK. With the reference build's 5,509 pre-skill, pre-combo ATK, the conservative baseline already reaches the eight-increment cap; no combo or skill bonus is included in that count.",
+  "playstyle": "Chaos Attacker who specializes in single-target burst and Pursue follow-ups. Her first Ultimate targets the enemy with the highest ATK and removes [Absolute Defense] before its main hit. This is Paimon's 2-second start-of-battle buff that reduces all damage taken to 0, not Medusa's [Tenacity], which prevents HP from falling below 1. Reina's first and enhanced Ultimates apply [Broken Seal], which increases Pursue damage taken. Pursues from the first Ultimate require the target to survive at the stated HP thresholds, and each can trigger only once per battle. Night Bell stacks enable an enhanced Ultimate and Echo follow-ups; A1 starts her with two Night Bell stacks. Her combo requires 2 Safir or 2 Chaos and grants 20% ATK and 10% CRIT Rate, plus Normal Attack/Pursue damage per 500 ATK. With the reference build's 5,509 pre-skill, pre-combo ATK, the conservative baseline already reaches the eight-increment cap; no combo or skill bonus is included in that count.",
   "skillPriority": [
     {
       "skill": "ultimate",
       "priority": 1,
-      "reason": "Raises the main hit from 520% to 870% ATK, or 660% to 1,100% when two Night Bell stacks are consumed, and increases the conditional Pursue coefficients from 105% to 175%. The first-hit target, Absolute Defense removal, HP thresholds and once-per-battle limits do not scale."
+      "reason": "Raises the main hit from 520% to 870% ATK, or 660% to 1,100% when two Night Bell stacks are consumed, and increases the conditional Pursue coefficients from 105% to 175%. The first-hit target and removal of Paimon's damage-immunity buff, the HP thresholds and the once-per-battle limits do not scale."
     },
     {
       "skill": "passive",
