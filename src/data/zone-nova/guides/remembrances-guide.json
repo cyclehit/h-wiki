@@ -3235,8 +3235,8 @@
         "characterId": "4065",
         "characterName": "Jenny",
         "characterRole": "Warrior",
-        "score": 0.98,
-        "reason": "Best default for personal DPS: its SR base includes 780 ATK versus the signature's 480, and L1 gives unconditional +24% ATK. The additional +24% all damage requires HP below 50%, so it is excluded from the reference and is not assumed to be active."
+        "score": 0.90,
+        "reason": "Strong ATK-focused alternative: its SR base gives 780 ATK and L1 adds unconditional +24% ATK, benefiting all of Jenny's ATK-scaled hits. Its additional +24% all damage requires HP below 50%, so it is not assumed in the default recommendation; this condition can make it better in low-HP matchups."
       }
     ]
   },
@@ -4579,8 +4579,8 @@
         "characterId": "4065",
         "characterName": "Jenny",
         "characterRole": "Warrior",
-        "score": 0.95,
-        "reason": "Strong crit-focused alternative: L1 gives 36% Crit Damage; while HP is above 30%, attacking also restores 1% Max HP and grants 24% all damage. The build's Crit Rate makes the passive valuable, but the HP condition is not guaranteed."
+        "score": 0.98,
+        "reason": "Best default personal-DPS fit: L1 gives 36% Crit Damage, and while HP is above 30%, attacking restores 1% Max HP and grants 24% all damage. That conditional bonus applies across her damage sources, unlike 4029's Normal-Attack-only effects; Jenny's shields and self-healing support the threshold, but uptime is not guaranteed."
       }
     ]
   },
@@ -5783,8 +5783,8 @@
         "characterId": "4065",
         "characterName": "Jenny",
         "characterRole": "Warrior",
-        "score": 0.93,
-        "reason": "Strong Normal-Attack alternative: L1 gives 32% ATK, 50% Crit Damage and 40% Normal Attack damage; every third Normal Attack adds 25% ATK as Normal Attack damage. This favors her Basic hit rather than all of her Auto/Ultimate damage."
+        "score": 0.96,
+        "reason": "Strong unconditional alternative: L1 gives 32% ATK and 50% Crit Damage, plus 40% Normal Attack damage and an extra 25% ATK as Normal Attack damage every third Normal Attack. The latter bonuses fit her Basic but not Auto/Ultimate; their value depends on how much of her rotation is Normal Attack damage."
       }
     ]
   },
