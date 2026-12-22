@@ -1,0 +1,219 @@
+{
+  "characterId": "3003",
+  "name": "Bastet",
+  "generatedAt": "2026-12-22T00:16:02.047Z",
+  "version": 4,
+  "playstyle": "Storm attacker with a basic single-target rotation and modest area damage. Every five Normal Attacks the next attack also hits nearby enemies; the 5-energy Ultimate and Auto hit an area. Combo needs 2 Kemich or 2 Storm and increases her own damage by 20%. The passive requires time to build and offers no team protection. Reference build: Let's play with Suzuka L1, Alpha [Attack] 4pc + Beth [Crit] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Alpha 4pc improves frequent Normal Attacks; Beth 2pc provides starting Crit Rate. Anemos 4pc needs repeated Storm Skill hits to sustain its short stacks; the 5-energy Ultimate is not her only damage source.",
+  "skillPriority": [
+    {
+      "skill": "basic",
+      "priority": 1,
+      "reason": "Frequent single-target Normal Attacks rise from 55% to 100% ATK and also advance the passive."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "The area attack after five Normal Attacks rises from 55% to 100% ATK; its interval does not improve with levels."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 3,
+      "reason": "The 5-energy area hit rises from 55% to 100% ATK; its cost competes with team Ultimates."
+    },
+    {
+      "skill": "auto",
+      "priority": 4,
+      "reason": "The 5-second area hit rises from 33% to 60% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Kemich or 2 Storm grants 20% own damage."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17727,
+    "atk": 3906,
+    "def": 1072,
+    "energyRecovery": 0.25,
+    "critRate": 58.8,
+    "critDamage": 122
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 9240,
+      "atk": 1430,
+      "def": 869
+    },
+    "talentMultipliers": {
+      "hp": 1.5938095238095238,
+      "atk": 1.6738461538461538,
+      "def": 1.1189873417721519
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Storm Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Let's play with Suzuka passive level 1",
+      "atkPercent": 30,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Alpha [Attack]",
+        "pieces": 4
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Alpha [Attack]: 2pc grants 8% ATK; 4pc grants 30% Normal Attack damage.",
+        "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Alpha 4pc improves frequent Normal Attacks; Beth 2pc provides starting Crit Rate. Anemos 4pc needs repeated Storm Skill hits to sustain its short stacks; the 5-energy Ultimate is not her only damage source."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Storm Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Regular",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Regular",
+    "A5": "Good",
+    "A6": "Regular"
+  }
+}

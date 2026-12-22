@@ -1,0 +1,222 @@
+{
+  "characterId": "4010",
+  "name": "Merlin",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 4,
+  "playstyle": "Single-target Blaze burst attacker. Auto marks the target and increases Ultimate damage against that target by 20%. A Supporter's Ultimate opens a five-second window for an enhanced Ultimate; coordinate the shared energy and rotation. A2 also permits a Disruptor to open that window. Reference: Christmas present L1, 4pc Hepha [Blaze Damage] + 2pc Beth [Crit]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Normal damage rises from 495% to 900% ATK and enhanced damage from 550% to 1000%; the latter also gains a multiplier against a lone enemy."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Raises the direct hit from 357.5% to 650% ATK; the marked-target Ultimate bonus remains 20%."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Raises the extra damage on an Ultimate critical hit from 55% to 100% ATK."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises normal attack damage from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Avalon or 2 Blaze. Gives 7.5% Crit Rate and 7.5% Crit Damage per 15% starting Crit Rate, up to six thresholds; the order of simultaneous starting bonuses is not established."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 19066,
+    "atk": 3359,
+    "def": 1160,
+    "energyRecovery": 0.25,
+    "critRate": 84.0,
+    "critDamage": 136.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.5938492063492065,
+      "atk": 1.6730769230769231,
+      "def": 1.1181434599156117
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Blaze Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Christmas present passive level 1",
+      "remembranceId": "8001",
+      "critRate": 18
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Hepha [Blaze Damage]",
+        "pieces": 4,
+        "twoPieceEffect": "Blaze damage increased by 10%.",
+        "fourPieceEffect": "When dealing blaze attribute ultimate skill damage, critical rate is increased by 12% and attack power is increased by 16%."
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2,
+        "twoPieceEffect": "Critical Rate increases by 6%"
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Blaze Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

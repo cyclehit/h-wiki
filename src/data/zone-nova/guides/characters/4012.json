@@ -1,0 +1,224 @@
+{
+  "characterId": "4012",
+  "name": "Gaia",
+  "generatedAt": "2026-12-21T19:59:52Z",
+  "version": 4,
+  "playstyle": "Max-HP-scaling defensive healer. Her Auto places devices that heal the team over time when the marked allies take damage; her Ultimate raises all allies' Max HP (capped by Gaia's Max HP at battle entry) and enables an emergency heal. Her passive gives Mother's Love to the ally with the lowest DEF, increasing their Max HP and allowing one fatal-damage recovery, but the recovered ally loses HP over time until they defeat an enemy; the effect ends if Gaia falls. HP increases Gaia's own healing and the HP cap on her team buffs.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves the team Max-HP increase and Emergency Healing, both of which scale with Gaia's own Max HP; its cap still depends on her entry HP."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Raises Mother's Love Max HP for the selected ally and its fatal-damage recovery, though the HP cap limits the actual gain."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Improves the periodic team healing from the device and is worth upgrading after her two Max-HP support talents."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Its damage scales from the enemy's Max HP and does not improve her healing or protection."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Otis or 2 Holy characters; every 5,000 battle-start Max HP adds 5% healing, up to six increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 46549,
+    "atk": 1260,
+    "def": 3087,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12600,
+      "atk": 1160,
+      "def": 1170,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.6739682539682539,
+      "atk": 1,
+      "def": 1.5692307692307692
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "A Smile to Topple Cities passive level 1",
+      "hpPercent": 24,
+      "healingBonus": 24,
+      "excludedConditionalEffect": "The additional Healing +24% requires healing within 1 second.",
+      "remembranceId": "4012"
+    },
+    "kitPassiveNonSituational": {},
+    "runeSetBonuses": {
+      "twoPiece": {
+        "runeSetId": "107",
+        "runeSetName": "Zane [HP]",
+        "effect": "HP increases by 8%"
+      },
+      "fourPiece": {
+        "runeSetId": "106",
+        "runeSetName": "Poki [Def]",
+        "effect": "Shield effect increases by 20%",
+        "twoPieceEffect": "Defense increases by 12%"
+      },
+      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects."
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Poki [Def] + 2-piece Zane [HP]. HP/DEF improve Gaia's HP-scaled support and survival; extra Healing Bonus is secondary. Temporary team HP increases are excluded from the HP entry used for her Ultimate cap."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "HP Rate",
+      "DEF Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "HP Rate",
+    "DEF Rate",
+    "ATK Rate",
+    "HP",
+    "DEF",
+    "ATK"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Very Good",
+    "A3": "Regular",
+    "A4": "Regular",
+    "A5": "Regular",
+    "A6": "Very Good"
+  }
+}

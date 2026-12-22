@@ -1,0 +1,223 @@
+{
+  "characterId": "4059",
+  "name": "Fenrir",
+  "generatedAt": "2026-12-22T01:10:21Z",
+  "version": 4,
+  "playstyle": "Frost anti-shield and Ultimate-denial Disruptor. Her Ultimate hits all enemies and applies Energy Recovery and shield-received reductions, once per target every 10s; her Auto targets the highest-ATK and highest-DEF enemies and can drain Energy if they were shielded before the hit. Skills build two Judgment Seals, then apply a 2s Ultimate ban. Her combo also reduces all enemies’ DEF and Energy Recovery; her DEF-scaling component uses her starting ATK in 800-point steps, up to 4,000 ATK. Reference stats are pre-skill/pre-combo and use two distinct +2 substats per rune.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises all-enemy damage and Final Judgment’s Energy Recovery/shield-received reductions from 30% to 50% for 4s; once-per-target/10s stays fixed."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Raises Broken Edict’s shield and Energy Recovery reductions (22%/10% to 40%/18%); the shield-dependent Energy drain remains once per target/8s."
+    },
+    {
+      "skill": "basic",
+      "priority": 3,
+      "reason": "Raises only nearest-target damage from 55% to 100% ATK."
+    },
+    {
+      "skill": "passive",
+      "priority": 4,
+      "reason": "The two-Seal Ultimate ban and 12s Judgment Cooldown are identical at L1 and L10, so leveling does not improve the core control."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Asa or 2 Frost; her starting ATK scales the DEF reduction in 800-ATK steps to 4,000."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 25968,
+    "atk": 4252,
+    "def": 1646,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.53,
+      "atk": 1.8166666666666667,
+      "def": 1.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats +2 per slot; none repeats its main. Optimistic reference distribution.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Wolf and Snowman passive level 1",
+      "remembranceId": "4059",
+      "atkPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Iota [Vulnerability]",
+        "pieces": 4,
+        "twoPieceEffect": "Attack Power increased by 8%",
+        "fourPieceEffect": "When the wearer is a 【Disruptor】, dealing damage with an Ultimate Skill increases the target’s damage taken by 10% for 5 seconds. This passive effect cannot stack."
+      },
+      {
+        "set": "Kryos [Frost Damage]",
+        "pieces": 2,
+        "twoPieceEffect": "Frost damage increased by 10%."
+      }
+    ],
+    "notes": "Reference build: 4pc Iota [Vulnerability] + 2pc Kryos [Frost Damage]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "Frost Damage",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "characterId": "4063",
+  "name": "Paimon",
+  "generatedAt": "2026-12-21T19:59:52Z",
+  "version": 4,
+  "playstyle": "Defensive hybrid healer/support. Her ATK-based Auto and passive heals combine with Max-HP-based Ultimate shields and periodic healing; Dream Sand adds defense, damage reduction, and healing received, while Dream Double gives each ally a one-use lethal-damage rescue. Another ally's Ultimate can consume Dream Sand for a support heal, but Paimon's own Ultimate does not trigger it, and emergency recovery spends the same stacks. Her combo requires 2 Bikta or 2 Frost characters and rewards up to 3,500 battle-start ATK, while HP strengthens her Ultimate and passive shields.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Improves the opening Max-HP buff, Dream Sand healing received, and both ATK-based support heals; this is her broadest team-sustain upgrade."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Raises the HP-based shield from 20% to 30% and each of five heals from 3% to 5% of Paimon's Max HP; Quilt and Snoring values stay fixed."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "The all-team ATK-based heal rises from 180%+800 to 320%+1,400; its normal Quilt mitigation does not scale."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Damage only; it does not strengthen her defensive support role."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Bikta or 2 Frost; its ATK-based healing and team damage reduction cap after seven 500-ATK increments. Start-of-battle effect order is not established."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 34128,
+    "atk": 3769,
+    "def": 2202,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.594,
+      "atk": 1.7533333333333334,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Midnight Pact passive level 1",
+      "atkPercent": 20,
+      "hpPercent": 20,
+      "defPercent": 20,
+      "excludedConditionalEffect": "The passive's stack-building defensive effect is not included.",
+      "remembranceId": "4063"
+    },
+    "runeSetBonuses": {
+      "twoPiece": {
+        "runeSetId": "105",
+        "runeSetName": "Epsilon [Attack]",
+        "effect": "Attack increases by 8%"
+      },
+      "fourPiece": {
+        "runeSetId": "106",
+        "runeSetName": "Poki [Def]",
+        "effect": "Shield effect increases by 20%",
+        "twoPieceEffect": "Defense increases by 12%"
+      },
+      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects."
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Only rune stats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses are included; all character skill and combo effects are excluded, including Dream Shift's +30% Max HP. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Poki [Def] + 2-piece Epsilon [Attack]. DEF strengthens protection and ATK supports Paimon's healing/combo; HP helps her shields. ATK is above the 3,500 threshold before combo buffs. Healing Bonus is situational, not the default."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Regular",
+    "A6": "Very Good"
+  }
+}

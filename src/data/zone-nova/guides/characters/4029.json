@@ -1,0 +1,220 @@
+{
+  "characterId": "4029",
+  "name": "Keller",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "ATK-scaling Frost AoE Warrior who disrupts enemy rotations and amplifies team damage. Her 4-energy Ultimate hits every enemy, increases their skill cooldown by 40% for 8 seconds, then grants Ice Giant for 8 seconds; the state raises HP/ATK/DEF/resistances and adds Frost damage to Normal Attacks. Auto’s Dance of the Glacier increases Normal-Attack damage/reduces its cooldown; Passive’s Frostfang and Shatter reduce enemy shielding/healing and DEF on Normal-Attack hits. Combo needs 2 Monochrome Realm or 2 Frost: initial ATK grants team Crit Damage per 500 up to 4,000, and initial Crit Rate grants her Crit Damage per 15% up to 75%.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "AoE damage doubles 700%→1,400% ATK; Ice Giant’s self-buffs and added Normal-Attack damage also improve."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Each Shatter stack reduces DEF by 8% at Lv10, up to 10; Frostfang reaches 6% shield-gain and 4% healing-received reduction per stack. Requires Normal-Attack hits."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Normal-Attack damage rises 15%→25%, cooldown reduction 5%→10%, and 5-stack extra damage 5%→10% ATK; close in value to Passive."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "AoE hit every 2s rises 40%→75% ATK and helps apply Normal-Attack-triggered debuffs."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Monochrome Realm or 2 Frost; initial ATK/Crit Rate grant team/self Crit Damage. Do not count Combo’s own buffs toward starting thresholds without confirmation."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 22140,
+    "atk": 2858,
+    "def": 1480,
+    "energyRecovery": 0.25,
+    "critRate": 70.8,
+    "critDamage": 140.8
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.6729166666666666,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Frost Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "atkPercent": 32,
+      "critDamage": 50,
+      "source": "Afternoon tantrums passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Kryos [Frost Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Alpha [Attack]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "sources": [
+        "Kryos 2pc: Frost damage +10% (not a base stat)",
+        "Alpha 2pc: ATK +8%"
+      ],
+      "conditionalEffectsExcluded": [
+        "Kryos 4pc stacks Frost/Crit Damage from Normal-Attack cooldown reduction; uptime depends on Dance of the Glacier. Alpha 4pc Normal-Attack damage is not included."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Afternoon tantrums L1 gives unconditional ATK +32% and Crit Damage +50%; Normal-Attack damage and every-third-hit effects are not base stats. Exclude Ice Giant, Dance stacks, A1 Crit Rate, and Combo buffs. Combo thresholds are 4,000 initial ATK/75% initial Crit Rate; this reference reaches 5 team ATK steps and 4 self Crit Rate steps before Combo/A1 bonuses, so it is not fully capped. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate"
+    ],
+    "slot4": [
+      "Frost Damage"
+    ],
+    "slot5": [
+      "ATK Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Rate",
+    "Crit Damage",
+    "Frost Damage",
+    "ATK",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Very Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "characterId": "4028",
+  "name": "Jorogumo",
+  "generatedAt": "2026-12-21T19:59:52Z",
+  "version": 4,
+  "playstyle": "Sustain healer built around frequent recovery and emergency healing. Her Auto applies a three-second regeneration and resistance buff to the ally with the lowest HP percentage; the source wording does not clearly identify whose ATK scales that regeneration, so the guide should not assign it to Jorogumo. Her two-energy Ultimate creates a five-second healing area and gives allies Umbrella Blossom stacks. When an attacked ally is below 30% HP, the passive consumes a stack for rapid Max-HP-based healing (the first two activations produce six ticks). A2 provides a free opening Ultimate and defensive buffs.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "The emergency recovery is her most distinctive sustain effect; its per-tick Max-HP heal rises from 6% to 13%."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Greatly raises the five-second healing field and supplies Umbrella Blossom stacks for her passive."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Improves a frequent focused regeneration, but its source does not identify whose ATK the heal uses; avoid gearing from that ambiguous phrase."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Damage only and no healing effect increases with its level."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Heikyo Castle or 2 Chaos characters; battle-start ATK adds up to six healing increments and 10% self energy efficiency."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 31920,
+    "atk": 3433,
+    "def": 2076,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.53,
+      "atk": 1.6733333333333333,
+      "def": 1.215
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Late-Night Work passive level 1",
+      "healingBonus": 30,
+      "excludedConditionalEffect": "The healed-target ATK buff is conditional and is not included in base stats.",
+      "remembranceId": "4007"
+    },
+    "kitPassiveNonSituational": {},
+    "runeSetBonuses": {
+      "twoPiece": {
+        "runeSetId": "107",
+        "runeSetName": "Zane [HP]",
+        "effect": "HP increases by 8%"
+      },
+      "fourPiece": {
+        "runeSetId": "105",
+        "runeSetName": "Epsilon [Attack]",
+        "effect": "After casting an ULT, team damage increases by 10% for 10 seconds, identical passive effects do not stack",
+        "twoPieceEffect": "Attack increases by 8%"
+      },
+      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects."
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Zane [HP]. ATK supports Jorogumo's Ultimate healing and combo; HP/DEF support survival. Healing Bonus is situational, not the default."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Regular",
+    "A2": "Very Good",
+    "A3": "Regular",
+    "A4": "Regular",
+    "A5": "Regular",
+    "A6": "Good"
+  }
+}

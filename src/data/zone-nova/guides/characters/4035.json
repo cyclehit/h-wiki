@@ -1,0 +1,222 @@
+{
+  "characterId": "4035",
+  "name": "Wrath - Samael",
+  "generatedAt": "2026-12-21T20:55:00Z",
+  "version": 5,
+  "playstyle": "DEF-scaling defensive Tank/support who strengthens allied Neutralize, reduces enemy critical rate and shields allies after successful Neutralize. His Ultimate boosts team Neutralize and damage reduction, while also reducing enemy Crit Rate; its Frenzy effect shortens enemy Normal Attack and Skill cooldowns, so account for that trade-off. Wrath stacks enable Sin Unleashed, but at 200 stacks his passive prevents further Ultimate use (160 at A1).",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Largest team effect: raises allied Neutralize Rate (40% to 60%), Neutralize damage-reduction multiplier (23% to 38%) and damage reduction (10% to 16%); enemy Crit Rate reduction also rises, but Frenzy shortens enemy cooldowns."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Raises shields granted after an ally successfully Neutralizes from 27% to 44% of Samael's DEF and his self damage reduction from 12% to 20%; the 200-Wrath Ultimate lock remains important."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises allied Neutralize Rate from 30% to 49% for 5 seconds and improves Sin Unleashed damage/self-DEF gains; it does not remove the Wrath cap."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only increases DEF-scaled Chaos damage from 55% to 100%; low priority beside team mitigation and shields."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Bikta or 2 Chaos allies; every 500 starting DEF grants 2% Neutralize damage reduction to Samael, up to 6 stacks."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 33755,
+    "atk": 1060,
+    "def": 6020,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.753939393939394,
+      "atk": 1,
+      "def": 1.6652173913043478
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot5": {
+        "stat": "DEF Rate",
+        "value": 48
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "defPercent": 48,
+      "source": "Eating secretly in a cafe passive level 1; conditional effects excluded"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Poki [Def]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 24,
+      "shieldEffectPercent": 20,
+      "sources": [
+        "Poki 2pc: DEF +12%",
+        "Kappa 2pc: DEF +12%",
+        "Poki 4pc: shield effect +20%"
+      ]
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. The combo caps at 3,000 starting DEF. Team shields after Neutralize scale from Samael's DEF. Wrath, auto-stack DEF and Ultimate effects are conditional; they are not permanent stats. Frenzy reduces enemy cooldowns rather than slowing them."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot4": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "DEF Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "HP Rate",
+    "DEF",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

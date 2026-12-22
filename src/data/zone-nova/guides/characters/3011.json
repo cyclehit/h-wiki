@@ -1,0 +1,219 @@
+{
+  "characterId": "3011",
+  "name": "Rose",
+  "generatedAt": "2026-12-22T00:16:02.048Z",
+  "version": 4,
+  "playstyle": "Frost Normal-Attack damage dealer who needs 8 energy to enter Frost Cannon for 10 seconds, gaining attack speed and area versions of Basic and Auto. Passive gains Crit Rate with Normal Attacks up to 20 stacks, so combat Crit Rate ramps rather than being available at the start. A6 extends Frost Cannon to 15 seconds. Combo needs 2 Monochrome Realm or 2 Frost and grants 20% own damage. Reference build: The Servant's Aspiration L1, Alpha [Attack] 4pc + Beth [Crit] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Alpha 4pc boosts her Normal Attacks; Beth 2pc helps initial Crit Rate. Kryos 4pc requires actual Normal Attack cooldown reduction: the Ultimate describes attack speed, which alone does not establish that trigger. Her passive and A1 add Crit Rate during combat.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Frost Cannon attack speed rises from 32% to 50%; the area conversion and 10-second duration do not improve with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 2,
+      "reason": "Normal and enhanced Normal Attack damage rises from 44% to 80% ATK; the state accelerates their use."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Crit Rate per Normal Attack rises from 1.1% to 2%, up to 20 stacks; it requires time to accumulate."
+    },
+    {
+      "skill": "auto",
+      "priority": 4,
+      "reason": "The single-target or enhanced area hit rises from 82.5% to 150% ATK, on a 10-second cooldown."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Monochrome Realm or 2 Frost grants 20% own damage."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17727,
+    "atk": 3477,
+    "def": 1072,
+    "energyRecovery": 0.25,
+    "critRate": 34.8,
+    "critDamage": 206
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 9240,
+      "atk": 1430,
+      "def": 869
+    },
+    "talentMultipliers": {
+      "hp": 1.5938095238095238,
+      "atk": 1.6738461538461538,
+      "def": 1.1189873417721519
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Damage",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "Frost Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "The Servant's Aspiration passive level 1",
+      "atkPercent": 0,
+      "critDamage": 36
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Alpha [Attack]",
+        "pieces": 4
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Alpha [Attack]: 2pc grants 8% ATK; 4pc grants 30% Normal Attack damage.",
+        "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Alpha 4pc boosts her Normal Attacks; Beth 2pc helps initial Crit Rate. Kryos 4pc requires actual Normal Attack cooldown reduction: the Ultimate describes attack speed, which alone does not establish that trigger. Her passive and A1 add Crit Rate during combat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Damage",
+      "Crit Rate",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Frost Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Regular",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "characterId": "4054",
+  "name": "Bedivere",
+  "generatedAt": "2026-12-22T01:10:21Z",
+  "version": 4,
+  "playstyle": "Frost control/support Disruptor. Her Ultimate hits a rectangle toward the highest-ATK enemy and creates a field that repeatedly applies Snow Prison (DEF and critical-stat reductions); it also reduces enemy total damage dealt. Frost Lock builds when allies are hit, increasing the attacker’s Basic/Skill cooldown and eventually draining Energy. Her combo reduces all enemies’ DEF at battle start and scales with her starting ATK in 800-point steps, up to 4,000 ATK. Reference stats are pre-skill/pre-combo and use two distinct +2 substats per rune.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises area damage, the five-second damage reduction and Winter Domain ticks; Snow Prison’s DEF/Crit reductions also grow."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Raises Frost Lock’s Basic/Skill cooldown increase from 2.5% to 4.5% per stack; the 30-stack Energy drain and 4% trigger chance stay fixed."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises the fan-shaped DEF reduction from 33% to 55% for 6s; this directly supports allied damage."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target damage only, from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Avalon or 2 Frost; her starting ATK scales enemy DEF reduction in 800-ATK steps."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 26736,
+    "atk": 4080,
+    "def": 1790,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.594,
+      "atk": 1.6733333333333333,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats +2 per slot; none repeats its main. Optimistic reference distribution.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "The Knight and the Fuzzy passive level 1",
+      "remembranceId": "4054",
+      "atkPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Iota [Vulnerability]",
+        "pieces": 4,
+        "twoPieceEffect": "Attack Power increased by 8%",
+        "fourPieceEffect": "When the wearer is a 【Disruptor】, dealing damage with an Ultimate Skill increases the target’s damage taken by 10% for 5 seconds. This passive effect cannot stack."
+      },
+      {
+        "set": "Kryos [Frost Damage]",
+        "pieces": 2,
+        "twoPieceEffect": "Frost damage increased by 10%."
+      }
+    ],
+    "notes": "Reference build: 4pc Iota [Vulnerability] + 2pc Kryos [Frost Damage]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "Frost Damage",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Very Good",
+    "A3": "Good",
+    "A4": "Very Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

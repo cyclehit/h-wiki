@@ -1,0 +1,222 @@
+{
+  "characterId": "4015",
+  "name": "Apollo",
+  "generatedAt": "2026-12-21T19:08:52Z",
+  "version": 5,
+  "playstyle": "Pursue-oriented Blaze support: her auto buffs team damage and Pursue damage, while Corona grants team ATK and triggers guaranteed-critical Pursue attacks after allied Ultimates. Her passive builds team Crit Rate/Crit Damage and recovers energy from Pursue hits. The Ultimate costs 8 energy, so rotation and early energy matter. The Otis/Blaze combo has six 500-ATK increments. Try 4 Kappa + 2 Epsilon; Kappa disables other four-piece Daleth effects in the team. Stat targets use The Loneliest Moment at passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves Corona's team ATK and guaranteed-critical Pursue damage."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Improves Scorching Light's team critical buffs; Pursue also feeds energy."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Improves team damage and extra Pursue damage."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only improves her ordinary single-target attack."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up; 2 Otis or 2 Blaze characters enable up to six 500-ATK damage increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 34416,
+    "atk": 3194,
+    "def": 1934,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.594,
+      "atk": 1.6733333333333333,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "The Loneliest Moment passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Kappa",
+        "pieces": 4,
+        "permanentTwoPiece": {
+          "DEF Rate": 12
+        }
+      },
+      {
+        "set": "Epsilon",
+        "pieces": 2,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      }
+    ],
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Epsilon [Attack]. Kappa's opening Energy effect is not a base stat; conditional effects are excluded."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Regular",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Regular"
+  }
+}

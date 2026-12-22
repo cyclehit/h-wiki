@@ -1,0 +1,222 @@
+{
+  "characterId": "3005",
+  "name": "Tefnut",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 4,
+  "playstyle": "Single-target Holy attacker and DoT contributor. Auto applies Holy Corrosion through her passive; an 8-energy Ultimate applies Light Scourge only when the target already has maximum Holy Corrosion. Allow time to build stacks and budget energy; A6 additionally increases the target's received DoT damage. Reference: Black-Faced Fool L1, 4pc Gimel [DOT] + 2pc Aether [Holy Damage]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises the hit from 440% to 800% ATK and Light Scourge from 82.5% to 150% ATK every 3 seconds, when its full-Corrosion condition is met."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Holy Corrosion rises from 11% to 20% ATK every 2 seconds per stack, up to five."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises the direct hit from 110% to 200% ATK; the Corrosion application itself comes from the passive."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises only normal-attack damage from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Kemich or 2 Holy and gives 20% personal damage; it has no stat threshold."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17727,
+    "atk": 3432,
+    "def": 1072,
+    "energyRecovery": 0.25,
+    "critRate": 60.0,
+    "critDamage": 136.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 9240,
+      "atk": 1430,
+      "def": 869,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.5938095238095238,
+      "atk": 1.6738461538461538,
+      "def": 1.1189873417721519
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Holy Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Black-Faced Fool passive level 1",
+      "remembranceId": "4014",
+      "atkPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Gimel [DOT]",
+        "pieces": 4,
+        "twoPieceEffect": "Damage Over Time increased by 20%",
+        "fourPieceEffect": "After dealing Damage Over Time, own Attack Power increases by 2%, stacking up to 10 times, lasting 5 seconds"
+      },
+      {
+        "set": "Aether [Holy Damage]",
+        "pieces": 2,
+        "twoPieceEffect": "Holy damage increases by 10%."
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Holy Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Regular",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

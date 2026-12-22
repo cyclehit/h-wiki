@@ -1,0 +1,222 @@
+{
+  "characterId": "4003",
+  "name": "Pennie",
+  "generatedAt": "2026-12-21T20:55:00Z",
+  "version": 4,
+  "playstyle": "DEF-scaling tank who turns incoming hits into Fortitude stacks and team protection. Her Ultimate grants every ally a DEF-scaled shield and damage reduction; her Auto also reduces her own damage taken. Reaching 30 Fortitude triggers the Ultimate's team shield and damage reduction once at A2. The Safir/Storm combo uses her starting DEF for up to six team damage-reduction increments.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Top team upgrade: its DEF-scaled shield rises from 27.5% to 50% of Pennie's DEF and team damage reduction from 11% to 20% for 10 seconds."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Each hit raises her DEF by 2.2% to 4%, up to 30 Fortitude stacks; this is her main ramping self-defense."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises her own damage reduction from 11% to 20% for 10 seconds; the DEF-scaled damage is secondary."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Increases only DEF-scaled Storm damage from 55% to 100%; it does not improve the shield or Fortitude effects."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Safir or 2 Storm allies; every 500 starting DEF grants 1.5% team damage reduction, up to 6 stacks."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 31643,
+    "atk": 1568,
+    "def": 5398,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.593939393939394,
+      "atk": 1.5291666666666666,
+      "def": 1.3347826086956522
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot5": {
+        "stat": "DEF Rate",
+        "value": 48
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "defPercent": 36,
+      "source": "Her Trainer passive level 1; conditional effects excluded"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Poki [Def]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 24,
+      "shieldEffectPercent": 20,
+      "sources": [
+        "Poki 2pc: DEF +12%",
+        "Kappa 2pc: DEF +12%",
+        "Poki 4pc: shield effect +20%"
+      ]
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. The combo's starting-DEF reduction caps at 3,000 DEF (6 × 1.5%). Fortitude is gained after taking hits and is excluded from the baseline stat calculation; do not treat it as opening DEF."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot4": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "DEF Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "HP Rate",
+    "DEF",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "characterId": "4036",
+  "name": "Gluttony - Beelzebub",
+  "generatedAt": "2026-12-22T01:10:21Z",
+  "version": 4,
+  "playstyle": "Frost team-support Disruptor. Her 3-energy Ultimate hits all enemies, lowering their ATK, DEF and Energy Recovery efficiency while increasing those stats for allies for 5s (8s at A4). Her opening Passive drains 2 enemy Energy and grants 2 to her side, with a temporary Energy-gain-efficiency penalty; A1 makes the first Ultimate free and A2 further changes the Energy effect. Her Auto drains 1 Energy from one target. The combo’s ATK owner is unclear in the source. Reference stats are pre-skill/pre-combo and use two distinct +2 substats per rune.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises AoE damage and the ally ATK/DEF buffs and enemy ATK/DEF debuffs (25%/30% to 50%/60%) for 5s; A4 extends duration."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Only the temporary Energy-gain-efficiency penalty improves (30% to 20%); the opening −2 enemy/+2 allied Energy remains fixed at levels 1–10."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises single-target damage from 200% to 400% ATK; the 1-Energy drain is unchanged."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target damage only, from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Bikta or 2 Frost; the source does not clarify whose ATK drives the scaling."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 32112,
+    "atk": 3369,
+    "def": 2135,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.674,
+      "atk": 1.45,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats +2 per slot; none repeats its main. Optimistic reference distribution.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Nutrition Studies passive level 1",
+      "remembranceId": "4036",
+      "atkPercent": 12,
+      "hpPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Iota [Vulnerability]",
+        "pieces": 4,
+        "twoPieceEffect": "Attack Power increased by 8%",
+        "fourPieceEffect": "When the wearer is a 【Disruptor】, dealing damage with an Ultimate Skill increases the target’s damage taken by 10% for 5 seconds. This passive effect cannot stack."
+      },
+      {
+        "set": "Kryos [Frost Damage]",
+        "pieces": 2,
+        "twoPieceEffect": "Frost damage increased by 10%."
+      }
+    ],
+    "notes": "Reference build: 4pc Iota [Vulnerability] + 2pc Kryos [Frost Damage]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "Frost Damage",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Very Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

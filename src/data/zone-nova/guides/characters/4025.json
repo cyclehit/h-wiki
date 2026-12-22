@@ -1,0 +1,223 @@
+{
+  "characterId": "4025",
+  "name": "Tamamo-no-Mae",
+  "generatedAt": "2026-12-21T19:08:52Z",
+  "version": 5,
+  "playstyle": "Blaze Ultimate support who builds Fox Flame through allied Ultimates and her auto. Her Ultimate costs 4 energy, then recovers 3 after a delay; it buffs team Ultimate damage and Blaze resistance penetration. Consuming 9 stacks also enables Hyakki Kitan, where allies recover energy after Ultimates and Jade Fox Marks enable conditional DEF penetration. A1 starts with 9 stacks; buff removal can disrupt the rotation. Her Heikyo Castle/Blaze combo has six 500-ATK increments, but whose ATK is checked is unspecified. Try 4 Epsilon + 2 Harmonia. Stat targets assume signature passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves Ultimate damage and Blaze resistance penetration, especially with Fox Flame stacks."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Improves stack-based team damage reduction and Jade Fox Mark's conditional DEF penetration."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Provides Fox Flame and energy regardless of skill level; upgrading mainly improves its damage."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only improves her own single-target attack."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up; 2 Heikyo Castle or 2 Blaze characters enable up to six 500-ATK Ultimate damage increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 30960,
+    "atk": 3877,
+    "def": 1731,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.53,
+      "atk": 1.6733333333333333,
+      "def": 1.215
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "atkPercent": 24,
+      "source": "Hot Spring & Her passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Epsilon",
+        "pieces": 4,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      },
+      {
+        "set": "Harmonia",
+        "pieces": 2,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      }
+    ],
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Harmonia [Support Boost]. Conditional four-piece Epsilon damage bonuses are not base stats."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

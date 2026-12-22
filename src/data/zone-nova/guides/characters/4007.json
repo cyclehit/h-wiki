@@ -1,0 +1,226 @@
+{
+  "characterId": "4007",
+  "name": "Anubis",
+  "generatedAt": "2026-12-21T19:59:52Z",
+  "version": 4,
+  "playstyle": "ATK-scaling healer whose strongest team-wide recovery is gated by DoT: his skill must hit an enemy with at least 20 DoT stacks (15 at A1) to trigger the passive heal and enable one enhanced Ultimate for eight seconds. The normal Ultimate heals one ally; the enhanced version heals everyone and reduces their damage taken for ten seconds. His Auto applies Underworld Burn, but reaching the DoT threshold generally depends on the team and fight. His combo rewards up to 3,000 ATK at battle start when the team has 2 Kemich or 2 Chaos characters.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Improves the team-wide heal that triggers at the DoT threshold; this is the core payoff of meeting his condition."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Raises both normal and enhanced healing; the enhanced form also provides team damage reduction, which does not scale with level."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Improves Underworld Burn damage, but not the number of stacks applied; level it after his healing talents."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only increases damage and does not help reach the DoT gate as directly as his skill."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Kemich or 2 Chaos characters; every 500 battle-start ATK adds 5% healing, up to six increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 30960,
+    "atk": 3433,
+    "def": 2220,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.53,
+      "atk": 1.6733333333333333,
+      "def": 1.215
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Late-Night Work passive level 1",
+      "healingBonus": 30,
+      "excludedConditionalEffect": "The healed-target ATK buff is conditional and is not a base stat.",
+      "remembranceId": "4007"
+    },
+    "kitPassiveNonSituational": {},
+    "runeSetBonuses": {
+      "twoPiece": {
+        "runeSetId": "105",
+        "runeSetName": "Epsilon [Attack]",
+        "effect": "Attack increases by 8%"
+      },
+      "fourPiece": {
+        "runeSetId": "110",
+        "runeSetName": "Kappa [Energy]",
+        "effect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled.",
+        "twoPieceEffect": "Defense increased by 12%"
+      },
+      "note": "Kappa's 4-piece Energy effect disables other 4-piece Daleth effects in the team."
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Epsilon [Attack]. ATK supports Anubis's healing and combo; DoT stacks are excluded. Healing Bonus is a situational main, below useful kit stats."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Regular",
+    "A5": "Regular",
+    "A6": "Good"
+  }
+}

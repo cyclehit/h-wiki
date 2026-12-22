@@ -1,0 +1,221 @@
+{
+  "characterId": "4039",
+  "name": "Nini",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "ATK-scaling Frost Warrior with a powerful Frost Burning mode. Her 1-energy Ultimate grants attack speed, reduces Basic cooldown to 3 seconds, and at Lv10 grants 50% Crit Rate; recasting exits the mode, which also ends automatically below 30% HP. In the mode, Auto/Basic attacks consume 5% Max HP for greatly increased damage, while Passive reduces damage taken and builds attack speed. Combo needs 2 Safir or 2 Frost and converts initial ATK into Crit Damage in 500-ATK steps, up to 3,000. With reliable healing, Beth 4pc's Crit Damage above 80% HP is a strong fit; without it, prefer a more consistent set.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Enables Frost Burning; leveling raises its Crit Rate from 27.5%→50%. Attack-speed/cooldown effects otherwise do not change."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Frost damage rises 220%→400% normally and 440%→800% in Frost Burning; healing rises 5.5%→10% Max HP, while each mode attack costs 5% HP."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Damage reduction remains 50%; attack-speed gained per attack rises 5.5%→10%, up to 5 stacks."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Damage rises 55%→100% normally and 110%→200% in Frost Burning; heals more outside mode, but costs HP in mode."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Safir or 2 Frost; every 500 initial ATK grants 7.5% Crit Damage up to 3,000 ATK, plus 10% ATK."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 21552,
+    "atk": 3164,
+    "def": 1558,
+    "energyRecovery": 0.25,
+    "critRate": 48,
+    "critDamage": 148.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.6733333333333333,
+      "def": 1.215
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Damage",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "Frost Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "critDamage": 36,
+      "source": "Halloween candy passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Beth [Crit]",
+        "pieces": 4
+      },
+      {
+        "set": "Epsilon [Attack]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "critRate": 6,
+      "sources": [
+        "Epsilon 2pc: ATK +8%",
+        "Beth 2pc: Crit Rate +6%"
+      ],
+      "conditionalEffectsExcluded": [
+        "Beth 4pc grants Crit Damage +24% only while HP is above 80%; it is included as a healer-supported option, not in the unconditional stat reference."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Halloween candy L1 adds unconditional Crit Damage +36%; its all-damage/healing bonuses require HP above 30% and are excluded. Beth 2pc adds Crit Rate +6%; Beth 4pc's Crit Damage +24% requires HP above 80% and is excluded from this unconditional reference. With reliable healer sustain, Beth 4pc + Epsilon 2pc is a strong personal-damage build; without it, Epsilon 4pc + Kryos 2pc offers more consistent damage/team utility. The substat example keeps ATK above the 3,000 Combo threshold and adds Crit Rate; reassess it against the Ultimate's +50% Crit Rate in combat. Do not include Ultimate or Combo effects in the stat reference. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Frost Damage"
+    ],
+    "slot5": [
+      "ATK Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Rate",
+    "Crit Damage",
+    "Frost Damage",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

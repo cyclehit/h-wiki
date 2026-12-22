@@ -1,0 +1,223 @@
+{
+  "characterId": "4050",
+  "name": "Erika",
+  "generatedAt": "2026-12-22T01:10:21Z",
+  "version": 4,
+  "playstyle": "Storm anti-shield Disruptor. Her 5-energy Ultimate interrupts and applies healing/shield suppression in an area around the highest-ATK enemy; its damage-reduction clause is stronger against targets shielded before the hit. Her Auto marks a shielded target with vulnerability, while her Passive reduces damage from shielded attackers. The Passive also says unshielded targets gain a shield after her hit; treat that unusual target effect literally, not as an allied shield. Her combo description is incomplete, so no ATK cap is assumed. Reference stats are pre-skill/pre-combo and use two distinct +2 substats per rune.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises damage and all three anti-sustain effects; it also interrupts cast skills. At L10 the shielded-target damage reduction is 37% for 4s."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Raises the damage reduction against shielded attackers from 13% to 22% for 6s. The separate 1%-ATK target shield clause does not scale."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises hit damage from 115% to 190% ATK; the 6% vulnerability still requires the target to be shielded before the hit."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target damage only, from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Safir or 2 Storm; the source ends before specifying its ATK scaling/cap."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 22104,
+    "atk": 3705,
+    "def": 1991,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.08,
+      "atk": 1.61,
+      "def": 1.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats +2 per slot; none repeats its main. Optimistic reference distribution.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Discipline Director passive level 1",
+      "remembranceId": "4050",
+      "atkPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Anemos [Storm Damage]",
+        "pieces": 4,
+        "twoPieceEffect": "Storm damage increased by 10%.",
+        "fourPieceEffect": "After dealing storm attribute skill damage, the user's storm damage is increased by 4%, and the target's defense is reduced by 6% for 5 seconds, stacking up to 5 times."
+      },
+      {
+        "set": "Iota [Vulnerability]",
+        "pieces": 2,
+        "twoPieceEffect": "Attack Power increased by 8%"
+      }
+    ],
+    "notes": "Reference build: 4pc Anemos [Storm Damage] + 2pc Iota [Vulnerability]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "Storm Damage",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Very Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

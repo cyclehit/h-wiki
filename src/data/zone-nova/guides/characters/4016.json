@@ -1,0 +1,219 @@
+{
+  "characterId": "4016",
+  "name": "Artemis",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "ATK-scaling Storm Warrior with an HP-costing AoE Ultimate. It consumes half her current HP to dash at a target and damage nearby enemies; Auto also hits an area and heals 10% Max HP per enemy hit. Below 50% HP, Passive adds Storm damage to every attack, so the Ultimate can enable a strong low-HP phase but carries risk. Combo needs 2 Otis or 2 Storm and converts starting Max HP into ATK in 4,000-HP steps, up to 24,000; balance ATK with enough HP rather than ignoring that threshold.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "High-value AoE hit and entry into her low-HP damage phase; damage rises 121%→220% ATK. It still consumes half of current HP."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Below 50% HP, adds Storm damage to every attack; its bonus rises 27.5%→50% ATK."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "AoE damage rises 110%→200% ATK. Its 10%-per-enemy-hit heal is unchanged by level, so do not overvalue healing without multiple targets."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target hit rises 55%→100% ATK; less impact than AoE and low-HP Passive."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Otis or 2 Storm; starting Max HP grants ATK in 4,000-point steps up to 24,000, plus 10% Max HP."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 24804,
+    "atk": 4008,
+    "def": 1160,
+    "energyRecovery": 0.25,
+    "critRate": 52.8,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1.5938492063492065,
+      "atk": 1.6730769230769231,
+      "def": 1.1181434599156117
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Storm Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "atkPercent": 24,
+      "source": "The World Seems to Stand Still passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Anemos [Storm Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Alpha [Attack]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "sources": [
+        "Anemos 2pc: Storm damage +10% (not a base stat)",
+        "Alpha 2pc: ATK +8%"
+      ],
+      "conditionalEffectsExcluded": [
+        "Anemos 4pc Storm-damage/DEF-reduction stacks require repeated Storm skill hits; Alpha 4pc Normal Attack damage is not included."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Do not count her HP-costing Ultimate or below-50% Passive in recommendedStats. The World Seems to Stand Still L1 contributes unconditional ATK +24%; its below-50% all-damage bonus is conditional. HP also matters to the Combo threshold and survival; this reference has 24,804 starting HP (all 6 steps), trading some damage substats for HP and survival. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate"
+    ],
+    "slot4": [
+      "Storm Damage"
+    ],
+    "slot5": [
+      "ATK Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "Crit Rate",
+    "Crit Damage",
+    "ATK",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

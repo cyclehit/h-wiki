@@ -1,0 +1,222 @@
+{
+  "characterId": "4020",
+  "name": "Odin",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 4,
+  "playstyle": "Single-target Blaze DoT attacker with a three-stage Ultimate. All Odin's damage is treated as DoT and cannot crit: before battle, Crit Rate converts to Blaze damage and every 2% Crit Damage converts to 1% ATK. The third stage gains damage for DoT stacks on the target, up to 20 at A0; teammates can help reach the limit. A1 accelerates Divine Flame application. Reference: Black-Faced Fool L1, 4pc Gimel [DOT] + 2pc Hepha [Blaze Damage]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects. Listed Crit Rate and Crit Damage are pre-conversion inputs, not effective critical-hit stats; do not assume temporary combat bonuses convert.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Each stage rises from 220% to 400% ATK; the third-stage bonus rises from 22% to 40% ATK per target DoT stack, up to 20 at A0."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Divine Flame rises from 16.5% to 30% ATK every 3 seconds per stack; conversion ratios and the no-crit rule do not improve with level."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises each of three hits from 55% to 100% ATK; it applies one Divine Flame stack."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises normal attack damage from 55% to 100% ATK, treated as DoT."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Asa or 2 Blaze. Gives 10% ATK and 3% penetration per 500 starting ATK, up to 3,000 ATK. Do not assume the order of the pre-battle critical conversion and combo threshold."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17616,
+    "atk": 3733,
+    "def": 1160,
+    "energyRecovery": 0.25,
+    "critRate": 60.0,
+    "critDamage": 136.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.6730769230769231,
+      "def": 1.1181434599156117
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Blaze Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Black-Faced Fool passive level 1",
+      "remembranceId": "4014",
+      "atkPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Gimel [DOT]",
+        "pieces": 4,
+        "twoPieceEffect": "Damage Over Time increased by 20%",
+        "fourPieceEffect": "After dealing Damage Over Time, own Attack Power increases by 2%, stacking up to 10 times, lasting 5 seconds"
+      },
+      {
+        "set": "Hepha [Blaze Damage]",
+        "pieces": 2,
+        "twoPieceEffect": "Blaze damage increased by 10%."
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat. These raw pre-skill Crit Rate and Crit Damage values are inputs to Odin's pre-battle conversion, not effective critical-hit stats. Conversion bonuses and the combo are excluded; their ordering is not established."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Blaze Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

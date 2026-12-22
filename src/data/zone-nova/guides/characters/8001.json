@@ -1,0 +1,222 @@
+{
+  "characterId": "8001",
+  "name": "Sigurd",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 4,
+  "playstyle": "Single-target Blaze burst attacker. Auto builds Dragon's Blood; two stacks enable an enhanced Ultimate and are consumed. A normal Ultimate's area Explosion requires its target to be defeated. Ultimate or skill critical hits trigger extra passive damage at most once per 0.5 seconds. A1 adds an initial enhanced Ultimate and A2 accelerates stack generation. Reference: Christmas present L1, 4pc Hepha [Blaze Damage] + 2pc Beth [Crit]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises normal damage from 385% to 700% ATK, enhanced damage from 550% to 1000%, and the kill-triggered Explosion from 250% to 500%."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Raises its hit from 289% to 525% ATK; one Dragon's Blood stack is unchanged."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Raises the additional damage on a skill or Ultimate crit from 50% to 100% ATK; the 0.5-second limit remains."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises normal attack damage from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Asa or 2 Blaze. Gives 7.5% Crit Rate and 7.5% Crit Damage per 15% starting Crit Rate, up to six thresholds; do not presume the order of simultaneous starting bonuses."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17616,
+    "atk": 3359,
+    "def": 1048,
+    "energyRecovery": 0.25,
+    "critRate": 90.0,
+    "critDamage": 136.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 6,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.6730769230769231,
+      "def": 1.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Blaze Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Christmas present passive level 1",
+      "remembranceId": "8001",
+      "critRate": 18
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Hepha [Blaze Damage]",
+        "pieces": 4,
+        "twoPieceEffect": "Blaze damage increased by 10%.",
+        "fourPieceEffect": "When dealing blaze attribute ultimate skill damage, critical rate is increased by 12% and attack power is increased by 16%."
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2,
+        "twoPieceEffect": "Critical Rate increases by 6%"
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Blaze Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

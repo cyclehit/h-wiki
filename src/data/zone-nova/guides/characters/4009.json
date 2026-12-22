@@ -1,0 +1,219 @@
+{
+  "characterId": "4009",
+  "name": "Arthur",
+  "generatedAt": "2026-12-22T00:16:02.048Z",
+  "version": 4,
+  "playstyle": "Holy attacker whose 6-energy Ultimate hits enemies in front. A Supporter Ultimate opens a 5-second window for an enhanced version that also raises her ATK; Auto gains Crit Damage based on enemies hit. Her passive ATK/DEF stacks require casting Ultimates. Combo needs 2 Avalon or 2 Holy and converts starting Crit Rate into Holy damage. Reference build: A Dream of Peace L1, Aether [Holy Damage] 4pc + Beth [Crit] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Aether stacks need repeated Holy hits within 3.5 seconds; an early Ultimate need not have full stacks. Night of Blood and Storm fits the Supporter-enhanced window but lasts only 5 seconds.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Damage rises from 275% to 500% ATK, or 330% to 600% enhanced; its enhanced ATK buff also improves."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "The frontal hit rises from 110% to 200% ATK and Crit Damage per target rises from 5.5% to 10%, up to four."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Each Ultimate stack improves from 5.5% to 10% ATK and 3% to 5.5% DEF, up to three for 10 seconds."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "The single-target Normal Attack rises from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Avalon or 2 Holy grants 7.5% Crit Rate and Holy damage per 15% starting Crit Rate, up to six increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 19066,
+    "atk": 4276,
+    "def": 1160,
+    "energyRecovery": 0.25,
+    "critRate": 66,
+    "critDamage": 93.2
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1.5938492063492065,
+      "atk": 1.6730769230769231,
+      "def": 1.1181434599156117
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Holy Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "A Dream of Peace passive level 1",
+      "atkPercent": 30,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Aether [Holy Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Aether [Holy Damage]: 2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage.",
+        "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Aether stacks need repeated Holy hits within 3.5 seconds; an early Ultimate need not have full stacks. Night of Blood and Storm fits the Supporter-enhanced window but lasts only 5 seconds."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Holy Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

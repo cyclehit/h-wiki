@@ -1,0 +1,220 @@
+{
+  "characterId": "4041",
+  "name": "Apep",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "DEF-scaling Storm tank/bruiser. Her Ultimate changes with HP: below 50% it deals frontal DEF-scaled damage and heals by the same DEF amount; above 50% it becomes a 4-meter AoE. Auto grants a DEF-scaled self-shield, enabling Passive damage reduction and damage dealt while shielded. Before combat, Passive converts starting DEF into up to 20,000 Max HP. Combo needs 2 Kemich or 2 Storm and reduces team damage taken per 500 starting DEF up to 3,000; DEF is offense and defense, with HP secondary.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves both modes: low-HP damage/heal rises 55%→100% DEF, enhanced AoE rises 110%→200% DEF."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "While shielded, damage reduction rises 11%→20% and damage dealt 22%→40%; the DEF-to-HP conversion is level-independent."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Strengthens the self-shield from 55%→100% DEF, enabling the shield-state Passive."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "DEF-scaled hit rises 55%→100%; less impact than Ultimate, shield, and team mitigation."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Kemich or 2 Storm; every 500 starting DEF grants 1.5% team damage reduction up to 3,000 DEF, plus 15% self DEF."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 35500,
+    "atk": 1492,
+    "def": 5251,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380
+    },
+    "talentMultipliers": {
+      "hp": 1.593939393939394,
+      "atk": 1.45,
+      "def": 1.4550724637681158
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "defPercent": 48,
+      "source": "Wrong time of appearance passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Poki [Def]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 24,
+      "sources": [
+        "Poki 2pc: DEF +12%",
+        "Kappa 2pc: DEF +12%",
+        "Poki 4pc: shield effect +20% (not a base stat)"
+      ],
+      "conditionalEffectsExcluded": [
+        "Kappa 4pc team Energy-gain efficiency lasts only for the first 10 seconds and disables other Daleth 4pc effects; this build uses Kappa 2pc only."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Wrong time of appearance L1 contributes unconditional DEF +48%; HP-triggered healing, damage reduction, and damage bonus are conditional. Exclude Passive DEF-to-HP conversion and shield-state bonuses. DEF also advances the 3,000-DEF Combo threshold. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "DEF Rate"
+    ],
+    "slot4": [
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "DEF",
+    "HP Rate",
+    "HP",
+    "ATK",
+    "Crit Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

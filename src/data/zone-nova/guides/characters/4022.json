@@ -1,0 +1,223 @@
+{
+  "characterId": "4022",
+  "name": "Loki",
+  "generatedAt": "2026-12-22T01:10:21Z",
+  "version": 4,
+  "playstyle": "Chaos Disruptor with single-target control and team damage amplification. Her 5-energy Ultimate targets the enemy with the highest base ATK and reduces its damage dealt; the 10s Auto applies Magic Seal to all enemies, preventing Ultimate use for 5s. Skill hits apply a 30% damage-taken vulnerability for 5s at L10; A1 extends it to Normal Attacks and Ultimate, and A6 allows two stacks. Her combo’s ATK scaling reaches six 500-ATK steps (3,000 starting ATK). Reference stats are pre-skill/pre-combo and use two distinct +2 substats per rune.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Raises the damage-taken vulnerability from 16.5% to 30% for 5s and refreshes on skill hits; A1 makes more attack types apply it."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Raises damage and the highest-base-ATK target’s damage-dealt reduction from 16.5% to 30% for 10s; costs 5 Energy."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "The all-enemy Ultimate seal remains 5s at every level; leveling only raises its damage from 55% to 100% ATK."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target damage only, from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Asa or 2 Chaos; her starting ATK scales self Chaos damage to six 500-ATK steps."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 28272,
+    "atk": 3781,
+    "def": 2135,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.594,
+      "atk": 1.6733333333333333,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats +2 per slot; none repeats its main. Optimistic reference distribution.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "The Knight and the Fuzzy passive level 1",
+      "remembranceId": "4054",
+      "atkPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Iota [Vulnerability]",
+        "pieces": 4,
+        "twoPieceEffect": "Attack Power increased by 8%",
+        "fourPieceEffect": "When the wearer is a 【Disruptor】, dealing damage with an Ultimate Skill increases the target’s damage taken by 10% for 5 seconds. This passive effect cannot stack."
+      },
+      {
+        "set": "Skota [Chaos Damage]",
+        "pieces": 2,
+        "twoPieceEffect": "Chaos damage increased by 10%."
+      }
+    ],
+    "notes": "Reference build: 4pc Iota [Vulnerability] + 2pc Skota [Chaos Damage]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "Chaos Damage",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

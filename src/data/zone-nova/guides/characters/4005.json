@@ -1,0 +1,219 @@
+{
+  "characterId": "4005",
+  "name": "Cleopatra",
+  "generatedAt": "2026-12-22T00:16:02.048Z",
+  "version": 4,
+  "playstyle": "Chaos DoT damage dealer. Auto applies Foul Harvest, while her passive accumulates Foul Whispers from Skills and spends them when allied Ultimates deal damage to apply more Harvest. Her 8-energy, 4-second Ultimate hits all enemies and gains damage for up to 20 DoT stacks on each target; its damage is explicitly treated as DoT. Stack timing, allied Ultimates, interruption risk and energy competition matter. Combo needs 2 Kemich or 2 Chaos and counts starting ATK up to 3,000 for penetration. Reference build: Unreserved love L1, Gimel [DOT] 4pc + Skota [Chaos Damage] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Gimel 4pc requires DoT ticks to maintain its ATK stacks; Skota 2pc supplies Chaos damage. Unreserved love adds DoT and team-facing damage taken after a DoT tick; do not assume unconditional uptime.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "The area hit rises from 220% to 400% ATK and each DoT stack contribution from 22% to 40%, up to 20."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Triggered Chaos hit rises from 55% to 100% ATK and Foul Harvest from 8.8% to 16% ATK every 3 seconds."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Area hit rises from 77% to 140% ATK; one Foul Harvest stack per cast does not improve with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "The single-target Normal Attack rises from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Kemich or 2 Chaos grants ATK and penetration per 500 starting ATK, up to 3,000."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 24872,
+    "atk": 4742,
+    "def": 1160,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1.5938492063492065,
+      "atk": 1.6730769230769231,
+      "def": 1.1181434599156117
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "Chaos Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Unreserved love passive level 1",
+      "atkPercent": 24,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Gimel [DOT]",
+        "pieces": 4
+      },
+      {
+        "set": "Skota [Chaos Damage]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Gimel [DOT]: 2pc grants 20% DoT damage; 4pc builds short ATK stacks after DoT damage.",
+        "Skota [Chaos Damage]: 2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Gimel 4pc requires DoT ticks to maintain its ATK stacks; Skota 2pc supplies Chaos damage. Unreserved love adds DoT and team-facing damage taken after a DoT tick; do not assume unconditional uptime."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Crit Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Chaos Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "ATK",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

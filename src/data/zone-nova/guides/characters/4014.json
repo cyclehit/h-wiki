@@ -1,0 +1,222 @@
+{
+  "characterId": "4014",
+  "name": "Hera",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 5,
+  "playstyle": "Single-target Chaos attacker combining flying-sword hits and Void Erosion DoT. Her 6-energy Ultimate can unlock an enhanced version after attacking a target with 20 DoT stacks. Hera's own Void Erosion caps at 10, so another DoT source is needed for that threshold; do not assume immediate access. Reference: Black-Faced Fool L1, 4pc Gimel [DOT] + 2pc Beth [Crit]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises normal damage from 660% to 1200% ATK and enhanced damage from 880% to 1600%, subject to the 20-DoT-stack condition."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Raises the eight-sword attack from 330% to 600% ATK; its hits also help trigger Void Erosion."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Raises each Void Erosion stack from 16.5% to 30% ATK every 3 seconds; its five-sword-hit trigger does not improve with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises normal attack damage from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Otis or 2 Chaos. Gives 10% ATK and 3% penetration per 500 starting ATK, up to 3,000 ATK."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 19066,
+    "atk": 3733,
+    "def": 1160,
+    "energyRecovery": 0.25,
+    "critRate": 66.0,
+    "critDamage": 136.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.5938492063492065,
+      "atk": 1.6730769230769231,
+      "def": 1.1181434599156117
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Chaos Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Black-Faced Fool passive level 1",
+      "remembranceId": "4014",
+      "atkPercent": 24
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Gimel [DOT]",
+        "pieces": 4,
+        "twoPieceEffect": "Damage Over Time increased by 20%",
+        "fourPieceEffect": "After dealing Damage Over Time, own Attack Power increases by 2%, stacking up to 10 times, lasting 5 seconds"
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2,
+        "twoPieceEffect": "Critical Rate increases by 6%"
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Chaos Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

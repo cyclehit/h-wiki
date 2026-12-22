@@ -1,0 +1,222 @@
+{
+  "characterId": "4008",
+  "name": "Guinevere",
+  "generatedAt": "2026-12-21T20:55:00Z",
+  "version": 4,
+  "playstyle": "Block-based Blaze tank with DEF-scaling Pursue damage. Her Auto raises Block Rate, successful Blocks build DEF and Domination Authority, and 10 Authority enables an enhanced Ultimate. Below 40% HP, her passive can trigger a large recovery, guaranteed Block and Crit Resistance. Her Avalon/Blaze combo converts starting DEF into team damage reduction.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Best survival investment: a successful Block raises DEF from 27.5% to 50%; the low-HP recovery also rises from 32% to 50% max HP."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Raises normal and enhanced Pursue damage and self damage reduction from 11% to 20% for 10 seconds; the enhanced form consumes Authority."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises Block Rate from 32% to 50% for 10 seconds, enabling more Blocks and the passive's DEF/Authority triggers; a successful Block still reduces that hit by 30%."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only increases DEF-scaled Blaze damage from 55% to 100%; low impact beside Block, recovery and Ultimate effects."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Avalon or 2 Blaze allies; every 500 starting DEF grants 1.5% team damage reduction, up to 6 stacks."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 31643,
+    "atk": 1568,
+    "def": 5564,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.593939393939394,
+      "atk": 1.5291666666666666,
+      "def": 1.3347826086956522
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot5": {
+        "stat": "DEF Rate",
+        "value": 48
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "defPercent": 48,
+      "source": "Simple Birdcage passive level 1; conditional effects excluded"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Poki [Def]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 24,
+      "shieldEffectPercent": 20,
+      "sources": [
+        "Poki 2pc: DEF +12%",
+        "Kappa 2pc: DEF +12%",
+        "Poki 4pc: shield effect +20%"
+      ]
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. DEF is her main scaling and survival stat. The combo caps at 3,000 starting DEF. Block is not the same trigger as Neutralize or Parry; conditional gear must match the exact mechanic."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot4": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "DEF Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "HP Rate",
+    "DEF",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

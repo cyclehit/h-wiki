@@ -1,0 +1,223 @@
+{
+  "characterId": "4001",
+  "name": "Naya",
+  "generatedAt": "2026-12-21T19:08:52Z",
+  "version": 5,
+  "playstyle": "Frost support who gives the highest-ATK ally Battle Intent, buffs team ATK and Crit Damage, and interrupts with her Ultimate. Battle Intent's ATK bonus has a cap based on initial ATK. Her Safir/Frost combo grants team damage for each 500 ATK, up to six increments. Try 4 Harmonia + 2 Epsilon. Stat targets use And Also Chocolate at passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "skillPriority": [
+    {
+      "skill": "auto",
+      "priority": 1,
+      "reason": "Improves Battle Intent's ATK bonus and initial-ATK-based cap."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Improves team ATK and Crit Damage while interrupting an enemy."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Improves Battle Intent's kill-triggered damage bonus; its energy trigger is not level-scaled in the data."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only increases her own single-target damage."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up; 2 Safir or 2 Frost characters enable up to six 500-ATK increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 31728,
+    "atk": 3877,
+    "def": 1617,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.594,
+      "atk": 1.6733333333333333,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "atkPercent": 24,
+      "source": "And Also Chocolate passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Harmonia",
+        "pieces": 4,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      },
+      {
+        "set": "Epsilon",
+        "pieces": 2,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      }
+    ],
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Temporary, stacking and conditional effects, including Harmonia's opening ATK and transfer, are excluded. Teamwide unconditional remembrance stats are assumed to apply to the wearer."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Regular",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

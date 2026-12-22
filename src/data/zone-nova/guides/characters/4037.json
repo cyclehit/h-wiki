@@ -1,0 +1,228 @@
+{
+  "characterId": "4037",
+  "name": "Lavinia",
+  "generatedAt": "2026-12-21T19:59:52Z",
+  "version": 4,
+  "playstyle": "Crit-based Blaze healer and offensive disruptor. Before entering Resolve, each 1% Crit Rate adds 0.5% healing; critical hits from her attacks, skills, and Ultimate trigger an ATK-based heal on the ally with the lowest HP percentage. Her four-hit Ultimate can interrupt on its first hit, and its final hit is Pursue damage. The combo adds 7.5% Crit Rate and grants healing for every 15% battle-start Crit Rate, up to six increments; aim for 90% Crit Rate without overinvesting beyond the cap. A1 adds Crit Rate and damage reduction to healed allies; A6 adds a Pursue debuff.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Largest sequence of healing hits at level 10; higher per-hit healing also benefits repeated critical-hit triggers."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Improves each critical-hit heal. Crit Rate itself is valuable, but the passive's conversion per 1% Crit Rate does not increase with talent level."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Its five hit sequence heals after each hit; the ATK-based healing per hit rises, but the Ultimate has greater total healing."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Damage only; Crit Rate still matters for its passive heal trigger, but the basic talent level does not add healing mechanics."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Safir or 2 Blaze characters; grants 7.5% Crit Rate and up to six healing increments based on 15% Crit Rate at battle start."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 26544,
+    "atk": 2972,
+    "def": 1761,
+    "energyRecovery": 0.25,
+    "critRate": 93.6,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 16.8,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.5933333333333333,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Are the glasses the real thing? passive level 1",
+      "critRate": 18,
+      "excludedConditionalEffect": "Post-critical self-healing and ally ATK buffs are conditional.",
+      "remembranceId": "4037"
+    },
+    "kitPassiveNonSituational": {},
+    "runeSetBonuses": {
+      "twoPiece": {
+        "runeSetId": "102",
+        "runeSetName": "Beth [Crit]",
+        "effect": "Critical Rate increases by 6%"
+      },
+      "fourPiece": {
+        "runeSetId": "110",
+        "runeSetName": "Kappa [Energy]",
+        "effect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled.",
+        "twoPieceEffect": "Defense increased by 12%"
+      },
+      "note": "Kappa's 4-piece Energy effect disables other 4-piece Daleth effects in the team."
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Beth [Crit]. Crit Rate supports Lavinia's healing conversion and ATK helps her team buff; Healing Bonus is secondary. The reference has 93.6% Crit Rate before combo, enough for all six thresholds; the combo’s +7.5% is excluded."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Regular",
+    "A5": "Regular",
+    "A6": "Good"
+  }
+}

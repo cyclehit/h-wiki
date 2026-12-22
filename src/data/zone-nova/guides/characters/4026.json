@@ -1,0 +1,219 @@
+{
+  "characterId": "4026",
+  "name": "Shuten-dōji",
+  "generatedAt": "2026-12-22T00:16:02.049Z",
+  "version": 4,
+  "playstyle": "Storm DoT attacker: Auto and the 2-energy Ultimate build Wind Evil; against a full-stack target the Ultimate applies the stronger, non-stacking Evil Bone for 5 seconds. Passive increases damage dealt to marked enemies and reduces damage from them. A1 improves application and makes the first Ultimate free; A2 applies Wind Evil and team Block at entry. Combo needs 2 Heikyo Castle or 2 Storm and counts starting ATK up to 5,000 for DoT damage. Reference build: Unreserved love L1, Gimel [DOT] 4pc + Anemos [Storm Damage] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Gimel 4pc ramps from repeated DoT ticks; Anemos 2pc adds Storm damage. Anemos 4pc offers target DEF reduction on Storm Skill damage but needs repeated hits to maintain its 5-second stacks.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Area hit rises from 100% to 200% ATK and Evil Bone from 150% to 200% ATK per second; Evil Bone requires full Wind Evil stacks."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "The direct hit rises from 50% to 100% ATK and each Wind Evil stack from 10% to 20% ATK per second."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Against marked enemies damage dealt rises from 20% to 50% and damage received reduction from 20% to 40%."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "The area Normal Attack rises from 30% to 60% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Heikyo Castle or 2 Storm grants ATK and 7% DoT damage per 500 starting ATK up to 5,000."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 24228,
+    "atk": 4742,
+    "def": 1048,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1.5299603174603174,
+      "atk": 1.6730769230769231,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "Storm Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Unreserved love passive level 1",
+      "atkPercent": 24,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Gimel [DOT]",
+        "pieces": 4
+      },
+      {
+        "set": "Anemos [Storm Damage]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Gimel [DOT]: 2pc grants 20% DoT damage; 4pc builds short ATK stacks after DoT damage.",
+        "Anemos [Storm Damage]: 2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Gimel 4pc ramps from repeated DoT ticks; Anemos 2pc adds Storm damage. Anemos 4pc offers target DEF reduction on Storm Skill damage but needs repeated hits to maintain its 5-second stacks."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Crit Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Storm Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "ATK",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Very Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

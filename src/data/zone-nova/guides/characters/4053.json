@@ -1,0 +1,219 @@
+{
+  "characterId": "4053",
+  "name": "Nephthys",
+  "generatedAt": "2026-12-22T00:16:02.049Z",
+  "version": 4,
+  "playstyle": "Blaze area damage dealer whose 3-energy Ultimate channels for 6 seconds, hitting every 0.5 seconds and reducing enemy DEF with Molten Armor; the final hit requires completing the channel. Auto applies healing-received and Crit Resistance reduction and builds a self buff. Passive rewards shielded enemies and describes bonuses at full stacks. She needs protection from interruption. Combo requires 2 Kemich or 2 Blaze and converts starting ATK into team damage taken and starting Crit Rate into own Crit Damage; other simultaneous entry effects have uncertain ordering. Reference build: A Dream of Peace L1, Hepha [Blaze Damage] 4pc + Beth [Crit] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Hepha 4pc can trigger from Blaze Ultimate damage during the channel; Beth 2pc contributes starting Crit Rate. Enemy shield coverage and interruption risk affect A Dream of Peace and actual Ultimate damage.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Each meteor rises from 40% to 75% ATK and the completion hit from 120% to 225%; the 6-second channel can be interrupted."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Damage against shields rises from 15% to 30%, full-mark damage from 25% to 60%, and full-self-stack protection also improves."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Area hit rises from 200% to 400% ATK; the listed per-stack debuffs and self buff do not improve with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Area Normal Attack rises from 50% to 80% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Kemich or 2 Blaze gives ATK, Crit Rate and Crit Damage, with starting ATK increments up to 5,000 and Crit Rate increments up to 75%."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 15600,
+    "atk": 4402,
+    "def": 1048,
+    "energyRecovery": 0.25,
+    "critRate": 66,
+    "critDamage": 93.2
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1.25,
+      "atk": 1.7538461538461538,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Blaze Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "A Dream of Peace passive level 1",
+      "atkPercent": 30,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Hepha [Blaze Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Hepha [Blaze Damage]: 2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage.",
+        "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Hepha 4pc can trigger from Blaze Ultimate damage during the channel; Beth 2pc contributes starting Crit Rate. Enemy shield coverage and interruption risk affect A Dream of Peace and actual Ultimate damage."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Blaze Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Very Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

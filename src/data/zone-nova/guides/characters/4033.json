@@ -1,0 +1,223 @@
+{
+  "characterId": "4033",
+  "name": "Lust - Asmodeus",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 4,
+  "playstyle": "Single-target Storm attacker whose five-hit Auto applies Armor Shatter, reducing the target's DEF for 10 seconds, up to ten stacks. Her 3-energy Ultimate reduces the target's healing and shields received for 8 seconds and grants Desire, up to two stacks; Desire reduces normal-attack and skill cooldowns. At two stacks her passive reduces her own damage taken. The anti-shield effect does not state that it removes existing shields. Reference: King of Lust L1, 4pc Anemos [Storm Damage] + 2pc Beth [Crit]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects. At A0, the 96.8% starting Crit Rate reaches all six combo thresholds. A1 adds Crit Rate, but its timing relative to the combo is uncertain.",
+  "skillPriority": [
+    {
+      "skill": "auto",
+      "priority": 1,
+      "reason": "Each of five hits rises from 70% to 130% ATK and Armor Shatter from 3% to 6% DEF reduction per stack, benefiting allies attacking the same target."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Raises damage from 500% to 900% ATK; anti-healing, anti-shield and Desire effects do not improve with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 3,
+      "reason": "Raises normal attack damage from 55% to 100% ATK; Desire reduces its cooldown."
+    },
+    {
+      "skill": "passive",
+      "priority": 4,
+      "reason": "Damage reduction at two Desire stacks rises from 25% to 50%. Move this above Basic if survival is the priority."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Bikta or 2 Storm. Gives 20% ATK and 8% Crit Damage per 15% starting Crit Rate, up to 90% Crit Rate and 48% Crit Damage. Do not assume A1's starting Crit Rate is counted before the threshold."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17616,
+    "atk": 3733,
+    "def": 1048,
+    "energyRecovery": 0.25,
+    "critRate": 96.8,
+    "critDamage": 148.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 10.8,
+      "critDamage": 62
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.6730769230769231,
+      "def": 1.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Storm Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "King of Lust passive level 1",
+      "remembranceId": "4033",
+      "atkPercent": 24,
+      "critRate": 20
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Anemos [Storm Damage]",
+        "pieces": 4,
+        "twoPieceEffect": "Storm damage increased by 10%.",
+        "fourPieceEffect": "After dealing storm attribute skill damage, the user's storm damage is increased by 4%, and the target's defense is reduced by 6% for 5 seconds, stacking up to 5 times."
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2,
+        "twoPieceEffect": "Critical Rate increases by 6%"
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat. With the combo active, 96.8% pre-skill Crit Rate reaches all six thresholds. At A1, replacing one +2 Crit Rate substat with ATK Rate gives 89.6% before skills and 99.6% after A1; the order of A1 and combo is unconfirmed."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Storm Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "characterId": "3012",
+  "name": "Behemoth",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 4,
+  "playstyle": "Single-target Storm Pursue attacker. Auto grants two Marks; allied skill hits consume Marks to trigger her passive Pursue, and the 5-energy Ultimate triggers one Pursue without consuming a Mark. Allied skill cadence matters; A1 also lets her own skill trigger the passive. Reference: Frozen Heart L1, 4pc Het [Pursue] + 2pc Beth [Crit]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Raises each Mark-triggered Pursue from 82.5% to 125% ATK and supports repeated follow-up damage."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Raises the direct hit from 275% to 500% ATK; the additional Pursue trigger remains one."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises the direct hit from 55% to 100% ATK; the two Marks per cast do not increase with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises normal-attack damage from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Bikta or 2 Storm and gives 20% personal damage; it has no stat threshold."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17727,
+    "atk": 3088,
+    "def": 1072,
+    "energyRecovery": 0.25,
+    "critRate": 84.0,
+    "critDamage": 136.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 9240,
+      "atk": 1430,
+      "def": 869,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.5938095238095238,
+      "atk": 1.6738461538461538,
+      "def": 1.1189873417721519
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Storm Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Frozen Heart passive level 1",
+      "remembranceId": "4013",
+      "critRate": 18
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Het [Pursue]",
+        "pieces": 4,
+        "twoPieceEffect": "Pursue Damage increased by 20%",
+        "fourPieceEffect": "After dealing Pursue Damage, critical rate increases by 15%, lasting 10 seconds"
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2,
+        "twoPieceEffect": "Critical Rate increases by 6%"
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Storm Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

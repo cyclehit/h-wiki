@@ -1,0 +1,219 @@
+{
+  "characterId": "4030",
+  "name": "Hiyori",
+  "generatedAt": "2026-12-22T00:16:02.049Z",
+  "version": 4,
+  "playstyle": "Chaos anti-shield attacker. Auto targets the lowest HP percentage and pierces enemies in a line every 2 seconds. Her 5-energy Ultimate destroys the target’s shields and deals a large hit, with 114% extra Crit Rate during the Ultimate; shield breaks can trigger area Shield Burst. Value depends on enemy shields and their renewal, and the dash puts her near the target before retreating. Combo needs 2 Monochrome Realm or 2 Chaos and counts starting ATK up to 3,000 for Ultimate damage. Reference build: A Dream of Peace L1, Skota [Chaos Damage] 4pc + Epsilon [Attack] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Skota 4pc adds ATK and conditional Chaos resistance penetration during Ultimate; Epsilon 2pc adds ATK. Hiyori already has 57% base Crit Rate at max growth and 114% more during Ultimate, so invest in ATK/Crit Damage rather than overbuilding Crit Rate for that hit.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Single-target damage rises from 540% to 900% ATK; shield destruction and the 114% Ultimate Crit Rate do not increase with level."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Damage against shielded enemies rises from 13.5% to 22.5% and Shield Burst from 347% to 578% ATK; both depend on shields."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "The 2-second piercing hit rises from 112% to 186% ATK and targets the lowest HP percentage."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "The single-target Normal Attack rises from 55% to 100% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Monochrome Realm or 2 Chaos grants ATK and Ultimate damage per 500 starting ATK, up to 3,000."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 13080,
+    "atk": 4714,
+    "def": 1048,
+    "energyRecovery": 0.25,
+    "critRate": 71.4,
+    "critDamage": 170
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1,
+      "atk": 1.6576923076923078,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Damage",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "Chaos Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "A Dream of Peace passive level 1",
+      "atkPercent": 30,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Skota [Chaos Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Epsilon [Attack]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Skota [Chaos Damage]: 2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate.",
+        "Epsilon [Attack]: 2pc grants 8% ATK; 4pc grants team damage for 10 seconds after Ultimate and identical effects do not stack."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Skota 4pc adds ATK and conditional Chaos resistance penetration during Ultimate; Epsilon 2pc adds ATK. Hiyori already has 57% base Crit Rate at max growth and 114% more during Ultimate, so invest in ATK/Crit Damage rather than overbuilding Crit Rate for that hit."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Damage",
+      "Crit Rate",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Chaos Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Damage",
+    "Crit Rate",
+    "HP Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

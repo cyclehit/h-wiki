@@ -1,0 +1,219 @@
+{
+  "characterId": "3007",
+  "name": "Mordred",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "HP-scaling Blaze bruiser. Her Ultimate and Auto deal damage based on Max HP, and the Ultimate also heals; her Passive adds self-healing to Normal Attacks and improves healing received below 50% HP. Prioritize HP, not generic ATK. Combo needs 2 Avalon or 2 Blaze and grants self ATK/Healing; Basic is secondary ATK damage.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Highest HP-scaled damage and self-heal: Lv1→10 raises damage 66%→120% Max HP and healing 16.5%→30%."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "The other HP-scaled damage skill rises 16.5%→30% Max HP; steady damage on a 5s cooldown."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Normal-Attack healing rises 3.2%→5% Max HP, and low-HP healing received rises 27.5%→50%, improving sustain."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "ATK-scaled single-target hit rises 55%→100%, but is secondary to her HP-scaling skills."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Avalon or 2 Blaze; grants self ATK +10% and Healing +12.5%."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 30214,
+    "atk": 1941,
+    "def": 1332,
+    "energyRecovery": 0.25,
+    "critRate": 60,
+    "critDamage": 114.8
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11000,
+      "atk": 1100,
+      "def": 1100
+    },
+    "talentMultipliers": {
+      "hp": 1.594,
+      "atk": 1.674,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Blaze Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "critDamage": 36,
+      "source": "Halloween candy passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Zane [HP]",
+        "pieces": 4
+      },
+      {
+        "set": "Hepha [Blaze Damage]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "hpPercent": 8,
+      "sources": [
+        "Zane 2pc: HP +8%",
+        "Hepha 2pc: Blaze damage +10% (not a base stat)"
+      ],
+      "conditionalEffectsExcluded": [
+        "Zane 4pc damage reduction requires an Ultimate; Hepha 4pc ATK/Crit Rate requires Blaze Ultimate damage. This build uses 4 Zane + 2 Hepha."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Skills’ HP-based damage/healing are excluded. Halloween candy L1 adds unconditional Crit Damage +36%; its damage/healing bonuses require HP above 30% and are excluded. HP is primary; Crit Rate supports crit-eligible damage. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate"
+    ],
+    "slot4": [
+      "Blaze Damage"
+    ],
+    "slot5": [
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "HP Rate",
+    "HP",
+    "Crit Rate",
+    "Crit Damage",
+    "DEF Rate",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

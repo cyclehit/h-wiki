@@ -1,0 +1,223 @@
+{
+  "characterId": "4062",
+  "name": "Nahema",
+  "generatedAt": "2026-12-21T20:55:00Z",
+  "version": 4,
+  "playstyle": "DEF-scaling Blaze team-protection Tank. Her passive grants herself 72% DEF and gives the whole team Covenant Flame at battle start; stacks reduce damage and incoming DEF Penetration, and each newly added stack shields its holder. Her Ultimate adds 100% DEF to all allies and prevents Covenant Flame stacks being consumed for 4 seconds. The Bikta/Blaze combo improves her DEF and shield strength based on starting DEF; A1 supplies 2 starting Energy.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Highest priority: level scaling improves Covenant Flame's damage reduction (27% to 45%), DEF-Penetration reduction per stack (18% to 30%) and new-stack shield size (3.5% to 6% max HP); her own +72% DEF is unchanged."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Raises only its DEF-scaled Blaze damage from 270% to 450%; team DEF +100% and the 4-second Blazing Oath are unchanged by skill level."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Refills every ally's Covenant Flame to 3 stacks at either level; leveling it only raises its own DEF-scaled damage from 170% to 280%."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only raises DEF-scaled Blaze damage from 60% to 100%; lowest priority for her team-protection role."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Bikta or 2 Blaze allies; every 500 starting DEF increases shield strength by 5%, up to 6 stacks."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 33755,
+    "atk": 1060,
+    "def": 6131,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.6739393939393938,
+      "atk": 1,
+      "def": 1.7855072463768116
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot5": {
+        "stat": "DEF Rate",
+        "value": 48
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "defPercent": 44,
+      "hpPercent": 8,
+      "source": "Under the Holy Armor passive level 1; conditional effects excluded"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Poki [Def]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 24,
+      "shieldEffectPercent": 20,
+      "sources": [
+        "Poki 2pc: DEF +12%",
+        "Kappa 2pc: DEF +12%",
+        "Poki 4pc: shield effect +20%"
+      ]
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Nahema's passive DEF +72%, Covenant Flame, combo effects and Ultimate team DEF are excluded. Under the Holy Armor's conditional Radiant Protection is also excluded."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot4": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "DEF Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "HP Rate",
+    "DEF",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Regular",
+    "A6": "Good"
+  }
+}

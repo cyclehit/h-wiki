@@ -1,0 +1,222 @@
+{
+  "characterId": "4019",
+  "name": "Hela",
+  "generatedAt": "2026-12-22T00:54:53Z",
+  "version": 4,
+  "playstyle": "Chaos attacker with End and Dead Silence modes. End attacks the selected enemy and penetrates resistance; Dead Silence moves toward the highest-ATK enemy and reduces its damage. Other allies' Ultimate energy expenditure builds Dominion, at most five stacks per cast; at ten stacks she can use the enhanced Ultimate. Mode switching and team energy rotation determine access and targeting. Reference: Christmas present L1, 4pc Skota [Chaos Damage] + 2pc Beth [Crit]. Stats use an optimistic two distinct +2 substats per rune and exclude skills, combo and temporary effects.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises enhanced-Ultimate damage from 990% to 1800% ATK in either mode; Dominion requirements do not change."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Improves End resistance penetration from 11% to 20%, Dead Silence damage reduction on the target from 16.5% to 30%, and the conditional Chaos-teammate Crit Damage from 27.5% to 50%."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises the direct hit from 165% to 300% ATK; Dead Silence also moves toward the highest-ATK enemy."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises normal attack damage from 55% to 100% ATK; Dead Silence changes its target."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Asa or 2 Chaos. Gives 10% ATK and 5% Chaos damage per 500 starting ATK, up to 3,000 ATK."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17616,
+    "atk": 3472,
+    "def": 1048,
+    "energyRecovery": 0.25,
+    "critRate": 93.6,
+    "critDamage": 158.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 16.8,
+      "critDamage": 71.6
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.5294871794871794,
+      "def": 1.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24.0
+      },
+      "slot4": {
+        "stat": "Chaos Damage",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; other substats are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Christmas present passive level 1",
+      "remembranceId": "8001",
+      "critRate": 18
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Skota [Chaos Damage]",
+        "pieces": 4,
+        "twoPieceEffect": "Chaos damage increased by 10%.",
+        "fourPieceEffect": "Attack power increased by 12%. Chaos resistance penetration increased by 12% during the release of the ultimate skill. This effect can only be triggered once every 5 seconds."
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2,
+        "twoPieceEffect": "Critical Rate increases by 6%"
+      }
+    ],
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Chaos Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "characterId": "4032",
+  "name": "Jill",
+  "generatedAt": "2026-12-21T19:59:52Z",
+  "version": 4,
+  "playstyle": "Reactive ATK-scaling team healer. Her Auto gives all allies Bliss Brand, healing a branded ally when they attack; her Ultimate adds attack-triggered self-healing and marks the nearest enemy with Surrounded stacks, whose depletion heals the team. Her passive marks allies' positions after attacks and heals the team when two, three, or four distinct positions are marked; the higher thresholds also grant Chaos resistance or brief Tenacity. These triggers depend on allies being attacked and attacking, so her output varies with the fight. Her combo needs 2 Monochrome Realm or 2 Holy characters and rewards battle-start ATK.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Raises each threshold's team-wide healing; this is the broadest and most frequently triggered healing talent in an active fight."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Improves its repeated self-heals and the team heal when Surrounded is depleted; its ATK buff itself is fixed."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises each attack-triggered Bliss Brand heal, but its trigger window is only three seconds at base."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Damage only and does not improve the attack-triggered healing mechanics."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Monochrome Realm or 2 Holy characters; gives 13% ATK and up to six 9.5% healing increments at battle start."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 25560,
+    "atk": 3653,
+    "def": 1962,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.08,
+      "atk": 1.6566666666666667,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Gentle Morning Command passive level 1",
+      "atkPercent": 20,
+      "excludedConditionalEffect": "Military Order stacks and Ultimate conversion are conditional.",
+      "remembranceId": "4032"
+    },
+    "kitPassiveNonSituational": {},
+    "runeSetBonuses": {
+      "twoPiece": {
+        "runeSetId": "105",
+        "runeSetName": "Epsilon [Attack]",
+        "effect": "Attack increases by 8%"
+      },
+      "fourPiece": {
+        "runeSetId": "110",
+        "runeSetName": "Kappa [Energy]",
+        "effect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled.",
+        "twoPieceEffect": "Defense increased by 12%"
+      },
+      "note": "Kappa's 4-piece Energy effect disables other 4-piece Daleth effects in the team."
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Epsilon [Attack]. Kappa supports team Energy and DEF; ATK supports Jill's healing and combo. Healing Bonus remains a situational main, not the default."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Regular",
+    "A6": "Very Good"
+  }
+}

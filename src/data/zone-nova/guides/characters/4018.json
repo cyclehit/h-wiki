@@ -1,0 +1,219 @@
+{
+  "characterId": "4018",
+  "name": "Aphrodite",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "ATK-scaling Holy Warrior whose Normal Attacks charge an enhanced Ultimate. Every 10 Normal Attacks enables an enhanced version; its final hit restores 2 energy and its damage is treated as Normal Attack damage. Auto increases attack speed; Passive gives Crit Rate above 50% HP and DEF when taking damage below 50%. Her 8-energy Ultimate qualifies for Secret Garden’s 8+ energy effect. Combo needs 2 Otis or 2 Holy and converts initial ATK into Holy damage in 500-ATK steps, up to 3,000.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "The enhanced hit is central: both versions rise 825/990%→1,500/1,800% ATK; its final hit restores 2 energy."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Damage rises 374%→680% ATK and attack speed 32%→50%, helping her reach the 10-Normal-Attack enhanced Ultimate."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Improves conditional Crit Rate above 50% HP 22%→40% and DEF gained when hit below 50% 44%→80%; neither is permanent stat."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target hit rises 55%→100% ATK, below her Ultimate/Auto cycle."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Otis or 2 Holy; every 500 initial ATK grants 5% self Holy damage up to 3,000 ATK, plus 10% ATK."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 19066,
+    "atk": 4457,
+    "def": 1160,
+    "energyRecovery": 0.25,
+    "critRate": 43.2,
+    "critDamage": 112.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1.5938492063492065,
+      "atk": 1.6730769230769231,
+      "def": 1.1181434599156117
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Damage",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "Holy Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "atkPercent": 24,
+      "source": "Secret Garden passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Aether [Holy Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Alpha [Attack]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "sources": [
+        "Aether 2pc: Holy damage +10% (not a base stat)",
+        "Alpha 2pc: ATK +8%"
+      ],
+      "conditionalEffectsExcluded": [
+        "Aether 4pc Holy-damage/penetration stacks require Holy hits; Alpha 4pc Normal Attack damage is not included."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Secret Garden L1 contributes unconditional ATK +24%; its additional damage requires an Ultimate costing at least 8 energy and is excluded. Her Passive Crit Rate is a skill effect and is not included. Combo cap is 3,000 initial ATK. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Holy Damage"
+    ],
+    "slot5": [
+      "ATK Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Damage",
+    "Crit Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

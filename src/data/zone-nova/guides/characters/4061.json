@@ -1,0 +1,219 @@
+{
+  "characterId": "4061",
+  "name": "Suzuka Gozen",
+  "generatedAt": "2026-12-22T00:16:02.049Z",
+  "version": 4,
+  "playstyle": "Holy area attacker and buff remover. Auto marks enemies for 8 seconds, grants Keen Eye and removes one stack of each beneficial buff after the hit. At A0 she starts with one Imperial Bell; hitting marked enemies grants another at most once per 3 seconds. Each other ally grants Resonance by hitting marked enemies at most once per 3 seconds. Bell lasts 12 seconds and Resonance 8; new stacks refresh their duration. Two Bells enhance the 3-energy Ultimate and produce overlapping Pursue areas; two Resonances apply Holy resistance reduction before damage. A1 starts with two Bells and a free first Ultimate, not automatic Resonance. A2 removes two stacks of each beneficial buff after Auto hits and extends Resonance to 12 seconds; the removal is especially valuable against stacked PvP buffs. Combo requires 2 Heikyo Castle or 2 Holy and applies its own ATK/Crit Rate bonuses before counting initial thresholds. Buff removal and stack timing depend on the fight. Reference build: Let's play with Suzuka L1, Aether [Holy Damage] 4pc + Beth [Crit] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Aether 4pc needs repeated Holy hits within 3.5 seconds, not guaranteed maximum stacks at the opening. Het 2pc is an alternative for enhanced-Ultimate Pursue, especially against grouped enemies. Combo explicitly counts its own 10% Crit Rate before the thresholds: 65% before Combo reaches the 75% threshold, but more Crit Rate can still help against critical resistance.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Area hit rises from 390% to 640% ATK, enhanced hit from 540% to 790%, and each overlapping Pursue from 240% to 380%."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Area damage rises from 300% to 460% ATK; Tide Mark, Keen Eye and removal do not improve with level."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Mirror Fracture improves Holy resistance reduction from 16% to 24% for 6 seconds, requiring two Resonance stacks."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "The area Normal Attack rises from 50% to 80% ATK; Bow Draw stack effects do not improve with level and can be dispelled."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. 2 Heikyo Castle or 2 Holy: after its own ATK/Crit Rate bonuses, every 400 ATK up to 4,000 increases enemy damage taken, and every 15% Crit Rate up to 75% raises own Crit Damage."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17616,
+    "atk": 3774,
+    "def": 1474,
+    "energyRecovery": 0.25,
+    "critRate": 66,
+    "critDamage": 107.6
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948
+    },
+    "talentMultipliers": {
+      "hp": 1.45,
+      "atk": 1.4474358974358974,
+      "def": 1.4493670886075949
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Holy Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Let's play with Suzuka passive level 1",
+      "atkPercent": 30,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Aether [Holy Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Aether [Holy Damage]: 2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage.",
+        "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Aether 4pc needs repeated Holy hits within 3.5 seconds, not guaranteed maximum stacks at the opening. Het 2pc is an alternative for enhanced-Ultimate Pursue, especially against grouped enemies. Combo explicitly counts its own 10% Crit Rate before the thresholds: 65% before Combo reaches the 75% threshold, but more Crit Rate can still help against critical resistance."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Holy Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Very Good",
+    "A1": "Very Good",
+    "A2": "Very Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

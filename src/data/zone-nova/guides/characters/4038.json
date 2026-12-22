@@ -1,0 +1,222 @@
+{
+  "characterId": "4038",
+  "name": "Lily",
+  "generatedAt": "2026-12-21T20:55:00Z",
+  "version": 4,
+  "playstyle": "DEF-scaling Frost tank centered on Neutralize, Resolve and repeated self-shields. Neutralizing an attack raises her DEF and builds Resolve; at 10 Resolve, the enhanced Ultimate shields and heals her, guarantees Neutralize for a limited time and removes her DoTs. Her passive also grants shields on entry and at HP thresholds. A2 adds Frost Armor to the whole team at battle start.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves both forms' DEF-scaled damage and raises their self damage reduction from 11% to 20%; the enhanced form also gains a stronger max-HP shield and retains its cleanse/guaranteed-Neutralize utility."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Raises DEF gained per successful Neutralize from 27.5% to 50% and each entry/threshold shield from 11% to 20% max HP; each shield still triggers only once and heals 10% max HP."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises Neutralize chance from 32% to 50% for 5 seconds, increasing her chance to mitigate hits and build Resolve; the 30% reduction on a successful Neutralize is unchanged."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only increases DEF-scaled Frost damage from 55% to 100%; it does not improve Neutralize, shields or Resolve."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Safir or 2 Frost allies; every 500 starting DEF grants 1.5% team damage reduction, up to 6 stacks."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 31643,
+    "atk": 1060,
+    "def": 6352,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.593939393939394,
+      "atk": 1,
+      "def": 1.9057971014492754
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot5": {
+        "stat": "DEF Rate",
+        "value": 48
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "defPercent": 48,
+      "source": "Eating secretly in a cafe passive level 1; conditional effects excluded"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Poki [Def]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 24,
+      "shieldEffectPercent": 20,
+      "sources": [
+        "Poki 2pc: DEF +12%",
+        "Kappa 2pc: DEF +12%",
+        "Poki 4pc: shield effect +20%"
+      ]
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. The combo caps at 3,000 starting DEF. Neutralize-triggered DEF, Resolve and HP-threshold shields are conditional and excluded from the baseline. A2 Frost Armor is a separate team-opening defensive effect."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot4": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "DEF Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "HP Rate",
+    "DEF",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Very Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

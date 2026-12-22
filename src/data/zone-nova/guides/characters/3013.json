@@ -1,0 +1,219 @@
+{
+  "characterId": "3013",
+  "name": "Mammon",
+  "generatedAt": "2026-12-22T00:16:02.048Z",
+  "version": 4,
+  "playstyle": "Chaos attacker whose 5-energy Ultimate is single-target unless a Supporter uses an Ultimate first: within 5 seconds it becomes an area Enhanced Ultimate. The passive increases own damage after the enhanced cast; maintain Supporter timing without assuming the window is always available. Combo needs 2 Bikta or 2 Chaos and gives 20% own damage. Reference build: A Dream of Peace L1, Skota [Chaos Damage] 4pc + Beth [Crit] 2pc. Recommended stats exclude all skill and Combo effects and use two distinct +2 substats per rune without repeating the main; this is an optimistic example. Skota 4pc supplies ATK and conditional Chaos resistance penetration on Ultimate; Beth 2pc helps Crit Rate. Night of Blood and Storm fits the same Supporter window, but its five-second buff must be timed.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Normal damage rises from 82.5% to 150% ATK, or 110% to 200% in the Supporter-enabled area version."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Damage after Enhanced Ultimate rises from 16% to 25%; it depends on the Supporter window."
+    },
+    {
+      "skill": "basic",
+      "priority": 3,
+      "reason": "Frequent single-target Normal Attack rises from 55% to 100% ATK."
+    },
+    {
+      "skill": "auto",
+      "priority": 4,
+      "reason": "The 5-second area hit rises from 44% to 80% ATK."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level; 2 Bikta or 2 Chaos grants 20% own damage."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 17727,
+    "atk": 3826,
+    "def": 1072,
+    "energyRecovery": 0.25,
+    "critRate": 66,
+    "critDamage": 122
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 9240,
+      "atk": 1430,
+      "def": 869
+    },
+    "talentMultipliers": {
+      "hp": 1.5938095238095238,
+      "atk": 1.6738461538461538,
+      "def": 1.1189873417721519
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Chaos Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per slot, each upgraded to +2; optimistic example, with neither matching the main. Other substats and upgrades are omitted.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "A Dream of Peace passive level 1",
+      "atkPercent": 30,
+      "critDamage": 0
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Skota [Chaos Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Beth [Crit]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "sources": [
+        "Skota [Chaos Damage]: 2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate.",
+        "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
+      ],
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+    },
+    "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Skota 4pc supplies ATK and conditional Chaos resistance penetration on Ultimate; Beth 2pc helps Crit Rate. Night of Blood and Storm fits the same Supporter window, but its five-second buff must be timed."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Chaos Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Regular",
+    "A1": "Regular",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

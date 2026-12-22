@@ -1,0 +1,225 @@
+{
+  "characterId": "4017",
+  "name": "Athena",
+  "generatedAt": "2026-12-21T19:08:52Z",
+  "version": 5,
+  "playstyle": "Storm Normal Attack support and sub-DPS. Aegis turns her attacks into enhanced bullets; repeated hits build team Crit Rate, Normal Attack damage, attack speed and cooldown reduction, while allied Normal Attacks help generate energy. At level 10, her conditional bullet stacks can provide up to 20% team Crit Rate; adjust her runes for uptime and allied buffs. All her damage counts as Normal Attack damage, making Alpha and Awkward Appearance especially attractive. Try 4 Alpha + 2 Epsilon for personal damage; 4 Epsilon prioritizes the team. The Otis/Storm combo has six 500-ATK increments. Her A1 extra hit cannot crit. Stat targets use Awkward Appearance at passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves enhanced bullet damage and the team Crit Rate and Normal Attack damage gained from bullet hits."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Improves hit-based team attack speed and skill cooldown reduction, while enabling Normal Attack damage synergies."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Improves the three-hit attack, which the passive treats as Normal Attack damage."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Improves ordinary attacks outside enhanced bullets."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up; 2 Otis or 2 Storm characters enable up to six 500-ATK damage increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 22128,
+    "atk": 3414,
+    "def": 1444,
+    "energyRecovery": 0.25,
+    "critRate": 60,
+    "critDamage": 107.6
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.594,
+      "atk": 1.6733333333333333,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Awkward Appearance passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Alpha",
+        "pieces": 4,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      },
+      {
+        "set": "Epsilon",
+        "pieces": 2,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      }
+    ],
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Crit Rate is 60% and Crit Damage is 107.6% in this reference; her conditional bullet-stack Crit Rate is excluded."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "ATK Rate",
+      "Crit Damage",
+      "HP Rate"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "Storm Damage",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

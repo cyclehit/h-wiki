@@ -1,0 +1,219 @@
+{
+  "characterId": "4058",
+  "name": "Brynhild",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "DEF-scaling Holy executioner and anti-heal/anti-shield attacker. Auto makes three leaps toward the farthest enemy, dealing area DEF-scaled damage and applying Nethermark; the final leap grants a DEF-scaled shield, and Normal Attacks/Ultimate can be used between leaps. Nethermark reduces healing/shields and applies DoT. Ultimate targets the enemy with lowest HP percentage; at or below 50% HP it gains major damage and penetration, and applies Pending Judgment to death-prevention targets so damage triggers again when that protection ends, even if Brynhild has fallen. Passive builds permanent DEF/shield stacks when attacked, one stack per innate element every 5s. Combo needs 2 Asa or 2 Holy and grants Holy damage per 500 initial DEF up to 3,000.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves the DEF-scaled execution hit and the low-HP damage/penetration bonuses; Pending Judgment punishes death-prevention effects but does not stack."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Three area dashes apply Nethermark; levels improve each DEF hit, final shield, anti-heal/anti-shield and DoT. Normal Attacks/Ultimate can be used between dashes."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "DEF per Soul Hue stack rises 6%→10%, shield received 4.1%→7%, and incoming DEF Penetration reduction improves; stacks require attacks and element/timer conditions."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "DEF-scaled single-target hit rises 55%→100%, below Ultimate execution and three-hit Auto."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Asa or 2 Holy; every 500 initial DEF grants 5% Holy damage up to 3,000 DEF, plus 10% DEF."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 18019,
+    "atk": 1180,
+    "def": 4635,
+    "energyRecovery": 0.25,
+    "critRate": 55.8,
+    "critDamage": 170
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12600,
+      "atk": 1080,
+      "def": 1290
+    },
+    "talentMultipliers": {
+      "hp": 1,
+      "atk": 1,
+      "def": 1.7855072463768116
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Damage",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "Holy Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "DEF Rate",
+        "value": 48
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "defPercent": 41,
+      "source": "Afternoon Waiting passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Aether [Holy Damage]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 12,
+      "sources": [
+        "Aether 2pc: Holy damage +10% (not a base stat)",
+        "Kappa 2pc: DEF +12%"
+      ],
+      "conditionalEffectsExcluded": [
+        "Aether 4pc Holy-damage/penetration stacks require repeated Holy hits; Kappa 4pc energy efficiency is first-10-seconds only and disables other Daleth 4pc effects. This build uses Kappa 2pc only."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Afternoon Waiting L1 gives unconditional DEF +41%; Holy damage +20% is a damage bonus, not a base stat. Its after-Ultimate shield is action-triggered and excluded. Exclude Soul Hue, Combo DEF/Holy damage, and conditional Ultimate penetration. Base Crit Rate is already high. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Holy Damage"
+    ],
+    "slot5": [
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "Crit Damage",
+    "HP Rate",
+    "DEF",
+    "HP",
+    "ATK"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

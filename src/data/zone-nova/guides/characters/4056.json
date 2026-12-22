@@ -1,0 +1,224 @@
+{
+  "characterId": "4056",
+  "name": "Poseidon",
+  "generatedAt": "2026-12-21T20:55:00Z",
+  "version": 4,
+  "playstyle": "HP-scaling Frost tank who controls enemy positioning and protects allies through a directional Sea Wall. Her Auto permanently builds max HP, pulls the highest-ATK distant enemy and creates a moving Vortex that lowers enemy DEF/Crit Rate. High Tide starts on entry and the Ultimate strengthens the wall, but allies must remain behind it within its 5-meter fan. Tide Law stacks increase her DEF and fuel large self-heals; the Frost/Otis combo instead scales its healing-received bonus from max HP.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Main team-protection upgrade: High Tide's max-HP bonus rises from 63% to 105%, Block Rate from 36% to 60%, Block damage reduction from 23% to 38%, and ally damage reduction from 20% to 34% for 8 seconds."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Raises each permanent max-HP stack from 8% to 13% (up to 8), strengthens the Vortex's enemy DEF/Crit-Rate reductions and its ally-triggered follow-up damage."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Raises DEF per Tide Law stack from 14% to 23% and the heal per 4 consumed stacks from 41% to 69% max HP; both effects depend on stack generation/consumption."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises only max-HP-scaled Frost damage from 5.5% to 10%; its contribution is lower than the HP engine and positional team protection."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Otis or 2 Frost allies; after battle starts she gains 20% max HP, then gains 6% healing received per 5,000 HP, up to 30%."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 48494,
+    "atk": 1060,
+    "def": 3756,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.6739393939393938,
+      "atk": 1,
+      "def": 1.6652173913043478
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "hpPercent": 24,
+      "source": "Sea God's Soft Ritual passive level 1; conditional effects excluded"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Zane [HP]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "hpPercent": 8,
+      "defPercent": 12,
+      "sources": [
+        "Zane 2pc: HP +8%",
+        "Kappa 2pc: DEF +12%"
+      ],
+      "conditionalEffectsExcluded": [
+        "Zane 4pc: wearer takes 5% less damage for 10 seconds after casting an Ultimate."
+      ]
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. HP is primary because her damage and permanent growth scale with max HP; DEF remains a survival secondary. The combo's healing-received increments cap at 25,000 HP before additional bonuses. Opening High Tide adds 105% max HP for 8 seconds and is excluded from permanent stats; do not assume its timing relative to the combo check."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "HP Rate",
+    "DEF Rate",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

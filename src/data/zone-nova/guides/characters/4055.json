@@ -1,0 +1,225 @@
+{
+  "characterId": "4055",
+  "name": "Bors",
+  "generatedAt": "2026-12-21T19:08:52Z",
+  "version": 5,
+  "playstyle": "Blaze hybrid support with team ATK and damage buffs, defensive buffs for high-DEF allies, opening energy and team sustain from Berserk Blood. Her Avalon/Blaze combo has six 750-ATK increments, up to 4,500 ATK. Try 4 Harmonia + 2 Epsilon, or trade ATK for HP/DEF to survive; 4 Epsilon favors team damage. A1 gives a free first Ultimate and team regeneration. A separate DPS build can use Crit and Blaze damage. Stat targets use Unholy Alliance at passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Improves team ATK and damage, and the DEF and HP buffs for the two highest-DEF allies."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Improves stacking ATK and DEF buffs for selected allies and grants knockback immunity."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Provides opening energy and team sustain; prioritize the scaling buffs from Ultimate and Auto first."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only improves her own single-target attack."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up; 2 Avalon or 2 Blaze characters enable six 750-ATK increments, capped at 4,500."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 32880,
+    "atk": 3272,
+    "def": 2290,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.754,
+      "atk": 1,
+      "def": 1.665
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "atkPercent": 16,
+      "hpPercent": 16,
+      "defPercent": 16,
+      "source": "Unholy Alliance passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Harmonia",
+        "pieces": 4,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      },
+      {
+        "set": "Epsilon",
+        "pieces": 2,
+        "permanentTwoPiece": {
+          "ATK Rate": 8
+        }
+      }
+    ],
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Harmonia [Support Boost] + 2-piece Epsilon [Attack]. Harmonia's temporary opening ATK and transfer are excluded; unconditional remembrance stats are included for the wearer."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Very Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

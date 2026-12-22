@@ -1,0 +1,221 @@
+{
+  "characterId": "4034",
+  "name": "Pride - Lucifer",
+  "generatedAt": "2026-12-21T19:08:54-03:00",
+  "version": 4,
+  "playstyle": "DEF-scaling team tank and shield support, not an ATK DPS. Ultimate shields the whole team and reduces damage taken; while Armour of Pride is active, it becomes a cheaper enhanced Ultimate that refreshes stronger protection and deals DEF-scaled Chaos AoE. Skills build Pride stacks, and Passive permanently increases DEF per stack. Shield strength scales with DEF but is capped at 30% of each ally’s Max HP, so HP is needed to use the full shield. Combo needs 2 Bikta or 2 Chaos and grants team damage reduction per 500 initial DEF, up to 4,000.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Main team-protection upgrade: shields rise 100/150%→300/400% DEF and damage reduction 20/30%→40/50%; AoE damage rises 400%→700% DEF."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Permanent DEF per skill-generated Pride stack rises 5%→10%, up to 8 stacks; strengthens shields and DEF damage over the fight."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Damage rises 200%→500% DEF and self-shield 40%→80% DEF while generating Pride."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "DEF hit rises 55%→100%, below team shielding, Pride stacks, and enhanced Ultimate."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Bikta or 2 Chaos; every 500 initial DEF grants 1.5% team damage reduction up to 4,000, plus 10% DEF/HP."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 38668,
+    "atk": 1492,
+    "def": 4732,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13200,
+      "atk": 960,
+      "def": 1380
+    },
+    "talentMultipliers": {
+      "hp": 1.6739393939393938,
+      "atk": 1.45,
+      "def": 1.1188405797101448
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 48
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "hpPercent": 16,
+      "defPercent": 44,
+      "source": "Pride or Tsundere? passive level 1"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Poki [Def]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 24,
+      "sources": [
+        "Poki 2pc: DEF +12%",
+        "Kappa 2pc: DEF +12%",
+        "Poki 4pc: shield effect +20% (supports team shields)"
+      ],
+      "conditionalEffectsExcluded": [
+        "Kappa 4pc team Energy-gain efficiency is first-10-seconds only and disables other Daleth 4pc effects; this build uses Kappa 2pc only."
+      ]
+    },
+    "notes": "A0 reference before skills/Combo. Pride or Tsundere? L1 contributes unconditional HP +16% and DEF +44%; ally mitigation only triggers when hit by a Normal Attack. Exclude skill DEF stacks, shields, and Combo bonuses. Keep HP sufficient for the 30%-Max-HP shield cap. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "DEF Rate"
+    ],
+    "slot4": [
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "HP Rate",
+    "HP",
+    "DEF",
+    "ATK",
+    "Crit Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Very Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}

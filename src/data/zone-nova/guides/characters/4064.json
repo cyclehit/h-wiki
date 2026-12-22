@@ -1,0 +1,229 @@
+{
+  "characterId": "4064",
+  "name": "Yua",
+  "playstyle": "Holy Disruptor from the Monochrome Realm who specializes in team-wide skill denial, damage mitigation, and hard-countering death prevention mechanics. Her low-cost 3-Energy Ultimate deals area Holy damage and inflicts a 4-second Ultimate lockout on all enemies on a short 6-second cooldown, significantly delaying opposing rotation windows. Her Auto skill targets the enemy with the highest ATK and nearby foes, inflicting a skill silence alongside False Start Warning to reduce their damage dealt by up to 25% (and Defense Penetration by 60% at A1). Her Passive specifically punishes low-HP enemies protected by death prevention by crippling their damage multipliers and applying Ultimate Disruption (-125% damage, healing, and shielding multipliers at Level 10) upon Ultimate cast. Because her Passive requires Yua to remain alive and her Combo threshold reduces all enemies' opening Ultimate multipliers based on her starting Max HP, builds heavily prioritize HP and survival over personal damage.",
+  "skillPriority": [
+    {
+      "skill": "auto",
+      "priority": 1,
+      "reason": "Leveling directly enhances the damage reduction of [False Start Warning] from 15% to 25% at level 10, weakening the enemy's highest ATK threat and surrounding units every 6 seconds in all matchups."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Significantly scales all multiplier reductions against death-prevention mechanics: raises [Ultimate Disruption] multiplier reduction from 75% to 125%, continuous Ultimate reduction from 45% to 75%, and continuous Skill reduction from 18% to 30%."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 3,
+      "reason": "Provides full-team 4-second Ultimate silence for only 3 Energy on a 6-second cooldown; leveling only increases damage from 215% to 360% ATK without altering lockout duration."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target basic attack scaling from 55% to 100% ATK with minimal impact on Yua's disruption utility."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Monochrome Realm or 2 Holy characters; grants 30% Max HP and reduces all enemies' opening Ultimate damage multiplier by 7% per 9,000 Max HP (capped at 35%)."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 41904,
+    "atk": 2943,
+    "def": 1962,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.674,
+      "atk": 1.5933333333333333,
+      "def": 1.12
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "HP Rate",
+        "value": 32.0
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32.0
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats +2 per slot; none repeats its main. Optimistic reference distribution.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4036",
+      "source": "Nutrition Studies passive level 1 (non-situational part)",
+      "bonuses": {
+        "HP Rate": 24,
+        "ATK Rate": 12
+      }
+    },
+    "runeSetsUsed": [
+      {
+        "setId": "109",
+        "pieces": 4,
+        "permanentBonuses": {
+          "ATK Rate": 8
+        }
+      },
+      {
+        "setId": "107",
+        "pieces": 2,
+        "permanentBonuses": {
+          "HP Rate": 8
+        }
+      }
+    ],
+    "notes": "Reference build: Nutrition Studies (4036) with 4pc Iota [Vulnerability] + 2pc Zane [HP]. For HP, ATK, and DEF, calculation follows (character minimum + remembrance base) * (character maximum / minimum + equipment percentages / 100) + equipment flats. Base values: HP 12,000, ATK 1,200, DEF 1,200. Equipment HP% totals 156.8% (24% remembrance + 8% Zane 2pc + 96% mains + 28.8% substats), resulting in 12,000 * (1.674 + 1.568) + 3,000 = 41,904 HP. Equipment ATK% totals 77.6% (12% team ATK from remembrance + 8% Iota 2pc + 57.6% substats), resulting in 12,000 * (956/600 + 0.776) + 100 = 2,943.2 -> 2,943 ATK. Equipment DEF% totals 43.2% (substats), resulting in 1,200 * (1.12 + 0.432) + 100 = 1,962.4 -> 1,962 DEF. Character skill buffs, temporary effects, and combo passive bonuses are excluded from recommendedStats. Yua's pre-combo HP of 41,904 guarantees four complete 9,000-HP increments (28% Ultimate damage reduction); reaching the fifth increment (35% cap at 45,000 HP) is conditional on whether her combo's 30% Max HP bonus is applied prior to counting thresholds."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "Holy Damage",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "HP Rate",
+    "ATK Rate",
+    "DEF Rate",
+    "HP",
+    "DEF",
+    "ATK"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Very Good",
+    "A5": "Regular",
+    "A6": "Good"
+  },
+  "generatedAt": "2026-12-22T03:14:14Z",
+  "version": 1
+}

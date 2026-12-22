@@ -1,0 +1,227 @@
+{
+  "characterId": "4057",
+  "name": "Medusa",
+  "generatedAt": "2026-12-21T19:59:52Z",
+  "version": 4,
+  "playstyle": "Defensive hybrid healer/tank with team-wide recovery and one-use revives. At battle start, her passive grants allies Max HP, a shield based on each ally's own HP, and a Resurrection Coffin that restores them once when near death. Her Auto heals the team over time and builds Rock Scale; her Ultimate heals each ally based on that ally's own HP, adds an own-HP-based shield, and grants Medusa's Kiss, which improves healing received and can trigger a large ATK-based recovery below 50% HP. Her Storm/ Otis combo adds team buffs and rewards up to 3,500 battle-start ATK, so ATK helps both the Auto and the combo threshold.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Raises the team's starting Max HP from 10% to 20%; the shield and Resurrection Coffin values themselves remain fixed."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Improves Kiss's healing-received bonus and its below-50% emergency heal; the HP-based periodic heal and shield are fixed by the data."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "The strongest level-dependent recurring team heal; ATK coefficient and flat healing increase considerably."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Improves damage and cooldown pressure in Stone Princess, but is secondary to team sustain."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Otis or 2 Storm characters; grants team buffs and adds healing plus a team damage modifier for each 500 battle-start ATK, up to seven increments."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 34320,
+    "atk": 3128,
+    "def": 2482,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12000,
+      "atk": 1200,
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.754,
+      "atk": 1,
+      "def": 1.665
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "source": "Serpentine Frenzy  passive level 1",
+      "atkPercent": 20,
+      "hpPercent": 20,
+      "defPercent": 20,
+      "excludedConditionalEffect": "The passive's stack-building defensive effect is not included.",
+      "remembranceId": "4057"
+    },
+    "runeSetBonuses": {
+      "twoPiece": {
+        "runeSetId": "107",
+        "runeSetName": "Zane [HP]",
+        "effect": "HP increases by 8%"
+      },
+      "fourPiece": {
+        "runeSetId": "106",
+        "runeSetName": "Poki [Def]",
+        "effect": "Shield effect increases by 20%",
+        "twoPieceEffect": "Defense increases by 12%"
+      },
+      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects."
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Only rune stats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses are included; all character skill and combo effects are excluded, including Resurrect, my love's +20% Max HP. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Poki [Def] + 2-piece Zane [HP]. HP/DEF support Medusa's shields and survival. This +2 reference has 3,128 ATK, below the combo's 3,500 ATK cap; the combo can still activate when its team requirement is met."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Very Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Regular",
+    "A6": "Very Good"
+  }
+}

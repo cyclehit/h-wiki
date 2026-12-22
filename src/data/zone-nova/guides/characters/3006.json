@@ -1,0 +1,225 @@
+{
+  "characterId": "3006",
+  "name": "Lancelot",
+  "generatedAt": "2026-12-21T20:55:00Z",
+  "version": 4,
+  "playstyle": "High-HP frontline tank and team damage-reduction anchor. His attacks, self-shield and one-time emergency recovery scale with max HP. The Ultimate moves him to a target and reduces all allies' damage taken for 15 seconds. The Avalon/Holy combo increases only his HP and DEF; it has no stat threshold.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "First priority: the team damage-reduction effect rises from 11% to 20% for 15 seconds; the 3-energy Ultimate also repositions Lancelot."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Raises the one-time emergency recovery from 2.2% to 4% max HP every 3 seconds for 15 seconds after he falls below 50% HP."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Doubles his self-shield per cast from 2.5% to 5% max HP; the shield still caps at 30% max HP."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Only increases his max-HP-scaled Holy damage from 5.5% to 10%; useful damage, but below his team mitigation and survival."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level up. Requires 2 Avalon or 2 Holy allies and grants Lancelot 10% max HP and 10% DEF."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 42992,
+    "atk": 1446,
+    "def": 3439,
+    "energyRecovery": 0.25,
+    "critRate": 0,
+    "critDamage": 50
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12100,
+      "atk": 880,
+      "def": 1265,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.674,
+      "atk": 1.53,
+      "def": 1.2156521739130435
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot4": {
+        "stat": "HP Rate",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "HP Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct substats per rune upgraded to +2 (valueAtLevel0 + 2 × gainPerLevel); other substats are omitted. No substat repeats that rune’s main stat.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        },
+        {
+          "slot": 4,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        },
+        {
+          "slot": 5,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 900
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "hpPercent": 8,
+      "defPercent": 44,
+      "source": "Under the Holy Armor passive level 1; conditional effects excluded"
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Zane [HP]",
+        "pieces": 4
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2
+      }
+    ],
+    "runeSetBonuses": {
+      "hpPercent": 8,
+      "defPercent": 12,
+      "sources": [
+        "Zane 2pc: HP +8%",
+        "Kappa 2pc: DEF +12%"
+      ],
+      "conditionalEffectsExcluded": [
+        "Zane 4pc: wearer takes 5% less damage for 10 seconds after casting an Ultimate."
+      ]
+    },
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. HP is primary: his Basic, self-shield and emergency recovery use max HP. The combo has no DEF threshold. Zane's post-Ultimate damage reduction is conditional and is not included in the stat total."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "HP Rate",
+    "DEF Rate",
+    "HP",
+    "DEF"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  }
+}
