@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState } from 'react'
-import { Link, Navigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import { characters, remembrances } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
@@ -37,9 +37,16 @@ function talentDescription(levels: Record<string, string>, level: number) {
 export default function CharacterDetail() {
   const { id } = useParams()
   const { t } = useTranslation()
+  const [searchParams, setSearchParams] = useSearchParams()
   const char = chars.find((item) => item.id === id)
-  const [tab, setTab] = useState<'information' | 'guide'>('information')
+  const tab = searchParams.get('tab')?.toLowerCase() === 'guide' ? 'guide' : 'information'
   const [talentLevel, setTalentLevel] = useState(1)
+
+  const selectTab = (nextTab: 'information' | 'guide') => {
+    const nextParams = new URLSearchParams(searchParams)
+    nextParams.set('tab', nextTab)
+    setSearchParams(nextParams)
+  }
 
   if (!char) return <Navigate to="/" replace />
   const remembrance = remems.find((item) => item.id === char.remembranceId)
@@ -49,7 +56,11 @@ export default function CharacterDetail() {
       <Link className="back-link" to="/zone-nova/characters">← {t('common.back')}</Link>
       <header className="character-header">
         <DataImage image={char.image} type="character" alt={char.name} />
-        <div><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span><h1>{char.name}</h1></div>
+        <div>
+          <span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>
+          {char.isEvent && <span className="event-tag">{t('common.event')}</span>}
+          <h1>{char.name}</h1>
+        </div>
       </header>
       <div className="attribute-bar">
         <div><small>{t('common.element')}</small><strong>{char.element}</strong></div>
@@ -58,8 +69,8 @@ export default function CharacterDetail() {
         <div><small>{t('common.rarity')}</small><strong>{char.rarity}</strong></div>
       </div>
       <div className="tabs">
-        <button className={tab === 'information' ? 'active' : ''} onClick={() => setTab('information')}>{t('common.information')}</button>
-        <button className={tab === 'guide' ? 'active' : ''} onClick={() => setTab('guide')}>{t('common.guide')}</button>
+        <button className={tab === 'information' ? 'active' : ''} onClick={() => selectTab('information')}>{t('common.information')}</button>
+        <button className={tab === 'guide' ? 'active' : ''} onClick={() => selectTab('guide')}>{t('common.guide')}</button>
       </div>
       {tab === 'guide' ? (
         <section className="detail-section guide-empty">

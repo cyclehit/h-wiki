@@ -219,11 +219,22 @@ button { cursor: pointer; }
 .recommended-remembrance-content p { margin:8px 0 0; color:#bbb5c2; font-size:11px; line-height:1.5; }
 .recommended-remembrance-content p strong { display:block; margin-bottom:3px; color:#fff; }
 .skill-priority-list { display:grid; grid-template-columns:1fr; gap:8px; }
-.skill-priority { display:flex; align-items:center; gap:12px; min-height:72px; padding:12px; border:1px solid var(--border); border-radius:8px; background:#17141b; }
-.skill-priority.rank-1 { border-color:rgba(244,201,93,.45); background:linear-gradient(90deg,rgba(244,201,93,.1),#17141b 55%); }
+.skill-priority { border:1px solid var(--border); border-radius:8px; background:#17141b; }
+.skill-priority summary { display:flex; align-items:center; gap:12px; min-height:72px; padding:12px; cursor:pointer; list-style:none; }
+.skill-priority summary::-webkit-details-marker { display:none; }
+.skill-priority summary:hover .skill-priority-chevron { color:var(--gold); }
+.skill-priority summary:focus-visible { outline:2px solid var(--gold); outline-offset:-3px; border-radius:8px; }
 .skill-priority-number { width:32px; height:32px; display:grid; place-items:center; flex:none; border-radius:50%; background:var(--purple); color:var(--gold); font-weight:900; }
-.skill-priority h4 { margin:0 0 4px; font-size:14px; }
-.skill-priority p { margin:0; font-size:11px; line-height:1.5; }
+.skill-priority-summary { flex:1; min-width:0; }
+.skill-priority-summary strong, .skill-priority-summary span { display:block; }
+.skill-priority-summary strong { margin-bottom:4px; font-size:14px; }
+.skill-priority-summary span { font-size:11px; line-height:1.5; }
+.skill-priority-chevron { flex:none; color:var(--muted); transition:transform .15s ease; }
+.skill-priority[open] .skill-priority-chevron { transform:rotate(180deg); }
+.skill-priority-effect { margin:0 12px 12px; padding:14px; border-left:2px solid var(--gold); background:linear-gradient(90deg,rgba(244,201,93,.07),transparent); }
+.skill-priority-effect h4 { margin:0 0 6px; font-size:13px; }
+.skill-priority-effect > span { color:var(--gold); font-size:11px; font-weight:800; text-transform:uppercase; }
+.skill-priority-effect p { margin:7px 0 0; color:#d8d3dd; font-size:12px; line-height:1.65; white-space:pre-line; }
 .awakening-guide-list { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
 .awakening-guide { display:flex; align-items:flex-start; gap:9px; min-height:56px; padding:9px; border:1px solid var(--border); border-radius:8px; background:#17141b; }
 .awakening-guide > span { width:28px; height:28px; display:grid; place-items:center; flex:none; border-radius:50%; background:var(--purple); color:#ddd8e3; font-size:10px; font-weight:900; }

@@ -21,8 +21,10 @@ interface RemembranceGuideEntry {
   synergies: Array<{ characterId: string; score: number }>
 }
 
-const RECOMMENDATION_LIMIT = 3
-const HIGH_SYNERGY_THRESHOLD = 0.8
+const HIGH_SYNERGY_LIMIT = 4
+const OTHER_RECOMMENDATION_LIMIT = 4
+const HIGH_SYNERGY_THRESHOLD = 0.80
+const OTHER_RECOMMENDATION_THRESHOLD = 0.65
 const characterGuideFiles = import.meta.glob('./guides/characters/*.json', {
   eager: true,
   import: 'default',
@@ -65,7 +67,7 @@ export interface CharacterGuideDisplayData {
   remembrances: RecommendationGroups<RemembranceRecommendation>
 }
 
-function groupRecommendations<T extends { score: number }>(
+export function groupRecommendations<T extends { score: number }>(
   recommendations: T[],
 ): RecommendationGroups<T> {
   const sorted = [...recommendations].sort((a, b) => b.score - a.score)
@@ -74,17 +76,18 @@ function groupRecommendations<T extends { score: number }>(
   }
 
   const qualifying = sorted.filter(({ score }) => score >= HIGH_SYNERGY_THRESHOLD)
-  const highSynergy = qualifying.length > 0
+  const highSynergy = (qualifying.length > 0
     ? qualifying
     : sorted.filter(({ score }) => score === sorted[0].score)
+  ).slice(0, HIGH_SYNERGY_LIMIT)
 
   return {
     highSynergy,
     other: sorted
       .filter((recommendation) =>
-        recommendation.score < HIGH_SYNERGY_THRESHOLD && !highSynergy.includes(recommendation),
+        recommendation.score >= OTHER_RECOMMENDATION_THRESHOLD && !highSynergy.includes(recommendation),
       )
-      .slice(0, RECOMMENDATION_LIMIT),
+      .slice(0, OTHER_RECOMMENDATION_LIMIT),
     highSynergyIsFallback: qualifying.length === 0,
   }
 }

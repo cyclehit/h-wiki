@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom'
+import { ChevronDown } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import { formatRecommendedStat, getCharacterGuideDisplayData } from '../data/zone-nova/guideData'
 import type { Character } from '../types'
 import DataImage from './DataImage'
@@ -27,6 +29,7 @@ const statLabels = [
 ] as const
 
 export default function CharacterGuide({ character, noGuideText, contributeText }: CharacterGuideProps) {
+  const { t } = useTranslation()
   const displayData = getCharacterGuideDisplayData(character)
   if (!displayData) {
     return (
@@ -179,19 +182,36 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
           <span>05</span>
           <div>
             <h3>Skill priority</h3>
-            <p>Upgrade order based on the character's main role.</p>
+            <p>Upgrade order based on the character's main role. Select a skill to see its effect.</p>
           </div>
         </div>
         <div className="skill-priority-list">
-          {displayData.skillPriorities.map((item) => (
-            <article className={`skill-priority rank-${item.priority}`} key={item.skill}>
-              <div className="skill-priority-number">{item.priority}</div>
-              <div>
-                <h4>{skillLabels[item.skill] ?? item.skill}</h4>
-                <p>{item.reason}</p>
-              </div>
-            </article>
-          ))}
+          {displayData.skillPriorities.map((item) => {
+            const talent = character.talents[item.skill]
+            return (
+              <details className="skill-priority" key={item.skill}>
+                <summary>
+                  <span className="skill-priority-number">{item.priority}</span>
+                  <span className="skill-priority-summary">
+                    <strong>{skillLabels[item.skill] ?? item.skill}</strong>
+                    <span>{item.reason}</span>
+                  </span>
+                  <ChevronDown className="skill-priority-chevron" size={18} aria-hidden="true" />
+                </summary>
+                <div className="skill-priority-effect">
+                  {talent?.name && <h4>{talent.name}</h4>}
+                  {talent && (talent.cooldown !== undefined || talent.energyCost !== undefined) && (
+                    <div className="talent-meta">
+                      {talent.cooldown !== undefined && <span>{t('character.cooldown')}: {talent.cooldown}</span>}
+                      {talent.energyCost !== undefined && <span>{t('character.energyCost')}: {talent.energyCost}</span>}
+                    </div>
+                  )}
+                  <span>{item.skill === 'combo' ? 'Effect' : `${t('common.level')} 10`}</span>
+                  <p>{talent?.levels['10'] || 'Skill description unavailable.'}</p>
+                </div>
+              </details>
+            )
+          })}
         </div>
       </section>
 
