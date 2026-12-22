@@ -1,0 +1,226 @@
+{
+  "characterId": "8003",
+  "name": "Reina",
+  "generatedAt": "2026-12-22T11:28:00Z",
+  "version": 1,
+  "playstyle": "Chaos Attacker who specializes in single-target burst and Pursue follow-ups. Her first Ultimate targets the enemy with the highest ATK and removes [Absolute Defense] before its main hit; it and enhanced Ultimates apply [Broken Seal], which increases Pursue damage taken. Pursues from the first Ultimate require the target to survive at the stated HP thresholds, and each can trigger only once per battle. Night Bell stacks enable an enhanced Ultimate and Echo follow-ups; A1 starts her with two Night Bell stacks. Her combo requires 2 Safir or 2 Chaos and grants 20% ATK and 10% CRIT Rate, plus Normal Attack/Pursue damage per 500 ATK. With the reference build's 5,509 pre-skill, pre-combo ATK, the conservative baseline already reaches the eight-increment cap; no combo or skill bonus is included in that count.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Raises the main hit from 520% to 870% ATK, or 660% to 1,100% when two Night Bell stacks are consumed, and increases the conditional Pursue coefficients from 105% to 175%. The first-hit target, Absolute Defense removal, HP thresholds and once-per-battle limits do not scale."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Raises DEF Penetration Rate from 30% to 39% and Echo-triggered Pursue damage from 105% to 175% ATK. The latter still requires Echo and is limited to once every 2 seconds."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Raises direct damage from 275% to 500% ATK and the Shift Hunt follow-up from 105% to 175% ATK. The follow-up still requires Shift Hunt and a surviving target; Broken Seal's 20% Pursue vulnerability is unchanged."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises single-target damage from 55% to 100% ATK. Its more important Night Bell and Echo triggers are not increased by Basic levels."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Safir or 2 Chaos; its 500-ATK increments are capped at eight, already reached by the 5,509 pre-combo reference ATK."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 13080,
+    "atk": 5509,
+    "def": 1048,
+    "energyRecovery": 0.25,
+    "critRate": 63.6,
+    "critDamage": 107.6
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10080,
+      "atk": 1560,
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1,
+      "atk": 2.3474358974358974,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Chaos Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; neither repeats its main. This is an optimistic reference, not a minimum build.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "8003",
+      "source": "Xmas Temptation passive level 1",
+      "bonuses": {
+        "ATK Rate": 20,
+        "Crit Rate": 18
+      }
+    },
+    "runeSetsUsed": [
+      {
+        "setId": "114",
+        "pieces": 4,
+        "permanentBonuses": {
+          "ATK Rate": 12
+        }
+      },
+      {
+        "setId": "108",
+        "pieces": 2,
+        "permanentBonuses": {}
+      }
+    ],
+    "notes": "A0 reference using Xmas Temptation at passive level 1, 4 Skota and 2 Het. Calculate HP/ATK/DEF as (character minimum + remembrance base) × (maximum/minimum + equipment percentage points/100) + flat rune stats; only the final result is rounded. The remembrance's unconditional +20% ATK and +18 percentage points CRIT Rate are included. Its +24% Ultimate damage and conditional +24% damage against debuffed/controlled targets are not base stats; the latter also excludes Pursue and DoT triggers. Skota's 2-piece Chaos damage and Het's 2-piece Pursue damage are not base-stat fields. Skota's +12% Chaos RES Penetration is conditional on releasing an Ultimate and is excluded. All character skill and combo effects, including Lightless Hunt and the combo ATK/CRIT bonuses, are excluded. The 5,509 ATK baseline yields floor(5,509/500) = 11 increments before the combo cap of eight."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "Penetration Rate"
+    ],
+    "slot4": [
+      "Chaos Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Rate",
+    "Crit Damage",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

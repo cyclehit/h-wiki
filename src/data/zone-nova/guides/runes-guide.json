@@ -434,6 +434,18 @@
         "characterName": "Yua",
         "score": 0.61,
         "reason": "2pc adds +8% ATK for modest personal damage, while 4pc (+30% Normal Attack damage) has little impact because Yua has no Normal-Attack engine and prioritizes HP and team utility."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.62,
+        "reason": "Minor: 2pc grants 8% ATK and 4pc grants 30% Normal Attack damage. ATK helps her direct hits, but her Basic's heal is Max-HP-based and the kit is not Normal-Attack focused."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.77,
+        "reason": "Meaningful: 2pc grants 8% ATK and 4pc grants 30% Normal Attack damage. Her Normal Attacks build Night Bell and can consume Echo for Pursue, but the 4pc bonus applies only to the Normal Attack hit, not the follow-up Pursue."
       }
     ]
   },
@@ -872,6 +884,18 @@
         "characterName": "Yua",
         "score": 0.59,
         "reason": "2pc (+6% Crit Rate) and 4pc (+24% Crit Damage above 80% HP) only marginally affect Yua’s direct Holy hits, as she has 0% base Crit Rate and no critical scaling or control benefit."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.88,
+        "reason": "Meaningful: 2pc grants 6% Crit Rate; 4pc adds 24% Crit Damage only while HP is above 80%. The permanent 2pc and Jenny's crit-focused build are useful; the conditional 4pc is an extra, not assumed uptime."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.92,
+        "reason": "Meaningful: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only while HP is above 80%. Both crit stats suit Reina, though the 4pc requires her to stay above the stated HP threshold."
       }
     ]
   },
@@ -1310,6 +1334,18 @@
         "characterName": "Yua",
         "score": 0.57,
         "reason": "Yua has no Damage Over Time effects in her kit, so neither Gimel’s 2pc DoT bonus nor its 4pc DoT-triggered ATK stacks can activate."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.08,
+        "reason": "None: 2pc increases DoT by 20%, and 4pc builds ATK only after dealing DoT. Jenny's listed kit has no DoT trigger for either effect."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.05,
+        "reason": "None: 2pc increases DoT by 20%, and 4pc builds ATK only after dealing DoT. Broken Seal increases Pursue damage taken; it is not described as DoT."
       }
     ]
   },
@@ -1748,6 +1784,18 @@
         "characterName": "Yua",
         "score": 0.63,
         "reason": "2pc (+10% Healing effect) is unused by Yua, and 4pc grants only 1 opening Energy for a 3-Energy Ultimate—a niche tempo option in the default scenario."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.64,
+        "reason": "Minor: 2pc gives 10% Healing Effect, but Jenny's Basic heals a percentage of her Max HP and the source does not establish that this scales with Healing Effect. 4pc grants only 1 starting Energy, useful once toward her 3-Energy Ultimate."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.63,
+        "reason": "Minor: 2pc gives 10% Healing Effect with no listed heal to improve; 4pc grants 1 starting Energy, a one-time contribution toward her 3-Energy Ultimate."
       }
     ]
   },
@@ -2186,6 +2234,18 @@
         "characterName": "Yua",
         "score": 0.91,
         "reason": "2pc adds +8% ATK and 4pc grants the team +10% damage for 10s after an Ultimate (does not stack with identical effects). Yua’s 3-Energy AoE Ultimate activates this reliably."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.92,
+        "reason": "Meaningful: 2pc grants 8% ATK; after Jenny casts an Ultimate, 4pc increases team damage by 10% for 10 seconds, with identical effects not stacking. This supports her team role, though the source does not guarantee continuous uptime."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.84,
+        "reason": "Meaningful: 2pc grants 8% ATK; 4pc gives the team 10% damage for 10 seconds after an Ultimate, without stacking identical effects. It supports her 3-Energy burst rotation, but uptime is not assumed."
       }
     ]
   },
@@ -2624,6 +2684,18 @@
         "characterName": "Yua",
         "score": 0.62,
         "reason": "2pc (+12% DEF) helps keep Yua alive for her Passive, but 4pc (+20% shield effect) is unused because Yua provides no shields."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.61,
+        "reason": "Minor: 2pc grants 12% DEF and 4pc increases shield effect by 20%. Her shields make this a defensive alternative, but neither set bonus directly improves her ATK-scaled damage."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.57,
+        "reason": "Minor: 2pc grants 12% DEF, not a key offensive stat; 4pc increases Shield effect by 20%, relevant only to her A4 Ultimate shield and not to its damage."
       }
     ]
   },
@@ -3062,6 +3134,18 @@
         "characterName": "Yua",
         "score": 0.87,
         "reason": "2pc (+8% HP) directly supports Yua’s 9,000-HP combo thresholds and keeps her alive to maintain her Passive; 4pc adds minor 5% self damage reduction for 10s after an Ultimate."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.58,
+        "reason": "Minor: 2pc grants 8% HP and 4pc reduces her own damage taken by 5% for 10 seconds after an Ultimate. Both are defensive; HP can support shields, but this is not a personal-DPS set."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.50,
+        "reason": "Minor for her default DPS role: 2pc grants 8% HP, which is defensive and only indirectly supports her A4 shield; 4pc reduces her own damage taken by 5% for 10 seconds after an Ultimate but adds no damage. Prefer offensive sets unless survival is the issue."
       }
     ]
   },
@@ -3500,6 +3584,18 @@
         "characterName": "Yua",
         "score": 0.56,
         "reason": "Yua deals no Pursue damage, so neither Het’s 2pc Pursue bonus nor its 4pc Pursue-triggered Crit Rate applies."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.07,
+        "reason": "None: 2pc increases Pursue damage by 20%; 4pc grants Crit Rate after Pursue damage. Jenny's kit lists no Pursue damage trigger."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.97,
+        "reason": "Meaningful: 2pc increases Pursue damage by 20%; after Pursue damage, 4pc grants 15% Crit Rate for 10 seconds. Reina has several explicit Echo, Ultimate, and Shift Hunt Pursue triggers, though their timing still governs uptime."
       }
     ]
   },
@@ -3938,6 +4034,18 @@
         "characterName": "Yua",
         "score": 0.96,
         "reason": "2pc adds +8% ATK and the Disruptor-only 4pc applies +10% damage taken for 5s on Ultimate damage (cannot stack). Yua’s 3-Energy AoE Ultimate reliably hits all enemies to amplify team damage."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.42,
+        "reason": "Minor: 2pc grants 8% ATK; 4pc's target-damage-taken effect requires the wearer to be a Disruptor, while Jenny is a Warrior. The main 4pc effect is unavailable to her."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.58,
+        "reason": "Minor: 2pc grants 8% ATK; 4pc's target-damage-taken effect explicitly requires a Disruptor wearer, while Reina is an Attacker."
       }
     ]
   },
@@ -4376,6 +4484,18 @@
         "characterName": "Yua",
         "score": 0.82,
         "reason": "2pc (+12% DEF) aids Passive survival and 4pc raises team Energy-gain efficiency by 30% for the opening 10s, helping reach Yua’s 3-Energy Ultimate silence earlier while disabling teammates’ 4pc Daleth effects."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.84,
+        "reason": "Meaningful: 2pc grants 12% DEF; 4pc increases the team's Energy gain efficiency by 30% during the first 10 seconds. That can help the team's opening, but is time-limited and disables other Daleth 4pc effects on the team."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.54,
+        "reason": "Minor for her personal DPS: 2pc grants 12% DEF, a defensive stat; 4pc boosts team Energy gain efficiency by 30% only within the first 10 seconds, indirectly helping a 3-Energy Ultimate if the team gains Energy in that window. It gives no direct damage and disables other Daleth 4pc effects on the team."
       }
     ]
   },
@@ -4814,6 +4934,18 @@
         "characterName": "Yua",
         "score": 0.55,
         "reason": "Yua is Holy and has no documented Normal-Attack cooldown reduction, so neither Kryos’s 2pc Frost bonus nor its 4pc effect benefits her."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.06,
+        "reason": "None: 2pc increases Frost damage, which does not match Jenny's Storm element. The 4pc also needs Normal Attack cooldown reduction, which her supplied kit does not state."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.03,
+        "reason": "None: 2pc increases Frost damage, which does not match Chaos. Its 4pc additionally requires Normal Attack cooldown reduction; no such effect is established in Reina's kit."
       }
     ]
   },
@@ -5252,6 +5384,18 @@
         "characterName": "Yua",
         "score": 0.54,
         "reason": "Yua deals Holy damage rather than Storm damage, so Anemos’s 2pc Storm bonus and 4pc Storm-skill DEF reduction cannot trigger."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.96,
+        "reason": "Meaningful: 2pc adds 10% Storm damage; after Storm Skill damage, 4pc adds 4% Storm damage and reduces target DEF by 6% for 5 seconds, stacking up to five times. Her Auto and Ultimate deal Storm Skill damage, so the trigger fits; stack uptime is not assumed."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.08,
+        "reason": "None: 2pc and 4pc benefit Storm damage and Storm Skill hits, not Reina's Chaos damage."
       }
     ]
   },
@@ -5690,6 +5834,18 @@
         "characterName": "Yua",
         "score": 0.53,
         "reason": "Yua deals Holy damage rather than Blaze damage, so Hepha’s 2pc Blaze bonus and 4pc Blaze-Ultimate trigger do not apply."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.05,
+        "reason": "None: 2pc increases Blaze damage and 4pc requires Blaze Ultimate damage; neither matches Jenny's Storm element."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.06,
+        "reason": "None: 2pc increases Blaze damage and 4pc requires Blaze Ultimate damage; neither matches Reina's Chaos element."
       }
     ]
   },
@@ -6128,6 +6284,18 @@
         "characterName": "Yua",
         "score": 0.58,
         "reason": "2pc Chaos damage and 4pc Chaos resistance penetration are wasted on a Holy character, leaving only an inefficient 4pc +12% ATK bonus."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.63,
+        "reason": "Minor: 2pc Chaos damage and the 4pc's Chaos RES Penetration during Ultimate do not match Storm. Only the 4pc's 12% ATK applies, so the set-specific benefit is limited."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.96,
+        "reason": "Meaningful: 2pc grants 10% Chaos damage; 4pc adds 12% ATK and 12% Chaos RES Penetration during Ultimate release, with a 5-second trigger limit. Both element and burst condition fit her, though the penetration is not permanent."
       }
     ]
   },
@@ -6566,6 +6734,18 @@
         "characterName": "Yua",
         "score": 0.64,
         "reason": "2pc (+10% Holy damage) boosts Yua’s Holy skills, but her low base ATK (956 max), HP-focused Combo, and 2s/6s single-hit cooldowns keep 4pc’s 3.5s Holy stacks minor in a utility role."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.04,
+        "reason": "None: 2pc increases Holy damage and the 4pc stacks Holy damage and penetration on Holy hits; Jenny deals Storm damage."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.04,
+        "reason": "None: 2pc increases Holy damage and the 4pc stacks Holy damage and penetration on Holy hits; Reina deals Chaos damage."
       }
     ]
   },
@@ -7004,6 +7184,18 @@
         "characterName": "Yua",
         "score": 0.6,
         "reason": "2pc adds +8% ATK, while 4pc gives decaying opening ATK without Supporter transfer. Yua prioritizes HP and team disruption over temporary personal ATK."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "score": 0.60,
+        "reason": "Minor for sustained DPS: 2pc grants a permanent 8% ATK, but the 4pc's initial +50% ATK bonus decays by 5% every 5 seconds, up to its stated 50% maximum decrease. It can help an opening burst, but its value fades in longer fights, it lacks Storm/Crit synergy, and the 10% ally transfer is Supporter-only; Anemos/Beth are the default."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "score": 0.61,
+        "reason": "Minor for sustained DPS: 2pc grants a permanent 8% ATK, but the 4pc's initial +50% ATK bonus decays by 5% every 5 seconds, up to its stated 50% maximum decrease. It can help an opening burst, but fades in longer fights, has no Chaos/Pursue-specific effect, and its 10% ally transfer is Supporter-only; Skota/Het are the default."
       }
     ]
   }

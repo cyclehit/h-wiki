@@ -2062,5 +2062,53 @@
     "isEvent": false,
     "expectedSteamReleaseDate": "2027-08-17T12:00:00Z",
     "createdAt": "2026-12-08T13:00:48.521177Z"
+  },
+  {
+    "id": "4065",
+    "name": "Afternoon Check",
+    "role": "Warrior",
+    "rarity": "SR",
+    "image": "RememFull_4065",
+    "baseStats": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690
+    },
+    "passive": {
+      "1": "Increases Max HP of all allies by 20%.\nIncreases Skill and Ultimate damage dealt by all allies by 12%.",
+      "2": "Increases Max HP of all allies by 24%.\nIncreases Skill and Ultimate damage dealt by all allies by 15%.",
+      "3": "Increases Max HP of all allies by 28%.\nIncreases Skill and Ultimate damage dealt by all allies by 18%.",
+      "4": "Increases Max HP of all allies by 32%.\nIncreases Skill and Ultimate damage dealt by all allies by 21%.",
+      "5": "Increases Max HP of all allies by 36%.\nIncreases Skill and Ultimate damage dealt by all allies by 24%."
+    },
+    "lore": "The bright afternoon sunlight streamed through the heavy curtains， casting a warm golden glow into your room. After finishing the first half of the day's training， you took a break and went back to your room to rest， only to find someone already waiting inside. Standing against the light by the tall window was Jenny. Hearing the door open， she turned slightly to look at you， her black sheer stockings and fair skin barely concealed beneath the high slits. Her right hand was lightly resting on the back of her neck， as if she was about to loosen the sash of her dress， revealing a large expanse of her smooth shoulders and the alluring contours of her full breasts. \"Don't misunderstand... I just happened to be checking your room for any prohibited items. It's just that it's so stuffy in here this afternoon， can't you loosen your collar a little?\" This hastily made-up excuse was hardly convincing; her slightly flushed face and voice， lower and huskyer than usual， completely betrayed her inner anticipation. She should have left after saying that， but she remained standing there， not moving. She lowered her eyelashes slightly， gently twirling the red tie in her hand， then looked at you again. Her gaze was strange. You had argued with her that morning during training because of differing opinions， and she had even threatened to teach you a lesson. But now， Jenny's eyes seemed filled with anticipation. In the quiet afternoon room， only the sound of your breathing could be heard， the air filled with her faint fragrance. Jenny looked up at you again， her eyes holding a hint of shyness mixed with a defiant refusal to admit defeat. A faint， almost inviting smile played on her lips: \"What are you doing standing so far away… Lock the door. Now that you've seen me like this， you don't think you can just pretend nothing happened and walk out， do you?\"",
+    "releaseOrder": 46,
+    "isEvent": false,
+    "expectedSteamReleaseDate": "2027-08-24T12:00:00Z",
+    "createdAt": "2026-12-22T12:06:29.726130Z"
+  },
+  {
+    "id": "8003",
+    "name": "Xmas Temptation",
+    "role": "Attacker",
+    "rarity": "SR",
+    "image": "RememFull_8003",
+    "baseStats": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474
+    },
+    "passive": {
+      "1": "Increases ATK by 20%, CRIT Rate by 18%, and Ultimate damage by 24%.\nAfter the wearer hits an enemy affected by a debuff or control effect with a Normal Attack, Skill, or Ultimate, the wearer gains an effect that increases their damage dealt by 24% for 6 seconds. This effect does not stack. Triggering it again refreshes its duration. Pursue and damage over time cannot trigger this effect.",
+      "2": "Increases ATK by 24%, CRIT Rate by 22%, and Ultimate damage by 28%.\nAfter the wearer hits an enemy affected by a debuff or control effect with a Normal Attack, Skill, or Ultimate, the wearer gains an effect that increases their damage dealt by 28% for 6 seconds. This effect does not stack. Triggering it again refreshes its duration. Pursue and damage over time cannot trigger this effect.",
+      "3": "Increases ATK by 28%, CRIT Rate by 26%, and Ultimate damage by 32%.\nAfter the wearer hits an enemy affected by a debuff or control effect with a Normal Attack, Skill, or Ultimate, the wearer gains an effect that increases their damage dealt by 32% for 6 seconds. This effect does not stack. Triggering it again refreshes its duration. Pursue and damage over time cannot trigger this effect.",
+      "4": "Increases ATK by 32%, CRIT Rate by 30%, and Ultimate damage by 36%.\nAfter the wearer hits an enemy affected by a debuff or control effect with a Normal Attack, Skill, or Ultimate, the wearer gains an effect that increases their damage dealt by 36% for 6 seconds. This effect does not stack. Triggering it again refreshes its duration. Pursue and damage over time cannot trigger this effect.",
+      "5": "Increases ATK by 36%, CRIT Rate by 34%, and Ultimate damage by 40%.\nAfter the wearer hits an enemy affected by a debuff or control effect with a Normal Attack, Skill, or Ultimate, the wearer gains an effect that increases their damage dealt by 50% for 6 seconds. This effect does not stack. Triggering it again refreshes its duration. Pursue and damage over time cannot trigger this effect."
+    },
+    "lore": "Night deepened， and fine snowflakes swirled outside the window. Inside， the firewood crackled in the fireplace， its orange-red flames casting a warm glow on the thick wool carpet. Reina， who usually loved to tease you with lewd jokes， now lay on her side in the center of the carpet before the fireplace. She was scantily clad; a striking red velvet ribbon， almost shamefully wrapped around her， wound along her slender shoulders and waist， deeply emphasizing her alluring， voluptuous curves. A large bow， positioned at the very center of her heaving chest， trembled violently with her disordered breathing. Meeting your burning gaze， Reina's face flushed crimson， and tears welled in her eyes. She tried to shrink away to cover herself， but the ribbon held her still， making her exposed skin even more visible. Idiot...don't keep staring... She bit her glistening lower lip， her fingertips trembling with guilt and shyness， yet she forced a stubborn tone， her voice so soft it almost melted into the crackling of the firewood: I thought for a long time， but I still couldn't think of the best gift for you， so...I tied myself up like a present! She sniffled， her watery eyes filled with unyielding love and possessiveness， her legs slightly bent as she awkwardly rubbed against the carpet， her voice trembling with a shy， tearful murmur: None of the women around you understand you as well as I do...Tonight it's just the two of us...Idiot， hurry up and untie the bow...",
+    "releaseOrder": 47,
+    "isEvent": true,
+    "expectedSteamReleaseDate": "2027-08-31T12:00:00Z",
+    "createdAt": "2026-12-22T12:06:29.726134Z"
   }
 ]

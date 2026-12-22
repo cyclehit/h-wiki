@@ -129,6 +129,13 @@
         "characterRole": "Warrior",
         "score": 0.17,
         "reason": "Base ATK 480 -> 880 (x1.83); -380 ATK vs the best Warrior remembrance. Passive (Lv1-5): ATK +8-16% (scales Keller's ATK-based damage). Situational: DEF +12-24% (Keller scales mainly with ATK, so DEF adds little)."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.5,
+        "reason": "This R remembrance has the role's lowest listed base (4,000/400/400) and only 8% ATK/12% DEF at level 1. Those stats offer limited damage and survival, but it lacks HP or team effects and trails SR options."
       }
     ]
   },
@@ -227,6 +234,13 @@
         "characterRole": "Attacker",
         "score": 0.44,
         "reason": "R role fallback: L1 gives 16% ATK but substantially lower base stats than SR equipment. Consider five-hit Armor Shatter and Desire cooldown reduction."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.5,
+        "reason": "The R base is only 3,360/520/316, though its unconditional 16% ATK fits Reina's scaling. It is a low-investment fallback; the SR options have much higher base stats and useful CRIT/Ultimate effects."
       }
     ]
   },
@@ -878,6 +892,13 @@
         "characterRole": "Attacker",
         "score": 0.49,
         "reason": "R option: L1 gives 12% ATK and 18% Crit Damage only with fewer than two enemies; its base stats are below SR. Consider non-critical DoT and pre-battle critical-stat conversion."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.78,
+        "reason": "The R base (4,200/650/395) and 12% ATK help, with 18% Crit Damage when fewer than two enemies are on the field. The encounter condition and lower stats make it less consistent than SR offensive choices."
       }
     ]
   },
@@ -1011,6 +1032,13 @@
         "characterRole": "Warrior",
         "score": 0.24,
         "reason": "Base ATK 480 -> 980 (x2.04); -280 ATK vs the best Warrior remembrance. Passive (Lv1-5): ATK +12-20% (scales Keller's ATK-based damage). Situational: DEF +12-20% (Keller scales mainly with ATK, so DEF adds little)."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.54,
+        "reason": "Its R base is 5,000/500/500 with 12% ATK and DEF, a modest improvement over the role R option. It has no HP or team passive, so higher-base SR team support is more useful."
       }
     ]
   },
@@ -1200,6 +1228,13 @@
         "characterRole": "Attacker",
         "score": 0.44,
         "reason": "R option: L1 gives 36% Crit Damage only with fewer than two enemies; its base stats are below SR. Consider non-critical DoT and pre-battle critical-stat conversion."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.82,
+        "reason": "The R base (4,200/650/395) is lower than SR choices; 36% Crit Damage applies only when fewer than two enemies remain. That single-target matchup can suit Reina, but Xmas Temptation offers stronger unconditional ATK/CRIT and Ultimate bonuses."
       }
     ]
   },
@@ -1550,6 +1585,13 @@
         "characterRole": "Attacker",
         "score": 0.29,
         "reason": "R option provides only DoT penetration at L1 and has lower base stats than SR equipment; useful only for DoT damage. Consider five-hit Armor Shatter and Desire cooldown reduction."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.08,
+        "reason": "The R base is modest and its level-1 passive grants 18% DoT Penetration. Reina's kit describes Pursue damage and Broken Seal, not DoT, so the passive has no established fit."
       }
     ]
   },
@@ -1683,6 +1725,13 @@
         "characterRole": "Warrior",
         "score": 0.2,
         "reason": "Base ATK 480 -> 980 (x2.04); -280 ATK vs the best Warrior remembrance. Passive: nothing in it fits this kit. Situational: self healing +14-30% (Keller has little self-healing); HP +12-24% (Keller scales mainly with ATK, so HP adds little)."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.58,
+        "reason": "The R base is 5,000/500/500; 12% HP supports her shields and 14% self-healing can complement her Basic's self-heal. It lacks Jenny's broad team benefits and has lower base stats than SR options."
       }
     ]
   },
@@ -2103,6 +2152,13 @@
         "characterRole": "Attacker",
         "score": 0.34,
         "reason": "R option gives 18% Crit Rate for 10 seconds after Pursue at L1; it has lower base stats than SR equipment and requires a Pursue trigger. Consider five-hit Armor Shatter and Desire cooldown reduction. The native kit has no identified Pursue, so that part needs another source."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.84,
+        "reason": "The R base is lower than SR options, but its 18% Crit Rate after Pursue damage for 10 seconds matches Reina's explicit Pursue follow-ups. Its value depends on triggering Pursue and it lacks the higher base stats and Ultimate bonus of her signature."
       }
     ]
   },
@@ -2852,6 +2908,13 @@
         "characterRole": "Attacker",
         "score": 0.64,
         "reason": "L1 gives 24% ATK and 24% Ultimate damage only with one enemy on the field; the latter does not benefit other damage. Consider five-hit Armor Shatter and Desire cooldown reduction."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.88,
+        "reason": "The SR base, 24% ATK and 24% Ultimate damage against a lone enemy fit Reina's single-target burst. The Ultimate bonus is matchup-dependent, while Xmas Temptation adds unconditional CRIT Rate and can also reward qualifying debuffed-target hits."
       }
     ]
   },
@@ -3027,6 +3090,13 @@
         "characterRole": "Attacker",
         "score": 0.77,
         "reason": "L1 gives 24% ATK and 24% damage against a target affected by DoT; the latter requires DoT on that target. Consider five-hit Armor Shatter and Desire cooldown reduction. The native kit does not apply DoT; a teammate or equipment must supply it."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.61,
+        "reason": "The SR base and 24% ATK are useful, but the additional 24% damage requires attacking a target affected by DoT. Reina's Broken Seal is a Pursue-damage vulnerability, not a DoT effect; this needs team DoT support."
       }
     ]
   },
@@ -3160,6 +3230,13 @@
         "characterRole": "Warrior",
         "score": 0.32,
         "reason": "ATK and conditional damage do not improve her shields."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.98,
+        "reason": "Best default for personal DPS: its SR base includes 780 ATK versus the signature's 480, and L1 gives unconditional +24% ATK. The additional +24% all damage requires HP below 50%, so it is excluded from the reference and is not assumed to be active."
       }
     ]
   },
@@ -3223,6 +3300,13 @@
         "characterRole": "Warrior",
         "score": 0.19,
         "reason": "Base DEF 690 -> 1,164 (x1.69); -216 DEF vs the best Warrior remembrance. Passive: nothing in it fits this kit. Situational: damage +24-40% for 10 s after an ULT that consumes 8+ energy (Apep's ULT costs 2 energy, so it never triggers); ATK +24-40% (Apep scales mainly with DEF, so ATK adds little)."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.67,
+        "reason": "The SR base and 24% ATK help her attacks, but its additional 24% damage requires an Ultimate costing at least 8 Energy; Jenny's Ultimate costs 3, so that effect does not activate for her."
       }
     ]
   },
@@ -3412,6 +3496,13 @@
         "characterRole": "Attacker",
         "score": 0.69,
         "reason": "L1 gives 36% Crit Damage and 6% ATK per wearer kill, up to four; kill stacks are not guaranteed against a boss. Consider five-hit Armor Shatter and Desire cooldown reduction."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.9,
+        "reason": "The SR base and 36% Crit Damage suit Reina; each enemy kill adds 6% ATK for the battle, up to four stacks. That ramp depends on kills and does not improve the opening burst, unlike Xmas Temptation's unconditional offensive stats."
       }
     ]
   },
@@ -3664,6 +3755,13 @@
         "characterRole": "Attacker",
         "score": 0.39,
         "reason": "L1 gives 18% Crit Rate; its 36% Crit Damage effect requires the wearer to deal Pursue damage. Consider five-hit Armor Shatter and Desire cooldown reduction. The native kit has no identified Pursue, so that part needs another source."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.96,
+        "reason": "The SR base, 18% Crit Rate and 36% Crit Damage after Pursue damage directly fit Reina's Pursue-heavy kit. The Crit Damage is trigger-dependent; Xmas Temptation adds ATK and Ultimate damage as well as unconditional CRIT Rate."
       }
     ]
   },
@@ -3909,6 +4007,13 @@
         "characterRole": "Attacker",
         "score": 0.64,
         "reason": "L1 gives 24% ATK and 24% damage when casting an Ultimate; the Final Flame DoT requires an Ultimate and a subsequent hit. Its duration or uptime should not be assumed beyond the source. Consider Celestial Pivot and enhanced-Ultimate Pursue."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.71,
+        "reason": "The SR base and 24% ATK help, and its all-damage bonus is tied to casting an Ultimate. Its Final Flame is Blaze DoT, which does not match Reina's Chaos kit; Xmas Temptation offers relevant Chaos-independent Ultimate and CRIT bonuses."
       }
     ]
   },
@@ -4329,6 +4434,13 @@
         "characterRole": "Attacker",
         "score": 0.82,
         "reason": "L1 gives 18% Crit Rate and 12% damage per other ally Ultimate for five seconds, up to three stacks; coverage depends on the team rotation. Consider five-hit Armor Shatter and Desire cooldown reduction."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.73,
+        "reason": "The SR base and 18% Crit Rate help; damage rises by 12% for 5 seconds when other allies cast Ultimates, up to three stacks. The team-rotation trigger is less reliable than Reina's own offensive conditions, and Xmas Temptation has direct ATK/Ultimate bonuses."
       }
     ]
   },
@@ -4462,6 +4574,13 @@
         "characterRole": "Warrior",
         "score": 0.52,
         "reason": "Conditional all-damage/on-hit healing may help, but Crit Damage is secondary to DEF."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.95,
+        "reason": "Strong crit-focused alternative: L1 gives 36% Crit Damage; while HP is above 30%, attacking also restores 1% Max HP and grants 24% all damage. The build's Crit Rate makes the passive valuable, but the HP condition is not guaranteed."
       }
     ]
   },
@@ -4525,6 +4644,13 @@
         "characterRole": "Warrior",
         "score": 0.34,
         "reason": "DEF/HP-state effects are defensive, not her ATK/Frost damage."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.84,
+        "reason": "Defensive damage alternative: L1 gives 48% DEF; above 50% HP it also gives 6% damage reduction and 24% damage, while below 50% it restores 1% Max HP after attacking. The damage bonus is HP-conditional and the remembrance adds no ATK or Crit."
       }
     ]
   },
@@ -4861,6 +4987,13 @@
         "characterRole": "Attacker",
         "score": 0.77,
         "reason": "L1 gives 18% Crit Rate and 24% Ultimate damage, plus another 24% Ultimate damage with only one enemy; other damage does not receive those Ultimate bonuses. Consider Celestial Pivot and enhanced-Ultimate Pursue."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.91,
+        "reason": "The SR base, 18% Crit Rate and 24% Ultimate damage suit her burst; another 24% Ultimate damage applies against a lone enemy. This is a strong matchup-specific alternative, while Xmas Temptation also grants ATK and has a debuffed-target damage condition."
       }
     ]
   },
@@ -5078,6 +5211,13 @@
         "characterRole": "Warrior",
         "score": 0.3,
         "reason": "HP/DEF and team mitigation are secondary to ATK/Crit/Normal-Attack damage."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.74,
+        "reason": "Tank-oriented option: L1 gives 16% HP and 44% DEF, plus 30% damage reduction when an ally is hit by a Normal Attack. It can reinforce shields and team defense, but does not support Jenny's ATK/Crit damage as directly as the offensive Warrior options."
       }
     ]
   },
@@ -5337,6 +5477,13 @@
         "characterRole": "Attacker",
         "score": 0.93,
         "reason": "L1 gives 20% Crit Rate and 24% ATK; ten hits activate 50% Crit Damage for five seconds, with no stack accumulation while active. Consider non-critical DoT and pre-battle critical-stat conversion. Odin cannot crit: only pre-battle critical stats can be assumed to convert; do not assume later Crit Rate stacks convert."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.94,
+        "reason": "The SR base, 24% ATK and 20% Crit Rate are strong; hits build Battle Spirit until 10 stacks grant 50% Crit Damage for 5 seconds. Its hit buildup suits Reina's active kit, while Xmas Temptation gives more Ultimate damage and a debuffed-target damage window."
       }
     ]
   },
@@ -5631,6 +5778,13 @@
         "characterRole": "Warrior",
         "score": 0.44,
         "reason": "ATK/Normal-Attack bonuses are secondary to DEF-scaled protection."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.93,
+        "reason": "Strong Normal-Attack alternative: L1 gives 32% ATK, 50% Crit Damage and 40% Normal Attack damage; every third Normal Attack adds 25% ATK as Normal Attack damage. This favors her Basic hit rather than all of her Auto/Ultimate damage."
       }
     ]
   },
@@ -5890,6 +6044,13 @@
         "characterRole": "Attacker",
         "score": 0.73,
         "reason": "L1 gives 39% Crit Damage and 2.6% Crit Rate per skill/Ultimate hit for six seconds, up to 20 stacks; starting Crit Rate and full stack uptime are not guaranteed. Consider non-critical DoT and pre-battle critical-stat conversion. Odin cannot crit: only pre-battle critical stats can be assumed to convert; do not assume later Crit Rate stacks convert."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.89,
+        "reason": "The SR base and 39% Crit Damage are useful; each Skill/Ultimate hit adds 2.6% Crit Rate for 6 seconds, up to 20 stacks. Its value builds through qualifying hits, whereas Xmas Temptation gives unconditional Crit Rate and Ultimate damage."
       }
     ]
   },
@@ -6345,6 +6506,13 @@
         "characterRole": "Warrior",
         "score": 0.32,
         "reason": "DEF/Holy bonuses do not match Frost ATK scaling."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.64,
+        "reason": "Defensive fallback: 41% DEF and a shield equal to 32% Max HP after an Ultimate can support survival; the 20% Holy damage does not match Jenny's Storm element. It has no ATK or Crit bonus."
       }
     ]
   },
@@ -6534,6 +6702,13 @@
         "characterRole": "Attacker",
         "score": 0.59,
         "reason": "L1 gives 23% ATK, 27% Pursue damage and, after an Ultimate, a 25%-max-HP shield at most once per five seconds; the Pursue bonus requires Pursue damage. Consider five-hit Armor Shatter and Desire cooldown reduction. The native kit has no identified Pursue, so that part needs another source."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.93,
+        "reason": "The SR base, 23% ATK and 27% Pursue damage are a strong fit, and an Ultimate grants a 25%-Max-HP shield at most once every 5 seconds. It lacks the Crit Rate/Ultimate bonus of Xmas Temptation but is an excellent Pursue-focused alternative."
       }
     ]
   },
@@ -6926,6 +7101,181 @@
         "characterRole": "Disruptor",
         "score": 0.88,
         "reason": "Signature with SR base stats and the highest unconditional +28% Max HP to push Yua’s Combo thresholds and Passive survival; its 4s 22% skill-cooldown increase is potent against death-prevention teams, though matchup-dependent in the default scenario."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4065",
+    "remembranceName": "Afternoon Check",
+    "remembranceRole": "Warrior",
+    "synergies": [
+      {
+        "characterId": "3007",
+        "characterName": "Mordred",
+        "characterRole": "Warrior",
+        "score": 0.85,
+        "reason": "Its SR base (6,600/480/690) and unconditional +20% team Max HP suit Mordred's Max-HP-scaled damage and healing; +12% team Skill/Ultimate damage also helps her main attacks. More team-wide than Behind the Laziness's self-healing passive."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Artemis",
+        "characterRole": "Warrior",
+        "score": 0.9,
+        "reason": "The SR base and +12% team Skill/Ultimate damage fit her ATK-scaled Storm Ultimate and Auto; +20% team Max HP also offsets some of her Ultimate's HP cost. It is broader than an ATK-only passive, though her below-50%-HP damage window is not improved directly."
+      },
+      {
+        "characterId": "4018",
+        "characterName": "Aphrodite",
+        "characterRole": "Warrior",
+        "score": 0.71,
+        "reason": "The SR base and team Max HP help survival, while +12% Skill/Ultimate damage can help her Ultimate. Her enhanced Ultimate is treated as Normal Attack damage, so do not assume the skill/Ultimate bonus improves that portion."
+      },
+      {
+        "characterId": "4039",
+        "characterName": "Nini",
+        "characterRole": "Warrior",
+        "score": 0.69,
+        "reason": "The SR base and team Max HP support survival, but much of Nini's Frost Burning mode damage is from Normal Attacks, which the +12% Skill/Ultimate bonus does not describe. Her lower-cost Ultimate still benefits from the team damage effect."
+      },
+      {
+        "characterId": "4041",
+        "characterName": "Apep",
+        "characterRole": "Warrior",
+        "score": 0.86,
+        "reason": "The SR base and unconditional +20% team Max HP reinforce Apep's tank role and HP-scaled effects; +12% team Skill/Ultimate damage helps her active attacks. Unlike Wrong Time of Appearance, this also benefits allies rather than relying on Apep's HP condition."
+      },
+      {
+        "characterId": "4034",
+        "characterName": "Pride - Lucifer",
+        "characterRole": "Warrior",
+        "score": 0.91,
+        "reason": "The SR base and +20% team Max HP strengthen her team-shielding role, while +12% team Skill/Ultimate damage supports her repeated Ultimate cycle. This offers broader team value than Pride or Tsundere?'s conditional normal-attack mitigation."
+      },
+      {
+        "characterId": "4029",
+        "characterName": "Keller",
+        "characterRole": "Warrior",
+        "score": 0.78,
+        "reason": "The SR base and team Max HP are useful, and +12% Skill/Ultimate damage helps her disruptive Ultimate. Her Normal-Attack damage remains a major part of the kit and is not covered by that damage bonus, so it trails the stronger skill/Ultimate fits."
+      },
+      {
+        "characterId": "4058",
+        "characterName": "Brynhild",
+        "characterRole": "Warrior",
+        "score": 0.89,
+        "reason": "The SR base and +20% team Max HP support her team, while +12% Skill/Ultimate damage matches her multi-leap Auto and execution Ultimate. Afternoon Waiting offers more relevant team offense/survival than its own Holy-damage bonus, which Brynhild cannot use."
+      },
+      {
+        "characterId": "4065",
+        "characterName": "Jenny",
+        "characterRole": "Warrior",
+        "score": 0.88,
+        "reason": "Team-support alternative: L1 grants all allies +20% Max HP and +12% Skill/Ultimate damage, with strong HP/DEF base stats. This helps her shield role and team but its 480 base ATK and lack of Crit/ATK passives trail 4016, 4039 and 4029 for personal DPS."
+      }
+    ]
+  },
+  {
+    "remembranceId": "8003",
+    "remembranceName": "Xmas Temptation",
+    "remembranceRole": "Attacker",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Saya",
+        "characterRole": "Attacker",
+        "score": 0.9,
+        "reason": "The SR base and unconditional +20% ATK/+18% CRIT Rate support Saya's single-target damage, with +24% Ultimate damage helping her burst. Her guide does not establish a debuff trigger, so the extra +24% damage requires team setup; it does not improve her Normal-Attack focus directly."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Tefnut",
+        "characterRole": "Attacker",
+        "score": 0.92,
+        "reason": "The SR base, ATK/CRIT bonuses and +24% Ultimate damage suit her DoT attacker's burst. The extra +24% damage requires a direct Normal/Skill/Ultimate hit against a debuffed or controlled target; her DoT ticks cannot trigger it, and DoT alone is not assumed to satisfy the target condition."
+      },
+      {
+        "characterId": "3012",
+        "characterName": "Behemoth",
+        "characterRole": "Attacker",
+        "score": 0.91,
+        "reason": "The SR base and ATK/CRIT bonuses help her Pursue-focused damage, while Ultimate damage benefits her own Ultimate. Pursue itself cannot trigger the extra +24% damage; a direct hit against a debuffed/controlled target is still required, so do not count her Marks as that condition without source support."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Merlin",
+        "characterRole": "Attacker",
+        "score": 0.94,
+        "reason": "The SR base, ATK/CRIT bonuses and +24% Ultimate damage match Merlin's marked-target burst. The extra +24% damage needs a direct hit on a debuffed/controlled target; his mark is not assumed to qualify, so that part depends on the target and team."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Hera",
+        "characterRole": "Attacker",
+        "score": 0.96,
+        "reason": "The SR base and unconditional offensive stats support her single-target Ultimate, with +24% Ultimate damage especially relevant to her burst. DoT ticks cannot trigger the extra +24% damage, and a direct hit still needs a debuffed/controlled target; her DoT is not presumed to meet that condition."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cynia",
+        "characterRole": "Attacker",
+        "score": 0.88,
+        "reason": "The SR base, ATK/CRIT bonuses and +24% Ultimate damage support her burst. Her listed kill-triggered setup does not establish a debuff, so the additional +24% damage depends on an ally or other qualifying target state."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Zeus",
+        "characterRole": "Attacker",
+        "score": 0.95,
+        "reason": "The SR base and +18% CRIT Rate suit her stack-built Ultimate, and +20% ATK/+24% Ultimate damage improve its direct hit. Pursue damage cannot trigger the conditional bonus, and its target must already be debuffed/controlled."
+      },
+      {
+        "characterId": "4020",
+        "characterName": "Odin",
+        "characterRole": "Attacker",
+        "score": 0.85,
+        "reason": "ATK and Ultimate damage can help Odin's burst, but his guide states that all his damage is DoT and cannot crit, limiting the direct value of CRIT Rate. DoT cannot trigger the extra damage effect; the conditional requires a qualifying direct hit on a debuffed/controlled target."
+      },
+      {
+        "characterId": "4019",
+        "characterName": "Hela",
+        "characterRole": "Attacker",
+        "score": 0.94,
+        "reason": "The SR base and ATK/CRIT bonuses support her Chaos damage and Ultimate, with the conditional damage potentially useful when a direct attack hits a debuffed/controlled target. Her mode's damage-reduction effect is not assumed to count as that condition."
+      },
+      {
+        "characterId": "8001",
+        "characterName": "Sigurd",
+        "characterRole": "Attacker",
+        "score": 0.95,
+        "reason": "The SR base and +20% ATK/+18% CRIT Rate suit his burst, and +24% Ultimate damage fits his enhanced Ultimate. The extra +24% damage is conditional on hitting a debuffed/controlled target; his kill/Dragon's Blood effects are not assumed to provide it."
+      },
+      {
+        "characterId": "4033",
+        "characterName": "Lust - Asmodeus",
+        "characterRole": "Attacker",
+        "score": 0.97,
+        "reason": "The SR base and offensive stats fit her single-target damage, and Armor Shatter lowers target DEF, giving later direct attacks a clear debuff setup for the conditional +24% damage. Pursue and DoT cannot trigger the effect themselves."
+      },
+      {
+        "characterId": "4052",
+        "characterName": "Set",
+        "characterRole": "Attacker",
+        "score": 0.89,
+        "reason": "The SR base, ATK/CRIT bonuses and Ultimate damage support her stack-based burst. The extra +24% damage still requires a direct hit on a debuffed/controlled target; Infernal Blaze stacks are not assumed to qualify."
+      },
+      {
+        "characterId": "4060",
+        "characterName": "Ootakemaru",
+        "characterRole": "Attacker",
+        "score": 0.96,
+        "reason": "The SR base and offensive stats support her Frost damage; her healing/shield-received reduction gives a relevant debuff setup for later direct hits and the conditional +24% damage. Pursue hits cannot trigger the bonus, despite her Pursue role."
+      },
+      {
+        "characterId": "8003",
+        "characterName": "Reina",
+        "characterRole": "Attacker",
+        "score": 0.98,
+        "reason": "Best overall fit: level 1 gives +20% ATK, +18% CRIT Rate and +24% Ultimate damage. Her first Ultimate applies Broken Seal before its main hit, and Auto applies it before damage; subsequent direct hits against that debuffed target can use the conditional +24% damage. Pursue/DoT cannot trigger it, so it is not treated as a universal buff."
       }
     ]
   }

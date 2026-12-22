@@ -1,0 +1,227 @@
+{
+  "characterId": "4065",
+  "name": "Jenny",
+  "generatedAt": "2026-12-22T11:41:40Z",
+  "version": 1,
+  "playstyle": "Storm-damage Warrior and hybrid DPS/support. Her Basic, Auto and two-strike Ultimate all deal ATK-scaled damage; Gale Hook also marks the farthest enemy for 7 seconds, increasing Storm damage taken, and Jenny's marked-target hits gain Storm RES Penetration. The Ultimate's second strike can interrupt an interruptible cast. Max HP supports her Basic healing and repeated self-shields, while the combo can share shields with allies, so HP is useful but should not displace ATK and Crit in a personal-DPS reference. The combo requires 2 Monochrome Realm or 2 Storm characters; it adds 25% Max HP and 20% Storm damage to Jenny. Its team DEF/Max-HP scaling is described as 7.5% per 50% ATK but ends with an ambiguous “up to 0.8% times” cap, so no maximum is assumed. Reference stats exclude all skill and combo effects.",
+  "skillPriority": [
+    {
+      "skill": "auto",
+      "priority": 1,
+      "reason": "Raises Gale Hook's damage from 240% to 440% ATK, Jenny's shield from 14% to 22% Max HP per grant, and Windmark's Storm-damage-taken increase from 30% to 50%. The mark lasts 7 seconds; its duration does not scale."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Each of its two strikes rises from 460% to 800% ATK. The second strike can interrupt an interruptible cast; leveling does not change that condition."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Increases Storm RES Penetration from 15 to 25 percentage points, but only on Jenny's hits against a Windmarked enemy."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Raises single-target damage from 60% to 110% ATK and self-healing on hit from 3% to 5% Max HP. This is useful sustain, but her skill and Ultimate offer more team utility."
+    },
+    {
+      "skill": "combo",
+      "priority": 5,
+      "reason": "Does not level. Requires 2 Monochrome Realm or 2 Storm characters; its ATK-based team-buff cap is ambiguous in the source, so do not claim a maximum."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 20971,
+    "atk": 3543,
+    "def": 1174,
+    "energyRecovery": 0.25,
+    "critRate": 66,
+    "critDamage": 136.4
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11640,
+      "atk": 1400,
+      "def": 1074,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
+    },
+    "talentMultipliers": {
+      "hp": 1.543939393939394,
+      "atk": 1.803225806451613,
+      "def": 1
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 3000
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 100
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 100
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 24
+      },
+      "slot4": {
+        "stat": "Storm Damage",
+        "value": 32
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 32
+      }
+    },
+    "runeSubstatsUsed": {
+      "note": "Two distinct +2 substats per rune; neither repeats its main. This is an optimistic reference, not a minimum build.",
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.6
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 7.2
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 14.4
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4016",
+      "source": "The World Seems to Stand Still passive level 1",
+      "bonuses": {
+        "ATK Rate": 24
+      }
+    },
+    "runeSetsUsed": [
+      {
+        "setId": "112",
+        "pieces": 4,
+        "permanentBonuses": {}
+      },
+      {
+        "setId": "102",
+        "pieces": 2,
+        "permanentBonuses": {
+          "Crit Rate": 6
+        }
+      }
+    ],
+    "notes": "A0 personal-DPS reference using The World Seems to Stand Still at level 1, 4 Anemos and 2 Beth. Calculate HP/ATK/DEF as (character minimum + remembrance base) × (maximum/minimum + equipment percentage points/100) + flat rune stats; only the final result is rounded. The remembrance's unconditional +24% ATK is included; its additional +24% all damage requires Jenny to be below 50% HP and is excluded. Beth's 2-piece +6% Crit Rate is included; its 4-piece Crit Damage requires HP above 80% and is not equipped. Anemos's 2-piece Storm damage bonus is not a supported base-stat field; its 4-piece Storm-damage stacks and target DEF reduction are conditional and excluded. The build prioritizes ATK and Crit while retaining only the flat HP main. Max HP supports her Basic healing and shields, but the project documentation describes a usual shield ceiling of about 30% of the recipient's Max HP; Jenny's individual skill text does not specify that cap, so do not invest HP to increase a shield already at its target's ceiling. All character skill and combo bonuses are excluded."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "Storm Damage",
+      "HP Rate",
+      "ATK Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Regular",
+    "A6": "Good"
+  }
+}

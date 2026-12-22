@@ -8621,7 +8621,7 @@
         "cooldown": 1.0
       },
       "passive": {
-        "name": "Cang Dong",
+        "name": "Azure Motion",
         "levels": {
           "1": "At the start of battle, all allies gain 1 stack of [Qi] every 5 seconds. Each stack of [Qi] increases healing received by 5%, shield received by 5%, damage dealt by 5%, and energy recovery efficiency by 2%, up to a maximum of 10 stacks.",
           "2": "At the start of battle, all allies gain 1 stack of [Qi] every 5 seconds. Each stack of [Qi] increases healing received by 5.6%, shield received by 5.6%, damage dealt by 5.6%, and energy recovery efficiency by 2.1%, up to a maximum of 10 stacks.",
@@ -11590,5 +11590,327 @@
     "isEvent": false,
     "expectedSteamReleaseDate": "2027-08-17T12:00:00Z",
     "createdAt": "2026-12-08T13:00:48.521146Z"
+  },
+  {
+    "id": "4065",
+    "name": "Jenny",
+    "element": "Storm",
+    "faction": "Monochrome Realm",
+    "role": "Warrior",
+    "rarity": "SR",
+    "image": "CharIcon_4065",
+    "baseStats": {
+      "min": {
+        "hp": 6600,
+        "atk": 620,
+        "def": 600,
+        "energyRecovery": 0.25,
+        "critRate": 0,
+        "critDamage": 50
+      },
+      "max": {
+        "hp": 10190,
+        "atk": 1118,
+        "def": 600,
+        "energyRecovery": 0.25,
+        "critRate": 0,
+        "critDamage": 50
+      }
+    },
+    "talents": {
+      "basic": {
+        "name": "Blade Shot",
+        "levels": {
+          "1": "Deals Storm damage equal to 60% of ATK to the targeted enemy. On hit, restores HP equal to 3% of own Max HP.",
+          "2": "Deals Storm damage equal to 65.6% of ATK to the targeted enemy. On hit, restores HP equal to 3.2% of own Max HP.",
+          "3": "Deals Storm damage equal to 71.1% of ATK to the targeted enemy. On hit, restores HP equal to 3.4% of own Max HP.",
+          "4": "Deals Storm damage equal to 76.7% of ATK to the targeted enemy. On hit, restores HP equal to 3.7% of own Max HP.",
+          "5": "Deals Storm damage equal to 82.2% of ATK to the targeted enemy. On hit, restores HP equal to 3.9% of own Max HP.",
+          "6": "Deals Storm damage equal to 87.8% of ATK to the targeted enemy. On hit, restores HP equal to 4.1% of own Max HP.",
+          "7": "Deals Storm damage equal to 93.3% of ATK to the targeted enemy. On hit, restores HP equal to 4.3% of own Max HP.",
+          "8": "Deals Storm damage equal to 98.9% of ATK to the targeted enemy. On hit, restores HP equal to 4.6% of own Max HP.",
+          "9": "Deals Storm damage equal to 104.4% of ATK to the targeted enemy. On hit, restores HP equal to 4.8% of own Max HP.",
+          "10": "Deals Storm damage equal to 110% of ATK to the targeted enemy. On hit, restores HP equal to 5% of own Max HP.",
+          "11": "Deals Storm damage equal to 115.6% of ATK to the targeted enemy. On hit, restores HP equal to 5.2% of own Max HP.",
+          "12": "Deals Storm damage equal to 121.1% of ATK to the targeted enemy. On hit, restores HP equal to 5.4% of own Max HP.",
+          "13": "Deals Storm damage equal to 126.7% of ATK to the targeted enemy. On hit, restores HP equal to 5.7% of own Max HP.",
+          "14": "Deals Storm damage equal to 132.2% of ATK to the targeted enemy. On hit, restores HP equal to 5.9% of own Max HP."
+        },
+        "cooldown": 2.0
+      },
+      "auto": {
+        "name": "Gale Hook",
+        "levels": {
+          "1": "Jenny gains a shield equal to 14% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 240% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 30%. Reapplying it refreshes its duration.",
+          "2": "Jenny gains a shield equal to 14.9% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 262.2% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 32.2%. Reapplying it refreshes its duration.",
+          "3": "Jenny gains a shield equal to 15.8% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 284.4% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 34.4%. Reapplying it refreshes its duration.",
+          "4": "Jenny gains a shield equal to 16.7% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 306.7% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 36.7%. Reapplying it refreshes its duration.",
+          "5": "Jenny gains a shield equal to 17.6% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 328.9% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 38.9%. Reapplying it refreshes its duration.",
+          "6": "Jenny gains a shield equal to 18.4% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 351.1% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 41.1%. Reapplying it refreshes its duration.",
+          "7": "Jenny gains a shield equal to 19.3% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 373.3% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 43.3%. Reapplying it refreshes its duration.",
+          "8": "Jenny gains a shield equal to 20.2% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 395.6% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 45.6%. Reapplying it refreshes its duration.",
+          "9": "Jenny gains a shield equal to 21.1% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 417.8% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 47.8%. Reapplying it refreshes its duration.",
+          "10": "Jenny gains a shield equal to 22% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 440% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 50%. Reapplying it refreshes its duration.",
+          "11": "Jenny gains a shield equal to 22.9% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 462.2% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 52.2%. Reapplying it refreshes its duration.",
+          "12": "Jenny gains a shield equal to 23.8% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 484.4% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 54.4%. Reapplying it refreshes its duration.",
+          "13": "Jenny gains a shield equal to 24.7% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 506.7% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 56.7%. Reapplying it refreshes its duration.",
+          "14": "Jenny gains a shield equal to 25.6% of her Max HP on cast and every 1.5s thereafter, up to 3 shields per cast. She deals Storm damage equal to 528.9% of ATK to the enemy farthest from her, pulls that enemy toward herself, and applies [Windmark] for 7s.\nA target with knockback immunity stays in place. It still takes damage and receives [Windmark]. Jenny gains her shield as usual.\n[Windmark] increases Storm damage the target takes by 58.9%. Reapplying it refreshes its duration."
+        },
+        "cooldown": 5.0
+      },
+      "ultimate": {
+        "name": "Heavensplit Pincer",
+        "levels": {
+          "1": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 460% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "2": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 497.8% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "3": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 535.6% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "4": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 573.3% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "5": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 611.1% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "6": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 648.9% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "7": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 686.7% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "8": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 724.4% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "9": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 762.2% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "10": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 800% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "11": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 837.8% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "12": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 875.6% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "13": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 913.3% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible.",
+          "14": "Strikes the enemy nearest to Jenny, then the enemy farthest from her. Each strike deals Storm damage equal to 951.1% of ATK. Both strikes can hit the same enemy.\nThe second strike can interrupt its target's current cast if that cast is interruptible."
+        },
+        "energyCost": 3.0,
+        "cooldown": 3.0
+      },
+      "passive": {
+        "name": "Follow the Wind",
+        "levels": {
+          "1": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 15% Storm RES Penetration.",
+          "2": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 16.1% Storm RES Penetration.",
+          "3": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 17.2% Storm RES Penetration.",
+          "4": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 18.3% Storm RES Penetration.",
+          "5": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 19.4% Storm RES Penetration.",
+          "6": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 20.6% Storm RES Penetration.",
+          "7": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 21.7% Storm RES Penetration.",
+          "8": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 22.8% Storm RES Penetration.",
+          "9": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 23.9% Storm RES Penetration.",
+          "10": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 25% Storm RES Penetration.",
+          "11": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 26.1% Storm RES Penetration.",
+          "12": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 27.2% Storm RES Penetration.",
+          "13": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 28.3% Storm RES Penetration.",
+          "14": "When Jenny hits an enemy with [Windmark] using a Normal Attack, Skill, or Ultimate, that hit gains 29.4% Storm RES Penetration."
+        }
+      },
+      "combo": {
+        "name": null,
+        "levels": {
+          "1": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "2": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "3": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "4": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "5": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "6": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "7": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "8": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "9": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "10": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "11": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "12": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "13": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast.",
+          "14": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Storm] characters:\nIncreases Jenny Max HP by 25% and her Storm damage by 20%.\nAt battle start, all allies gain 7.5% DEF and Max HP for every 50% ATK Jenny has, up to 0.8% times.\nEach time [Gale Hook] grants Jenny a shield, it also grants the other ally with the lowest current HP percentage a shield equal to 10% of Jenny Max HP. Triggers up to 3 times per cast."
+        }
+      }
+    },
+    "awakenings": [
+      {
+        "level": 1,
+        "description": "At the start of battle, the first Ultimate costs no Energy. Every 5 seconds in battle, gains a shield equal to 18% of own Max HP."
+      },
+      {
+        "level": 2,
+        "description": "Follow the Wind grants an additional 15 percentage points of Storm RES Penetration. Increases own ATK and Max HP by 20% each."
+      },
+      {
+        "level": 3,
+        "description": "Increases the level and level cap of Normal Attack, Skill, Ultimate and Passive by 2."
+      },
+      {
+        "level": 4,
+        "description": "Increases own Max HP by 25%."
+      },
+      {
+        "level": 5,
+        "description": "Increases the level and level cap of Normal Attack, Skill, Ultimate and Passive by 2."
+      },
+      {
+        "level": 6,
+        "description": "When Heavensplit Pincer hits an enemy with [Windmark], that hit gains 50% Ultimate damage and an additional 25 percentage points of Storm RES Penetration."
+      }
+    ],
+    "remembranceId": "4065",
+    "lore": "Jenny was accustomed to organizing everything into clear rules. She could always clearly explain what should and shouldn't be done, who should obey whom, and what punishment should be given for each mistake. For her subordinates, the most troublesome thing wasn't her anger, but that she never needed to. Just a glance from her calm eyes was enough to let them know that things weren't going to go well.",
+    "guide": "4065",
+    "releaseOrder": 46,
+    "isEvent": false,
+    "expectedSteamReleaseDate": "2027-08-24T12:00:00Z",
+    "createdAt": "2026-12-22T12:06:29.726078Z"
+  },
+  {
+    "id": "8003",
+    "name": "Reina",
+    "element": "Chaos",
+    "faction": "Safir",
+    "role": "Attacker",
+    "rarity": "SR",
+    "image": "CharIcon_8003",
+    "baseStats": {
+      "min": {
+        "hp": 5040,
+        "atk": 780,
+        "def": 474,
+        "energyRecovery": 0.25,
+        "critRate": 0,
+        "critDamage": 50
+      },
+      "max": {
+        "hp": 5040,
+        "atk": 1831,
+        "def": 474,
+        "energyRecovery": 0.25,
+        "critRate": 0,
+        "critDamage": 50
+      }
+    },
+    "talents": {
+      "basic": {
+        "name": "Shadow Edge",
+        "levels": {
+          "1": "Deals Chaos damage equal to 55% of ATK to the designated enemy.",
+          "2": "Deals Chaos damage equal to 60% of ATK to the designated enemy.",
+          "3": "Deals Chaos damage equal to 65% of ATK to the designated enemy.",
+          "4": "Deals Chaos damage equal to 70% of ATK to the designated enemy.",
+          "5": "Deals Chaos damage equal to 75% of ATK to the designated enemy.",
+          "6": "Deals Chaos damage equal to 80% of ATK to the designated enemy.",
+          "7": "Deals Chaos damage equal to 85% of ATK to the designated enemy.",
+          "8": "Deals Chaos damage equal to 90% of ATK to the designated enemy.",
+          "9": "Deals Chaos damage equal to 95% of ATK to the designated enemy.",
+          "10": "Deals Chaos damage equal to 100% of ATK to the designated enemy.",
+          "11": "Deals Chaos damage equal to 105% of ATK to the designated enemy.",
+          "12": "Deals Chaos damage equal to 110% of ATK to the designated enemy.",
+          "13": "Deals Chaos damage equal to 115% of ATK to the designated enemy.",
+          "14": "Deals Chaos damage equal to 120% of ATK to the designated enemy."
+        },
+        "cooldown": 2.0
+      },
+      "auto": {
+        "name": "Midnight Ribbon",
+        "levels": {
+          "1": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 275% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 105% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "2": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 300% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 112.8% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "3": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 325% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 120.6% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "4": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 350% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 128.3% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "5": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 375% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 136.1% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "6": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 400% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 143.9% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "7": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 425% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 151.7% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "8": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 450% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 159.4% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "9": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 475% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 167.2% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "10": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 500% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 175% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "11": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 525% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 182.8% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "12": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 550% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 190.6% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "13": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 575% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 198.3% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.",
+          "14": "Applies [Broken Seal] to the designated enemy, then deals Chaos damage equal to 600% of own ATK.\nWhile holding [Shift Hunt], casting this Skill consumes [Shift Hunt] and locks onto the enemy with the highest ATK. If that enemy survives the hit from this Skill, deals Chaos Pursue damage equal to 206.1% of own ATK to the same target.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds."
+        },
+        "cooldown": 5.0
+      },
+      "ultimate": {
+        "name": "Lightless Hunt",
+        "levels": {
+          "1": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 520% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 660% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 105% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 105% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "2": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 558.9% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 708.9% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 112.8% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 112.8% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "3": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 597.8% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 757.8% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 120.6% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 120.6% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "4": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 636.7% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 806.7% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 128.3% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 128.3% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "5": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 675.6% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 855.6% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 136.1% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 136.1% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "6": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 714.4% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 904.4% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 143.9% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 143.9% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "7": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 753.3% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 953.3% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 151.7% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 151.7% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "8": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 792.2% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 1002.2% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 159.4% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 159.4% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "9": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 831.1% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 1051.1% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 167.2% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 167.2% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "10": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 870% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 1100% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 175% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 175% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "11": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 908.9% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 1148.9% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 182.8% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 182.8% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "12": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 947.8% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 1197.8% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 190.6% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 190.6% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "13": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 986.7% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 1246.7% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 198.3% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 198.3% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds.",
+          "14": "At cast start, gains [Lightless Hunt], then deals chaos damage equal to 1025.6% of own ATK to the designated enemy.\nIf holding 2 [Night Bell] stacks at cast start, consumes both and gains 3 [Echo] stacks. The main hit deals chaos damage equal to 1295.6% of own ATK instead.\nThe first Ultimate locks onto the enemy with the highest ATK and removes [Absolute Defense] before its main hit. The first and any enhanced Ultimates apply [Broken Seal] to their target before the main hit.\nAfter the first Ultimate main hit, if the target survives at 55% HP or less, deals chaos Pursue damage equal to 206.1% of own ATK to that same enemy. Triggers once per battle.\nIf the conditions for the first Pursue are met, when the same enemy is still alive with 35% HP or less between 2 and 7 seconds after the main hit of the first Ultimate, deals chaos Pursue damage equal to 206.1% of own ATK to that enemy. This additional Pursue can trigger once per battle.\n[Lightless Hunt]: Increases ATK by 60% and Pursue damage by 50% for 6 seconds."
+        },
+        "energyCost": 3.0,
+        "cooldown": 3.0
+      },
+      "passive": {
+        "name": "Midnight Unsealing",
+        "levels": {
+          "1": "Increases own DEF Penetration Rate by 30%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 105% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "2": "Increases own DEF Penetration Rate by 31%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 112.8% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "3": "Increases own DEF Penetration Rate by 32%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 120.6% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "4": "Increases own DEF Penetration Rate by 33%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 128.3% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "5": "Increases own DEF Penetration Rate by 34%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 136.1% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "6": "Increases own DEF Penetration Rate by 35%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 143.9% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "7": "Increases own DEF Penetration Rate by 36%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 151.7% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "8": "Increases own DEF Penetration Rate by 37%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 159.4% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "9": "Increases own DEF Penetration Rate by 38%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 167.2% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "10": "Increases own DEF Penetration Rate by 39%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 175% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "11": "Increases own DEF Penetration Rate by 40%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 182.8% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "12": "Increases own DEF Penetration Rate by 41%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 190.6% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "13": "Increases own DEF Penetration Rate by 42%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 198.3% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds.",
+          "14": "Increases own DEF Penetration Rate by 43%. At the start of battle, gains 1 [Night Bell] stack.\nWhen own Normal Attack hits a target with [Broken Seal], gains 1 [Night Bell] stack, up to once every 3 seconds. Also gains 1 stack when an enemy receives a shield effect and has a shield afterward, up to once every 6 seconds per enemy.\nWhen own Normal Attack hits a target with [Broken Seal] while holding [Echo], consumes 1 [Echo] stack to deal Chaos Pursue damage equal to 206.1% of own ATK to that same target, up to once every 2 seconds.\nOn her first kill in each battle, gains [Shift Hunt] for 8 seconds.\nWhile at 60% HP or less, gains [Snow Veil] before the damage from an enemy Ultimate hit is resolved. Increases Damage Resistance by 18% for 4 seconds. Triggers once per battle.\n[Broken Seal]: Increases Pursue damage taken by 20% for 8 seconds.\n[Night Bell]: Up to 2 stacks.\n[Echo]: Up to 3 stacks for 6 seconds."
+        }
+      },
+      "combo": {
+        "name": null,
+        "levels": {
+          "1": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "2": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "3": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "4": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "5": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "6": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "7": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "8": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "9": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "10": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "11": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "12": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "13": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times.",
+          "14": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAt the start of battle, increases own ATK by 20% and CRIT Rate by 10%.\nIncreases own Normal Attack and Pursue damage by 5% for every 500 ATK, up to 8 times."
+        }
+      }
+    },
+    "awakenings": [
+      {
+        "level": 1,
+        "description": "Starts battle with 2 [Night Bell] stacks. The interval between gaining stacks from own Normal Attacks is reduced to 2 seconds."
+      },
+      {
+        "level": 2,
+        "description": "Increases the Pursue damage bonus from [Lightless Hunt] from 50% to 75%.\nIncreases own ATK by 20%."
+      },
+      {
+        "level": 3,
+        "description": "Increases Normal Attack, Skill, Ultimate and Passive levels and level caps by 2."
+      },
+      {
+        "level": 4,
+        "description": "Increases own CRIT DMG by 30%.\nWhen casting an Ultimate, gains a shield equal to 20% of own Max HP. Shields stack up to the shield cap and remain until depleted or the battle ends.\nWhile [Lightless Hunt] is active, damage taken is reduced by 25%."
+      },
+      {
+        "level": 5,
+        "description": "Increases Normal Attack, Skill, Ultimate and Passive levels and level caps by 2."
+      },
+      {
+        "level": 6,
+        "description": "Increases own Chaos Resistance Penetration by 30%. When a Pursue triggered by [Echo] hits, gains 1 [Hunting Moon] stack.\n[Hunting Moon]: Increases CRIT DMG by 6% per stack, up to 5 stacks for 8 seconds."
+      }
+    ],
+    "remembranceId": "8003",
+    "lore": "Reina and you have been inseparable playmates since childhood. As children, she was a lively, mischievous girl who often dragged you around and loved to tease you. As she grew older, Reina blossomed into a beautiful and stylish blonde bombshell, quite popular among her peers. However, no matter how many friends she had around her, she always preferred to talk to you first and share anything interesting with you. For Reina, you were an integral part of her life.",
+    "guide": "8003",
+    "releaseOrder": 47,
+    "isEvent": true,
+    "expectedSteamReleaseDate": "2027-08-31T12:00:00Z",
+    "createdAt": "2026-12-22T12:06:29.726092Z"
   }
 ]
