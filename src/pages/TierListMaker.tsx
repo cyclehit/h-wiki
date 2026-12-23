@@ -503,7 +503,7 @@ export default function TierListMaker() {
     <div className="page tier-maker-page">
       <header className="tier-page-heading">
         <div>
-          <span className="eyebrow">{t('game.tools')}</span>
+          <span className="eyebrow">{t('common.zoneNova')}</span>
           <h1>{t('tierMaker.title')}</h1>
           <p className="page-intro">{t('tierMaker.subtitle')}</p>
         </div>

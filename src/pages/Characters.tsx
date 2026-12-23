@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Search } from 'lucide-react'
+import { MoveHorizontal, Search, SlidersHorizontal, Users } from 'lucide-react'
 import SortableHeader from '../components/SortableHeader'
 import { characters } from '../data/zone-nova'
 import type { Character, SortDirection } from '../types'
@@ -80,30 +80,43 @@ export default function Characters() {
   }
 
   return (
-    <div className="page">
-      <span className="eyebrow">{t('common.zoneNova')}</span>
-      <h1>{t('game.characters')}</h1>
-      <div className="toolbar">
-        <label className="search-box"><Search size={17} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder={t('common.search')} /></label>
-        <select value={element} onChange={(event) => setElement(event.target.value)}>
-          <option value="">{t('common.allElements')}</option>
-          {[...new Set(chars.map((item) => item.element))].map((item) => <option key={item}>{item}</option>)}
-        </select>
-        <select value={role} onChange={(event) => setRole(event.target.value)}>
-          <option value="">{t('common.allRoles')}</option>
-          {[...new Set(chars.map((item) => item.role))].map((item) => <option key={item}>{item}</option>)}
-        </select>
-        <select value={faction} onChange={(event) => setFaction(event.target.value)}>
-          <option value="">{t('common.allFactions')}</option>
-          {[...new Set(chars.map((item) => item.faction))].map((item) => <option key={item}>{item}</option>)}
-        </select>
-        <select value={rarity} onChange={(event) => setRarity(event.target.value)}>
-          <option value="">{t('common.allRarities')}</option>
-          {[...new Set(chars.map((item) => item.rarity))].map((item) => <option key={item}>{item}</option>)}
-        </select>
-        {(search || element || role || faction || rarity) && <button className="clear-button" onClick={() => { setSearch(''); setElement(''); setRole(''); setFaction(''); setRarity('') }}>{t('common.clear')}</button>}
-      </div>
-      <div className="data-table-wrap">
+    <div className="page database-page">
+      <header className="tier-page-heading">
+        <div>
+          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <h1>{t('game.characters')}</h1>
+          <p className="page-intro">{t('database.charactersDescription')}</p>
+        </div>
+        <span className="tier-page-emblem" aria-hidden="true"><Users size={30} /></span>
+      </header>
+      <section className="database-filters" aria-label={t('common.filters')}>
+        <div className="database-filter-heading">
+          <span><SlidersHorizontal size={16} aria-hidden="true" />{t('common.filters')}</span>
+          <span className="database-count" aria-live="polite">{t('database.results', { count: sorted.length })}</span>
+        </div>
+        <div className="toolbar">
+          <label className="search-box"><Search size={17} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder={t('common.search')} aria-label={t('common.search')} /></label>
+          <select value={element} onChange={(event) => setElement(event.target.value)} aria-label={t('common.element')}>
+            <option value="">{t('common.allElements')}</option>
+            {[...new Set(chars.map((item) => item.element))].map((item) => <option key={item}>{item}</option>)}
+          </select>
+          <select value={role} onChange={(event) => setRole(event.target.value)} aria-label={t('common.role')}>
+            <option value="">{t('common.allRoles')}</option>
+            {[...new Set(chars.map((item) => item.role))].map((item) => <option key={item}>{item}</option>)}
+          </select>
+          <select value={faction} onChange={(event) => setFaction(event.target.value)} aria-label={t('common.faction')}>
+            <option value="">{t('common.allFactions')}</option>
+            {[...new Set(chars.map((item) => item.faction))].map((item) => <option key={item}>{item}</option>)}
+          </select>
+          <select value={rarity} onChange={(event) => setRarity(event.target.value)} aria-label={t('common.rarity')}>
+            <option value="">{t('common.allRarities')}</option>
+            {[...new Set(chars.map((item) => item.rarity))].map((item) => <option key={item}>{item}</option>)}
+          </select>
+          {(search || element || role || faction || rarity) && <button className="clear-button" onClick={() => { setSearch(''); setElement(''); setRole(''); setFaction(''); setRarity('') }}>{t('common.clear')}</button>}
+        </div>
+      </section>
+      <p className="database-scroll-hint"><MoveHorizontal size={15} aria-hidden="true" />{t('database.scrollHint')}</p>
+      <div className="data-table-wrap" role="region" aria-label={t('game.characters')} tabIndex={0}>
         <table className="data-table character-table">
           <thead><tr>
             <SortableHeader label={t('game.characters')} sortKey="name" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
@@ -121,7 +134,7 @@ export default function Characters() {
           <tbody>
             {sorted.map((char) => (
               <tr key={char.id}>
-                <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><DataImage image={char.image} type="character" variant="s" alt="" /><span>{char.name}<small>{char.role}</small></span></Link></td>
+                <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><DataImage image={char.image} type="character" variant="s" alt="" /><span>{char.name}<small className="database-role"><img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />{char.role}</small></span></Link></td>
                 <td>{char.element}</td>
                 <td><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>{char.isEvent && <span className="event-tag">{t('common.event')}</span>}</td>
                 <td>{char.faction}</td>
@@ -134,7 +147,7 @@ export default function Characters() {
                 <td>{char.releaseOrder}</td>
               </tr>
             ))}
-            {sorted.length === 0 && <tr><td className="no-results" colSpan={11}>{t('common.noResults')}</td></tr>}
+            {sorted.length === 0 && <tr><td className="no-results" colSpan={11}><span>{t('common.noResults')}</span></td></tr>}
           </tbody>
         </table>
       </div>

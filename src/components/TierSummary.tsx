@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { Trophy } from 'lucide-react'
 import { tierList } from '../data/zone-nova'
 
 type TierCategory = keyof typeof tierList
@@ -9,7 +10,7 @@ export default function TierSummary({ id, type }: { id: string; type: 'character
 
   return (
     <section className="tier-summary" aria-label={t('game.tier')}>
-      <strong>{t('game.tier')}</strong>
+      <strong><Trophy size={16} aria-hidden="true" />{t('game.tier')}</strong>
       {categories.map((category) => {
         const rank = tierList[category]
           .flatMap(({ ranks }) => Object.entries(ranks))

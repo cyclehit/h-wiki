@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
+import { ArrowLeft, BookOpen, Info } from 'lucide-react'
 import { characters, remembrances } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
@@ -53,26 +54,29 @@ export default function CharacterDetail() {
   const remembrance = remems.find((item) => item.id === char.remembranceId)
 
   return (
-    <div className="page detail-page">
-      <Link className="back-link" to="/zone-nova/characters">← {t('common.back')}</Link>
+    <div className="page detail-page character-detail-page">
+      <Link className="back-link" to="/zone-nova/characters"><ArrowLeft size={15} aria-hidden="true" />{t('common.back')}</Link>
       <header className="character-header">
         <DataImage image={char.image} type="character" alt={char.name} />
-        <div>
-          <span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>
-          {char.isEvent && <span className="event-tag">{t('common.event')}</span>}
+        <div className="detail-hero-copy">
+          <span className="eyebrow">{t('common.zoneNova')}</span>
           <h1>{char.name}</h1>
+          <div className="detail-hero-badges">
+            <span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>
+            {char.isEvent && <span className="event-tag">{t('common.event')}</span>}
+          </div>
         </div>
       </header>
       <div className="attribute-bar">
         <div><small>{t('common.element')}</small><strong>{char.element}</strong></div>
         <div><small>{t('common.faction')}</small><strong>{char.faction}</strong></div>
-        <div><small>{t('common.role')}</small><strong>{char.role}</strong></div>
+        <div><small>{t('common.role')}</small><strong className="detail-role"><img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />{char.role}</strong></div>
         <div><small>{t('common.rarity')}</small><strong>{char.rarity}</strong></div>
       </div>
       <TierSummary id={char.id} type="character" />
       <div className="tabs">
-        <button className={tab === 'information' ? 'active' : ''} onClick={() => selectTab('information')}>{t('common.information')}</button>
-        <button className={tab === 'guide' ? 'active' : ''} onClick={() => selectTab('guide')}>{t('common.guide')}</button>
+        <button type="button" aria-pressed={tab === 'information'} className={tab === 'information' ? 'active' : ''} onClick={() => selectTab('information')}><Info size={16} aria-hidden="true" />{t('common.information')}</button>
+        <button type="button" aria-pressed={tab === 'guide'} className={tab === 'guide' ? 'active' : ''} onClick={() => selectTab('guide')}><BookOpen size={16} aria-hidden="true" />{t('common.guide')}</button>
       </div>
       {tab === 'guide' ? (
         <section className="detail-section guide-empty">
