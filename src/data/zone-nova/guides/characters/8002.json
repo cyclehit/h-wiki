@@ -3,7 +3,7 @@
   "name": "Mila",
   "generatedAt": "2026-12-21T19:08:52Z",
   "version": 5,
-  "playstyle": "Chaos support who marks enemies, reduces their DEF and increases their damage taken, while providing team healing, shields, damage buffs and limited energy recovery. Her ultimate boosts team Ultimate damage and resistance penetration. With 2 Safir or 2 Chaos characters, her combo strengthens team HP, Ultimate damage and received shields at 1,300, 2,600 and 3,900 ATK at battle start. Aim for 2,600 first; pursue 3,900 without sacrificing too much survivability. HP strengthens her shields; her passive healing scales with each attacker's own Max HP. Try 4 Harmonia + 2 Epsilon with Spooky Soup; 4 Epsilon is an alternative for team damage. The stat targets below assume two distinct +2 substats per rune and Spooky Soup at passive level 1. Harmonia's temporary ATK and the combo's conditional HP are excluded.",
+  "playstyle": "Chaos support who marks enemies, reduces their DEF and increases their damage taken, while providing team healing, shields and damage buffs. Full Load restores team energy at most three times per battle. Her Ultimate boosts team Ultimate damage and resistance penetration. With 2 Safir or 2 Chaos characters, her combo strengthens team HP, Ultimate damage and received shields at 1,300, 2,600 and 3,900 battle-start ATK. The 4 Harmonia + 2 Epsilon reference with Spooky Soup reaches 3,948 ATK including Harmonia's equipped 50%, which decays in combat. HP strengthens her shields; passive healing scales with the attacker's own Max HP. Trade ATK for HP if survival is more important, or use 4 Epsilon for team damage. The reference assumes two distinct +2 substats per rune and Spooky Soup level 1.",
   "skillPriority": [
     {
       "skill": "passive",
@@ -32,9 +32,9 @@
     }
   ],
   "recommendedStats": {
-    "hp": 33840,
-    "atk": 3049,
-    "def": 2271,
+    "hp": 31152,
+    "atk": 3948,
+    "def": 2098,
     "energyRecovery": 0.25,
     "critRate": 0,
     "critDamage": 50
@@ -71,7 +71,7 @@
         "value": 32
       },
       "slot4": {
-        "stat": "HP Rate",
+        "stat": "ATK Rate",
         "value": 32
       },
       "slot5": {
@@ -132,15 +132,15 @@
         },
         {
           "slot": 4,
-          "stat": "ATK Rate",
+          "stat": "HP Rate",
           "upgrades": 2,
           "value": 9.6
         },
         {
           "slot": 4,
-          "stat": "DEF Rate",
+          "stat": "ATK",
           "upgrades": 2,
-          "value": 14.4
+          "value": 30
         },
         {
           "slot": 5,
@@ -172,7 +172,7 @@
         "permanentAtkPercent": 8
       }
     ],
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Harmonia [Support Boost] + 2-piece Epsilon [Attack]. This reference has 3,049 ATK: it clears the 2,600 combo threshold but not 3,900. Harmonia's temporary opening ATK and transfer, combo HP, and conditional Full Load are excluded; their timing relative to the combo is not established."
+    "notes": "A0 reference with Spooky Soup level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Spooky Soup's unconditional 24% HP is included; its debuffed-target team buff and shield are conditional. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 3,948 pre-battle ATK versus 3,348 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Mila's stats. The reference reaches all three 1,300-ATK combo increments. Slot 4 HP Rate gives more shield strength but would miss the 3,900 threshold with the previous substats."
   },
   "runeMainStats": {
     "slot0": [
@@ -190,8 +190,8 @@
       "DEF Rate"
     ],
     "slot4": [
-      "HP Rate",
       "ATK Rate",
+      "HP Rate",
       "DEF Rate"
     ],
     "slot5": [
@@ -203,9 +203,9 @@
   "runeSubStatsPriority": [
     "ATK Rate",
     "HP Rate",
-    "DEF Rate",
     "ATK",
-    "HP"
+    "HP",
+    "DEF Rate"
   ],
   "investmentNotes": {
     "A0": "Good",

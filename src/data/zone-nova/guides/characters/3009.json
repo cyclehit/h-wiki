@@ -3,7 +3,7 @@
   "name": "Zashiki-warashi",
   "generatedAt": "2026-12-21T19:08:52Z",
   "version": 5,
-  "playstyle": "Blaze support whose auto grants team ATK capped by her initial ATK, while her Ultimate boosts team damage and her passive buffs the highest-ATK ally. Invest in ATK for the auto cap, then HP and DEF. Her combo needs 2 Heikyo Castle or 2 Blaze characters. Try 4 Harmonia + 2 Epsilon with Unholy Alliance; 4 Epsilon offers team damage instead. The stat targets use Unholy Alliance at passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "playstyle": "Blaze support whose Auto grants team ATK capped by her initial ATK, while her Ultimate boosts team damage and her passive buffs the highest-ATK ally. Invest in ATK for the Auto cap, then HP and DEF. Her combo needs 2 Heikyo Castle or 2 Blaze characters. The 4 Harmonia + 2 Epsilon reference uses Unholy Alliance at passive level 1 and reaches 4,030 pre-battle ATK including Harmonia's opening bonus; 4 Epsilon offers team damage instead. The reference uses two distinct +2 substats per rune; Harmonia's 4-piece ATK decays during combat.",
   "skillPriority": [
     {
       "skill": "auto",
@@ -33,7 +33,7 @@
   ],
   "recommendedStats": {
     "hp": 31094,
-    "atk": 3480,
+    "atk": 4030,
     "def": 1666,
     "energyRecovery": 0.25,
     "critRate": 0,
@@ -178,7 +178,7 @@
         }
       }
     ],
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Temporary, stacking and conditional effects, including Harmonia's opening ATK and transfer, are excluded. Teamwide unconditional remembrance stats are assumed to apply to the wearer."
+    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 4,030 pre-battle ATK versus 3,480 without the latter. The 50% decays by 5% every 5 seconds in combat; the Supporter transfer is to another ally and is excluded from her own stats. Her Auto cap uses her initial ATK; its benefit depends on the allies' ATK."
   },
   "runeMainStats": {
     "slot0": [

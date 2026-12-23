@@ -351,8 +351,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.32,
-        "reason": "Base ATK 600 -> 1,000 (x1.67) and HP 6,000 -> 10,000 (x1.67); -200 ATK and -2,000 HP vs the best Supporter remembrance. Passive (Lv1-5): team damage +10-20% (unconditional team damage buff)."
+        "score": 0.42,
+        "reason": "Budget option with unconditional team damage +10% at level 1; its lower base ATK and HP make the combo threshold and survival harder than SR alternatives."
       },
       {
         "characterId": "4040",
@@ -932,8 +932,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.38,
-        "reason": "Budget option with team Skill damage and personal ATK, which can help reach a battle-start combo threshold. Its base stats are lower than SR alternatives."
+        "score": 0.54,
+        "reason": "Budget option with personal ATK +12% and team Skill damage +12% at level 1. Its ATK can help combo thresholds, but lower base stats than SR options make the threshold and survival harder."
       },
       {
         "characterId": "4040",
@@ -1835,8 +1835,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.47,
-        "reason": "Budget team damage buff after Mila's Ultimate, with a chance of extra team Crit Damage. Uptime depends on the team's energy and rotation."
+        "score": 0.62,
+        "reason": "Budget team damage buff after Mila's Ultimate, with a 50% chance of extra team Crit Damage. Uptime depends on shared energy and rotation; lower base stats than SR options affect the combo and survival."
       },
       {
         "characterId": "4040",
@@ -2367,8 +2367,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.82,
-        "reason": "Personal ATK can help reach a combo threshold, and the team Ultimate damage buff supports burst rotations. Its five-second uptime depends on when Mila casts."
+        "score": 0.83,
+        "reason": "Personal ATK +24% can help reach a combo threshold, and the five-second team Ultimate damage buff supports burst rotations. Its coverage depends on shared energy and when Mila casts."
       },
       {
         "characterId": "4031",
@@ -3130,7 +3130,7 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.83,
+        "score": 0.85,
         "reason": "A permanent team damage buff is useful in offensive teams; the additional Pursue damage requires suitable allies. Mila's three-energy Ultimate cannot activate the eight-energy effect."
       },
       {
@@ -3788,7 +3788,7 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.9,
+        "score": 0.87,
         "reason": "Strong offensive alternative with permanent team damage and Normal Attack damage bonuses. The team ATK buff requires five Normal Attack hits from Mila, so uptime depends on her actual attack cadence."
       },
       {
@@ -3851,8 +3851,8 @@
         "characterId": "4057",
         "characterName": "Medusa",
         "characterRole": "Healer",
-        "score": 0.89,
-        "reason": "The 24% Max HP strengthens Medusa's HP-based shields and survival; the Healing increase is secondary to that stat synergy."
+        "score": 0.77,
+        "reason": "Personal HP helps Medusa survive and the healing bonuses support her recovery. Her team shields scale with each recipient's own HP, not Medusa's, so the personal HP bonus should not be treated as directly increasing those shields."
       },
       {
         "characterId": "4028",
@@ -4684,8 +4684,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.51,
-        "reason": "Base ATK 600 -> 1,200 (x2.00) and HP 6,000 -> 12,000 (x2.00), the highest available for Supporters. Passive (Lv1-5): ATK, DEF and HP +18-30% (all-round stat boost for the buffer). Situational: team Energy Gain Efficiency +10-18% per Normal Attack (4 stacks, 5 s) if the wearer is Holy (Mila is Chaos, not Holy, so it never triggers)."
+        "score": 0.77,
+        "reason": "Personal ATK, DEF and HP +18% at level 1 help Mila's combo, survival and HP-based shields. The Normal Attack energy-efficiency effect requires a Holy wearer, so it does not activate on Chaos Mila."
       },
       {
         "characterId": "4001",
@@ -5118,8 +5118,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.62,
-        "reason": "Personal ATK can help reach a combo threshold. Allied Ultimate hits grant temporary Energy Recovery and Brilliance; the team damage bonus depends on accumulating stacks within their duration."
+        "score": 0.79,
+        "reason": "Personal ATK can help reach a combo threshold. Allied Ultimate hits grant temporary Energy Recovery and Brilliance; the team damage bonus depends on accumulating enough stacks within their duration."
       },
       {
         "characterId": "4055",
@@ -5601,8 +5601,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.65,
-        "reason": "Base ATK 600 -> 1,200 (x2.00) and HP 6,000 -> 12,000 (x2.00), the highest available for Supporters. Passive (Lv1-5): team ATK and DEF +16-32% (team-wide stats, always on); team max HP +2-6% per skill use (up to 10 stacks)."
+        "score": 0.81,
+        "reason": "Team ATK and DEF +16% at level 1 help damage and survival; skill uses add team HP up to 10 stacks. More initial ATK can help her combo, but the ordering of simultaneous team effects is not established."
       },
       {
         "characterId": "4040",
@@ -6239,7 +6239,7 @@
         "characterName": "Bors",
         "characterRole": "Supporter",
         "score": 0.96,
-        "reason": "Signature. Team ATK, DEF and HP; the wearer's skill uses add team HP and reduce skill cooldowns. Her signature boosts all three team stats and adds HP and cooldown benefits; she can also be built as a DPS or sustain support."
+        "reason": "Signature: team ATK, DEF and HP plus skill-triggered HP and cooldown benefits suit Bors's support role. The 4 Harmonia reference has 3,872 pre-battle ATK including the unconditional wearer bonus; it remains below 4,500 if the combo counts her ATK, whose owner the source does not specify."
       },
       {
         "characterId": "4025",
@@ -6252,8 +6252,8 @@
         "characterId": "8002",
         "characterName": "Mila",
         "characterRole": "Supporter",
-        "score": 0.86,
-        "reason": "Team ATK, DEF and HP support both combo thresholds and survival. Skill uses add team HP and reduce skill cooldowns, making this a strong defensive alternative."
+        "score": 0.9,
+        "reason": "Team ATK, DEF and HP support damage and survival, while skill uses add team HP and reduce cooldowns. The ATK could help her combo, but the ordering of simultaneous opening team effects is not established."
       },
       {
         "characterId": "4040",
@@ -6274,14 +6274,14 @@
         "characterName": "Sharin",
         "characterRole": "Supporter",
         "score": 0.97,
-        "reason": "Team ATK, DEF and HP plus skill-triggered HP and cooldown bonuses support Sharin's mixed offensive and defensive role."
+        "reason": "Team ATK, DEF and HP plus skill-triggered HP and cooldown bonuses support Sharin's mixed role. Her 4 Harmonia reference includes the unconditional wearer bonuses and reaches 4,381 pre-battle ATK, above the 4,000 combo cap if her own ATK is counted; the source does not specify its owner."
       },
       {
         "characterId": "3009",
         "characterName": "Zashiki-warashi",
         "characterRole": "Supporter",
         "score": 0.96,
-        "reason": "Team ATK, DEF and HP plus skill-triggered HP and cooldown bonuses support both Zashiki-warashi and her team. Its SR base stats also raise her initial ATK compared with Sleep Treasure."
+        "reason": "Team ATK, DEF and HP plus skill-triggered HP and cooldown bonuses support Zashiki-warashi and her team. Its SR base and unconditional ATK contribute to the 4,030 initial ATK in her Harmonia reference and to her Auto's initial-ATK cap."
       },
       {
         "characterId": "4015",
@@ -6841,7 +6841,7 @@
         "characterName": "Zashiki-warashi",
         "characterRole": "Supporter",
         "score": 0.64,
-        "reason": "Personal HP and a conditional team shield support survival; its damage buff requires the wearer to hit an already-debuffed enemy with a Skill or Ultimate."
+        "reason": "Personal HP supports survival, but Zashiki-warashi's Auto and Ultimate buff allies without hitting enemies, so their casts do not trigger Sweet Aftertaste. Her Basic does not meet the stated Skill or Ultimate condition."
       },
       {
         "characterId": "4001",
@@ -7009,7 +7009,7 @@
         "characterName": "Gaia",
         "characterRole": "Healer",
         "score": 0.85,
-        "reason": "Base HP/ATK/DEF 6,000/600/600 (HP -300, ATK +20, DEF +15 vs A Smile to Topple Cities). L1 passive: wearer ATK +20%, allies Max HP/DEF +20%; skill/Ultimate casts build persistent team damage reduction stacks. This kit benefits from the ATK and team HP/DEF bonuses; Restful Sleep stacks ramp only when skills/Ultimates are cast. Gaia's periodic healing and team HP cap scale with her own Max HP."
+        "reason": "The level-1 passive grants the wearer ATK +20% and allies Max HP/DEF +20%; Skill and Ultimate casts build team damage-reduction stacks. Gaia benefits from team HP and DEF, but her periodic healing and team HP cap scale with her own Max HP, not ATK. Stack buildup depends on casts."
       }
     ]
   },

@@ -171,14 +171,14 @@
         "effect": "HP increases by 8%"
       },
       "fourPiece": {
-        "runeSetId": "106",
-        "runeSetName": "Poki [Def]",
-        "effect": "Shield effect increases by 20%",
-        "twoPieceEffect": "Defense increases by 12%"
+        "runeSetId": "110",
+        "runeSetName": "Kappa [Energy]",
+        "effect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled.",
+        "twoPieceEffect": "Defense increased by 12%"
       },
-      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects."
+      "note": "Kappa's 4-piece Energy effect disables other 4-piece Daleth effects in the team."
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Poki [Def] + 2-piece Zane [HP]. HP/DEF improve Gaia's HP-scaled support and survival; extra Healing Bonus is secondary. Temporary team HP increases are excluded from the HP entry used for her Ultimate cap."
+    "notes": "A0 reference with A Smile to Topple Cities level 1, 4 Kappa and 2 Zane. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Kappa's four-piece increases team energy gain efficiency for the first 10 seconds, does not alter Energy Recovery, and disables other Daleth four-piece effects. Its DEF and Zane's HP preserve the previous reference stats while replacing Poki, whose shield bonus has no direct shield in Gaia's kit. The remembrance's Healing Bonus is not a base stat; the extra bonus for healing within one second is conditional."
   },
   "runeMainStats": {
     "slot0": [

@@ -3,7 +3,7 @@
   "name": "Bors",
   "generatedAt": "2026-12-21T19:08:52Z",
   "version": 5,
-  "playstyle": "Blaze hybrid support with team ATK and damage buffs, defensive buffs for high-DEF allies, opening energy and team sustain from Berserk Blood. Her Avalon/Blaze combo has six 750-ATK increments, up to 4,500 ATK. Try 4 Harmonia + 2 Epsilon, or trade ATK for HP/DEF to survive; 4 Epsilon favors team damage. A1 gives a free first Ultimate and team regeneration. A separate DPS build can use Crit and Blaze damage. Stat targets use Unholy Alliance at passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "playstyle": "Blaze hybrid support with team ATK and damage buffs, defensive buffs for high-DEF allies, opening energy and team sustain from Berserk Blood. Her Avalon/Blaze combo has six 750-ATK increments, up to 4,500 ATK; the source does not specify whose ATK is counted. The 4 Harmonia + 2 Epsilon reference with Unholy Alliance level 1 has 3,872 pre-battle ATK including Harmonia's decaying opening bonus. Trade ATK for HP/DEF to survive, or use 4 Epsilon for team damage. A1 gives a free first Ultimate and team regeneration. A separate DPS build can use Crit and Blaze damage.",
   "skillPriority": [
     {
       "skill": "ultimate",
@@ -33,7 +33,7 @@
   ],
   "recommendedStats": {
     "hp": 32880,
-    "atk": 3272,
+    "atk": 3872,
     "def": 2290,
     "energyRecovery": 0.25,
     "critRate": 0,
@@ -178,7 +178,7 @@
         }
       }
     ],
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Harmonia [Support Boost] + 2-piece Epsilon [Attack]. Harmonia's temporary opening ATK and transfer are excluded; unconditional remembrance stats are included for the wearer."
+    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 3,872 pre-battle ATK versus 3,272 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Bors's stats. If the combo counts Bors's ATK, the reference reaches five 750-ATK increments, not the 4,500 cap; the source does not specify the ATK owner."
   },
   "runeMainStats": {
     "slot0": [

@@ -265,7 +265,7 @@
         "characterId": "8002",
         "characterName": "Mila",
         "score": 0.15,
-        "reason": "Alpha [Attack]: Low priority for Supporter."
+        "reason": "Two-piece ATK helps the combo but is available from several sets; the four-piece Normal Attack bonus improves only her personal Normal Attack damage, not her team support."
       },
       {
         "characterId": "3002",
@@ -1519,7 +1519,7 @@
         "characterId": "8002",
         "characterName": "Mila",
         "score": 0.74,
-        "reason": "Four pieces grant one energy at battle start.; Kappa has a stated interaction with four-piece Daleth."
+        "reason": "Four pieces provide one immediate team energy, useful for the opening; a Kappa four-piece on the team disables this effect. Whether the two-piece Healing Bonus affects her passive's attacker-based healing is not established."
       },
       {
         "characterId": "3003",
@@ -1891,7 +1891,7 @@
         "characterId": "8002",
         "characterName": "Mila",
         "score": 0.89,
-        "reason": "Two pieces help with battle-start ATK thresholds; four add team damage after an Ultimate. Identical four-piece effects do not stack."
+        "reason": "Two pieces help reach battle-start ATK thresholds alongside Harmonia; four grant team damage for 10 seconds after an Ultimate. Uptime depends on energy and rotation, and identical four-piece effects do not stack."
       },
       {
         "characterId": "3001",
@@ -2161,7 +2161,7 @@
         "characterId": "4037",
         "characterName": "Lavinia",
         "score": 0.87,
-        "reason": "Epsilon's 2-piece ATK +8% supports Lavinia's ATK scaling/combo; its 4-piece adds team damage after an Ultimate. This offers more offensive utility than extra healing."
+        "reason": "Two-piece ATK supports Lavinia's ATK-scaled healing and damage, but her combo threshold uses Crit Rate rather than ATK. Four pieces add non-stacking team damage after an Ultimate; uptime depends on rotation."
       },
       {
         "characterId": "4038",
@@ -2221,7 +2221,7 @@
         "characterId": "4012",
         "characterName": "Gaia",
         "score": 0.82,
-        "reason": "Epsilon's 2-piece ATK +8% supports Gaia's ATK scaling/combo; its 4-piece adds team damage after an Ultimate. This offers more offensive utility than extra healing."
+        "reason": "Four pieces add team damage after an Ultimate, with uptime dependent on rotation. The two-piece ATK does not improve Gaia's HP-scaled healing or HP-based combo; consider Kappa for opening energy and Zane for HP."
       },
       {
         "characterId": "4063",
@@ -2358,20 +2358,20 @@
       {
         "characterId": "3008",
         "characterName": "Yuki-onna",
-        "score": 0.8,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Yuki-onna's protection rather than adding surplus healing."
+        "score": 0.6,
+        "reason": "Two-piece DEF helps Yuki-onna survive, but her base kit does not grant shields. Four-piece value depends on shields from other sources and how the unspecified shield effect applies."
       },
       {
         "characterId": "4011",
         "characterName": "Joan of Arc",
-        "score": 0.82,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Joan of Arc's protection rather than adding surplus healing."
+        "score": 0.6,
+        "reason": "Two-piece DEF helps Joan survive, but her base kit does not grant shields. Four-piece value depends on shields from other sources and how the unspecified shield effect applies."
       },
       {
         "characterId": "4028",
         "characterName": "Jorogumo",
-        "score": 0.81,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Jorogumo's protection rather than adding surplus healing."
+        "score": 0.6,
+        "reason": "Two-piece DEF helps Jorogumo survive. Her base kit does not grant shields; A6 adds a shield, but the four-piece effect's application to shields granted to allies is not established."
       },
       {
         "characterId": "4009",
@@ -2424,8 +2424,8 @@
       {
         "characterId": "4007",
         "characterName": "Anubis",
-        "score": 0.82,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Anubis's protection rather than adding surplus healing."
+        "score": 0.6,
+        "reason": "Two-piece DEF helps Anubis survive, but his base kit does not grant shields. Four-piece value depends on shields from other sources and how the unspecified shield effect applies."
       },
       {
         "characterId": "4024",
@@ -2448,14 +2448,14 @@
       {
         "characterId": "8002",
         "characterName": "Mila",
-        "score": 0.84,
-        "reason": "A defensive four-piece option with DEF and increased shield effect."
+        "score": 0.58,
+        "reason": "Mila grants HP-based shields, but the four-piece shield effect does not specify whether it strengthens shields she grants to other allies. Two-piece DEF improves her survival, not her shield scaling."
       },
       {
         "characterId": "3002",
         "characterName": "Clara",
-        "score": 0.8,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Clara's protection rather than adding surplus healing."
+        "score": 0.6,
+        "reason": "Two-piece DEF helps Clara survive, but her base kit does not grant shields. Four-piece value depends on shields from other sources and how the unspecified shield effect applies."
       },
       {
         "characterId": "3003",
@@ -2502,8 +2502,8 @@
       {
         "characterId": "4057",
         "characterName": "Medusa",
-        "score": 0.95,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Medusa's protection rather than adding surplus healing."
+        "score": 0.9,
+        "reason": "Two-piece DEF helps survival. Medusa grants shields based on each recipient's HP, including her own, but the source does not establish whether the four-piece shield effect strengthens shields she grants to other allies."
       },
       {
         "characterId": "3001",
@@ -2526,8 +2526,8 @@
       {
         "characterId": "4037",
         "characterName": "Lavinia",
-        "score": 0.76,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Lavinia's protection rather than adding surplus healing."
+        "score": 0.6,
+        "reason": "Two-piece DEF helps Lavinia survive, but her base kit does not grant shields. Four-piece value depends on shields from other sources and how the unspecified shield effect applies."
       },
       {
         "characterId": "4054",
@@ -2616,8 +2616,8 @@
       {
         "characterId": "4032",
         "characterName": "Jill",
-        "score": 0.82,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Jill's protection rather than adding surplus healing."
+        "score": 0.6,
+        "reason": "Two-piece DEF helps Jill survive, but her base kit does not grant shields. Four-piece value depends on shields from other sources and how the unspecified shield effect applies."
       },
       {
         "characterId": "4050",
@@ -2664,8 +2664,8 @@
       {
         "characterId": "4012",
         "characterName": "Gaia",
-        "score": 0.95,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Gaia's protection rather than adding surplus healing."
+        "score": 0.55,
+        "reason": "Two-piece DEF helps Gaia survive, but her kit grants HP and healing rather than shields. Four-piece value depends on shields from other sources and how the unspecified shield effect applies."
       },
       {
         "characterId": "4030",
@@ -2676,8 +2676,8 @@
       {
         "characterId": "4063",
         "characterName": "Paimon",
-        "score": 0.94,
-        "reason": "Poki gives DEF +12% and increases shield effect by 20%, strengthening Paimon's protection rather than adding surplus healing."
+        "score": 0.91,
+        "reason": "Two-piece DEF helps survival. Paimon grants team shields, some based on her own HP, but the source does not establish whether the four-piece shield effect strengthens shields she grants to other allies."
       },
       {
         "characterId": "4064",
@@ -2743,7 +2743,7 @@
         "characterId": "4057",
         "characterName": "Medusa",
         "score": 0.92,
-        "reason": "Zane's 2-piece HP +8% supports Medusa's durability and HP-scaled shields; the 4-piece adds self damage reduction after an Ultimate."
+        "reason": "Zane's two-piece HP supports Medusa's durability, but her shields use each recipient's own HP, not Medusa's. Four pieces add self damage reduction after an Ultimate."
       },
       {
         "characterId": "4058",
@@ -2839,7 +2839,7 @@
         "characterId": "4012",
         "characterName": "Gaia",
         "score": 0.92,
-        "reason": "Zane's 2-piece HP +8% supports Gaia's durability and HP-scaled shields; the 4-piece adds self damage reduction after an Ultimate."
+        "reason": "Zane's two-piece HP improves Gaia's survival, HP-scaled healing and team HP-buff cap. Four pieces add self damage reduction after an Ultimate."
       },
       {
         "characterId": "4035",
@@ -3780,7 +3780,7 @@
       {
         "characterId": "8002",
         "characterName": "Mila",
-        "score": 0.65,
+        "score": 0.6,
         "reason": "Two pieces provide ATK for combo thresholds, but the four-piece vulnerability effect requires a Disruptor and does not work on Mila."
       },
       {
@@ -5928,8 +5928,8 @@
       {
         "characterId": "8002",
         "characterName": "Mila",
-        "score": 0.16,
-        "reason": "Skota [Chaos Damage]: Low priority for Supporter."
+        "score": 0.72,
+        "reason": "Two pieces increase Mila's personal Chaos damage; four also grant 12% ATK for her battle-start combo and Chaos resistance penetration during her Ultimate. This trades team utility or opening ATK from other sets for personal damage."
       },
       {
         "characterId": "3001",
@@ -6757,73 +6757,73 @@
         "characterId": "4025",
         "characterName": "Tamamo-no-Mae",
         "score": 0.87,
-        "reason": "Two-piece ATK aids an ATK-based combo; four-piece initial ATK and transfer depend on start ordering."
+        "reason": "Two-piece ATK is equivalent to other 8% ATK sets. Four-piece adds 50% equipped ATK and transfers 10% of current ATK to another ally because Tamamo is a Supporter; the 50% decays in combat. Her Epsilon 4 + Harmonia 2 reference already has 3,877 ATK, above the combo's 3,000 cap if her own ATK is counted; the source does not identify its owner, so the extra opening ATK is not a guaranteed combo gain."
       },
       {
         "characterId": "8002",
         "characterName": "Mila",
         "score": 0.93,
-        "reason": "Two pieces give permanent ATK; four add decaying ATK and transfer ATK to an ally at battle start. The initial ATK may help reach Mila's combo threshold, but effect ordering and transfer should be verified in game."
+        "reason": "Two pieces give 8% ATK; the four-piece 50% is already equipped before battle and decays in combat. With Spooky Soup and 2 Epsilon, the ATK-focused reference reaches 3,948 ATK and all three 1,300-ATK combo increments; without the 50% it has 3,348 and two. As a Supporter, Mila separately transfers 10% of current ATK to another ally."
       },
       {
         "characterId": "4040",
         "characterName": "Morgan Le Fey",
         "score": 0.86,
-        "reason": "Initial ATK and transfer complement conversion."
+        "reason": "Four-piece equipped ATK can raise Morgan's battle-start stat conversion and transfers 10% of current ATK to another ally; the 50% decays in combat. Her 4 Kappa + 2 Epsilon reference has 3,410 ATK, already above the combo's 3,000 threshold if her own ATK is counted. Compare conversion and transfer against Kappa's opening energy."
       },
       {
         "characterId": "4055",
         "characterName": "Bors",
         "score": 0.93,
-        "reason": "Initial ATK can help the demanding combo thresholds."
+        "reason": "The four-piece equipped 50% raises the 4 Harmonia + 2 Epsilon reference from 3,272 to 3,872 pre-battle ATK, then decays; Bors also transfers 10% of current ATK to another ally. If her ATK is counted, that changes four to five 750-ATK combo increments, still short of the 4,500 cap. The combo text does not specify the ATK owner."
       },
       {
         "characterId": "4001",
         "characterName": "Naya",
         "score": 0.9,
-        "reason": "Initial ATK and transfer can help the team."
+        "reason": "The equipped four-piece 50% raises Naya's reference ATK from 3,877 to 4,477 before battle and decays in combat; as a Supporter she also transfers 10% of current ATK to another ally. Both figures exceed the combo's 3,000 cap if her ATK is counted, and the owners of the combo ATK and Battle Intent's initial-ATK cap are not explicit. Compare with Epsilon's team damage."
       },
       {
         "characterId": "4017",
         "characterName": "Athena",
         "score": 0.83,
-        "reason": "Initial ATK and transfer support the team, but the four-piece trades away personal Normal Attack damage."
+        "reason": "Four-piece equipped ATK and Supporter transfer help the opening but decay or apply to another ally. Her Alpha 4 + Epsilon 2 reference already has 3,414 ATK, above the combo's 3,000 cap if her ATK is counted; its owner is unspecified. Replacing Alpha sacrifices Normal Attack damage."
       },
       {
         "characterId": "4015",
         "characterName": "Apollo",
         "score": 0.84,
-        "reason": "Initial ATK transfer supports an ally, but Apollo's combo checks an unspecified ATK source."
+        "reason": "Four-piece equipped ATK and the Supporter-only transfer can support the opening, but its 50% ATK decays. Apollo's Kappa 4 + Epsilon 2 reference already has 3,194 ATK, above the combo's 3,000 cap if his own ATK is counted; the source is unspecified. Compare with Kappa's opening team energy and Apollo's costly Ultimate."
       },
       {
         "characterId": "4031",
         "characterName": "Sharin",
         "score": 0.92,
-        "reason": "ATK may support her combo and transfers ATK at battle start."
+        "reason": "Equipped four-piece ATK raises Sharin's reference from 3,781 to 4,381 before battle and transfers 10% of current ATK to another ally. If her ATK is counted, this reaches all eight 500-ATK combo increments instead of seven; the combo does not identify its ATK owner. The 50% decays in combat."
       },
       {
         "characterId": "3009",
         "characterName": "Zashiki-warashi",
         "score": 0.93,
-        "reason": "ATK supports the auto buff cap; four pieces add initial ATK and transfer ATK to an ally."
+        "reason": "The equipped 50% raises Zashiki-warashi's reference from 3,480 to 4,030 initial ATK, improving her Auto's initial-ATK-based cap; the benefit depends on allies' ATK. It decays during combat, and as a Supporter she also transfers 10% of current ATK to another ally. Compare with Epsilon's team damage."
       },
       {
         "characterId": "3008",
         "characterName": "Yuki-onna",
         "score": 0.73,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Yuki-onna's ATK-based Auto/Ultimate heal all allies and her Ultimate adds recovery over time."
+        "reason": "Two-piece ATK supports her ATK-scaled team healing; the four-piece 50% helps at the opening but decays every 5 seconds and does not provide the Supporter-only transfer. Her combo has no ATK threshold. Compare the temporary healing gain with Epsilon's team damage and Kappa's opening energy."
       },
       {
         "characterId": "4011",
         "characterName": "Joan of Arc",
         "score": 0.73,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Joan's 8-energy Ultimate needs early energy and her heals scale with ATK."
+        "reason": "Four-piece equipped ATK can improve opening healing and ATK-based combo thresholds, but the 50% decays and a Healer does not transfer ATK. Her existing 3,433-ATK reference already exceeds the combo's 3,000 threshold before the combo; its 8-energy Ultimate makes Kappa's opening energy valuable."
       },
       {
         "characterId": "4028",
         "characterName": "Jorogumo",
         "score": 0.68,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Jorogumo's Ultimate healing scales with ATK; her below-30% passive is Max-HP based."
+        "reason": "Four-piece equipped ATK can help her opening healing and ATK-based combo, but the 50% decays and a Healer does not transfer ATK. Her 3,433-ATK reference already exceeds the combo's 3,000 cap if her own ATK is counted; the text does not identify the owner. Compare with Epsilon's team damage or Kappa's opening energy."
       },
       {
         "characterId": "4062",
@@ -6895,7 +6895,7 @@
         "characterId": "4007",
         "characterName": "Anubis",
         "score": 0.63,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Anubis needs DoT stacks to unlock the stronger team heal; his direct healing scales with ATK."
+        "reason": "Four-piece equipped ATK helps opening ATK-scaled healing and combo thresholds, but decays and does not transfer ATK for a Healer. His 3,433-ATK reference already exceeds the combo's 3,000 threshold before combo effects; his stronger team heal still needs enough enemy DoT stacks. Compare team damage and opening energy alternatives."
       },
       {
         "characterId": "4008",
@@ -6931,7 +6931,7 @@
         "characterId": "3002",
         "characterName": "Clara",
         "score": 0.73,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Clara's ATK-based targeted heals are strongest when she rescues a low-HP ally."
+        "reason": "Two-piece ATK supports Clara's targeted ATK-scaled heals; four-piece equipped ATK improves the opening but decays and does not transfer ATK for a Healer. Her combo has no ATK threshold. Compare this temporary gain with Epsilon's team damage and Kappa's opening energy."
       },
       {
         "characterId": "3003",
@@ -6985,7 +6985,7 @@
         "characterId": "4057",
         "characterName": "Medusa",
         "score": 0.68,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Medusa uses ATK for Auto/emergency healing and Max HP for team durability; her combo checks opening ATK."
+        "reason": "Four-piece equipped ATK can raise Medusa's opening combo count: replacing Poki 4 with Harmonia 4 in her reference raises ATK from 3,128 to about 3,824, reaching 3,500 if the combo counts her ATK. Its owner is not explicit. This trades Poki's DEF and possible shield benefit for decaying ATK; Healers do not get the Supporter transfer."
       },
       {
         "characterId": "3001",
@@ -7021,7 +7021,7 @@
         "characterId": "4037",
         "characterName": "Lavinia",
         "score": 0.68,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Lavinia's healing benefits from Crit Rate and ATK; Blaze Ultimate effects only improve her offensive hits."
+        "reason": "Equipped four-piece ATK temporarily helps ATK-scaled healing but does not help Lavinia's Crit Rate-based combo threshold; it decays and Healers do not receive the Supporter transfer. Beth's Crit Rate supports her healing conversion and thresholds instead."
       },
       {
         "characterId": "4038",
@@ -7117,7 +7117,7 @@
         "characterId": "4032",
         "characterName": "Jill",
         "score": 0.73,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Jill's repeated team heals scale with ATK, and her Ultimate costs 6 energy."
+        "reason": "Four-piece equipped ATK helps opening ATK-scaled healing but decays and does not transfer ATK for a Healer. Jill's 3,653-ATK reference already exceeds the combo's 3,000 threshold before combo effects, so extra opening ATK is not needed for its cap. Compare with Kappa's opening energy and Epsilon's team damage."
       },
       {
         "characterId": "4050",
@@ -7158,8 +7158,8 @@
       {
         "characterId": "4012",
         "characterName": "Gaia",
-        "score": 0.68,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. Gaia's healing does not scale with ATK; the opening ATK bonus decays and the role-specific transfer is not assumed for Healer. Kit link: Gaia's support heals and HP cap scale with her own Max HP, not ATK."
+        "score": 0.18,
+        "reason": "Neither the two-piece ATK nor four-piece equipped ATK improves Gaia's HP-scaled healing or HP-based combo threshold. The 50% decays in combat and Healers do not receive the Supporter transfer; prefer HP, defensive or team utility sets."
       },
       {
         "characterId": "4030",
@@ -7177,7 +7177,7 @@
         "characterId": "4063",
         "characterName": "Paimon",
         "score": 0.68,
-        "reason": "Harmonia [Support Boost]: 2pc ATK +8%; 4pc gives front-loaded ATK that decays every 5s; its extra transfer is specifically for the Supporter role. ATK helps ATK-scaled heals, but the 4pc bonus decays over time; no Supporter-role transfer is assumed for Healer. Kit link: Paimon uses ATK for support heals and HP for Ultimate shields; her combo checks opening ATK."
+        "reason": "Four-piece equipped ATK can improve opening ATK-scaled heals, but Paimon's 3,769-ATK reference already reaches her 3,500 combo cap before combo effects. The 50% decays, Healers do not transfer ATK, and replacing HP or defensive sets sacrifices shield strength or protection."
       },
       {
         "characterId": "4064",

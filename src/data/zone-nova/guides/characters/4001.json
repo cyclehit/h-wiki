@@ -3,7 +3,7 @@
   "name": "Naya",
   "generatedAt": "2026-12-21T19:08:52Z",
   "version": 5,
-  "playstyle": "Frost support who gives the highest-ATK ally Battle Intent, buffs team ATK and Crit Damage, and interrupts with her Ultimate. Battle Intent's ATK bonus has a cap based on initial ATK. Her Safir/Frost combo grants team damage for each 500 ATK, up to six increments. Try 4 Harmonia + 2 Epsilon. Stat targets use And Also Chocolate at passive level 1 and two distinct +2 substats per rune; temporary and conditional combat buffs are excluded.",
+  "playstyle": "Frost support who gives the highest-ATK ally Battle Intent, buffs team ATK and Crit Damage, and interrupts with her Ultimate. Battle Intent's ATK bonus has an initial-ATK cap, but the source does not identify its owner clearly. Her Safir/Frost combo grants team damage for each 500 ATK, up to six increments, without specifying whose ATK is counted. The 4 Harmonia + 2 Epsilon reference uses And Also Chocolate level 1 and two distinct +2 substats per rune; its 4,477 pre-battle ATK includes Harmonia's opening bonus, which decays in combat.",
   "skillPriority": [
     {
       "skill": "auto",
@@ -33,7 +33,7 @@
   ],
   "recommendedStats": {
     "hp": 31728,
-    "atk": 3877,
+    "atk": 4477,
     "def": 1617,
     "energyRecovery": 0.25,
     "critRate": 0,
@@ -176,7 +176,7 @@
         }
       }
     ],
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Temporary, stacking and conditional effects, including Harmonia's opening ATK and transfer, are excluded. Teamwide unconditional remembrance stats are assumed to apply to the wearer."
+    "notes": "A0 reference with And Also Chocolate level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 4,477 pre-battle ATK versus 3,877 without the latter. The 50% decays by 5% every 5 seconds in combat; its transfer to another ally is not added to Naya's stats. If the combo counts Naya's ATK, either figure exceeds its 3,000 cap, but the source does not identify the ATK owner; Battle Intent's cap owner is also unclear."
   },
   "runeMainStats": {
     "slot0": [
