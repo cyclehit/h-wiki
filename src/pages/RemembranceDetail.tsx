@@ -4,6 +4,7 @@ import { remembrances } from '../data/zone-nova'
 import type { Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
+import TierSummary from '../components/TierSummary'
 
 const rems = remembrances as Remembrance[]
 
@@ -26,6 +27,7 @@ export default function RemembranceDetail() {
         <div><small>{t('remembrance.usableBy')}</small><strong>{remembrance.role}</strong></div>
         <div><small>{t('common.rarity')}</small><strong>{remembrance.rarity}</strong></div>
       </div>
+      <TierSummary id={remembrance.id} type="remembrance" />
       <section className="detail-section">
         <h2>{t('remembrance.baseStats')}</h2>
         <div className="stat-grid three">

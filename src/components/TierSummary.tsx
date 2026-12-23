@@ -1,0 +1,29 @@
+import { useTranslation } from 'react-i18next'
+import { tierList } from '../data/zone-nova'
+
+type TierCategory = keyof typeof tierList
+
+export default function TierSummary({ id, type }: { id: string; type: 'character' | 'remembrance' }) {
+  const { t } = useTranslation()
+  const categories: TierCategory[] = type === 'character' ? ['pvp', 'pve'] : ['remembrances']
+
+  return (
+    <section className="tier-summary" aria-label={t('game.tier')}>
+      <strong>{t('game.tier')}</strong>
+      {categories.map((category) => {
+        const rank = tierList[category]
+          .flatMap(({ ranks }) => Object.entries(ranks))
+          .find(([, ids]) => ids.includes(id))?.[0]
+
+        return (
+          <span className="tier-summary-item" key={category}>
+            <span>{t(`common.${category}`)}</span>
+            <span className={`tier-summary-rank${rank ? ` rank-${rank.toLowerCase()}` : ''}`}>
+              {rank ?? t('common.unranked')}
+            </span>
+          </span>
+        )
+      })}
+    </section>
+  )
+}

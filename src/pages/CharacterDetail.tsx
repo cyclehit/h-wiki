@@ -4,6 +4,7 @@ import { characters, remembrances } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
+import TierSummary from '../components/TierSummary'
 
 const CharacterGuide = lazy(() => import('../components/CharacterGuide'))
 
@@ -68,6 +69,7 @@ export default function CharacterDetail() {
         <div><small>{t('common.role')}</small><strong>{char.role}</strong></div>
         <div><small>{t('common.rarity')}</small><strong>{char.rarity}</strong></div>
       </div>
+      <TierSummary id={char.id} type="character" />
       <div className="tabs">
         <button className={tab === 'information' ? 'active' : ''} onClick={() => selectTab('information')}>{t('common.information')}</button>
         <button className={tab === 'guide' ? 'active' : ''} onClick={() => selectTab('guide')}>{t('common.guide')}</button>

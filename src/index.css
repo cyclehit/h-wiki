@@ -139,6 +139,11 @@ button { cursor: pointer; }
 .attribute-bar div { display:flex; flex-direction:column; gap:5px; padding:15px 16px; border-right:1px solid var(--border); }
 .attribute-bar div:last-child { border-right:0; }
 .attribute-bar small { color:var(--muted); }
+.tier-summary { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:18px; }
+.tier-summary-item { display:flex; align-items:center; gap:6px; color:var(--muted); font-size:13px; }
+.tier-summary-rank { display:inline-block; padding:3px 8px; border-radius:4px; background:var(--panel); color:var(--muted); font-weight:900; }
+.tier-summary-rank[class*="rank-"] { color:#17110a; }
+.tier-summary-rank.rank-ur { color:#fff; }
 .tabs { display:flex; gap:4px; margin:24px 0 0; border-bottom:1px solid var(--border); }
 .tabs button { min-width:130px; height:46px; border:0; border-bottom:2px solid transparent; background:transparent; color:var(--muted); }
 .tabs button.active { border-bottom-color:var(--gold); color:#fff; }
