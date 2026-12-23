@@ -6,6 +6,7 @@ import { remembrances } from '../data/zone-nova'
 import type { Remembrance, SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
+import { compareIds } from '../utils/sort'
 import { formatSteamReleaseDate } from '../utils/steamReleaseDate'
 import DataImage from '../components/DataImage'
 
@@ -27,7 +28,7 @@ export default function Remembrances() {
 
   const sorted = useMemo(() => [...filtered].sort((left, right) => {
     if (sortKey === 'releaseOrder') {
-      return compareReleaseOrders(left.releaseOrder, right.releaseOrder, sortDirection)
+      return compareReleaseOrders(left.releaseOrder, right.releaseOrder, sortDirection) || compareIds(left.id, right.id, sortDirection)
     }
 
     const values: Record<RemembranceSortKey, string | number | null> = {
@@ -56,7 +57,7 @@ export default function Remembrances() {
       ? leftValue - rightValue
       : String(leftValue).localeCompare(String(rightValue), undefined, { numeric: true, sensitivity: 'base' })
 
-    return sortDirection === 'asc' ? result : -result
+    return (sortDirection === 'asc' ? result : -result) || compareIds(left.id, right.id, sortDirection)
   }), [filtered, sortKey, sortDirection])
 
   const handleSort = (key: RemembranceSortKey) => {
