@@ -41,7 +41,7 @@ export interface Character {
   createdAt: string
   releaseOrder: number
   isEvent: boolean
-  expectedSteamReleaseDate: string
+  expectedSteamReleaseDate: string | null
 }
 
 export interface CharacterGuide {
@@ -73,7 +73,7 @@ export interface Remembrance {
   createdAt: string
   releaseOrder: number
   isEvent: boolean
-  expectedSteamReleaseDate: string
+  expectedSteamReleaseDate: string | null
 }
 
 export interface UpcomingCharacter {

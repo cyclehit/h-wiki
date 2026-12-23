@@ -6,6 +6,7 @@ import { remembrances } from '../data/zone-nova'
 import type { Remembrance, SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
+import { formatSteamReleaseDate } from '../utils/steamReleaseDate'
 import DataImage from '../components/DataImage'
 
 const rems = remembrances as Remembrance[]
@@ -29,7 +30,7 @@ export default function Remembrances() {
       return compareReleaseOrders(left.releaseOrder, right.releaseOrder, sortDirection)
     }
 
-    const values: Record<RemembranceSortKey, string | number> = {
+    const values: Record<RemembranceSortKey, string | number | null> = {
       name: left.name,
       role: left.role,
       rarity: left.rarity,
@@ -39,7 +40,7 @@ export default function Remembrances() {
       expectedSteamReleaseDate: left.expectedSteamReleaseDate,
       releaseOrder: left.releaseOrder,
     }
-    const otherValues: Record<RemembranceSortKey, string | number> = {
+    const otherValues: Record<RemembranceSortKey, string | number | null> = {
       name: right.name,
       role: right.role,
       rarity: right.rarity,
@@ -104,7 +105,7 @@ export default function Remembrances() {
                 <td>{item.baseStats.hp.toLocaleString()}</td>
                 <td>{item.baseStats.atk.toLocaleString()}</td>
                 <td>{item.baseStats.def.toLocaleString()}</td>
-                <td>{new Date(item.expectedSteamReleaseDate).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' })}</td>
+                <td>{formatSteamReleaseDate(item.expectedSteamReleaseDate)}</td>
                 <td>{item.releaseOrder}</td>
               </tr>
             ))}

@@ -6,6 +6,7 @@ import { characters } from '../data/zone-nova'
 import type { Character, SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
+import { formatSteamReleaseDate } from '../utils/steamReleaseDate'
 import DataImage from '../components/DataImage'
 
 const chars = characters as Character[]
@@ -33,7 +34,7 @@ export default function Characters() {
       return compareReleaseOrders(left.releaseOrder, right.releaseOrder, sortDirection)
     }
 
-    const values: Record<CharacterSortKey, string | number> = {
+    const values: Record<CharacterSortKey, string | number | null> = {
       name: left.name,
       element: left.element,
       rarity: left.rarity,
@@ -46,7 +47,7 @@ export default function Characters() {
       expectedSteamReleaseDate: left.expectedSteamReleaseDate,
       releaseOrder: left.releaseOrder,
     }
-    const otherValues: Record<CharacterSortKey, string | number> = {
+    const otherValues: Record<CharacterSortKey, string | number | null> = {
       name: right.name,
       element: right.element,
       rarity: right.rarity,
@@ -128,7 +129,7 @@ export default function Characters() {
                 <td>{char.baseStats.max.def.toLocaleString()}</td>
                 <td>{char.baseStats.max.critRate}%</td>
                 <td>{char.baseStats.max.critDamage}%</td>
-                <td>{new Date(char.expectedSteamReleaseDate).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' })}</td>
+                <td>{formatSteamReleaseDate(char.expectedSteamReleaseDate)}</td>
                 <td>{char.releaseOrder}</td>
               </tr>
             ))}
