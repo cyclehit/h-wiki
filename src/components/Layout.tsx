@@ -7,7 +7,7 @@ export default function Layout() {
   const [open, setOpen] = useState(false)
   const { t } = useTranslation()
   const location = useLocation()
-  const inGame = location.pathname.startsWith('/zone-nova')
+  const inGame = location.pathname.startsWith('/zone-nova') || location.pathname === '/contribute'
 
   useEffect(() => {
     window.scrollTo(0, 0)
