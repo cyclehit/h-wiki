@@ -1,5 +1,6 @@
 import { Link, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { BookOpen, Compass, Swords, Trophy } from 'lucide-react'
 import { characters, remembrances, tierList } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import DataImage from '../components/DataImage'
@@ -7,6 +8,7 @@ import DataImage from '../components/DataImage'
 const chars = characters as Character[]
 const remems = remembrances as Remembrance[]
 type Category = keyof typeof tierList
+const categoryIcons = { pvp: Swords, pve: Compass, remembrances: BookOpen }
 
 export default function TierList() {
   const { t } = useTranslation()
@@ -27,46 +29,59 @@ export default function TierList() {
   }
 
   return (
-    <div className="page">
-      <span className="eyebrow">{t('common.zoneNova')}</span>
-      <h1>{t('game.tier')}</h1>
-      <p className="page-intro">{t('common.tierDescription')}</p>
+    <div className="page rankings-page">
+      <header className="tier-page-heading">
+        <div>
+          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <h1>{t('game.tier')}</h1>
+          <p className="page-intro">{t('common.tierDescription')}</p>
+        </div>
+        <span className="tier-page-emblem" aria-hidden="true"><Trophy size={30} /></span>
+      </header>
       <div className="tier-tabs" role="tablist" aria-label={t('game.tier')}>
-        {(Object.keys(tierList) as Category[]).map((item) => (
-          <button
-            type="button"
-            role="tab"
-            aria-selected={category === item}
-            className={category === item ? 'active' : ''}
-            key={item}
-            onClick={() => selectCategory(item)}
-          >
-            {t(`common.${item}`)}
-          </button>
-        ))}
+        {(Object.keys(tierList) as Category[]).map((item) => {
+          const Icon = categoryIcons[item]
+          return (
+            <button
+              type="button"
+              role="tab"
+              aria-selected={category === item}
+              className={category === item ? 'active' : ''}
+              key={item}
+              onClick={() => selectCategory(item)}
+            >
+              <Icon size={16} aria-hidden="true" />
+              {t(`common.${item}`)}
+            </button>
+          )
+        })}
       </div>
       <div className="tier-list">
         {rankings.map(({ role, ranks }) => (
           <section className="tier-role" key={role}>
-            <h2>{role}</h2>
+            <h2 className="tier-role-title">
+              <img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${role}.png`} alt="" />
+              {role}
+            </h2>
             {Object.entries(ranks).map(([rank, ids]) => (
-              <div className="tier-row" key={rank}>
-                <div className={`tier-rank rank-${rank.toLowerCase()}`}>{rank}</div>
+              <div className={`tier-row${ids.length === 0 ? ' is-empty' : ''}`} key={rank}>
+                <div className={`tier-rank rank-${rank.toLowerCase()}`}><span>{rank}</span></div>
                 <div className="tier-items">
+                  {ids.length === 0 && <span className="tier-empty">{t('tierList.emptyRank')}</span>}
                   {ids.map((id) => {
                     if (remembranceMode) {
                       const remembrance = remems.find((item) => item.id === id)
                       return remembrance ? (
-                        <Link to={`/zone-nova/remembrances/${remembrance.id}`} className="tier-character" key={id}>
-                          <DataImage image={remembrance.image} type="remembrance" variant="s" alt={remembrance.name} />
+                        <Link to={`/zone-nova/remembrances/${remembrance.id}`} className="tier-character" title={remembrance.name} key={id}>
+                          <DataImage image={remembrance.image} type="remembrance" variant="s" alt="" />
                           <span>{remembrance.name}</span>
                         </Link>
                       ) : null
                     }
                     const character = chars.find((item) => item.id === id)
                     return character ? (
-                      <Link to={`/zone-nova/characters/${character.id}`} className="tier-character" key={id}>
-                        <DataImage image={character.image} type="character" variant="s" alt={character.name} />
+                      <Link to={`/zone-nova/characters/${character.id}`} className="tier-character" title={character.name} key={id}>
+                        <DataImage image={character.image} type="character" variant="s" alt="" />
                         <span>{character.name}</span>
                       </Link>
                     ) : null
