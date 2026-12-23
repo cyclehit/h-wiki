@@ -7402,7 +7402,7 @@
     "guide": "8001",
     "releaseOrder": 19,
     "isEvent": true,
-    "expectedSteamReleaseDate": "2027-02-23T12:00:00Z",
+    "expectedSteamReleaseDate": null,
     "createdAt": "2026-11-28T12:45:00Z"
   },
   {
@@ -7563,7 +7563,7 @@
     "guide": "4026",
     "releaseOrder": 20,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-03-02T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-02-23T12:00:00Z",
     "createdAt": "2026-11-28T12:46:00Z"
   },
   {
@@ -7724,7 +7724,7 @@
     "guide": "4025",
     "releaseOrder": 21,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-03-09T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-03-02T12:00:00Z",
     "createdAt": "2026-11-28T12:47:00Z"
   },
   {
@@ -7885,7 +7885,7 @@
     "guide": "4034",
     "releaseOrder": 22,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-03-16T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-03-09T12:00:00Z",
     "createdAt": "2026-11-28T12:48:00Z"
   },
   {
@@ -8046,7 +8046,7 @@
     "guide": "4035",
     "releaseOrder": 23,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-03-23T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-03-16T12:00:00Z",
     "createdAt": "2026-11-28T12:49:00Z"
   },
   {
@@ -8207,7 +8207,7 @@
     "guide": "4036",
     "releaseOrder": 24,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-03-30T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-03-23T12:00:00Z",
     "createdAt": "2026-11-28T12:50:00Z"
   },
   {
@@ -8368,7 +8368,7 @@
     "guide": "4033",
     "releaseOrder": 25,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-04-06T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-03-30T12:00:00Z",
     "createdAt": "2026-11-28T12:51:00Z"
   },
   {
@@ -8529,7 +8529,7 @@
     "guide": "4030",
     "releaseOrder": 26,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-04-13T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-04-06T12:00:00Z",
     "createdAt": "2026-11-28T12:52:00Z"
   },
   {
@@ -8690,7 +8690,7 @@
     "guide": "4031",
     "releaseOrder": 27,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-04-20T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-04-13T12:00:00Z",
     "createdAt": "2026-11-28T12:53:00Z"
   },
   {
@@ -8851,7 +8851,7 @@
     "guide": "4032",
     "releaseOrder": 28,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-04-27T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-04-20T12:00:00Z",
     "createdAt": "2026-11-28T12:54:00Z"
   },
   {
@@ -9012,7 +9012,7 @@
     "guide": "4029",
     "releaseOrder": 29,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-05-04T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-04-27T12:00:00Z",
     "createdAt": "2026-11-28T12:55:00Z"
   },
   {
@@ -9173,7 +9173,7 @@
     "guide": "4050",
     "releaseOrder": 30,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-05-11T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-05-04T12:00:00Z",
     "createdAt": "2026-11-28T12:56:00Z"
   },
   {
@@ -9334,7 +9334,7 @@
     "guide": "4051",
     "releaseOrder": 31,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-05-18T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-05-11T12:00:00Z",
     "createdAt": "2026-11-28T12:57:00Z"
   },
   {
@@ -9495,7 +9495,7 @@
     "guide": "4052",
     "releaseOrder": 32,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-05-25T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-05-18T12:00:00Z",
     "createdAt": "2026-11-28T12:58:00Z"
   },
   {
@@ -9656,7 +9656,7 @@
     "guide": "4053",
     "releaseOrder": 33,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-06-01T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-05-25T12:00:00Z",
     "createdAt": "2026-11-28T12:59:00Z"
   },
   {
@@ -9817,7 +9817,7 @@
     "guide": "4054",
     "releaseOrder": 34,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-06-08T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-06-01T12:00:00Z",
     "createdAt": "2026-11-28T13:00:00Z"
   },
   {
@@ -9978,7 +9978,7 @@
     "guide": "4055",
     "releaseOrder": 35,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-06-15T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-06-08T12:00:00Z",
     "createdAt": "2026-11-28T13:01:00Z"
   },
   {
@@ -10139,7 +10139,7 @@
     "guide": "4056",
     "releaseOrder": 36,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-06-22T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-06-15T12:00:00Z",
     "createdAt": "2026-11-28T13:02:00Z"
   },
   {
@@ -10300,7 +10300,7 @@
     "guide": "4057",
     "releaseOrder": 37,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-06-29T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-06-22T12:00:00Z",
     "createdAt": "2026-11-28T13:03:00Z"
   },
   {
@@ -10461,7 +10461,7 @@
     "guide": "4058",
     "releaseOrder": 38,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-07-06T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-06-29T12:00:00Z",
     "createdAt": "2026-11-28T13:04:00Z"
   },
   {
@@ -10622,7 +10622,7 @@
     "guide": "4059",
     "releaseOrder": 39,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-07-13T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-07-06T12:00:00Z",
     "createdAt": "2026-11-28T13:05:00Z"
   },
   {
@@ -10783,7 +10783,7 @@
     "guide": "4060",
     "releaseOrder": 40,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-07-20T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-07-13T12:00:00Z",
     "createdAt": "2026-11-28T13:06:00Z"
   },
   {
@@ -10944,7 +10944,7 @@
     "guide": "4061",
     "releaseOrder": 41,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-07-27T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-07-20T12:00:00Z",
     "createdAt": "2026-11-28T13:07:00Z"
   },
   {
@@ -11105,7 +11105,7 @@
     "guide": "8002",
     "releaseOrder": 42,
     "isEvent": true,
-    "expectedSteamReleaseDate": "2027-07-27T12:00:00Z",
+    "expectedSteamReleaseDate": null,
     "createdAt": "2026-11-28T13:08:00Z"
   },
   {
@@ -11266,7 +11266,7 @@
     "guide": "4062",
     "releaseOrder": 43,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-08-03T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-07-27T12:00:00Z",
     "createdAt": "2026-11-28T13:09:00Z"
   },
   {
@@ -11427,7 +11427,7 @@
     "guide": "4063",
     "releaseOrder": 44,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-08-10T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-08-03T12:00:00Z",
     "createdAt": "2026-11-28T13:10:00Z"
   },
   {
@@ -11588,7 +11588,7 @@
     "guide": "4064",
     "releaseOrder": 45,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-08-17T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-08-10T12:00:00Z",
     "createdAt": "2026-12-08T13:00:48.521146Z"
   },
   {
@@ -11749,7 +11749,7 @@
     "guide": "4065",
     "releaseOrder": 46,
     "isEvent": false,
-    "expectedSteamReleaseDate": "2027-08-24T12:00:00Z",
+    "expectedSteamReleaseDate": "2027-08-17T12:00:00Z",
     "createdAt": "2026-12-22T12:06:29.726078Z"
   },
   {
@@ -11910,7 +11910,7 @@
     "guide": "8003",
     "releaseOrder": 47,
     "isEvent": true,
-    "expectedSteamReleaseDate": "2027-08-31T12:00:00Z",
+    "expectedSteamReleaseDate": null,
     "createdAt": "2026-12-22T12:06:29.726092Z"
   }
 ]
