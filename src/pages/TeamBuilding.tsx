@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { ChevronDown, HardDrive, Plus, Search, Trash2, X } from 'lucide-react'
+import { Check, ChevronDown, HardDrive, Plus, Search, Sparkles, Trash2, Users, X } from 'lucide-react'
 import { characters } from '../data/zone-nova'
 import type { Character } from '../types'
 import { useTranslation } from 'react-i18next'
@@ -188,12 +188,26 @@ export default function TeamBuilding() {
 
   return (
     <div className="page team-page">
-      <span className="eyebrow">{t('common.zoneNova')}</span>
-      <h1>{t('team.title')}</h1>
-      <p className="page-intro">{t('team.subtitle')}</p>
+      <header className="tier-page-heading">
+        <div>
+          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <h1>{t('team.title')}</h1>
+          <p className="page-intro">{t('team.subtitle')}</p>
+        </div>
+        <span className="tier-page-emblem" aria-hidden="true"><Users size={30} /></span>
+      </header>
       <p className="maker-cache-note"><HardDrive size={15} />{t('team.cacheNote')}</p>
       {storageNotice && <p className="team-storage-notice" role="status">{t(storageNotice)}</p>}
-      <div className="team-manager">
+      <section className="team-workspace" aria-label={t('team.savedTeams')}>
+        <div className="team-manager">
+          <div className="team-manager-heading">
+            <span className="eyebrow">{t('team.savedTeams')}</span>
+            <h2>{t('team.teamNumber', { number: activeTeamId })}</h2>
+          </div>
+          <button type="button" className="clear-button team-clear-button" onClick={clearTeam}>
+            <Trash2 size={15} /> {t('team.clearTeam')}
+          </button>
+        </div>
         <div className="team-tabs" role="group" aria-label={t('team.savedTeams')}>
           {teams.map(({ id }) => (
             <div className="team-tab-group" key={id}>
@@ -224,44 +238,46 @@ export default function TeamBuilding() {
             <Plus size={16} /> {t('team.addTeam')}
           </button>
         </div>
-        <button type="button" className="clear-button team-clear-button" onClick={clearTeam}>
-          <Trash2 size={15} /> {t('team.clearTeam')}
-        </button>
-      </div>
-      <section className="team-slots">
-        {team.map((char, index) => (
-          <div
-            className={`team-slot ${char ? 'filled' : ''} ${selectedSlot === index ? 'selected' : ''}`}
-            key={index}
-          >
-            <button
-              type="button"
-              className="slot-select"
-              aria-pressed={selectedSlot === index}
-              aria-label={`${t('team.selectSlot')} ${index + 1}`}
-              onClick={() => setSelectedSlot(index)}
+        <section className="team-slots" aria-label={t('team.slots')}>
+          {team.map((char, index) => (
+            <div
+              className={`team-slot ${char ? 'filled' : ''} ${selectedSlot === index ? 'selected' : ''}`}
+              key={index}
             >
-              {char ? (
-                <>
-                  <DataImage image={char.image} type="character" alt="" />
-                  <div className="slot-character-details">
-                    <strong>{char.name}</strong>
-                    <small>{char.element} · {char.faction}</small>
-                  </div>
-                </>
-              ) : (
-                <><Plus size={22} /><span>{t('team.empty')}</span></>
-              )}
-              {selectedSlot === index && <small className="slot-selected-label">{t('team.selectedSlot')} {index + 1}</small>}
-            </button>
-            {char && <button className="remove-character" onClick={() => {
-              const nextTeam = team.map((item, itemIndex) => itemIndex === index ? null : item)
-              saveTeams(teams.map((item) => item.id === activeTeamId ? { ...item, slots: nextTeam } : item), activeTeamId)
-              const firstEmptySlot = team.findIndex((item, itemIndex) => itemIndex === index || item === null)
-              setSelectedSlot(firstEmptySlot)
-            }} aria-label={`${t('common.remove')} ${char.name}`}><X size={14} /></button>}
-          </div>
-        ))}
+              <span className="slot-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <button
+                type="button"
+                className="slot-select"
+                aria-pressed={selectedSlot === index}
+                aria-label={`${t('team.selectSlot')} ${index + 1}`}
+                onClick={() => setSelectedSlot(index)}
+              >
+                {char ? (
+                  <>
+                    <DataImage image={char.image} type="character" alt="" />
+                    <div className="slot-character-details">
+                      <strong>{char.name}</strong>
+                      <small className="slot-role">
+                        <img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />
+                        {char.role}
+                      </small>
+                      <small>{char.element} · {char.faction}</small>
+                    </div>
+                  </>
+                ) : (
+                  <><Plus size={22} /><span>{t('team.empty')}</span></>
+                )}
+                {selectedSlot === index && <small className="slot-selected-label">{t('team.selectedSlot')} {index + 1}</small>}
+              </button>
+              {char && <button className="remove-character" onClick={() => {
+                const nextTeam = team.map((item, itemIndex) => itemIndex === index ? null : item)
+                saveTeams(teams.map((item) => item.id === activeTeamId ? { ...item, slots: nextTeam } : item), activeTeamId)
+                const firstEmptySlot = team.findIndex((item, itemIndex) => itemIndex === index || item === null)
+                setSelectedSlot(firstEmptySlot)
+              }} aria-label={`${t('common.remove')} ${char.name}`}><X size={14} /></button>}
+            </div>
+          ))}
+        </section>
       </section>
       <section className="active-combos">
         <button
@@ -270,7 +286,7 @@ export default function TeamBuilding() {
           aria-expanded={combosOpen}
           onClick={() => setCombosOpen((open) => !open)}
         >
-          <span>{t('team.activeCombos')}</span>
+          <span className="active-combos-title"><Sparkles size={18} aria-hidden="true" />{t('team.activeCombos')}</span>
           <small>{t(combosOpen ? 'team.clickToHide' : 'team.clickToShow')}</small>
           <ChevronDown className={combosOpen ? 'expanded' : ''} size={18} aria-hidden="true" />
         </button>
@@ -312,7 +328,15 @@ export default function TeamBuilding() {
             return (
               <button className={`roster-card ${selected ? 'selected' : ''}`} key={char.id} onClick={() => addCharacter(char)}>
                 <DataImage image={char.image} type="character" variant="s" alt={char.name} />
-                <div><strong>{char.name}</strong><small>{char.element} · {char.role}</small><small>{char.faction}</small></div>
+                <div>
+                  <strong>{char.name}</strong>
+                  <small className="team-roster-role">
+                    <img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />
+                    {char.role} · {char.element}
+                  </small>
+                  <small>{char.faction}</small>
+                </div>
+                {selected && <span className="team-roster-selected" title={t('team.alreadyAssigned')}><Check size={12} aria-hidden="true" /></span>}
               </button>
             )
           })}
