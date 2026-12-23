@@ -2,7 +2,7 @@ import runeData from './runes.json'
 import runeGuideData from './guides/runes-guide.json'
 import remembranceGuideData from './guides/remembrances-guide.json'
 import { remembrances } from './index'
-import type { Character, CharacterGuide, Remembrance } from '../../types'
+import type { BaseStatValues, Character, CharacterGuide, Remembrance } from '../../types'
 
 interface RuneSet {
   id: string
@@ -147,4 +147,88 @@ export function formatRecommendedStat(value: number, key: string) {
   if (key === 'energyRecovery') return `${value * 100}%`
   if (key === 'critRate' || key === 'critDamage') return `${value}%`
   return value.toLocaleString()
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return value !== null && typeof value === 'object' && !Array.isArray(value)
+}
+
+function isText(value: unknown): value is string {
+  return typeof value === 'string' && value.trim().length > 0
+}
+
+function isNumber(value: unknown): value is number {
+  return typeof value === 'number' && Number.isFinite(value)
+}
+
+export function getReferenceCalculation(value: unknown) {
+  if (!isRecord(value)) return null
+
+  const issues: string[] = []
+  const base: Partial<BaseStatValues> = {}
+  const rawBase = isRecord(value.baseCharacterPlusRemembrance) ? value.baseCharacterPlusRemembrance : {}
+  for (const key of ['hp', 'atk', 'def', 'energyRecovery', 'critRate', 'critDamage'] as const) {
+    if (isNumber(rawBase[key])) base[key] = rawBase[key]
+    else if (['hp', 'atk', 'def'].includes(key) || rawBase[key] !== undefined) issues.push('starting stats')
+  }
+
+  const talentMultipliers: Partial<Pick<BaseStatValues, 'hp' | 'atk' | 'def'>> = {}
+  const rawMultipliers = isRecord(value.talentMultipliers) ? value.talentMultipliers : {}
+  for (const key of ['hp', 'atk', 'def'] as const) {
+    if (isNumber(rawMultipliers[key]) && rawMultipliers[key] > 0) talentMultipliers[key] = rawMultipliers[key]
+    else issues.push('talent multipliers')
+  }
+
+  const remembrance = isRecord(value.remembrancePassiveNonSituational) && isText(value.remembrancePassiveNonSituational.source)
+    ? value.remembrancePassiveNonSituational.source : null
+  if (!remembrance) issues.push('remembrance')
+
+  const sets: string[] = []
+  if (Array.isArray(value.runeSetsUsed)) {
+    let totalPieces = 0
+    for (const set of value.runeSetsUsed) {
+      if (!isRecord(set) || !isNumber(set.pieces) || set.pieces <= 0) {
+        issues.push('rune sets')
+        continue
+      }
+      totalPieces += set.pieces
+      const name = isText(set.set) ? set.set : isText(set.setId) ? runeSetsById.get(set.setId)?.name : undefined
+      if (name) sets.push(`${set.pieces}-piece ${name}`)
+      else issues.push('rune sets')
+    }
+    if (totalPieces !== 6) issues.push('rune sets')
+  } else if (isRecord(value.runeSetBonuses)) {
+    for (const [key, pieces] of [['fourPiece', 4], ['twoPiece', 2]] as const) {
+      const set = value.runeSetBonuses[key]
+      if (isRecord(set) && isText(set.runeSetName)) sets.push(`${pieces}-piece ${set.runeSetName}`)
+      else issues.push('rune sets')
+    }
+  }
+  if (sets.length === 0) issues.push('rune sets')
+
+  const mains = isRecord(value.runeMainsUsed) ? value.runeMainsUsed : {}
+  const substats = isRecord(value.runeSubstatsUsed) ? value.runeSubstatsUsed : {}
+  const substatSlots: unknown[] = Array.isArray(substats.slots) ? substats.slots : []
+  if (!Array.isArray(substats.slots) || substatSlots.some((item) =>
+    !isRecord(item) || !Number.isInteger(item.slot) || !isNumber(item.slot) || item.slot < 0 || item.slot > 5 ||
+    !isText(item.stat) || !isNumber(item.value) || !isNumber(item.upgrades),
+  )) issues.push('rune stats')
+  const runes = Array.from({ length: 6 }, (_, slot) => {
+    const rawMain = mains[`slot${slot}`]
+    const main = isRecord(rawMain) && isText(rawMain.stat) && isNumber(rawMain.value)
+      ? { stat: rawMain.stat, value: rawMain.value } : null
+    const subs = substatSlots.flatMap((item) =>
+      isRecord(item) && item.slot === slot && isText(item.stat) && isNumber(item.value) && isNumber(item.upgrades)
+        ? [{ stat: item.stat, value: item.value, upgrades: item.upgrades }]
+        : [],
+    )
+    if (!main || subs.length < 2) issues.push('rune stats')
+    return { slot, main, substats: subs }
+  })
+  const substatNote = isText(substats.note) ? substats.note : null
+  const notes = isText(value.notes) ? value.notes : null
+  if (!substatNote) issues.push('substat note')
+  if (!notes) issues.push('calculation notes')
+
+  return { base, talentMultipliers, remembrance, sets, runes, substatNote, notes, issues: [...new Set(issues)] }
 }

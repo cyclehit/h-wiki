@@ -56,6 +56,7 @@ export interface CharacterGuide {
     reason: string
   }>
   recommendedStats: BaseStatValues
+  recommendedStatsCalc?: unknown
   runeMainStats: Record<string, string[]>
   runeSubStatsPriority: string[]
   investmentNotes: Record<string, string>

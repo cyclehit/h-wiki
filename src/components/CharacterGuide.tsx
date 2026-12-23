@@ -1,7 +1,8 @@
+import { useId, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { ChevronDown } from 'lucide-react'
+import { ChevronDown, ChevronRight, Info, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { formatRecommendedStat, getCharacterGuideDisplayData } from '../data/zone-nova/guideData'
+import { formatRecommendedStat, getCharacterGuideDisplayData, getReferenceCalculation } from '../data/zone-nova/guideData'
 import type { Character } from '../types'
 import DataImage from './DataImage'
 
@@ -19,17 +20,45 @@ const skillLabels: Record<string, string> = {
   combo: 'Combo',
 }
 
-const statLabels = [
+const talentStatLabels = [
   ['HP', 'hp'],
   ['ATK', 'atk'],
   ['DEF', 'def'],
-  ['Energy Recovery', 'energyRecovery'],
+] as const
+
+const criticalStatLabels = [
   ['Crit Rate', 'critRate'],
   ['Crit Damage', 'critDamage'],
 ] as const
 
+const statLabels = [
+  ...talentStatLabels,
+  ['Energy Recovery', 'energyRecovery'],
+] as const
+
+function formatInfoNumber(value: number) {
+  return value.toLocaleString(undefined, { maximumFractionDigits: 2 })
+}
+
+function formatInfoStat(value: number, key: typeof statLabels[number][1]) {
+  const formatted = formatInfoNumber(key === 'energyRecovery' ? value * 100 : value)
+  return ['energyRecovery', 'critRate', 'critDamage'].includes(key) ? `${formatted}%` : formatted
+}
+
+function formatRuneStat(stat: string, value: number) {
+  return `${stat} +${formatInfoNumber(value)}${['HP', 'ATK', 'DEF'].includes(stat) ? '' : '%'}`
+}
+
+function isOutsideDialog(dialog: HTMLDialogElement, x: number, y: number) {
+  const rect = dialog.getBoundingClientRect()
+  return x < rect.left || x > rect.right || y < rect.top || y > rect.bottom
+}
+
 export default function CharacterGuide({ character, noGuideText, contributeText }: CharacterGuideProps) {
   const { t } = useTranslation()
+  const infoDialog = useRef<HTMLDialogElement>(null)
+  const backdropPointerDown = useRef(false)
+  const infoTitleId = useId()
   const displayData = getCharacterGuideDisplayData(character)
   if (!displayData) {
     return (
@@ -41,6 +70,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
   }
 
   const { guide } = displayData
+  const calc = getReferenceCalculation(guide.recommendedStatsCalc)
   const runeGroups = [
     {
       title: displayData.runeSets.highSynergyIsFallback ? 'High synergy · best available' : 'High synergy',
@@ -56,13 +86,143 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
     { title: 'Other recommendations', recommendations: displayData.remembrances.other },
   ]
 
+  const openInfoDialog = () => {
+    const dialog = infoDialog.current
+    if (dialog) {
+      dialog.showModal()
+      dialog.scrollTop = 0
+    }
+  }
+
   return (
     <div className="character-guide">
       <header className="guide-hero">
         <span className="guide-kicker">Recommended build</span>
         <h2>{guide.name}</h2>
         <p>{guide.playstyle}</p>
+        <button type="button" className="guide-calculation-trigger" aria-haspopup="dialog" onClick={openInfoDialog}>
+          <Info size={20} aria-hidden="true" />
+          <span><strong>How are these stats calculated?</strong><small>See assumptions and the reference build</small></span>
+          <ChevronRight size={18} aria-hidden="true" />
+        </button>
       </header>
+
+        <dialog
+          ref={infoDialog}
+          className="guide-info-dialog"
+          aria-labelledby={infoTitleId}
+          onPointerDown={(event) => {
+            backdropPointerDown.current = event.target === event.currentTarget &&
+              isOutsideDialog(event.currentTarget, event.clientX, event.clientY)
+          }}
+          onPointerCancel={() => { backdropPointerDown.current = false }}
+          onClick={(event) => {
+            if (backdropPointerDown.current && event.target === event.currentTarget &&
+              isOutsideDialog(event.currentTarget, event.clientX, event.clientY)) {
+              event.currentTarget.close()
+            }
+            backdropPointerDown.current = false
+          }}
+        >
+          <div className="guide-info-heading">
+            <div>
+              <span className="guide-info-kicker">Build reference</span>
+              <h3 id={infoTitleId}>About recommended stats</h3>
+            </div>
+            <form method="dialog">
+              <button type="submit" className="guide-info-close" aria-label="Close dialog"><X size={20} aria-hidden="true" /></button>
+            </form>
+          </div>
+          <p className="guide-info-notice"><strong>AI-generated estimates.</strong> These optimistic values are long-term goals, not minimum requirements.</p>
+          <div className="guide-info-content">
+            {calc && calc.issues.length > 0 && <p role="status">Some reference details are unavailable: {calc.issues.join(', ')}.</p>}
+            <section>
+              <h4>What the reference assumes</h4>
+              <ul>
+                <li>Maximum character level and talents up to level 10.</li>
+                <li>A recommended remembrance with its passive at level 1.</li>
+                <li>Recommended rune sets: one 4-piece and one 2-piece, or three 2-piece sets.</li>
+                <li>Legendary runes with maxed main stats and two different +2 substats per rune.</li>
+              </ul>
+            </section>
+            {calc && (
+              <section>
+                <h4>Starting stats for the calculation</h4>
+                <p>These are the maximum-level character's stats plus the recommended remembrance's base stats. Talents, rune bonuses and passive effects are considered separately.</p>
+                <div className="guide-info-base-stats">
+                  {statLabels.map(([label, key]) => {
+                    const value = calc.base[key]
+                    return value === undefined ? null : (
+                      <div key={key}><span>{label}</span><strong>{formatInfoStat(value, key)}</strong></div>
+                    )
+                  })}
+                </div>
+              </section>
+            )}
+            {calc && (
+              <section>
+                <h4>Talent multipliers</h4>
+                <p>These are the ratios between the character's stats with and without upgraded talents.</p>
+                <div className="guide-info-base-stats">
+                  {talentStatLabels.map(([label, key]) => {
+                    const value = calc.talentMultipliers[key]
+                    return (
+                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : `×${formatInfoNumber(value)}`}</strong></div>
+                    )
+                  })}
+                </div>
+                <p className="guide-info-critical-note">Critical talent bonuses are additive percentage points, not multipliers.</p>
+                <div className="guide-info-base-stats">
+                  {criticalStatLabels.map(([label, key]) => {
+                    const min = character.baseStats?.min?.[key]
+                    const max = character.baseStats?.max?.[key]
+                    const value = typeof min === 'number' && Number.isFinite(min) && typeof max === 'number' && Number.isFinite(max)
+                      ? max - min : undefined
+                    return (
+                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : `${value >= 0 ? '+' : ''}${formatInfoNumber(value)} pp`}</strong></div>
+                    )
+                  })}
+                </div>
+              </section>
+            )}
+            <section>
+              <h4>Reading your in-game stats</h4>
+              <p>The character screen includes some passive effects but not others, with no clear consistent rule. This also applies to awakenings and remembrance effects, so the displayed stats may differ from this reference.</p>
+            </section>
+            <section>
+              <h4>Beyond the targets</h4>
+              <p>Keep your stats balanced as you improve, or prioritize an unmet combo passive threshold. Reaching its maximum effect may require much higher stats.</p>
+              <p>Other builds are possible, such as DPS Bors. The guide focuses on a common recommended build, not the only viable one.</p>
+            </section>
+            {calc ? (
+              <details className="guide-info-details">
+                <summary>View this character's reference build</summary>
+                <div className="guide-info-reference">
+                  <p><strong>Remembrance:</strong> {calc.remembrance ?? 'Not available'}</p>
+                  <p><strong>Rune sets:</strong> {calc.sets.length > 0 ? calc.sets.join(' + ') : 'Not available'}</p>
+                  {calc.substatNote && <p>{calc.substatNote}</p>}
+                  <div className="guide-info-runes">
+                    {calc.runes.map(({ slot, main, substats }) => (
+                      <div key={slot}>
+                        <strong>Rune {slot + 1}</strong>
+                        <span>Main: {main ? formatRuneStat(main.stat, main.value) : 'Not available'}</span>
+                        {substats.map((item, index) => <span key={`${item.stat}-${index}`}>Substat (+{item.upgrades}): {formatRuneStat(item.stat, item.value)}</span>)}
+                        {substats.length < 2 && <span>Substats incomplete</span>}
+                      </div>
+                    ))}
+                  </div>
+                  <details className="guide-info-notes">
+                    <summary>Calculation notes</summary>
+                    <p>{calc.notes ?? 'Not available'}</p>
+                  </details>
+                </div>
+              </details>
+            ) : <p>No calculation details are available for this guide.</p>}
+          </div>
+          <form method="dialog">
+            <button type="submit">Close</button>
+          </form>
+        </dialog>
 
       <section className="guide-section">
         <div className="guide-section-heading">

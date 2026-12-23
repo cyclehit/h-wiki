@@ -181,7 +181,7 @@ button { cursor: pointer; }
 .primary-button { display:inline-flex; padding:10px 14px; border-radius:7px; background:var(--gold); color:#17110a; font-weight:850; }
 .character-guide { width:100%; display:flex; flex-direction:column; gap:16px; }
 .guide-hero { position:relative; overflow:hidden; padding:28px; border:1px solid rgba(244,201,93,.32); border-radius:12px; background:radial-gradient(circle at 90% 10%,rgba(244,201,93,.18),transparent 32%),linear-gradient(135deg,#211827,#15121a); }
-.guide-hero::after { position:absolute; right:-28px; bottom:-70px; width:180px; height:180px; border:1px solid rgba(244,201,93,.12); border-radius:50%; content:""; }
+.guide-hero::after { position:absolute; right:-28px; bottom:-70px; width:180px; height:180px; border:1px solid rgba(244,201,93,.12); border-radius:50%; content:""; pointer-events:none; }
 .guide-kicker { color:var(--gold); font-size:11px; font-weight:900; letter-spacing:.16em; text-transform:uppercase; }
 .guide-hero h2 { margin:8px 0 10px; font-size:32px; }
 .guide-hero p { max-width:760px; margin:0; color:#d3cdda; line-height:1.75; }
@@ -190,6 +190,42 @@ button { cursor: pointer; }
 .guide-section-heading > span { width:34px; height:34px; display:grid; place-items:center; flex:none; border:1px solid rgba(244,201,93,.35); border-radius:50%; color:var(--gold); font-size:11px; font-weight:900; }
 .guide-section-heading h3 { margin:0 0 3px; font-size:18px; }
 .guide-section-heading p { margin:0; font-size:12px; }
+.guide-calculation-trigger { display:flex; align-items:center; gap:10px; margin:18px 0 0; padding:0; border:0; background:transparent; color:var(--gold); text-align:left; }
+.guide-calculation-trigger:hover strong { text-decoration:underline; }
+.guide-calculation-trigger:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+.guide-calculation-trigger > svg { flex:none; }
+.guide-calculation-trigger > span { display:flex; flex:1; flex-direction:column; gap:3px; }
+.guide-calculation-trigger strong { font-size:13px; }
+.guide-calculation-trigger small { color:#cbc5d0; font-size:12px; }
+.guide-info-dialog { width:min(680px, calc(100% - 32px)); max-height:calc(100dvh - 32px); padding:24px; border:1px solid var(--border); border-radius:11px; background:var(--panel-2); color:#f7f4ff; }
+.guide-info-dialog::backdrop { background:rgba(0,0,0,.7); }
+.guide-info-kicker { color:var(--gold); font-size:11px; font-weight:900; letter-spacing:.12em; text-transform:uppercase; }
+.guide-info-dialog h3 { margin:5px 0 14px; font-size:22px; }
+.guide-info-dialog p, .guide-info-dialog li { color:#cbc5d0; font-size:13px; line-height:1.6; }
+.guide-info-dialog p { margin:0; }
+.guide-info-dialog .guide-info-notice { padding:12px 14px; border-left:2px solid var(--gold); border-radius:4px; background:rgba(244,201,93,.07); }
+.guide-info-content { display:grid; gap:18px; margin:20px 0; }
+.guide-info-content h4 { margin:0 0 6px; color:#f7f4ff; font-size:14px; }
+.guide-info-content ul { display:grid; gap:4px; margin:0; padding-left:20px; }
+.guide-info-content section p + p { margin-top:8px; }
+.guide-info-base-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(125px,1fr)); gap:8px; margin-top:10px; }
+.guide-info-base-stats > div { display:flex; flex-direction:column; gap:3px; padding:10px; border:1px solid var(--border); border-radius:7px; background:var(--panel); }
+.guide-info-base-stats span { color:var(--muted); font-size:11px; }
+.guide-info-base-stats strong { font-size:14px; }
+.guide-info-content section .guide-info-critical-note { margin-top:12px; }
+.guide-info-details { border:1px solid var(--border); border-radius:8px; background:var(--panel); }
+.guide-info-details summary, .guide-info-notes summary { cursor:pointer; color:var(--gold); font-size:13px; font-weight:800; }
+.guide-info-details > summary { padding:14px; }
+.guide-info-reference { display:grid; gap:10px; padding:0 14px 14px; }
+.guide-info-reference strong { color:#f7f4ff; }
+.guide-info-runes { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:8px; }
+.guide-info-runes > div { display:flex; flex-direction:column; gap:3px; padding:10px; border:1px solid var(--border); border-radius:7px; color:#cbc5d0; font-size:12px; line-height:1.5; }
+.guide-info-notes p { margin-top:8px; white-space:pre-line; }
+.guide-info-dialog button { padding:8px 14px; border:0; border-radius:7px; background:var(--gold); color:#17110a; font-weight:850; }
+.guide-info-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+.guide-info-dialog .guide-info-close { display:grid; place-items:center; padding:6px; background:transparent; color:var(--muted); }
+.guide-info-close:hover { color:var(--gold); }
+.guide-info-close:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
 .guide-stat-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
 .guide-stat { display:flex; flex-direction:column; gap:5px; padding:14px; border:1px solid var(--border); border-radius:8px; background:#17141b; }
 .guide-stat span { color:var(--muted); font-size:11px; }
