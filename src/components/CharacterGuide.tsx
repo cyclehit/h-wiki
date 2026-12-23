@@ -34,6 +34,7 @@ const criticalStatLabels = [
 const statLabels = [
   ...talentStatLabels,
   ['Energy Recovery', 'energyRecovery'],
+  ...criticalStatLabels,
 ] as const
 
 function formatInfoNumber(value: number) {
