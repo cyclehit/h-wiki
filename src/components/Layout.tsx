@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { BookOpen, Menu, Sparkles, Users, Wrench, X, HeartHandshake } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
@@ -8,6 +8,10 @@ export default function Layout() {
   const { t } = useTranslation()
   const location = useLocation()
   const inGame = location.pathname.startsWith('/zone-nova')
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [location.pathname])
 
   const close = () => setOpen(false)
 
