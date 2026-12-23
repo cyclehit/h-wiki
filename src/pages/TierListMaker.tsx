@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react'
 import type { DragEvent } from 'react'
-import { ArrowDown, ArrowUp, ChevronDown, Download, HardDrive, Search, Trash2, Upload, X } from 'lucide-react'
+import { ArrowDown, ArrowUp, BookOpen, ChevronDown, Download, HardDrive, Layers3, Search, Trophy, Trash2, Upload, Users, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { characters, remembrances, tierList } from '../data/zone-nova'
 import type { TierList } from '../data/zone-nova'
@@ -404,6 +404,7 @@ export default function TierListMaker() {
     return (
       <article
         className={`maker-tier-entry ${dropPosition ? `drop-${dropPosition}` : ''}`}
+        title={item?.name ?? id}
         key={id}
         draggable
         onDragStart={(event) => handleDragStart(event, id)}
@@ -459,7 +460,7 @@ export default function TierListMaker() {
   }
 
   const renderRankRow = (rank: Rank, ids: string[], role?: Role) => (
-    <div className="tier-row maker-tier-row" key={rank}>
+    <div className={`tier-row maker-tier-row${ids.length === 0 ? ' is-empty' : ''}`} key={rank}>
       <button
         type="button"
         className={`tier-rank maker-tier-rank rank-${rank.toLowerCase()} ${selectedRank === rank ? 'selected' : ''}`}
@@ -467,7 +468,7 @@ export default function TierListMaker() {
         aria-pressed={selectedRank === rank}
         onClick={() => setSelectedRank(rank)}
       >
-        {rank}
+        <span>{rank}</span>
       </button>
       <div
         className={`tier-items maker-tier-items ${
@@ -492,25 +493,26 @@ export default function TierListMaker() {
     `${count} ${t(count === 1 ? 'tierMaker.entry' : 'tierMaker.entries')}`
   const hasVisibleFilters = search || roleFilter || rarityFilter || (!remembranceMode && (elementFilter || factionFilter))
 
-  const tabs: { id: MakerTab; label: string }[] = [
-    { id: 'character', label: t('tierMaker.character') },
-    { id: 'remembrances', label: t('tierMaker.remembrances') },
-    { id: 'full', label: t('tierMaker.full') },
-  ]
+  const tabs = [
+    { id: 'character', label: t('tierMaker.character'), icon: Users },
+    { id: 'remembrances', label: t('tierMaker.remembrances'), icon: BookOpen },
+    { id: 'full', label: t('tierMaker.full'), icon: Layers3 },
+  ] as const
 
   return (
     <div className="page tier-maker-page">
-      <span className="eyebrow">{t('game.tools')}</span>
-      <div className="tier-maker-heading">
+      <header className="tier-page-heading">
         <div>
+          <span className="eyebrow">{t('game.tools')}</span>
           <h1>{t('tierMaker.title')}</h1>
           <p className="page-intro">{t('tierMaker.subtitle')}</p>
         </div>
-      </div>
+        <span className="tier-page-emblem" aria-hidden="true"><Trophy size={30} /></span>
+      </header>
 
       <p className="maker-cache-note"><HardDrive size={15} />{t('tierMaker.cacheNote')}</p>
       <div className="tier-tabs tier-maker-tabs" role="tablist" aria-label={t('tierMaker.title')}>
-        {tabs.map(({ id, label }) => (
+        {tabs.map(({ id, label, icon: Icon }) => (
           <button
             type="button"
             role="tab"
@@ -519,6 +521,7 @@ export default function TierListMaker() {
             key={id}
             onClick={() => setTab(id)}
           >
+            <Icon size={16} aria-hidden="true" />
             {label}
           </button>
         ))}
@@ -617,6 +620,7 @@ export default function TierListMaker() {
                     onClick={() => setCollapsedRoles((current) =>
                       collapsed ? current.filter((key) => key !== roleKey) : [...current, roleKey])}
                   >
+                    <img className="maker-role-icon" src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${entry.role}.png`} alt="" />
                     <span className="maker-role-title">
                       <strong>{entry.role}</strong>
                       <small>{formatCount(roleCount)}</small>
