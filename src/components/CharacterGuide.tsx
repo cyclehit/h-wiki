@@ -77,14 +77,14 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
       title: displayData.runeSets.highSynergyIsFallback ? 'High synergy · best available' : 'High synergy',
       recommendations: displayData.runeSets.highSynergy,
     },
-    { title: 'Other recommendations', recommendations: displayData.runeSets.other },
+    { title: 'Others', recommendations: displayData.runeSets.other },
   ]
   const remembranceGroups = [
     {
       title: displayData.remembrances.highSynergyIsFallback ? 'High synergy · best available' : 'High synergy',
       recommendations: displayData.remembrances.highSynergy,
     },
-    { title: 'Other recommendations', recommendations: displayData.remembrances.other },
+    { title: 'Others', recommendations: displayData.remembrances.other },
   ]
 
   const openInfoDialog = () => {
@@ -151,7 +151,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
                 <h4>Starting stats for the calculation</h4>
                 <p>These are the maximum-level character's stats plus the recommended remembrance's base stats. Talents, rune bonuses and passive effects are considered separately.</p>
                 <div className="guide-info-base-stats">
-                  {statLabels.map(([label, key]) => {
+                  {talentStatLabels.map(([label, key]) => {
                     const value = calc.base[key]
                     return value === undefined ? null : (
                       <div key={key}><span>{label}</span><strong>{formatInfoStat(value, key)}</strong></div>
@@ -251,8 +251,33 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             <p>Top rune set synergies for this character.</p>
           </div>
         </div>
-        {runeGroups.every((group) => group.recommendations.length === 0) && (
+        {runeGroups.every((group) => group.recommendations.length === 0) && !calc?.runeSetSelections.length && (
           <p>No rune set recommendations available yet.</p>
+        )}
+        {calc && calc.runeSetSelections.length > 0 && (
+          <div className="rune-recommendation-group rune-primary-recommendation">
+            <h4>Signature setup</h4>
+            <div className="guide-recommendation-grid">
+              {[...calc.runeSetSelections]
+                .sort((a, b) => b.pieces - a.pieces)
+                .map(({ pieces, runeSet }) => (
+                  <article className="recommended-rune-card" key={`${runeSet.id}-${pieces}`}>
+                    <span className="recommended-rune-pieces">{pieces}-piece</span>
+                    <div className="recommended-rune-heading">
+                      <img src={`${import.meta.env.BASE_URL}zone-nova/runes/${runeSet.image}.png`} alt="" />
+                      <h4>{runeSet.name}</h4>
+                    </div>
+                    <ul>
+                      {Object.entries(runeSet.bonuses)
+                        .filter(([bonusPieces]) => Number(bonusPieces) <= pieces)
+                        .map(([bonusPieces, bonus]) => (
+                          <li key={bonusPieces}><strong>{bonusPieces}-piece bonus</strong>{bonus}</li>
+                        ))}
+                    </ul>
+                  </article>
+                ))}
+            </div>
+          </div>
         )}
         {runeGroups.filter((group) => group.recommendations.length > 0).map((group) => (
           <div className="rune-recommendation-group" key={group.title}>

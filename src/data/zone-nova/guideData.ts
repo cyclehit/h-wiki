@@ -23,6 +23,7 @@ interface RemembranceGuideEntry {
 
 const HIGH_SYNERGY_LIMIT = 4
 const OTHER_RECOMMENDATION_LIMIT = 4
+const TOTAL_RUNE_RECOMMENDATION_LIMIT = 5
 const HIGH_SYNERGY_THRESHOLD = 0.80
 const OTHER_RECOMMENDATION_THRESHOLD = 0.65
 const characterGuideFiles = import.meta.glob('./guides/characters/*.json', {
@@ -51,6 +52,11 @@ export interface RemembranceRecommendation {
   score: number
 }
 
+export interface ReferenceRuneSet {
+  pieces: number
+  runeSet: RuneSet
+}
+
 interface RecommendationGroups<T> {
   highSynergy: T[]
   other: T[]
@@ -69,6 +75,7 @@ export interface CharacterGuideDisplayData {
 
 export function groupRecommendations<T extends { score: number }>(
   recommendations: T[],
+  totalLimit?: number,
 ): RecommendationGroups<T> {
   const sorted = [...recommendations].sort((a, b) => b.score - a.score)
   if (sorted.length === 0) {
@@ -79,7 +86,10 @@ export function groupRecommendations<T extends { score: number }>(
   const highSynergy = (qualifying.length > 0
     ? qualifying
     : sorted.filter(({ score }) => score === sorted[0].score)
-  ).slice(0, HIGH_SYNERGY_LIMIT)
+  ).slice(0, totalLimit ?? HIGH_SYNERGY_LIMIT)
+  const remainingSlots = totalLimit === undefined
+    ? OTHER_RECOMMENDATION_LIMIT
+    : totalLimit - highSynergy.length
 
   return {
     highSynergy,
@@ -87,7 +97,7 @@ export function groupRecommendations<T extends { score: number }>(
       .filter((recommendation) =>
         recommendation.score >= OTHER_RECOMMENDATION_THRESHOLD && !highSynergy.includes(recommendation),
       )
-      .slice(0, OTHER_RECOMMENDATION_LIMIT),
+      .slice(0, remainingSlots),
     highSynergyIsFallback: qualifying.length === 0,
   }
 }
@@ -102,7 +112,7 @@ function getRuneSetRecommendations(characterId: string) {
     return [{ runeSet, score: synergy.score }]
   })
 
-  return groupRecommendations(recommendations)
+  return groupRecommendations(recommendations, TOTAL_RUNE_RECOMMENDATION_LIMIT)
 }
 
 function getRemembranceRecommendations(character: Character) {
@@ -184,6 +194,7 @@ export function getReferenceCalculation(value: unknown) {
   if (!remembrance) issues.push('remembrance')
 
   const sets: string[] = []
+  const runeSetSelections: ReferenceRuneSet[] = []
   if (Array.isArray(value.runeSetsUsed)) {
     let totalPieces = 0
     for (const set of value.runeSetsUsed) {
@@ -192,16 +203,25 @@ export function getReferenceCalculation(value: unknown) {
         continue
       }
       totalPieces += set.pieces
-      const name = isText(set.set) ? set.set : isText(set.setId) ? runeSetsById.get(set.setId)?.name : undefined
+      const runeSet = isText(set.setId)
+        ? runeSetsById.get(set.setId)
+        : isText(set.set) ? runeSets.find((item) => item.name === set.set) : undefined
+      const name = isText(set.set) ? set.set : runeSet?.name
       if (name) sets.push(`${set.pieces}-piece ${name}`)
+      else issues.push('rune sets')
+      if (runeSet) runeSetSelections.push({ pieces: set.pieces, runeSet })
       else issues.push('rune sets')
     }
     if (totalPieces !== 6) issues.push('rune sets')
   } else if (isRecord(value.runeSetBonuses)) {
     for (const [key, pieces] of [['fourPiece', 4], ['twoPiece', 2]] as const) {
       const set = value.runeSetBonuses[key]
-      if (isRecord(set) && isText(set.runeSetName)) sets.push(`${pieces}-piece ${set.runeSetName}`)
-      else issues.push('rune sets')
+      if (isRecord(set) && isText(set.runeSetName)) {
+        sets.push(`${pieces}-piece ${set.runeSetName}`)
+        const runeSet = runeSets.find((item) => item.name === set.runeSetName)
+        if (runeSet) runeSetSelections.push({ pieces, runeSet })
+        else issues.push('rune sets')
+      } else issues.push('rune sets')
     }
   }
   if (sets.length === 0) issues.push('rune sets')
@@ -230,5 +250,15 @@ export function getReferenceCalculation(value: unknown) {
   if (!substatNote) issues.push('substat note')
   if (!notes) issues.push('calculation notes')
 
-  return { base, talentMultipliers, remembrance, sets, runes, substatNote, notes, issues: [...new Set(issues)] }
+  return {
+    base,
+    talentMultipliers,
+    remembrance,
+    sets,
+    runeSetSelections,
+    runes,
+    substatNote,
+    notes,
+    issues: [...new Set(issues)],
+  }
 }

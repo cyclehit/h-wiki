@@ -230,10 +230,12 @@ button { cursor: pointer; }
 .guide-stat { display:flex; flex-direction:column; gap:5px; padding:14px; border:1px solid var(--border); border-radius:8px; background:#17141b; }
 .guide-stat span { color:var(--muted); font-size:11px; }
 .guide-stat strong { color:#fff; font-size:17px; }
-.guide-recommendation-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; }
+.guide-recommendation-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
 .rune-recommendation-group + .rune-recommendation-group, .remembrance-recommendation-group + .remembrance-recommendation-group { margin-top:20px; }
 .rune-recommendation-group > h4, .remembrance-recommendation-group > h4 { margin:0 0 10px; color:var(--gold); font-size:12px; letter-spacing:.04em; text-transform:uppercase; }
-.recommended-rune-card { min-width:0; padding:14px; border:1px solid var(--border); border-radius:9px; background:#17141b; }
+.recommended-rune-card { position:relative; min-width:0; padding:14px; border:1px solid var(--border); border-radius:9px; background:#17141b; }
+.rune-primary-recommendation { margin-bottom:20px; }
+.recommended-rune-pieces { display:inline-block; margin:0 0 10px; padding:3px 7px; border:1px solid rgba(244,201,93,.35); border-radius:999px; color:var(--gold); font-size:10px; font-weight:900; letter-spacing:.06em; text-transform:uppercase; }
 .recommended-rune-heading { display:flex; align-items:center; gap:11px; }
 .recommended-rune-heading img { width:48px; height:48px; flex:none; object-fit:contain; border-radius:7px; background:#211c27; }
 .recommended-rune-heading h4 { margin:0; color:var(--gold); font-size:14px; }
