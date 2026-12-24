@@ -1,0 +1,1710 @@
+{
+  "sets": [
+    {
+      "id": "101",
+      "name": "Dew of Rebirth",
+      "image": "item_icon_rune_01",
+      "bonuses": {
+        "2": "Healing effect increases by 10%",
+        "4": "When healing an ally below 50% HP, that healing is increased by 8% and the target takes 5% less damage for 8 seconds"
+      }
+    },
+    {
+      "id": "102",
+      "name": "Pojun Edict",
+      "image": "item_icon_rune_02",
+      "bonuses": {
+        "2": "Attack increases by 8%",
+        "4": "After casting an Ultimate, own damage dealt increases by 10% for 8 seconds"
+      }
+    },
+    {
+      "id": "103",
+      "name": "Immovable King",
+      "image": "item_icon_rune_03",
+      "bonuses": {
+        "2": "Defense increases by 12%",
+        "4": "After being attacked, own Defense increases by 6%, stacking up to 2 times for 8 seconds"
+      }
+    },
+    {
+      "id": "104",
+      "name": "Savage Bloodline",
+      "image": "item_icon_rune_04",
+      "bonuses": {
+        "2": "HP increases by 8%",
+        "4": "When HP is below 50%, own damage dealt increases by 8% and damage taken decreases by 5% for 8 seconds after triggering"
+      }
+    },
+    {
+      "id": "105",
+      "name": "Endless Tide",
+      "image": "item_icon_rune_05",
+      "bonuses": {
+        "2": "Energy gain efficiency increases by 10%",
+        "4": "After casting an Ultimate, all allies' Energy gain efficiency increases by 12% for 10 seconds. This effect cannot stack."
+      }
+    },
+    {
+      "id": "106",
+      "name": "Bone-Eroding Venom",
+      "image": "item_icon_rune_06",
+      "bonuses": {
+        "2": "Damage over Time increases by 20%",
+        "4": "After dealing Damage over Time, the target's Damage over Time taken increases by 8% for 8 seconds. This effect cannot stack."
+      }
+    },
+    {
+      "id": "107",
+      "name": "Mirrored Karma",
+      "image": "item_icon_rune_07",
+      "bonuses": {
+        "2": "Follow-up Attack DMG increases by 20%",
+        "4": "After dealing Follow-up Attack DMG, own Critical Rate increases by 9% and Critical Damage increases by 18% for 8 seconds"
+      }
+    },
+    {
+      "id": "108",
+      "name": "Calamity-Averting Pivot",
+      "image": "item_icon_rune_08",
+      "bonuses": {
+        "2": "Healing effect increases by 10%",
+        "4": "If the wearer is a Healer, every 10 seconds, the remaining duration of existing Damage over Time effects on allies (including the wearer) positioned from 1 meter in front of the wearer to 4 meters behind the wearer is reduced by 50%.\nIf an ally has a Damage over Time effect, their healing received is increased by 30% and Damage over Time taken is reduced by 25% for 6 seconds.\n\nDuring this period, reapplying the same Damage over Time effect only adds stacks and does not extend its current remaining duration.\nEach ally can receive this set effect only once every 10 seconds; effects from sets with the same name do not stack."
+      }
+    }
+  ],
+  "stats": {
+    "2": {
+      "rarity": {
+        "id": 2,
+        "name": "Rare"
+      },
+      "maxLevel": 9,
+      "mainStats": [
+        {
+          "slot": 0,
+          "options": [
+            {
+              "id": 1,
+              "name": "HP",
+              "unit": "flat",
+              "valuesByLevel": [
+                290,
+                386.3,
+                483.7,
+                580,
+                676.3,
+                773.7,
+                870,
+                966.3,
+                1063.7,
+                1160
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "options": [
+            {
+              "id": 3,
+              "name": "ATK",
+              "unit": "flat",
+              "valuesByLevel": [
+                9.8,
+                13.0,
+                16.3,
+                19.5,
+                22.7,
+                26.0,
+                29.2,
+                32.5,
+                35.8,
+                39
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "options": [
+            {
+              "id": 4,
+              "name": "DEF",
+              "unit": "flat",
+              "valuesByLevel": [
+                10.5,
+                14.0,
+                17.5,
+                21,
+                24.5,
+                28.0,
+                31.5,
+                35.0,
+                38.5,
+                42
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                3.1,
+                4.1,
+                5.1,
+                6.2,
+                7.2,
+                8.2,
+                9.2,
+                10.2,
+                11.3,
+                12.3
+              ]
+            },
+            {
+              "id": 14,
+              "name": "Crit Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                1.5,
+                2.0,
+                2.5,
+                3.0,
+                3.6,
+                4.1,
+                4.6,
+                5.1,
+                5.6,
+                6.1
+              ]
+            },
+            {
+              "id": 15,
+              "name": "Crit Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                3.1,
+                4.1,
+                5.1,
+                6.2,
+                7.2,
+                8.2,
+                9.2,
+                10.2,
+                11.3,
+                12.3
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Penetration Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                1.5,
+                2.0,
+                2.5,
+                3.0,
+                3.6,
+                4.1,
+                4.6,
+                5.1,
+                5.6,
+                6.1
+              ]
+            },
+            {
+              "id": 59,
+              "name": "Healing Bonus",
+              "unit": "%",
+              "valuesByLevel": [
+                2.5,
+                3.4,
+                4.2,
+                5.0,
+                5.9,
+                6.7,
+                7.6,
+                8.4,
+                9.3,
+                10.1
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                3.1,
+                4.1,
+                5.1,
+                6.2,
+                7.2,
+                8.2,
+                9.2,
+                10.2,
+                11.3,
+                12.3
+              ]
+            },
+            {
+              "id": 22,
+              "name": "Wind Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 23,
+              "name": "Fire Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 24,
+              "name": "Ice Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 25,
+              "name": "Dark Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Light Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                2.1,
+                2.8,
+                3.5,
+                4.2,
+                4.8,
+                5.5,
+                6.2,
+                6.9,
+                7.6,
+                8.3
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                3.1,
+                4.1,
+                5.1,
+                6.2,
+                7.2,
+                8.2,
+                9.2,
+                10.2,
+                11.3,
+                12.3
+              ]
+            },
+            {
+              "id": 10,
+              "name": "Move Speed",
+              "unit": "%",
+              "valuesByLevel": [
+                1.2,
+                1.6,
+                2.0,
+                2.4,
+                2.8,
+                3.2,
+                3.6,
+                4.0,
+                4.4,
+                4.8
+              ]
+            }
+          ]
+        }
+      ],
+      "subStats": [
+        {
+          "id": 1,
+          "name": "HP",
+          "unit": "flat",
+          "valueAtLevel0": 174,
+          "gainPerLevel": 174
+        },
+        {
+          "id": 3,
+          "name": "ATK",
+          "unit": "flat",
+          "valueAtLevel0": 6,
+          "gainPerLevel": 6
+        },
+        {
+          "id": 4,
+          "name": "DEF",
+          "unit": "flat",
+          "valueAtLevel0": 3,
+          "gainPerLevel": 3
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "valueAtLevel0": 1.6,
+          "gainPerLevel": 1.6
+        },
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "valueAtLevel0": 1.6,
+          "gainPerLevel": 1.6
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "valueAtLevel0": 2.3,
+          "gainPerLevel": 2.3
+        },
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "valueAtLevel0": 1.1,
+          "gainPerLevel": 1.1
+        },
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "valueAtLevel0": 2.3,
+          "gainPerLevel": 2.3
+        },
+        {
+          "id": 19,
+          "name": "Penetration",
+          "unit": "flat",
+          "valueAtLevel0": 3,
+          "gainPerLevel": 3
+        }
+      ]
+    },
+    "3": {
+      "rarity": {
+        "id": 3,
+        "name": "Epic"
+      },
+      "maxLevel": 12,
+      "mainStats": [
+        {
+          "slot": 0,
+          "options": [
+            {
+              "id": 1,
+              "name": "HP",
+              "unit": "flat",
+              "valuesByLevel": [
+                482.5,
+                604.1,
+                723.8,
+                845.3,
+                965,
+                1086.6,
+                1206.2,
+                1327.8,
+                1447.5,
+                1569.1,
+                1688.8,
+                1810.3,
+                1930
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "options": [
+            {
+              "id": 3,
+              "name": "ATK",
+              "unit": "flat",
+              "valuesByLevel": [
+                16.2,
+                20.3,
+                24.4,
+                28.5,
+                32.5,
+                36.6,
+                40.6,
+                44.7,
+                48.8,
+                52.8,
+                56.9,
+                61.0,
+                65
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "options": [
+            {
+              "id": 4,
+              "name": "DEF",
+              "unit": "flat",
+              "valuesByLevel": [
+                17.5,
+                21.9,
+                26.2,
+                30.7,
+                35,
+                39.4,
+                43.8,
+                48.2,
+                52.5,
+                56.9,
+                61.2,
+                65.7,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.7,
+                9.6,
+                11.5,
+                13.4,
+                15.3,
+                17.3,
+                19.2,
+                21.1,
+                23.0,
+                25.0,
+                26.9,
+                28.8,
+                30.7
+              ]
+            },
+            {
+              "id": 14,
+              "name": "Crit Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                3.8,
+                4.8,
+                5.7,
+                6.7,
+                7.7,
+                8.6,
+                9.6,
+                10.5,
+                11.5,
+                12.4,
+                13.4,
+                14.4,
+                15.3
+              ]
+            },
+            {
+              "id": 15,
+              "name": "Crit Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                7.7,
+                9.6,
+                11.5,
+                13.4,
+                15.3,
+                17.3,
+                19.2,
+                21.1,
+                23.0,
+                25.0,
+                26.9,
+                28.8,
+                30.7
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Penetration Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                3.8,
+                4.8,
+                5.7,
+                6.7,
+                7.7,
+                8.6,
+                9.6,
+                10.5,
+                11.5,
+                12.4,
+                13.4,
+                14.4,
+                15.3
+              ]
+            },
+            {
+              "id": 59,
+              "name": "Healing Bonus",
+              "unit": "%",
+              "valuesByLevel": [
+                6.3,
+                7.9,
+                9.5,
+                11.1,
+                12.7,
+                14.2,
+                15.8,
+                17.4,
+                19.0,
+                20.6,
+                22.1,
+                23.7,
+                25.3
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.7,
+                9.6,
+                11.5,
+                13.4,
+                15.3,
+                17.3,
+                19.2,
+                21.1,
+                23.0,
+                25.0,
+                26.9,
+                28.8,
+                30.7
+              ]
+            },
+            {
+              "id": 22,
+              "name": "Wind Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 23,
+              "name": "Fire Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 24,
+              "name": "Ice Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 25,
+              "name": "Dark Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Light Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.2,
+                6.5,
+                7.8,
+                9.1,
+                10.3,
+                11.7,
+                12.9,
+                14.2,
+                15.5,
+                16.8,
+                18.1,
+                19.4,
+                20.7
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.7,
+                9.6,
+                11.5,
+                13.4,
+                15.3,
+                17.3,
+                19.2,
+                21.1,
+                23.0,
+                25.0,
+                26.9,
+                28.8,
+                30.7
+              ]
+            },
+            {
+              "id": 10,
+              "name": "Move Speed",
+              "unit": "%",
+              "valuesByLevel": [
+                3.0,
+                3.8,
+                4.5,
+                5.3,
+                6.0,
+                6.8,
+                7.5,
+                8.3,
+                9.0,
+                9.8,
+                10.5,
+                11.3,
+                12.0
+              ]
+            }
+          ]
+        }
+      ],
+      "subStats": [
+        {
+          "id": 1,
+          "name": "HP",
+          "unit": "flat",
+          "valueAtLevel0": 232,
+          "gainPerLevel": 232
+        },
+        {
+          "id": 3,
+          "name": "ATK",
+          "unit": "flat",
+          "valueAtLevel0": 8,
+          "gainPerLevel": 8
+        },
+        {
+          "id": 4,
+          "name": "DEF",
+          "unit": "flat",
+          "valueAtLevel0": 4,
+          "gainPerLevel": 4
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "valueAtLevel0": 2.5,
+          "gainPerLevel": 2.5
+        },
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "valueAtLevel0": 2.5,
+          "gainPerLevel": 2.5
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "valueAtLevel0": 3.7,
+          "gainPerLevel": 3.7
+        },
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "valueAtLevel0": 1.8,
+          "gainPerLevel": 1.8
+        },
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "valueAtLevel0": 3.7,
+          "gainPerLevel": 3.7
+        },
+        {
+          "id": 19,
+          "name": "Penetration",
+          "unit": "flat",
+          "valueAtLevel0": 4,
+          "gainPerLevel": 4
+        }
+      ]
+    },
+    "4": {
+      "rarity": {
+        "id": 4,
+        "name": "Legendary"
+      },
+      "maxLevel": 15,
+      "mainStats": [
+        {
+          "slot": 0,
+          "options": [
+            {
+              "id": 1,
+              "name": "HP",
+              "unit": "flat",
+              "valuesByLevel": [
+                725,
+                870,
+                1015,
+                1160,
+                1305,
+                1450,
+                1595,
+                1740,
+                1885,
+                2030,
+                2175,
+                2320,
+                2465,
+                2610,
+                2755,
+                2900
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "options": [
+            {
+              "id": 3,
+              "name": "ATK",
+              "unit": "flat",
+              "valuesByLevel": [
+                24.5,
+                29.4,
+                34.3,
+                39.2,
+                44.1,
+                49,
+                53.9,
+                58.8,
+                63.7,
+                68.6,
+                73.5,
+                78.4,
+                83.3,
+                88.2,
+                93.1,
+                98
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "options": [
+            {
+              "id": 4,
+              "name": "DEF",
+              "unit": "flat",
+              "valuesByLevel": [
+                26.2,
+                31.5,
+                36.8,
+                42,
+                47.2,
+                52.5,
+                57.8,
+                63,
+                68.2,
+                73.5,
+                78.8,
+                84,
+                89.2,
+                94.5,
+                99.8,
+                105
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                11.5,
+                13.8,
+                16.1,
+                18.4,
+                20.7,
+                23.0,
+                25.3,
+                27.6,
+                29.9,
+                32.2,
+                34.5,
+                36.8,
+                39.1,
+                41.4,
+                43.7,
+                46.0
+              ]
+            },
+            {
+              "id": 14,
+              "name": "Crit Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.8,
+                6.9,
+                8.1,
+                9.2,
+                10.3,
+                11.5,
+                12.7,
+                13.8,
+                14.9,
+                16.1,
+                17.2,
+                18.4,
+                19.6,
+                20.7,
+                21.9,
+                23.0
+              ]
+            },
+            {
+              "id": 15,
+              "name": "Crit Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                11.5,
+                13.8,
+                16.1,
+                18.4,
+                20.7,
+                23.0,
+                25.3,
+                27.6,
+                29.9,
+                32.2,
+                34.5,
+                36.8,
+                39.1,
+                41.4,
+                43.7,
+                46.0
+              ]
+            },
+            {
+              "id": 20,
+              "name": "Penetration Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                5.8,
+                6.9,
+                8.1,
+                9.2,
+                10.3,
+                11.5,
+                12.7,
+                13.8,
+                14.9,
+                16.1,
+                17.2,
+                18.4,
+                19.6,
+                20.7,
+                21.9,
+                23.0
+              ]
+            },
+            {
+              "id": 59,
+              "name": "Healing Bonus",
+              "unit": "%",
+              "valuesByLevel": [
+                9.5,
+                11.4,
+                13.3,
+                15.2,
+                17.1,
+                19.0,
+                20.9,
+                22.8,
+                24.7,
+                26.6,
+                28.5,
+                30.4,
+                32.3,
+                34.2,
+                36.1,
+                38.0
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                11.5,
+                13.8,
+                16.1,
+                18.4,
+                20.7,
+                23.0,
+                25.3,
+                27.6,
+                29.9,
+                32.2,
+                34.5,
+                36.8,
+                39.1,
+                41.4,
+                43.7,
+                46.0
+              ]
+            },
+            {
+              "id": 22,
+              "name": "Wind Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 23,
+              "name": "Fire Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 24,
+              "name": "Ice Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 25,
+              "name": "Dark Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 26,
+              "name": "Light Damage",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "options": [
+            {
+              "id": 6,
+              "name": "HP Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 8,
+              "name": "ATK Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                7.8,
+                9.3,
+                10.8,
+                12.4,
+                13.9,
+                15.5,
+                17.1,
+                18.6,
+                20.1,
+                21.7,
+                23.2,
+                24.8,
+                26.4,
+                27.9,
+                29.4,
+                31.0
+              ]
+            },
+            {
+              "id": 9,
+              "name": "DEF Rate",
+              "unit": "%",
+              "valuesByLevel": [
+                11.5,
+                13.8,
+                16.1,
+                18.4,
+                20.7,
+                23.0,
+                25.3,
+                27.6,
+                29.9,
+                32.2,
+                34.5,
+                36.8,
+                39.1,
+                41.4,
+                43.7,
+                46.0
+              ]
+            },
+            {
+              "id": 10,
+              "name": "Move Speed",
+              "unit": "%",
+              "valuesByLevel": [
+                4.5,
+                5.4,
+                6.3,
+                7.2,
+                8.1,
+                9.0,
+                9.9,
+                10.8,
+                11.7,
+                12.6,
+                13.5,
+                14.4,
+                15.3,
+                16.2,
+                17.1,
+                18.0
+              ]
+            }
+          ]
+        }
+      ],
+      "subStats": [
+        {
+          "id": 1,
+          "name": "HP",
+          "unit": "flat",
+          "valueAtLevel0": 290,
+          "gainPerLevel": 290
+        },
+        {
+          "id": 3,
+          "name": "ATK",
+          "unit": "flat",
+          "valueAtLevel0": 10,
+          "gainPerLevel": 10
+        },
+        {
+          "id": 4,
+          "name": "DEF",
+          "unit": "flat",
+          "valueAtLevel0": 5,
+          "gainPerLevel": 5
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "valueAtLevel0": 3.1,
+          "gainPerLevel": 3.1
+        },
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "valueAtLevel0": 3.1,
+          "gainPerLevel": 3.1
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "valueAtLevel0": 4.6,
+          "gainPerLevel": 4.6
+        },
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "valueAtLevel0": 2.3,
+          "gainPerLevel": 2.3
+        },
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "valueAtLevel0": 4.6,
+          "gainPerLevel": 4.6
+        },
+        {
+          "id": 19,
+          "name": "Penetration",
+          "unit": "flat",
+          "valueAtLevel0": 5,
+          "gainPerLevel": 5
+        }
+      ]
+    }
+  }
+}

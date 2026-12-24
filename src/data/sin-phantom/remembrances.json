@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "2001",
+    "name": "The Unopened Endgame",
+    "role": "Tank",
+    "rarity": "R",
+    "image": "RememFull_2001",
+    "baseStats": {
+      "hp": 4380,
+      "atk": 325,
+      "def": 455
+    },
+    "passive": {
+      "1": "Increases DEF by 23%.",
+      "2": "Increases DEF by 29%.",
+      "3": "Increases DEF by 35%.",
+      "4": "Increases DEF by 41%.",
+      "5": "Increases DEF by 47%."
+    },
+    "lore": "The smell of gunpowder has long since faded, replaced by the mild warmth of sun-baked wood.\nBut the appearance of light is often only there to conceal shadows that run far deeper.\nThe heavy gun rests atop several unsigned letters.\nOn its weathered wooden grip, one can almost still feel the cold sweat and resolve of the hand that once clutched it.\nAre the envelopes filled with warnings from old friends, or invitations extended from the abyss?\nOne final bullet remains in the chamber.\nNo matter how cruel the truth within those letters may be, when the afterglow fades and night falls once more,\nthe hand that pulls the trigger must not hesitate for even an instant.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:45:00Z"
+  },
+  {
+    "id": "2002",
+    "name": "The Final Missing Piece",
+    "role": "Fighter",
+    "rarity": "R",
+    "image": "RememFull_2002",
+    "baseStats": {
+      "hp": 4020,
+      "atk": 395,
+      "def": 405
+    },
+    "passive": {
+      "1": "Increases ATK by 9%.\nIncreases DEF by 11%.",
+      "2": "Increases ATK by 11%.\nIncreases DEF by 14%.",
+      "3": "Increases ATK by 13%.\nIncreases DEF by 17%.",
+      "4": "Increases ATK by 15%.\nIncreases DEF by 20%.",
+      "5": "Increases ATK by 17%.\nIncreases DEF by 23%."
+    },
+    "lore": "The city map on the wall has been torn into fragments by countless pushpins and lengths of red string,\nas though someone were trying to pry a road to the truth out of that suffocating chaos by force.\nThrough nights filled with espresso and half-smoked cigarettes, clues were pinned up and ripped away again and again.\nEvery intersecting mark represents a dangerous lead pursued, a moment of doubt in human nature,\nand a desperate struggle that almost let the answer slip by.\nThe fading paper and photographs silently record the crimes this city has chosen to hide.\nYet when all the fragments are finally woven into an airtight web, the investigator is struck by a sudden realization—\nwhat is truly fatal was never the crime scenes fixed in place by the pins.\nIt is the name still absent in the blank heart where all the red strings meet, a name that has already drawn everyone into the game.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:46:00Z"
+  },
+  {
+    "id": "2003",
+    "name": "A Garden of Glass Hues",
+    "role": "Striker",
+    "rarity": "R",
+    "image": "RememFull_2003",
+    "baseStats": {
+      "hp": 3380,
+      "atk": 515,
+      "def": 320
+    },
+    "passive": {
+      "1": "Increases ATK by 15%.",
+      "2": "Increases ATK by 19%.",
+      "3": "Increases ATK by 23%.",
+      "4": "Increases ATK by 27%.",
+      "5": "Increases ATK by 31%."
+    },
+    "lore": "Light and shadow drift slowly through dancing motes of dust, staining ordinary green leaves with colors that were never theirs to bear.\nThe sight is beautiful enough to steal one's breath, and yet carries a faint unreality that can never quite be touched.\nWe always try to find order amid chaos and madness, just as we move this plant from the wilderness into a greenhouse,\nsheltering it from the wind and rain so it can grow beneath carefully crafted stained light.\nBut do roots trapped in a pot sometimes long for the raw smell of earth?\nIn this seemingly perfect sanctuary, who is truly being cherished—\nthe plant on display, or the person standing by the window, too afraid to turn and face reality?",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:47:00Z"
+  },
+  {
+    "id": "2004",
+    "name": "The Outline Cast Off",
+    "role": "Destroyer",
+    "rarity": "R",
+    "image": "RememFull_2004",
+    "baseStats": {
+      "hp": 3340,
+      "atk": 525,
+      "def": 312
+    },
+    "passive": {
+      "1": "Increases ATK by 15%.",
+      "2": "Increases ATK by 19%.",
+      "3": "Increases ATK by 23%.",
+      "4": "Increases ATK by 27%.",
+      "5": "Increases ATK by 31%."
+    },
+    "lore": "Putting on the trench coat and lowering the brim of the hat are the armor one must wear to walk into the abyss;\nhanging them back on the coat stand is the only proof that forces one to return to the human world.\nIn the dim room, the wooden rack casts a long shadow, like another self worn down to the point of exhaustion.\nThe calendar on the wall, half torn away, records in stark black and white the sacrifices, betrayals, and truths no one cares to remember.\nEvery worn groove on the rack and every crumpled calendar page is a price this profession can never wash away.\nIn this city, where even space and memory can be twisted by the bizarre,\nperhaps the only things left that can prove yesterday truly existed are the cold sheets on that wall,\nand the coat hanging from the rack, forever unable to lose the smell of blood.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:48:00Z"
+  },
+  {
+    "id": "2005",
+    "name": "A Moment's Sleep",
+    "role": "Support",
+    "rarity": "R",
+    "image": "RememFull_2005",
+    "baseStats": {
+      "hp": 4020,
+      "atk": 395,
+      "def": 405
+    },
+    "passive": {
+      "1": "Increases damage dealt by all allies by 9%.",
+      "2": "Increases damage dealt by all allies by 11.5%.",
+      "3": "Increases damage dealt by all allies by 14%.",
+      "4": "Increases damage dealt by all allies by 16.5%.",
+      "5": "Increases damage dealt by all allies by 19%."
+    },
+    "lore": "The surface of the antique recliner has long since worn down, yet it knows the weight of that exhausted body better than anything.\nFor those who spend the whole night battling the bizarre and walking the edge of life and death, the greatest luxury is not money, but a deep sleep without nightmares.\nA pair of legs stretched carelessly across the footstool, and a blanket someone quietly draped over them.\nA faint scent of laundry detergent still lingers on the fabric, gently keeping out the cold and the smell of blood.\nNo one says a word to disturb this rare peace.\nBecause everyone knows that only on this old recliner can the one who always runs at the very front briefly put down every defense and become an ordinary person who can fall fast asleep from sheer exhaustion.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:49:00Z"
+  },
+  {
+    "id": "2006",
+    "name": "Fresh Cookies and Afternoon Tea",
+    "role": "Disruptor",
+    "rarity": "R",
+    "image": "RememFull_2006",
+    "baseStats": {
+      "hp": 3980,
+      "atk": 405,
+      "def": 398
+    },
+    "passive": {
+      "1": "Increases damage dealt to enemies afflicted with a debuff by 15%.",
+      "2": "Increases damage dealt to enemies afflicted with a debuff by 19%.",
+      "3": "Increases damage dealt to enemies afflicted with a debuff by 23%.",
+      "4": "Increases damage dealt to enemies afflicted with a debuff by 27%.",
+      "5": "Increases damage dealt to enemies afflicted with a debuff by 31%."
+    },
+    "lore": "Steam curls from the ceramic teacups as the rich aroma of black tea mingles with sweet buttery cookies in the office air.\nThis is the kind of indulgent moment one earns only after surviving a fight to the death and confirming that several more zeroes have appeared in the bank account.\nThere is no need to think about the monsters hidden in the dark, or the danger of collapsing space.\nEven if one moment ago everyone was bickering over who ate the last cookie, the next they are smiling at one another through the haze of hot tea.\nThe city outside may still be full of mysteries and danger,\nbut as long as there is hot tea and sweets on this table, and these noisy companions by your side,\nthis small bit of sweetness is enough reason to draw a weapon again next time.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:50:00Z"
+  },
+  {
+    "id": "2007",
+    "name": "Form of Heaven and Earth",
+    "role": "Healer",
+    "rarity": "R",
+    "image": "RememFull_2007",
+    "baseStats": {
+      "hp": 4040,
+      "atk": 390,
+      "def": 402
+    },
+    "passive": {
+      "1": "Increases healing done by 19%.",
+      "2": "Increases healing done by 24%.",
+      "3": "Increases healing done by 29%.",
+      "4": "Increases healing done by 34%.",
+      "5": "Increases healing done by 39%."
+    },
+    "lore": "Turning invisible laws into a visible ritual core.\nThe red cord guides causality, copper coins weigh yin and yang, and the intricate Eight Trigrams pattern reflects the order of the entire universe within a tiny space.\nAgainst the grotesque things born from human resentment and malice,\nthese ritual tools are like anchors, pinning the investigators' sanity firmly to the shore of reality.\nEven if the city outside has already become an upside-down, collapsing illusion,\nas long as the formation on the table still turns and a talisman painted in cinnabar still rests between one's fingers,\nno evil spirit can easily cross the boundary raised by this ancient wisdom.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:51:00Z"
+  },
+  {
+    "id": "5001",
+    "name": "Fragility Reflected in the Window",
+    "role": "Striker",
+    "rarity": "SR",
+    "image": "RememFull_5001",
+    "baseStats": {
+      "hp": 4880,
+      "atk": 735,
+      "def": 462
+    },
+    "passive": {
+      "1": "ATK +17%\nDamage dealt to enemies with HP at or above 50% +7%",
+      "2": "ATK +21%\nDamage dealt to enemies with HP at or above 50% +9%",
+      "3": "ATK +25%\nDamage dealt to enemies with HP at or above 50% +11%",
+      "4": "ATK +29%\nDamage dealt to enemies with HP at or above 50% +13%",
+      "5": "ATK +33%\nDamage dealt to enemies with HP at or above 50% +15%"
+    },
+    "lore": "Late at night, the Jiuhua-kyo Loop Line feels especially empty, the steady rocking of the carriage sounding like a clock for this sleepless city. Ling stands quietly by the door, her hands habitually folded over the briefcase packed with classified documents. The neon lights flashing past outside the window cast a faint, almost imperceptible sorrow into those eyes that are usually so sharp and composed.\nThe city remains prosperous and dazzling, yet no one remembers anymore that this peace was once the proud medal of the Huangfu family. Now it has become the heaviest accusation on her shoulders. By day she is Yinglong Heavy Industries' flawless perfect secretary; only on a weary trip home like this does that invulnerable mask begin to loosen.\nFaced with your smile, she returns one touched with loneliness. The road to clearing her family's name is full of thorns and abysses, but as long as the warmth of this man remains beside her, she feels she can keep going.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:53:00Z"
+  },
+  {
+    "id": "5002",
+    "name": "The Warmth of Everyday Life",
+    "role": "Fighter",
+    "rarity": "SR",
+    "image": "RememFull_5002",
+    "baseStats": {
+      "hp": 5780,
+      "atk": 565,
+      "def": 578
+    },
+    "passive": {
+      "1": "ATK +12%\nDEF +12%",
+      "2": "ATK +15%\nDEF +15%",
+      "3": "ATK +18%\nDEF +18%",
+      "4": "ATK +21%\nDEF +21%",
+      "5": "ATK +24%\nDEF +24%"
+    },
+    "lore": "The steam in the bathroom has not yet fully dissipated when Asano Akane casually rubs her half-dry hair with a towel and pads into the kitchen to open the refrigerator.\nHer rather thin white nightshirt has been made slightly transparent by the lingering moisture, the fabric faintly tracing the lovely curves of her body, while the warm scent of a recent bath still hangs in the air. In one hand she holds an ice-cold drink fresh from the fridge; droplets slide down the can and drip onto her defenseless pale skin.\nBoss, Asano Akane's getting a drink. Want one too?\nThe fierceness usually lurking in her eyes is gone now, replaced by a bright, sparkling expectation, like an affectionate puppy waiting for her owner to choose and praise her.\nInside this tiny detective agency, every trace of vigilance and killing intent is left outside the door, and all that remains is a private time for just the two of you. Listening to the crisp pop of the can tab and looking at that face before you—wearing a pure smile with just a hint of sexiness—you realize this plain but cozy life together has long since become an attachment neither of you can give up.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:54:00Z"
+  },
+  {
+    "id": "5003",
+    "name": "A Morning Without Armor",
+    "role": "Destroyer",
+    "rarity": "SR",
+    "image": "RememFull_5003",
+    "baseStats": {
+      "hp": 4880,
+      "atk": 735,
+      "def": 462
+    },
+    "passive": {
+      "1": "ATK +17%\nUltimate DMG +8% when there are 2 or more enemies on the battlefield",
+      "2": "ATK +21%\nUltimate DMG +10% when there are 2 or more enemies on the battlefield",
+      "3": "ATK +25%\nUltimate DMG +12% when there are 2 or more enemies on the battlefield",
+      "4": "ATK +29%\nUltimate DMG +14% when there are 2 or more enemies on the battlefield",
+      "5": "ATK +33%\nUltimate DMG +16% when there are 2 or more enemies on the battlefield"
+    },
+    "lore": "Morning in Jiuhua-kyo is rarely this quiet. Pale golden light passes through the gauze curtains and falls across rumpled white sheets. Roxy lounges on her back, her white hair like fresh snow spilling over the pillow, while the black coat that usually carries the scent of gunpowder and oppressive force lies discarded on the carpet.\nThe scarlet eyes that normally belong to a mafia empress have lost their cold calculation, gazing without guard at the man seated at the foot of the bed. The air still holds the faint warmth left behind by the fierce tangle of the night before, while the dim red marks on her pale skin silently speak of an intimacy that crossed the line long ago.\nFor a woman accustomed to dancing on the edge of a blade and using fear as currency, exposing her weakest side to someone else should be fatal. And yet, in this softly sunlit morning, the dangerous alliance that was once built on profit and mutual exploitation seems to have changed without either of you noticing.\nA lazy smile curves her lips. She does not resent being wholly possessed like this; if anything, she has begun to crave this dangerous, intoxicating descent that belongs to the two of you alone.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:55:00Z"
+  },
+  {
+    "id": "5004",
+    "name": "A Little Warmth in a Paper Bowl",
+    "role": "Tank",
+    "rarity": "SR",
+    "image": "RememFull_5004",
+    "baseStats": {
+      "hp": 6380,
+      "atk": 455,
+      "def": 665
+    },
+    "passive": {
+      "1": "DEF +19%\nDamage Taken -7% when HP is below 50%",
+      "2": "DEF +23%\nDamage Taken -9% when HP is below 50%",
+      "3": "DEF +27%\nDamage Taken -11% when HP is below 50%",
+      "4": "DEF +31%\nDamage Taken -13% when HP is below 50%",
+      "5": "DEF +35%\nDamage Taken -15% when HP is below 50%"
+    },
+    "lore": "The timid girl curls herself into the soft sofa, knees slightly drawn up, carefully cradling a paper bowl in both hands.\nThe smell of cheap instant noodles rises with the steam, blurring her ever-timid face.\nTo buy back the time her dearest friend left behind in this world, she has learned to cling tightly to every coin, even choosing expired bread over anything better. To her, a bowl of steaming soup noodles is already a rare luxury.\nFor a very long time, the living always kept their distance from her, and she too became used to carrying her crushing debt alone through coldness and isolation.\nBut by this person's side, she does not need to shrink from strange looks, nor fear being despised as ill-omened.\nHearing the familiar sounds beside her, she lowers her head and sips the slightly hot broth little by little.\nEven if the days ahead remain painfully difficult, the tiny warmth resting in her palms at this moment miraculously calms the heart that is usually so full of fear.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:56:00Z"
+  },
+  {
+    "id": "5005",
+    "name": "Data Maniac",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "RememFull_5005",
+    "baseStats": {
+      "hp": 5780,
+      "atk": 565,
+      "def": 578
+    },
+    "passive": {
+      "1": "Healing Done +19%\nHealing done to targets with HP below 50% is additionally increased by 7%",
+      "2": "Healing Done +23%\nHealing done to targets with HP below 50% is additionally increased by 9%",
+      "3": "Healing Done +27%\nHealing done to targets with HP below 50% is additionally increased by 11%",
+      "4": "Healing Done +31%\nHealing done to targets with HP below 50% is additionally increased by 13%",
+      "5": "Healing Done +35%\nHealing done to targets with HP below 50% is additionally increased by 15%"
+    },
+    "lore": "One hand lightly braced against the wall, Seris bends slightly and slips her foot into a shoe.\nThe faint light by the entryway falls across her thick lenses, hiding the rare softness in her eyes.\nTo her, the world used to be extraordinarily simple—everything could be broken down into kinetic energy, resistance, and precise physical parameters, while emotions were merely redundant data that interfered with calculation.\nShe once thought the cold lights of her laboratory and the weight of her weapons were all she needed, until that unreasonable variable barged into her ivory tower.\nWatching that person constantly skirt the edge of danger without the slightest regard for logic, all the theory and reason she once took pride in seem to lose their force, leaving behind only a throb no formula can prove.\nShe nudges her glasses up the bridge of her nose, as if to hide that secret flutter of panic.\nBeyond the door lies unknown chaos and slaughter, but this time she is not fighting merely to collect cold data. If the urge to throw herself in front of every danger for his sake is an error, then she is willing to let her rationality miscalculate completely.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:57:00Z"
+  },
+  {
+    "id": "5006",
+    "name": "Dawn Bound by Ties",
+    "role": "Support",
+    "rarity": "SR",
+    "image": "RememFull_5006",
+    "baseStats": {
+      "hp": 5780,
+      "atk": 565,
+      "def": 578
+    },
+    "passive": {
+      "1": "Team DMG +7%",
+      "2": "Team DMG +9%",
+      "3": "Team DMG +11%",
+      "4": "Team DMG +13%",
+      "5": "Team DMG +15%"
+    },
+    "lore": "Morning light slips through the curtains and falls over a bed decorated in a style full of girlish charm, driving away a little of the room's usual gloom.\nLeina sits at the edge of the bed, hooking her pale fingertips around the edge of a stocking and slowly drawing it up along her slender leg.\nUsually she is defensive and prickly like a hedgehog, but right now her brows and eyes are touched by a sweetness and excitement she cannot hide.\nTo anyone else, it would be nothing more than an ordinary morning. To her, however, it means a whole day in which she can shamelessly monopolize that person's gaze.\nThe moment she thinks of seeing him soon—of seeing the helplessness and indulgence in his eyes that belong only to her—the darkness and restlessness with nowhere to go inside her seem to be smoothed flat by that burning anticipation.\nShe carefully straightens the straps on her leg and lets a fond smile curl at her lips, then picks up the old stitched-up doll lying beside her.\nEven if this bond is tinged with something twisted and heavy, it is still the lifeline she seized with all her strength.\nSo today as well, please leave all your time and all your heartbeats to me alone.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:58:00Z"
+  },
+  {
+    "id": "5007",
+    "name": "A Sunlit Prelude to Adventure",
+    "role": "Disruptor",
+    "rarity": "SR",
+    "image": "RememFull_5007",
+    "baseStats": {
+      "hp": 5780,
+      "atk": 565,
+      "def": 578
+    },
+    "passive": {
+      "1": "Damage over Time +14%\nDamage dealt to targets afflicted with debuffs or Damage over Time +7%",
+      "2": "Damage over Time +17%\nDamage dealt to targets afflicted with debuffs or Damage over Time +9%",
+      "3": "Damage over Time +20%\nDamage dealt to targets afflicted with debuffs or Damage over Time +11%",
+      "4": "Damage over Time +23%\nDamage dealt to targets afflicted with debuffs or Damage over Time +13%",
+      "5": "Damage over Time +26%\nDamage dealt to targets afflicted with debuffs or Damage over Time +15%"
+    },
+    "lore": "The afternoon sunlight is bright in exactly the right way, casting a slightly warm, languid air over the worn stone steps and brick wall plastered with old flyers.\nNyara sits casually on the steps while the breeze lifts her striking red hair.\nHer eyes glitter with barely restrained eagerness, like a beautiful wildcat that has finally recovered her strength and is ready to pounce on the unknown once more.\nRested enough? Where are we going next? her eyes seem to say.\nTo her, those dark and dangerous ruins in the Netherworld were once an abyss she had no choice but to enter alone in search of her missing family.\nAs a parkour expert who moves through the ruins of the Netherworld as if on level ground, she has grown used to keeping company with the wind, using crumbling walls and fatal drops as footholds for her leaps. Her blood naturally runs with a craving for weightlessness and the thrill of pushing herself to the limit. But no matter how fearless and light-footed a wildcat may be, she still needs a place where she can land without fear.\nNow things are different. As long as she can turn and see you standing there, all the dread and heaviness of the unknown vanish, replaced by a racing anticipation.\nSo long as you are by her side, no matter how unpredictable the road ahead may be, to her it is simply a brand-new adventure—one where she can grab your hand tight and charge forward with a smile.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T11:59:00Z"
+  },
+  {
+    "id": "3001",
+    "name": "Afternoon Witch's Tea Party",
+    "role": "Healer",
+    "rarity": "R",
+    "image": "RememFull_3001",
+    "baseStats": {
+      "hp": 5060,
+      "atk": 495,
+      "def": 505
+    },
+    "passive": {
+      "1": "Increases healing done by 15%.\nWhen healing a target below 50% HP, increases that healing by an additional 5%.",
+      "2": "Increases healing done by 19%.\nWhen healing a target below 50% HP, increases that healing by an additional 6.5%.",
+      "3": "Increases healing done by 23%.\nWhen healing a target below 50% HP, increases that healing by an additional 8%.",
+      "4": "Increases healing done by 27%.\nWhen healing a target below 50% HP, increases that healing by an additional 9.5%.",
+      "5": "Increases healing done by 31%.\nWhen healing a target below 50% HP, increases that healing by an additional 11%."
+    },
+    "lore": "Oh my, don't keep frowning like that, little bro. Why not relax and enjoy tea with your big sister for a while?\nThe witch in a black qipao lounges lazily against the sofa, slender fingers lightly supporting a porcelain cup.\nThe rising steam softens the features of her face, beautiful as though it could never age, yet cannot hide that easy, self-assured smile.\nIn this room steeped in classical Chinese elegance, the refined English afternoon tea feels slightly out of place,\nand yet somehow suits her perfectly, just like the air of mystery that blends East and West within her.\nShe always speaks in that unhurried tone, becoming your closest ally and strongest support;\nand with that flawless body and all-embracing gentleness, she always accepts the scarred version of you without condition.\nThis sweetness may be harder to resist than any spell.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:00:00Z"
+  },
+  {
+    "id": "3002",
+    "name": "Sugar Fix Before Night Falls",
+    "role": "Destroyer",
+    "rarity": "R",
+    "image": "RememFull_3002",
+    "baseStats": {
+      "hp": 4260,
+      "atk": 645,
+      "def": 400
+    },
+    "passive": {
+      "1": "Increases ATK by 13%.\nIncreases Skill and Ultimate DMG by 9%.",
+      "2": "Increases ATK by 17%.\nIncreases Skill and Ultimate DMG by 11.5%.",
+      "3": "Increases ATK by 21%.\nIncreases Skill and Ultimate DMG by 14%.",
+      "4": "Increases ATK by 25%.\nIncreases Skill and Ultimate DMG by 16.5%.",
+      "5": "Increases ATK by 29%.\nIncreases Skill and Ultimate DMG by 19%."
+    },
+    "lore": "Sunset in this city usually means shady deals and aberrations are about to awaken.\nBut in this small street-side park, the Wangliang Gang's most troublesome demolition captain is, for the moment, just an ordinary hot-blooded girl absorbed in eating a lollipop.\nNo deadly spiked iron ball, and none of those gang jobs that demand blood and violence.\nShe is only idly riding her skateboard, enjoying the light tremor of wheels rolling over the asphalt and the sweetness dissolving on her tongue.\nPerhaps that carefree optimism and simple purity are exactly why she can still shine like sunlight in those dark, chaotic alleyways.\nStill, this peace never lasts very long.\nBecause the next second, she will probably spot Nyara's newest video and drag you into yet another wild rampage with sparkling eyes.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:01:00Z"
+  },
+  {
+    "id": "3003",
+    "name": "Practical Lesson in Harmonizing",
+    "role": "Striker",
+    "rarity": "R",
+    "image": "RememFull_3003",
+    "baseStats": {
+      "hp": 4240,
+      "atk": 655,
+      "def": 390
+    },
+    "passive": {
+      "1": "Increases ATK by 13%.\nWhen attacking a target with [Scorch], increases damage dealt by 9%.",
+      "2": "Increases ATK by 17%.\nWhen attacking a target with [Scorch], increases damage dealt by 11.5%.",
+      "3": "Increases ATK by 21%.\nWhen attacking a target with [Scorch], increases damage dealt by 14%.",
+      "4": "Increases ATK by 25%.\nWhen attacking a target with [Scorch], increases damage dealt by 16.5%.",
+      "5": "Increases ATK by 29%.\nWhen attacking a target with [Scorch], increases damage dealt by 19%."
+    },
+    "lore": "Oh wow, the art in this new issue is incredible! Look at this paneling—it captures that forceful, attacking feel of 'yang energy' perfectly!\nAfter finishing today's exorcism job, the most down-to-earth Taoist priest of Xuandu Temple collapses on the sofa without a shred of dignity.\nIn her hands is a limited-edition doujinshi she just fought to buy at a convention, and her eyes shine with even greater fervor than when she finds a rare anomaly.\nIn her worldview, the so-called Two Principles, Four Images, and the meeting of yin and yang are merely the most perfect expression of all top-and-bottom dynamics in the universe.\nMister, aren't you going to study it with me? This is a 'deep exchange' tied to the truth of the cosmos!\nUnderstanding this kind of compatibility will definitely help you when dealing with anomalies later on... or with a certain dangerously zombie-obsessed madwoman!",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:02:00Z"
+  },
+  {
+    "id": "3004",
+    "name": "Miscalculation of Absolute Rationality",
+    "role": "Tank",
+    "rarity": "R",
+    "image": "RememFull_3004",
+    "baseStats": {
+      "hp": 5560,
+      "atk": 395,
+      "def": 580
+    },
+    "passive": {
+      "1": "Increases DEF by 15%.\nIncreases shield effectiveness by 9%.",
+      "2": "Increases DEF by 19%.\nIncreases shield effectiveness by 11.5%.",
+      "3": "Increases DEF by 23%.\nIncreases shield effectiveness by 14%.",
+      "4": "Increases DEF by 27%.\nIncreases shield effectiveness by 16.5%.",
+      "5": "Increases DEF by 31%.\nIncreases shield effectiveness by 19%."
+    },
+    "lore": "This stress distribution still needs to be recalculated... Director, could you hand me the documents over there?\nSeris sits at her desk high above the city, nearly buried in blueprints.\nWhen she looks up to ask for your help, the white shirt she has slightly dampened with sweat from working overtime plainly reveals the outline of the underwear beneath.\nWatching this usually calm, rational research director—the woman who swings a double-headed axe on the battlefield to shield everyone—now frown because she cannot find a pen, you cannot help finding her strangely cute.\nThank you... Why are you still here? The calculations from here on out are going to be very boring.\nShe takes the pen and sees that your gaze still has not moved away; behind her lenses, a trace of confusion flickers in her eyes.\nPerhaps inside the mind of this genius researcher, calculating the weaknesses of anomalies is easy,\nbut figuring out what the man in front of her is thinking would take an entire lifetime.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:03:00Z"
+  },
+  {
+    "id": "3005",
+    "name": "Jinlianza's Private Dream",
+    "role": "Support",
+    "rarity": "R",
+    "image": "RememFull_3005",
+    "baseStats": {
+      "hp": 5060,
+      "atk": 495,
+      "def": 505
+    },
+    "passive": {
+      "1": "Increases Follow-up Attack DMG by 15%.\nWhile the wearer is in [Melody of the Sun Wheel], increases their Follow-up Attack DMG by an additional 9%.",
+      "2": "Increases Follow-up Attack DMG by 19%.\nWhile the wearer is in [Melody of the Sun Wheel], increases their Follow-up Attack DMG by an additional 11.5%.",
+      "3": "Increases Follow-up Attack DMG by 23%.\nWhile the wearer is in [Melody of the Sun Wheel], increases their Follow-up Attack DMG by an additional 14%.",
+      "4": "Increases Follow-up Attack DMG by 27%.\nWhile the wearer is in [Melody of the Sun Wheel], increases their Follow-up Attack DMG by an additional 16.5%.",
+      "5": "Increases Follow-up Attack DMG by 31%.\nWhile the wearer is in [Melody of the Sun Wheel], increases their Follow-up Attack DMG by an additional 19%."
+    },
+    "lore": "An unknown foreign incense burns in the censer, its rich fragrance gradually stripping away your sense of time.\nIn the most secluded private room of Jinlianza, Jiuhua-kyo's most expensive dream unfurls for you alone.\nHer bold, exotic dancer's costume carves dazzling afterimages through the air with every turn.\nEach sweep of the ribbons and each touch of her bare feet upon the floor feels as though it lands directly on your soul, sending waves of numbing resonance through you.\nYou can feel the soul that dried out and was wounded in the Netherworld being gently soothed and filled with strength again by her graceful movements.\nAnd yet something even deadlier than healing lies in the deep glances she occasionally turns your way.\nDon't look away...\nHer low, magnetic voice pierces the drifting smoke and softly echoes beside your ear.\nThis ritual to restore your soul will lose its effect if you don't keep your eyes on me with your whole heart.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:04:00Z"
+  },
+  {
+    "id": "3006",
+    "name": "Observing a Delinquent Girl",
+    "role": "Disruptor",
+    "rarity": "R",
+    "image": "RememFull_3006",
+    "baseStats": {
+      "hp": 4980,
+      "atk": 505,
+      "def": 498
+    },
+    "passive": {
+      "1": "Increases Damage over Time by 15%.\nWhen attacking a target afflicted with a debuff, increases damage dealt by 7%.",
+      "2": "Increases Damage over Time by 19%.\nWhen attacking a target afflicted with a debuff, increases damage dealt by 8.5%.",
+      "3": "Increases Damage over Time by 23%.\nWhen attacking a target afflicted with a debuff, increases damage dealt by 10%.",
+      "4": "Increases Damage over Time by 27%.\nWhen attacking a target afflicted with a debuff, increases damage dealt by 11.5%.",
+      "5": "Increases Damage over Time by 31%.\nWhen attacking a target afflicted with a debuff, increases damage dealt by 13%."
+    },
+    "lore": "Big brother, your taste is as awful as ever. The graffiti on this wall looks better than what you're wearing today.\nYou have barely reached the stairway when that mercilessly precise jab greets you.\nShe is squatting on the steps with one cheek resting in her hand, looking every bit as if this whole street belongs to her.\nBy now you are already used to her daily venomous tongue.\nAfter all, compared to watching her throw herself recklessly into swarms of anomalies in the Netherworld, this version of her—one that only bares her fangs with words, like a little tiger all claws and bravado—is far more reassuring.\nAll right, stop pretending to be a delinquent over there. A dessert shop just opened down the street, and I heard they sell your favorite strawberry parfait... want to go?\nAt your suggestion, the stubborn little face she had been putting on breaks at once, though she still forces out a huff. ...Well, since you're begging me, I guess we can go take a look.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:05:00Z"
+  },
+  {
+    "id": "3007",
+    "name": "A Questionable 'Perfect Tonic'",
+    "role": "Fighter",
+    "rarity": "R",
+    "image": "RememFull_3007",
+    "baseStats": {
+      "hp": 5040,
+      "atk": 500,
+      "def": 496
+    },
+    "passive": {
+      "1": "Increases Max HP by 13%.\nWhile below 50% HP, reduces damage taken by 7%.",
+      "2": "Increases Max HP by 17%.\nWhile below 50% HP, reduces damage taken by 8.5%.",
+      "3": "Increases Max HP by 21%.\nWhile below 50% HP, reduces damage taken by 10%.",
+      "4": "Increases Max HP by 25%.\nWhile below 50% HP, reduces damage taken by 11.5%.",
+      "5": "Increases Max HP by 29%.\nWhile below 50% HP, reduces damage taken by 13%."
+    },
+    "lore": "Well, if it isn't the boss. Just look at your complexion—you've definitely been overworking yourself in the Netherworld again lately, haven't you?\nThe mysterious owner of the herbal shop One Dose smiles as she leans against the old wooden counter.\nBehind her looms an enormous medicine cabinet that reeks of pungent herbs and Netherworld miasma.\nIn her hands is an intensely suspicious tonic packet, still faintly giving off an eerie aura, which she enthusiastically tries to sell you.\nThis is my secret remedy brewed from the freshest Netherworld ingredients! I guarantee that once you drink it, your wounds will close instantly, your energy will multiply a hundredfold, and you won't get tired even if you fight for ten days and nights straight! ...As for the side effects, don't worry too much about those! So then? For a regular customer, how about one dose to try?",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:06:00Z"
+  },
+  {
+    "id": "3008",
+    "name": "Searching Beneath the Lights",
+    "role": "Striker",
+    "rarity": "R",
+    "image": "RememFull_3008",
+    "baseStats": {
+      "hp": 4220,
+      "atk": 660,
+      "def": 388
+    },
+    "passive": {
+      "1": "Increases Critical Damage by 15%.\nIncreases Ultimate DMG by 9%.",
+      "2": "Increases Critical Damage by 19%.\nIncreases Ultimate DMG by 11.5%.",
+      "3": "Increases Critical Damage by 23%.\nIncreases Ultimate DMG by 14%.",
+      "4": "Increases Critical Damage by 27%.\nIncreases Ultimate DMG by 16.5%.",
+      "5": "Increases Critical Damage by 31%.\nIncreases Ultimate DMG by 19%."
+    },
+    "lore": "The nights in Jiuhua-kyo are always noisy and dreamlike, yet to Nyara the city only feels too vast and too empty.\nWhen she has no streaming schedule, she wanders the streets aimlessly like a stray cat.\nNeon light stretches her shadow long, and the hot steamed bun in her hand is the only warmth in this cold night.\nShe scrolls through her phone; the screen is filled with fanatical comments and praise from her followers, yet none of it can fill the missing piece in her heart.\nHer brother, who chased the truth behind ghost stories and vanished, never to return.\nShe lifts her head and looks at the familiar figure approaching through the crowd, then blinks hard.\nEven knowing that warmth is only borrowed, at this moment she still clings to the illusion that her family is somehow still by her side.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:07:00Z"
+  },
+  {
+    "id": "4001",
+    "name": "Another Side of the Capable Secretary",
+    "role": "Fighter",
+    "rarity": "SR",
+    "image": "RememFull_4001",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "Increases ATK by 21%.\nWhile above 50% HP, increases damage dealt by 11%.\nWhile below 50% HP, reduces damage taken by 9%.",
+      "2": "Increases ATK by 25%.\nWhile above 50% HP, increases damage dealt by 13.5%.\nWhile below 50% HP, reduces damage taken by 11%.",
+      "3": "Increases ATK by 29%.\nWhile above 50% HP, increases damage dealt by 16%.\nWhile below 50% HP, reduces damage taken by 13%.",
+      "4": "Increases ATK by 33%.\nWhile above 50% HP, increases damage dealt by 18.5%.\nWhile below 50% HP, reduces damage taken by 15%.",
+      "5": "Increases ATK by 37%.\nWhile above 50% HP, increases damage dealt by 21%.\nWhile below 50% HP, reduces damage taken by 17%."
+    },
+    "lore": "Here, this is the material you wanted. I spent three extra hours finishing it.\nLing turns around and hands you the documents.\nThough she tries hard to maintain the cool, aloof air of her usual secretary persona, the faint redness at the tips of her ears completely gives her away.\nFor the sake of these materials, you accompanied her back to Yinglong Heavy Industries' office and worked until late at night, leaving both of you a little worn out.\nWhy are you staring at me like that? Is there something wrong with the report?\nYour gaze makes her uncomfortable, and she hurriedly looks away.\nWhat are you looking at? I just feel a little tired. Since you hardly ever come to my office, do you want a late-night snack? Maybe we could order delivery, have a little drink... and then watch a movie together?",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:08:00Z"
+  },
+  {
+    "id": "4003",
+    "name": "Sweet Reward from a Devoted Puppy",
+    "role": "Tank",
+    "rarity": "SR",
+    "image": "RememFull_4003",
+    "baseStats": {
+      "hp": 6660,
+      "atk": 475,
+      "def": 696
+    },
+    "passive": {
+      "1": "Increases DEF by 23%.\nWhen casting an Ultimate with at least 5 stacks of [Monstrous Strength], increases that Ultimate's DMG by 11%.\nWhen casting an Ultimate with at least 5 stacks of [Fortitude], increases that cast's shield effectiveness by 9%.",
+      "2": "Increases DEF by 27%.\nWhen casting an Ultimate with at least 5 stacks of [Monstrous Strength], increases that Ultimate's DMG by 13.5%.\nWhen casting an Ultimate with at least 5 stacks of [Fortitude], increases that cast's shield effectiveness by 11.5%.",
+      "3": "Increases DEF by 31%.\nWhen casting an Ultimate with at least 5 stacks of [Monstrous Strength], increases that Ultimate's DMG by 16%.\nWhen casting an Ultimate with at least 5 stacks of [Fortitude], increases that cast's shield effectiveness by 14%.",
+      "4": "Increases DEF by 35%.\nWhen casting an Ultimate with at least 5 stacks of [Monstrous Strength], increases that Ultimate's DMG by 18.5%.\nWhen casting an Ultimate with at least 5 stacks of [Fortitude], increases that cast's shield effectiveness by 16.5%.",
+      "5": "Increases DEF by 39%.\nWhen casting an Ultimate with at least 5 stacks of [Monstrous Strength], increases that Ultimate's DMG by 21%.\nWhen casting an Ultimate with at least 5 stacks of [Fortitude], increases that cast's shield effectiveness by 19%."
+    },
+    "lore": "Hehe~ This angle should be good, right? I wonder if Boss will praise Asano Akane when he sees it.\nFresh from the bath, the girl stands in front of the bathroom mirror with a Polaroid camera in one hand and a cheerful pose in the other.\nFor Asano Akane—who only recently smashed the heads of a few clueless punks in the Lower City with her Kanabō—this side of her is almost unbelievable. Gone is the usual fierce killing aura; in the mirror is only a girl impatient to earn praise from her master.\nShe deliberately tugs her collar a little lower and snaps the photo with a satisfied smile. She knows Boss has been exhausted lately from handling commissions, so this fresh sexy shot is the best pick-me-up her role as his devoted puppy can offer.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:09:00Z"
+  },
+  {
+    "id": "4004",
+    "name": "Corpse Artist's Leisurely Afternoon",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "RememFull_4004",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "Increases healing done by 23%.\nAfter healing an ally in the [Zombie] revival state, increases that ally's damage dealt by 13% for 8 seconds.",
+      "2": "Increases healing done by 27%.\nAfter healing an ally in the [Zombie] revival state, increases that ally's damage dealt by 16% for 8 seconds.",
+      "3": "Increases healing done by 31%.\nAfter healing an ally in the [Zombie] revival state, increases that ally's damage dealt by 19% for 8 seconds.",
+      "4": "Increases healing done by 35%.\nAfter healing an ally in the [Zombie] revival state, increases that ally's damage dealt by 22% for 8 seconds.",
+      "5": "Increases healing done by 39%.\nAfter healing an ally in the [Zombie] revival state, increases that ally's damage dealt by 25% for 8 seconds."
+    },
+    "lore": "Morality? Precepts? Don't bring such boring things in here and ruin my mood. In this laboratory, the only truth is 'interesting.'\nSunlight pours through the window and falls across Yanshi's pale back, bare and flawless as fine porcelain.\nShe lazily swirls the glass test tube in her hand, watching the green liquid—a mixture of Netherworld miasma and mortal poisons—begin to boil, an elegant yet mad smile curling on her lips.\nFor this former genius nun, developing drugs that can raise the dead or transform living people into works of art is no more than a small diversion in an otherwise dull life, as casual as an ordinary person having a cup of afternoon tea.\nMy, you've been staring so intently... don't tell me you've finally decided to become one of my 'materials'?\nShe turns to you, utterly unconcerned by the fact that she is barely clothed, and sizes you up with eyes full of dangerous temptation.\nJust say the word, darling, and I promise to turn you into the most perfect jiangshi in the world.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:10:00Z"
+  },
+  {
+    "id": "4005",
+    "name": "The Aftertaste of Chicago Rain",
+    "role": "Destroyer",
+    "rarity": "SR",
+    "image": "RememFull_4005",
+    "baseStats": {
+      "hp": 5100,
+      "atk": 775,
+      "def": 480
+    },
+    "passive": {
+      "1": "Increases ATK by 21%.\nWhile there are at least 2 living enemies on the field, increases Skill and Ultimate DMG by 11%.",
+      "2": "Increases ATK by 25%.\nWhile there are at least 2 living enemies on the field, increases Skill and Ultimate DMG by 13.5%.",
+      "3": "Increases ATK by 29%.\nWhile there are at least 2 living enemies on the field, increases Skill and Ultimate DMG by 16%.",
+      "4": "Increases ATK by 33%.\nWhile there are at least 2 living enemies on the field, increases Skill and Ultimate DMG by 18.5%.",
+      "5": "Increases ATK by 37%.\nWhile there are at least 2 living enemies on the field, increases Skill and Ultimate DMG by 21%."
+    },
+    "lore": "To bring the chaotic underworld forces of western Jiuhua-kyo to heel requires not negotiation, but absolute fear.\nIt seems the bar's floor still carries the faint trace of blood left by that banquet several days ago.\nAnd yet Roxy lounges as if nothing happened, lazily savoring the expensive red wine in her glass.\nHer white hair gleams like fresh snow beneath the dim lights, strangely out of place in this city of rust, iron, and gun smoke.\nWhen she sees you step through the door, the smile on her lips deepens a little.\nShe does not care what kind of deadly struggle you have just survived in the Netherworld, because to her, if you can still walk into this bar alive, it means you are still valuable enough to be used.\nAnd in this city, being regarded as valuable prey by this white wolf from Chicago is itself the highest form of praise.",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:11:00Z"
+  },
+  {
+    "id": "4006",
+    "name": "What Lies Beneath the Sunglasses",
+    "role": "Support",
+    "rarity": "SR",
+    "image": "RememFull_4006",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "ATK increases by 21%.\nAfter the wearer casts [Skill], the target of that skill deals 13% increased damage for 8 seconds.",
+      "2": "ATK increases by 25%.\nAfter the wearer casts [Skill], the target of that skill deals 16% increased damage for 8 seconds.",
+      "3": "ATK increases by 29%.\nAfter the wearer casts [Skill], the target of that skill deals 19% increased damage for 8 seconds.",
+      "4": "ATK increases by 33%.\nAfter the wearer casts [Skill], the target of that skill deals 22% increased damage for 8 seconds.",
+      "5": "ATK increases by 37%.\nAfter the wearer casts [Skill], the target of that skill deals 25% increased damage for 8 seconds."
+    },
+    "lore": "The weight of responsibility, her dead father and brothers, and the livelihood of dozens within the Wangliang Gang are all pressed down behind those amber-tinted sunglasses.\nBut whenever she is by your side, the burden that nearly crushes her seems to ease, if only a little.\nThe sunlight by the roadside is a little harsh. She stretches with both arms raised high, and you do not ask whether she is tired; you simply stand beside her in silence. That look in your eyes, one that accepts every bit of weakness she carries, always makes her think of the senior brothers who are no longer here.\nWith you watching beside me... even heading into a dangerous Netherworld doesn't feel quite so scary.\nShe mutters it under her breath, then immediately turns her face away, blushing, and tries to change the subject with feigned impatience.\nWhat are you standing around for? Hurry up and pick the route already. Jade is busy, you know!",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:12:00Z"
+  },
+  {
+    "id": "4008",
+    "name": "Cross-Industry Business Panic",
+    "role": "Disruptor",
+    "rarity": "SR",
+    "image": "RememFull_4008",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "ATK increases by 19%. When attacking a target with [Corpse Poison], increases its damage over time taken by 9% for 6 seconds.",
+      "2": "ATK increases by 22%. When attacking a target with [Corpse Poison], increases its damage over time taken by 11.5% for 6 seconds.",
+      "3": "ATK increases by 25%. When attacking a target with [Corpse Poison], increases its damage over time taken by 14% for 6 seconds.",
+      "4": "ATK increases by 28%. When attacking a target with [Corpse Poison], increases its damage over time taken by 16.5% for 6 seconds.",
+      "5": "ATK increases by 31%. When attacking a target with [Corpse Poison], increases its damage over time taken by 19% for 6 seconds."
+    },
+    "lore": "B-Boss... are we really going in there? Those... those jiangshi inside look really vicious...\nHiding in a dark street corner, Blue Lament clutches the soul-calming drum that is nearly bigger than she is, her voice trembling.\nAs the last descendant of an ancient corpse-driving family, she has spent more time dealing with the dead than with the living. Under normal circumstances, she can command corpses with effortless eloquence. But faced with the pack of out-of-control, roaring, rabid jiangshi ahead, her severe social anxiety has flared up again.\nM-My corpse-driving arts only work on reasonable corpses! This kind... the kind that's already gone berserk costs extra... no, wait! Even for extra pay it's way too dangerous... Boss, can't we go back to taking those simple commissions where we just escort ordinary corpses instead?",
+    "releaseOrder": 0,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:13:00Z"
+  },
+  {
+    "id": "4002",
+    "name": "Quiet Afternoon",
+    "role": "Striker",
+    "rarity": "SR",
+    "image": "RememFull_4002",
+    "baseStats": {
+      "hp": 5100,
+      "atk": 775,
+      "def": 480
+    },
+    "passive": {
+      "1": "Increases Follow-up Attack DMG by 23%.\nWhile the wearer is in [Vowbreaker], increases their Follow-up Attack DMG by an additional 13%.",
+      "2": "Increases Follow-up Attack DMG by 27%.\nWhile the wearer is in [Vowbreaker], increases their Follow-up Attack DMG by an additional 16%.",
+      "3": "Increases Follow-up Attack DMG by 31%.\nWhile the wearer is in [Vowbreaker], increases their Follow-up Attack DMG by an additional 19%.",
+      "4": "Increases Follow-up Attack DMG by 35%.\nWhile the wearer is in [Vowbreaker], increases their Follow-up Attack DMG by an additional 22%.",
+      "5": "Increases Follow-up Attack DMG by 39%.\nWhile the wearer is in [Vowbreaker], increases their Follow-up Attack DMG by an additional 25%."
+    },
+    "lore": "Sunlight streams through the temple corridor and falls upon the girl in black kasaya robes.\nHer eyes are covered by strips of scripture cloth, her hands pressed together in prayer, while a small sparrow perches lightly on her pale fingertips.\nThe sight is so solemn and immaculate, like a saint made flesh, that any passing worshipper would feel compelled to kneel in reverence.\nDon't be afraid... there are no anomalies here that would harm you, nor any of those troubling desires.\nHer head tilts slightly downward. On the face that is usually tense from fighting inner demons and karmic burdens alone, every trace of agitation has, miraculously, faded away for this moment.\nThough those Eyes of True Light remain firmly sealed beneath black cloth, she can still feel the frail warmth of this living, pure little life through the touch at her fingertips.\nIn Jiuhua-kyo, a city filled with crime, chaos, and slaughter,\nthis revered high monk—burdened too with a heavy curse—finally finds, in the brief moment that the sparrow rests upon her hand, a long-lost fragment of true peace amid endless darkness and ascetic suffering.",
+    "releaseOrder": 1,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:14:00Z"
+  },
+  {
+    "id": "4007",
+    "name": "A Cold Approach",
+    "role": "Tank",
+    "rarity": "SR",
+    "image": "RememFull_4007",
+    "baseStats": {
+      "hp": 8000,
+      "atk": 475,
+      "def": 696
+    },
+    "passive": {
+      "1": "DEF increases by 23%.\nDamage taken is additionally reduced by 4%.\nWhen attacked, damage taken from that attack is reduced by 2.5% for each debuff stack on the attacker, up to 6 stacks.",
+      "2": "DEF increases by 27%.\nDamage taken is additionally reduced by 4%.\nWhen attacked, damage taken from that attack is reduced by 3% for each debuff stack on the attacker, up to 6 stacks.",
+      "3": "DEF increases by 31%.\nDamage taken is additionally reduced by 4%.\nWhen attacked, damage taken from that attack is reduced by 3.5% for each debuff stack on the attacker, up to 6 stacks.",
+      "4": "DEF increases by 35%.\nDamage taken is additionally reduced by 4%.\nWhen attacked, damage taken from that attack is reduced by 4% for each debuff stack on the attacker, up to 6 stacks.",
+      "5": "DEF increases by 39%.\nDamage taken is additionally reduced by 4%.\nWhen attacked, damage taken from that attack is reduced by 4.5% for each debuff stack on the attacker, up to 6 stacks."
+    },
+    "lore": "In the silent room, only faint breathing remains as Cool Breeze steps toward you with movements that are slow, slightly stiff, yet light.\nThose empty yet limpid eyes stare at you without blinking, as though she wants to carve every tiny shift in your expression deep into the consciousness that is steadily coming to a halt.\nEver since she became this cold shell that neither feels pain nor breathes, the world for her has consisted only of Blue Lament's drumbeat and the instinct to fight in order to protect her friend.\nThe emotions of the living are too complex; to this expensive jiangshi body, they are already distant memories beyond understanding.\nAnd yet the person before her is the one exception.\nWhen you reach out without hesitation and gently rest your hand atop her head, the warmth she had long forgotten miraculously pierces her cold skin and reaches the dead, silent depths within her chest.\nTilting her head slightly, she edges even closer, like a small animal in winter trying to draw near a source of heat—awkward, yet utterly persistent—as if she wants to confirm whether this unreal warmth is truly real.",
+    "releaseOrder": 2,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:15:00Z"
+  },
+  {
+    "id": "4009",
+    "name": "The Villa's Unhurried Rhythm",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "RememFull_4009",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "Healing increases by 23%.\nWhen healing a target whose HP is below 50%, that healing is increased by an additional 30%, and the target takes 6% reduced damage for 6 seconds. This effect cannot stack; triggering it again refreshes its duration.",
+      "2": "Healing increases by 27%.\nWhen healing a target whose HP is below 50%, that healing is increased by an additional 35%, and the target takes 8% reduced damage for 6 seconds. This effect cannot stack; triggering it again refreshes its duration.",
+      "3": "Healing increases by 31%.\nWhen healing a target whose HP is below 50%, that healing is increased by an additional 40%, and the target takes 10% reduced damage for 6 seconds. This effect cannot stack; triggering it again refreshes its duration.",
+      "4": "Healing increases by 35%.\nWhen healing a target whose HP is below 50%, that healing is increased by an additional 45%, and the target takes 12% reduced damage for 6 seconds. This effect cannot stack; triggering it again refreshes its duration.",
+      "5": "Healing increases by 39%.\nWhen healing a target whose HP is below 50%, that healing is increased by an additional 50%, and the target takes 14% reduced damage for 6 seconds. This effect cannot stack; triggering it again refreshes its duration."
+    },
+    "lore": "Far from the city's gun smoke and the blood-soaked chaos of its back alleys, Verena's presence in the villa seems especially gentle.\nGet me that bottle of red wine from the cabinet, would you? The pasta's almost done.\nShe speaks to you naturally while stirring the sauce in the pot, her tone so familiar it is as if the two of you have lived here together for years and, at this moment, she is nothing more than an ordinary woman enjoying the act of cooking.\nIn this space that belongs only to the two of you, there is no need for testing one another, and no need for barbed warnings.\nListening to the bubbling sauce in the pot and watching her busy silhouette at the kitchen counter,\nyou suddenly think that perhaps this is the peaceful life the gold-standard assassin has always longed for deep down.",
+    "releaseOrder": 3,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:16:00Z"
+  },
+  {
+    "id": "4010",
+    "name": "Working Late into the Night",
+    "role": "Disruptor",
+    "rarity": "SR",
+    "image": "RememFull_4010",
+    "baseStats": {
+      "hp": 5100,
+      "atk": 775,
+      "def": 480
+    },
+    "passive": {
+      "1": "Follow-up Attack DMG increases by 23%.\nWhen attacking a target with 4 or more stacks of [Silver Corrosion], Follow-up Attack DMG additionally increases by 13%.",
+      "2": "Follow-up Attack DMG increases by 27%.\nWhen attacking a target with 4 or more stacks of [Silver Corrosion], Follow-up Attack DMG additionally increases by 16%.",
+      "3": "Follow-up Attack DMG increases by 31%.\nWhen attacking a target with 4 or more stacks of [Silver Corrosion], Follow-up Attack DMG additionally increases by 19%.",
+      "4": "Follow-up Attack DMG increases by 35%.\nWhen attacking a target with 4 or more stacks of [Silver Corrosion], Follow-up Attack DMG additionally increases by 22%.",
+      "5": "Follow-up Attack DMG increases by 39%.\nWhen attacking a target with 4 or more stacks of [Silver Corrosion], Follow-up Attack DMG additionally increases by 25%."
+    },
+    "lore": "The cold blue light of the computer screen is the loneliest illumination in this city's deepest hours.\nSilvia rubs at her aching brow, eyes fixed on the report in her hand—the one she has no idea how many more times she will have to revise—and lets out a long sigh she can no longer suppress.\nAfter crossing half the globe to come to the chaos of Jiuhua-kyo, the greatest enemies she faces are often not ferocious vampires, but endless forms, unreimbursable receipts, and unpaid overtime that seems to have no end.\nShe always talks about quitting and complains constantly, yet whenever she remembers those innocent lives that were sacrificed, this body—already pushed to its limits by paperwork and exhaustion—forces itself to grit its teeth and keep going.\nRight as the symptoms of caffeine withdrawal are about to hit the breaking point, a cup of freshly brewed black coffee, steaming gently, is set down by the edge of her desk along with the sound of familiar footsteps.\nIn this lawless foreign land, far from headquarters, only that senior who has likewise been ground down by the system can read every bit of her frustration and stubborn resolve.\nSilvia lifts the mug and lets the slightly bitter warmth spread to her fingertips. Perhaps, as long as this person is here to hand her a hot cup of coffee, even this overtime that feels like a business trip to hell is not quite so unbearable.",
+    "releaseOrder": 4,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:17:00Z"
+  },
+  {
+    "id": "4011",
+    "name": "A Hint of Sweetness in a Narrow Tub",
+    "role": "Striker",
+    "rarity": "SR",
+    "image": "RememFull_4011",
+    "baseStats": {
+      "hp": 5100,
+      "atk": 775,
+      "def": 480
+    },
+    "passive": {
+      "1": "Increases Damage over Time dealt by 23%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 75%.",
+      "2": "Increases Damage over Time dealt by 27%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 87.5%.",
+      "3": "Increases Damage over Time dealt by 31%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 100%.",
+      "4": "Increases Damage over Time dealt by 35%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 112.5%.",
+      "5": "Increases Damage over Time dealt by 39%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 125%."
+    },
+    "lore": "The afternoon sun squeezes through a grimy narrow window and barely reaches this cheap rental room that doesn't even have a bathtub.\nRuka Soyogi crouches in the cramped basin of a washing machine, holding a hose taken from the sink in one hand and splashing cool water over herself as a luxurious bath after a day of toil.\nLife never stops pressing down on her, yet even in such straitened circumstances, not a trace of self-pity can be found on her face.\nWater droplets dampen the strands of hair clinging to her cheek. She lifts her head slightly and looks, shyly yet with infinite care, at the skewer of grilled dumplings protected in her other hand.\nYou gave it to her earlier as a snack. To anyone else it is only a cheap street food found anywhere, but to her—someone who must always budget carefully just to survive, and keep overextending herself for the sake of her companions—this unexpected kindness is a miracle rarely seen in her weary life.\nShe carefully bites into one dumpling, and the sweet-salty sauce spreads through her mouth, as though dissolving the weight of unpaid bills and fatigue along with it.\nEven if you are not by her side right now, as long as she remembers the look on your face when you handed her that skewer, the heart that is always straining beneath the burden of reality fills once more with the courage to smile and face tomorrow.",
+    "releaseOrder": 5,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:18:00Z"
+  },
+  {
+    "id": "4012",
+    "name": "The Ink Tragedy",
+    "role": "Tank",
+    "rarity": "SR",
+    "image": "RememFull_4012",
+    "baseStats": {
+      "hp": 8000,
+      "atk": 475,
+      "def": 656
+    },
+    "passive": {
+      "1": "Increases DEF by 48%.\nWhen HP is above 50%, reduces damage taken by 10%.",
+      "2": "Increases DEF by 52%.\nWhen HP is above 50%, reduces damage taken by 12%.",
+      "3": "Increases DEF by 56%.\nWhen HP is above 50%, reduces damage taken by 14%.",
+      "4": "Increases DEF by 60%.\nWhen HP is above 50%, reduces damage taken by 16%.",
+      "5": "Increases DEF by 64%.\nWhen HP is above 50%, reduces damage taken by 18%."
+    },
+    "lore": "Roka Zuikoin lay flat on the floor, a sheet of Xuan paper spread out in front of her.\nHolding a calligraphy brush, her expression was intensely focused as she copied the model characters stroke by stroke. To keep her hand from touching the ink, she even held it carefully suspended above the paper.\nAt first, everything went rather smoothly.\nRoka breathed a small sigh of relief and reached to dip her brush in the ink, only for her elbow to accidentally bump the ink dish beside her.\nInk splashed out in an instant, spreading across the Xuan paper and spattering her arm, collar, and cheek.\n“Ah...!”\nRoka hurriedly backed away, only to step in the slick ink. She landed on the floor, and the brush in her hand whipped a black streak through the air, leaving even her still-mostly-clean clothes covered in ink.\nWhen everything finally fell quiet, she sat there in a daze.\nOne corner of the copybook was soaked. The Xuan paper she had just written on was so filthy that the original characters were impossible to make out, and black smears streaked across her from head to toe.\nRoka looked down at her hands, then up at the mess before her.\n—I think... I messed up again.",
+    "releaseOrder": 6,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:19:00Z"
+  },
+  {
+    "id": "4013",
+    "name": "Backstage Preparations",
+    "role": "Support",
+    "rarity": "SR",
+    "image": "RememFull_4013",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "When the wearer applies 【Fixed Tempo】, additionally increases the target's 【Skill】 damage by 13% for 12 seconds.\nWhen the wearer applies 【Ensemble】, additionally increases the target's damage dealt by 7% for 12 seconds.",
+      "2": "When the wearer applies 【Fixed Tempo】, additionally increases the target's 【Skill】 damage by 16% for 12 seconds.\nWhen the wearer applies 【Ensemble】, additionally increases the target's damage dealt by 9% for 12 seconds.",
+      "3": "When the wearer applies 【Fixed Tempo】, additionally increases the target's 【Skill】 damage by 19% for 12 seconds.\nWhen the wearer applies 【Ensemble】, additionally increases the target's damage dealt by 11% for 12 seconds.",
+      "4": "When the wearer applies 【Fixed Tempo】, additionally increases the target's 【Skill】 damage by 22% for 12 seconds.\nWhen the wearer applies 【Ensemble】, additionally increases the target's damage dealt by 13% for 12 seconds.",
+      "5": "When the wearer applies 【Fixed Tempo】, additionally increases the target's 【Skill】 damage by 25% for 12 seconds.\nWhen the wearer applies 【Ensemble】, additionally increases the target's damage dealt by 15% for 12 seconds."
+    },
+    "lore": "In the backstage preparation room, the light bulbs surrounding the vanity mirror emitted a warm yellow glow, outlining a soft ring of light behind Kira, who was sitting with her back to the mirror. She sat quietly in front of you, the crimson pipa—modified into the shape of an electric guitar—resting on her lap. Her fingertips plucked the strings ever so lightly, fine-tuning the pegs.\nZing— A subtle melody dispersed within the narrow space, accompanying her steady and focused breathing.\nShe, who was usually not good with words and used to suppressing her emotions within precise beats, allowed you to lean in so close at this moment—close enough to smell the faint fragrance in her hair. After tuning the final string, Kira did not get up right away, but slightly raised her eyes to look at you. The light fell into her eyes, melting her usual coolness into a rare touch of gentleness.\n...The rhythm is right. She spoke softly, her tone still clear and cold, yet hiding a reliance and wavering in her eyes revealed only to you. Can you hear it? In this piece, there is the sound of your heartbeat.",
+    "releaseOrder": 7,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:20:00Z"
+  },
+  {
+    "id": "4014",
+    "name": "Go! Hayatemaru!",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "RememFull_4014",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "ATK increases by 12%.\nHealing done increases by 12%.\n\nAfter healing a target, that unit's damage dealt increases by 10% and damage taken decreases by 5% for 6 seconds.",
+      "2": "ATK increases by 15%.\nHealing done increases by 15%.\n\nAfter healing a target, that unit's damage dealt increases by 12% and damage taken decreases by 7% for 6 seconds.",
+      "3": "ATK increases by 18%.\nHealing done increases by 18%.\n\nAfter healing a target, that unit's damage dealt increases by 14% and damage taken decreases by 9% for 6 seconds.",
+      "4": "ATK increases by 21%.\nHealing done increases by 21%.\n\nAfter healing a target, that unit's damage dealt increases by 16% and damage taken decreases by 12% for 6 seconds.",
+      "5": "ATK increases by 24%.\nHealing done increases by 24%.\n\nAfter healing a target, that unit's damage dealt increases by 18% and damage taken decreases by 15% for 6 seconds."
+    },
+    "lore": "In the park on an afternoon, Lhamo squatted on the grass, carefully flipping a bucket upside down over the puppy's head, revealing only its wet nose and half of its face. The puppy tilted its head, looking at her with a face full of confusion. Lhamo, however, was clearly very satisfied. She moved a step to the side, raised her right hand, and her expression suddenly became incomparably serious.\nGo! Hayatemaru!\nThe puppy sat right where it was, its tail thumping twice on the grass, happily sticking out its tongue. You couldn't help but speak up.\nIsn't its name supposed to be something like the Destiny Dog of the Snow Mountains?\nThat's her usual title!\nLhamo immediately turned her head, Today we're playing the Ninja Chapter! Of course we have to use a ninja-style name to get the right feel! She said and turned back around, reaching out to pat the bucket.\nHayatemaru, the enemy is right ahead!\nThe puppy finally stood up, taking two steps forward with the bucket on its head, but seeing nothing as a result, it quickly plopped back down on its rear again. Lhamo froze for a second, then laughed so hard she couldn't even stay squatting. You reached out and took the bucket off the puppy's head, and it immediately pounced toward the two of you in high spirits.\nAh! Hayatemaru has betrayed us!\nLhamo giggled as she hugged the puppy that pounced onto her. What was originally just passing through the park ended up with you spending the entire afternoon playing with her and this ninja dog who had temporarily joined the team.",
+    "releaseOrder": 8,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:21:00Z"
+  },
+  {
+    "id": "4015",
+    "name": "Afternoon Gaze",
+    "role": "Disruptor",
+    "rarity": "SR",
+    "image": "RememFull_4015",
+    "baseStats": {
+      "hp": 5100,
+      "atk": 775,
+      "def": 480
+    },
+    "passive": {
+      "1": "ATK increases by 19%.\n\nIf the target of an attack is afflicted with a 【Negative Status】 or 【Damage over Time】, reduces that target's All-element Resistance by 2%. This effect stacks up to 5 times and lasts 10 seconds.",
+      "2": "ATK increases by 22%.\n\nIf the target of an attack is afflicted with a 【Negative Status】 or 【Damage over Time】, reduces that target's All-element Resistance by 3%. This effect stacks up to 5 times and lasts 10 seconds.",
+      "3": "ATK increases by 25%.\n\nIf the target of an attack is afflicted with a 【Negative Status】 or 【Damage over Time】, reduces that target's All-element Resistance by 4%. This effect stacks up to 5 times and lasts 10 seconds.",
+      "4": "ATK increases by 28%.\n\nIf the target of an attack is afflicted with a 【Negative Status】 or 【Damage over Time】, reduces that target's All-element Resistance by 5%. This effect stacks up to 5 times and lasts 10 seconds.",
+      "5": "ATK increases by 31%.\n\nIf the target of an attack is afflicted with a 【Negative Status】 or 【Damage over Time】, reduces that target's All-element Resistance by 6%. This effect stacks up to 5 times and lasts 10 seconds."
+    },
+    "lore": "The afternoon sunlight sloped through the window into the agency, leaving a patch of warm glow on the desk and floor.\nYip Tsz Ning sat in your chair with her legs casually crossed, holding a book pulled from who-knows-which bookshelf. She read in silence, turning a page every now and then, appearing unusually relaxed compared to her usual half-joking demeanor.\nYou sat on the other side organizing the documents on the desk. After a while, you kept feeling a gaze on you, yet whenever you looked up, Yip Tsz Ning still had her eyes lowered on the book.\nYou lowered your head to continue working. Before long, that same gaze returned. This time you didn't look up right away, but waited a moment on purpose before suddenly turning to look at her. Yip Tsz Ning's eyes happened to peek out over the top of her book.\nYour eyes met. She didn't look away either; she simply raised an eyebrow slightly, a smile curling at the corner of her lips.\nWhat's up? Are you peeking at me?\nI think that's my question.\nHehe, I've been reading the whole time.\nAs she spoke, she nonchalantly returned her gaze to the pages, the afternoon sun falling gently on her profile. As for how much of that book she actually took in, probably only she knew.",
+    "releaseOrder": 9,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:22:00Z"
+  },
+  {
+    "id": "4016",
+    "name": "A vending machine in the night",
+    "role": "Fighter",
+    "rarity": "SR",
+    "image": "RememFull_4016",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "Increases DEF by 20%.\nIncreases ATK by 20%.\nIncreases own Normal Attack Speed by 17%.",
+      "2": "Increases DEF by 24%.\nIncreases ATK by 24%.\nIncreases own Normal Attack Speed by 19%.",
+      "3": "Increases DEF by 28%.\nIncreases ATK by 28%.\nIncreases own Normal Attack Speed by 21%.",
+      "4": "Increases DEF by 32%.\nIncreases ATK by 32%.\nIncreases own Normal Attack Speed by 23%.",
+      "5": "Increases DEF by 36%.\nIncreases ATK by 36%.\nIncreases own Normal Attack Speed by 25%."
+    },
+    "lore": "Night settles over the streets of Jiuhuajing, leaving the pale glow of an old roadside vending machine as the brightest spot in the area.\n\nChing Li leans forward, carefully examining the rows of drinks behind the glass. This machine seems strangely attuned to a Taoist's tastes—nestled among ordinary sodas and teas are canned beverages printed with talismans, Eight Trigrams, and alchemy cauldrons, each bearing a name weirder than the last.\n\nAs a member of the Xuanlü Bureau, she is well-accustomed to confronting dangerous spellcraft, cursed relics, and inexplicable anomalies. Lately, pursuing leads through the underground occult world has kept the two of you constantly on the move, where every decision risks drawing you deeper into trouble.\n\nYet, what truly leaves her standing here in hesitation is simply deciding which flavor to drink tonight. A night breeze sweeps through the intersection, letting a stray lock of hair drift across her cheek. Ching Li reaches up, gently brushing it behind her ear with her fingertips, her gaze still fixed on the colorful cans.\n\nHaving a hard time choosing?\n\nA little. These drinks... are quite novel.\n\nIn the distance, the occasional glare of headlights cuts through the dark, only to vanish around the corner just as quickly. In the midst of this dangerous, drawn-out investigation, a few quiet minutes spent agonizing over a canned drink by the roadside feels like a rare moment of peace.\n\nAt last, Ching Li reaches out and presses the button for Foundation-Establishment Peach.",
+    "releaseOrder": 10,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:23:00Z"
+  },
+  {
+    "id": "50001",
+    "name": "Time Beyond Work",
+    "role": "Destroyer",
+    "rarity": "SR",
+    "image": "RememFull_50001",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 775,
+      "def": 606
+    },
+    "passive": {
+      "1": "ATK increases by 23%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 10% Dark Resistance.\nCritical Damage increases by 20%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+      "2": "ATK increases by 27%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 13% Dark Resistance.\nCritical Damage increases by 24%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+      "3": "ATK increases by 31%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 15% Dark Resistance.\nCritical Damage increases by 28%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+      "4": "ATK increases by 35%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 17% Dark Resistance.\nCritical Damage increases by 32%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+      "5": "ATK increases by 39%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 20% Dark Resistance.\nCritical Damage increases by 36%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance."
+    },
+    "lore": "Night had settled in. Only a few warm, amber lamps lit the hotel room. Beyond the window, the neon lights of Jiuhua-kyo shone through the glass and fell across the neatly arranged documents on the desk.\nFan Hongxiao stood on the other side, both hands resting on the desktop as she leaned forward slightly to read a page.\nThey were the work records she had brought back that evening.\nTo this woman who called herself a civil servant, the deaths of the living, missing souls, and matters of life and death forcibly altered by spells were simply cases that had to be dealt with, one by one.\nBut she seemed less than focused now. Her gaze slowly rose from the page and finally came to rest on you, seated opposite her.\nStill leaning over, her long hair fell loosely along her shoulders, making the already small distance between you feel closer still.\nYou had never expected to go on a business trip with Fan Hongxiao. Commissions from the other side hardly came along every day.\nWeren't we going to talk about work?\nWe've been busy all day. Surely it can wait a little longer?\nThen what did you have in mind?\nA little rest first... Hehe.\nThe corners of Fan Hongxiao's lips lifted slightly, but she showed no intention of pulling away.\nThe documents remained spread out on the desk. Yet, judging by the way she was looking at you, whether you would ever finish discussing work tonight no longer seemed quite so important.",
+    "releaseOrder": 11,
+    "isEvent": false,
+    "isAnomalist": true,
+    "createdAt": "2026-11-28T12:24:00Z"
+  },
+  {
+    "id": "50002",
+    "name": "Human World Stay Permit",
+    "role": "Healer",
+    "rarity": "SR",
+    "image": "RememFull_50002",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 595,
+      "def": 606
+    },
+    "passive": {
+      "1": "Increases own Max HP by 23% and healing done by 12%.\n\nAfter each cast of 【Soulmending】 or 【Spiritburst】 ends, gains 2 stacks of 【Spirit Essence】.\n\nWhen casting 【Everlasting Light】, gains 4 stacks of 【Spirit Essence】.\n\nAfter casting 【Everlasting Light】, increases all allies' healing received by 12% for 12 seconds. Repeated casts refresh the duration; this effect does not stack.",
+      "2": "Increases own Max HP by 27% and healing done by 14%.\n\nAfter each cast of 【Soulmending】 or 【Spiritburst】 ends, gains 2 stacks of 【Spirit Essence】.\n\nWhen casting 【Everlasting Light】, gains 4 stacks of 【Spirit Essence】.\n\nAfter casting 【Everlasting Light】, increases all allies' healing received by 14% for 12 seconds. Repeated casts refresh the duration; this effect does not stack.",
+      "3": "Increases own Max HP by 31% and healing done by 16%.\n\nAfter each cast of 【Soulmending】 or 【Spiritburst】 ends, gains 2 stacks of 【Spirit Essence】.\n\nWhen casting 【Everlasting Light】, gains 4 stacks of 【Spirit Essence】.\n\nAfter casting 【Everlasting Light】, increases all allies' healing received by 16% for 12 seconds. Repeated casts refresh the duration; this effect does not stack.",
+      "4": "Increases own Max HP by 35% and healing done by 18%.\n\nAfter each cast of 【Soulmending】 or 【Spiritburst】 ends, gains 2 stacks of 【Spirit Essence】.\n\nWhen casting 【Everlasting Light】, gains 4 stacks of 【Spirit Essence】.\n\nAfter casting 【Everlasting Light】, increases all allies' healing received by 18% for 12 seconds. Repeated casts refresh the duration; this effect does not stack.",
+      "5": "Increases own Max HP by 39% and healing done by 20%.\n\nAfter each cast of 【Soulmending】 or 【Spiritburst】 ends, gains 2 stacks of 【Spirit Essence】.\n\nWhen casting 【Everlasting Light】, gains 4 stacks of 【Spirit Essence】.\n\nAfter casting 【Everlasting Light】, increases all allies' healing received by 20% for 12 seconds. Repeated casts refresh the duration; this effect does not stack."
+    },
+    "lore": "The night had grown late, with only the desk lamp still lit inside the room.\nXie Jingshu sat across from you, her sleeves slightly rolled up, her head bowed as she added the final strokes to the end of a document with a calligraphy brush. The ink in the inkstone still shimmered with a moist sheen, while a neatly stacked pile of completed forms rested on the other side of the desk.\nShe was always patient in her work. To her, matters of life and death had their own rules; even if it was just a temporary stay in the human realm to assist with an investigation, standard procedures were still indispensable.\nXie Jingshu pushed the final document toward you.\n'Everything must be done according to protocol, after all. As civil servants, paperwork naturally piles up.'\nYou looked down at the dense clauses filling the page, holding your pen over it without bringing it down.\n'I say... there won't be any issues if I sign these documents you brought, right?'\nXie Jingshu raised her eyes, looking at you with a gentle, beaming smile from across the desk.\n'Once you sign, Big Sister will be able to stay by your side forever.'\nThat statement certainly didn't sound like a standard official explanation.\nYou glanced at the document once more, then finally steeled your resolve and signed your name at the very bottom.\nSatisfied, Xie Jingshu took the paper back, gazing carefully at the ink that had yet to dry completely.\nThe paperwork on the desk was finally dealt with. As for what 'pleasant things' she had mentioned actually entailed, you suddenly felt it was a little too late to start worrying now.",
+    "releaseOrder": 12,
+    "isEvent": false,
+    "isAnomalist": true,
+    "createdAt": "2026-11-28T12:25:00Z"
+  },
+  {
+    "id": "4021",
+    "name": "An Afternoon Spent Mid-Read",
+    "role": "Tank",
+    "rarity": "SR",
+    "image": "RememFull_4021",
+    "baseStats": {
+      "hp": 8000,
+      "atk": 475,
+      "def": 656
+    },
+    "passive": {
+      "1": "Increases own DEF by 48%.\n\nWhile holding a shield, when receiving a direct enemy attack, gains 1 stack of [Stored Ink], up to 4 stacks. This effect can trigger once every 1 second, with all attackers sharing its cooldown. Shields provided by self or allies can trigger it. Damage over time does not trigger this effect.\n\nAt 4 stacks of [Stored Ink], automatically consumes all stacks to increase damage taken by enemies within 3 meters of self by 10% for 6 seconds. This effect can trigger once every 6 seconds.\n\n[Stored Ink] lasts until consumed and is cleared when self dies.",
+      "2": "Increases own DEF by 52%.\n\nWhile holding a shield, when receiving a direct enemy attack, gains 1 stack of [Stored Ink], up to 4 stacks. This effect can trigger once every 1 second, with all attackers sharing its cooldown. Shields provided by self or allies can trigger it. Damage over time does not trigger this effect.\n\nAt 4 stacks of [Stored Ink], automatically consumes all stacks to increase damage taken by enemies within 3 meters of self by 12% for 6 seconds. This effect can trigger once every 6 seconds.\n\n[Stored Ink] lasts until consumed and is cleared when self dies.",
+      "3": "Increases own DEF by 56%.\n\nWhile holding a shield, when receiving a direct enemy attack, gains 1 stack of [Stored Ink], up to 4 stacks. This effect can trigger once every 1 second, with all attackers sharing its cooldown. Shields provided by self or allies can trigger it. Damage over time does not trigger this effect.\n\nAt 4 stacks of [Stored Ink], automatically consumes all stacks to increase damage taken by enemies within 3 meters of self by 14% for 6 seconds. This effect can trigger once every 6 seconds.\n\n[Stored Ink] lasts until consumed and is cleared when self dies.",
+      "4": "Increases own DEF by 60%.\n\nWhile holding a shield, when receiving a direct enemy attack, gains 1 stack of [Stored Ink], up to 4 stacks. This effect can trigger once every 1 second, with all attackers sharing its cooldown. Shields provided by self or allies can trigger it. Damage over time does not trigger this effect.\n\nAt 4 stacks of [Stored Ink], automatically consumes all stacks to increase damage taken by enemies within 3 meters of self by 16% for 6 seconds. This effect can trigger once every 6 seconds.\n\n[Stored Ink] lasts until consumed and is cleared when self dies.",
+      "5": "Increases own DEF by 64%.\n\nWhile holding a shield, when receiving a direct enemy attack, gains 1 stack of [Stored Ink], up to 4 stacks. This effect can trigger once every 1 second, with all attackers sharing its cooldown. Shields provided by self or allies can trigger it. Damage over time does not trigger this effect.\n\nAt 4 stacks of [Stored Ink], automatically consumes all stacks to increase damage taken by enemies within 3 meters of self by 18% for 6 seconds. This effect can trigger once every 6 seconds.\n\n[Stored Ink] lasts until consumed and is cleared when self dies."
+    },
+    "lore": "Afternoon sunlight filtered through the thin curtains, casting warm patches of golden light across the soft bed.\nA faint scent of paper hung in the quiet air of the room. Aroya was lying comfortably on the bed in a light, casual outfit, completely absorbed in a heavy ancient tome.\nUsually so busy organizing forbidden books and archives, it was rare to see her in such a relaxed state. Her calves were kicked up high, gently swaying in rhythm with every page she turned, while her discarded socks had been tossed casually by the side of the bed.\nIt wasn't until she heard the familiar sound of approaching footsteps that she finally brought herself to tear her gaze away from the pages.\n\nTeacher, you're here!\n\nAroya turned her head, her loose long hair cascading down her shoulders as an unreserved smile bloomed across her face.\nShe seemed entirely oblivious to how different she was at this moment compared to the diligent girl who usually researched forbidden arts.\nNoticing you standing by the doorway, hesitating to come closer, a trace of confusion flickered in her eyes. She then shifted over on the mattress, making a little room beside herself.\n\nCome on over! I found such an interesting book!\n\nShe patted the bedsheet next to her with a bright smile, her raised toes still swaying gently in the air.\nTo Aroya, being able to share a newly discovered ancient book with her favorite Teacher was perhaps the happiest way to spend a quiet afternoon.\nAs for what spells were actually written inside that ancient book... your mind, most likely, won't be settling on the words on those pages anytime soon.",
+    "releaseOrder": 13,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:26:00Z"
+  },
+  {
+    "id": "4022",
+    "name": "Dust and Sneezes",
+    "role": "Disruptor",
+    "rarity": "SR",
+    "image": "RememFull_4022",
+    "baseStats": {
+      "hp": 5100,
+      "atk": 775,
+      "def": 480
+    },
+    "passive": {
+      "1": "Increases ATK by 19%.\n\nAfter dealing Follow-up Attack DMG, reduces the target's Ice resistance by 10% for 6s. Does not stack; reapplication refreshes its duration.\nAfter dealing Ice damage, increases the target's Follow-up Attack DMG taken by 15% for 3s. Does not stack; reapplication refreshes its duration.",
+      "2": "Increases ATK by 22%.\n\nAfter dealing Follow-up Attack DMG, reduces the target's Ice resistance by 12.5% for 6s. Does not stack; reapplication refreshes its duration.\nAfter dealing Ice damage, increases the target's Follow-up Attack DMG taken by 18.8% for 3s. Does not stack; reapplication refreshes its duration.",
+      "3": "Increases ATK by 25%.\n\nAfter dealing Follow-up Attack DMG, reduces the target's Ice resistance by 15% for 6s. Does not stack; reapplication refreshes its duration.\nAfter dealing Ice damage, increases the target's Follow-up Attack DMG taken by 22.5% for 3s. Does not stack; reapplication refreshes its duration.",
+      "4": "Increases ATK by 28%.\n\nAfter dealing Follow-up Attack DMG, reduces the target's Ice resistance by 17.5% for 6s. Does not stack; reapplication refreshes its duration.\nAfter dealing Ice damage, increases the target's Follow-up Attack DMG taken by 26.3% for 3s. Does not stack; reapplication refreshes its duration.",
+      "5": "Increases ATK by 31%.\n\nAfter dealing Follow-up Attack DMG, reduces the target's Ice resistance by 20% for 6s. Does not stack; reapplication refreshes its duration.\nAfter dealing Ice damage, increases the target's Follow-up Attack DMG taken by 30% for 3s. Does not stack; reapplication refreshes its duration."
+    },
+    "lore": "Ling Si loves cleanliness and cleans her room every day.\nHaving been busy until daybreak last night, she slept until past noon today. After letting out a yawn, her very first action was actually picking up a broom to sweep the floor.\nWhen you walked into the room, you happened to catch sight of Ling Si holding the broom, slowly sweeping the floor around her room like a sleepwalker.\nShe obviously hadn't changed into clothes specifically for cleaning—she was still wearing lightweight pajamas, with a loose cotton jacket casually thrown over the top. The soft lapels parted slightly with her movements, radiating a touch of fresh-out-of-bed laziness.\nRight at that moment, the dust kicked up by the broom drifted right into her nose.\nHa... ha...\nLing Si froze instantly, her nose scrunching up slightly and her eyes narrowing into slits. She tried to hold her breath, yet couldn't help taking another gasp of air, until even the corners of her eyes glistened with tears.\nB-Boss... ha... ha...\nWatching her pinch the broom handle against her chest, desperately trying to suppress a sneeze while looking utterly flustered, you couldn't help but find it a little funny.\nIf you need to sneeze, just let it out. I'm not gonna laugh at you.\nIt's not that... it's so itchy, but it just won't come out!\nLing Si, who could usually guide dead souls with complete composure as if it were nothing, was now forced into total defensiveness by a few specks of dust.\nAnd those teary eyes of hers were currently gazing up at you with utter pitifulness.\nIt seems that rather than cleaning her room, she really is better suited for dealing with the deceased—who, at the very least, don't kick up any dust.",
+    "releaseOrder": 14,
+    "isEvent": false,
+    "isAnomalist": false,
+    "createdAt": "2026-11-28T12:27:00Z"
+  },
+  {
+    "id": "50003",
+    "name": "Tangled Afternoon",
+    "role": "Support",
+    "rarity": "SR",
+    "image": "RememFull_50003",
+    "baseStats": {
+      "hp": 6060,
+      "atk": 775,
+      "def": 606
+    },
+    "passive": {
+      "1": "ATK increases by 21%.\nEach hit of the wearer's normal attacks increases damage dealt by all allies by 3%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks.\nWhile the wearer is in [Burst State], each normal attack hit also reduces the target's DEF by 4%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks. Effects of the same type from multiple copies of this Remembrance do not stack separately; the higher Awakening effect takes priority.",
+      "2": "ATK increases by 25%.\nEach hit of the wearer's normal attacks increases damage dealt by all allies by 3.5%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks.\nWhile the wearer is in [Burst State], each normal attack hit also reduces the target's DEF by 5%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks. Effects of the same type from multiple copies of this Remembrance do not stack separately; the higher Awakening effect takes priority.",
+      "3": "ATK increases by 29%.\nEach hit of the wearer's normal attacks increases damage dealt by all allies by 4%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks.\nWhile the wearer is in [Burst State], each normal attack hit also reduces the target's DEF by 6%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks. Effects of the same type from multiple copies of this Remembrance do not stack separately; the higher Awakening effect takes priority.",
+      "4": "ATK increases by 33%.\nEach hit of the wearer's normal attacks increases damage dealt by all allies by 4.5%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks.\nWhile the wearer is in [Burst State], each normal attack hit also reduces the target's DEF by 7%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks. Effects of the same type from multiple copies of this Remembrance do not stack separately; the higher Awakening effect takes priority.",
+      "5": "ATK increases by 37%.\nEach hit of the wearer's normal attacks increases damage dealt by all allies by 5%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks.\nWhile the wearer is in [Burst State], each normal attack hit also reduces the target's DEF by 8%, stacking up to 5 times for 5 seconds. Reapplying refreshes the duration of all stacks. Effects of the same type from multiple copies of this Remembrance do not stack separately; the higher Awakening effect takes priority."
+    },
+    "lore": "The afternoon sunlight slanted across the floor, warming the wooden grain until it felt cozy and toasty.Lillian, who usually wore her maid uniform with meticulous precision and upheld strict etiquette in everything she did, had now shed all restraint. Wearing nothing but a set of alluring black lingerie, she lay sprawled comfortably on the floor.\nYou gently tugged on the red thread held between your fingertips, sending the bright crimson ball of yarn rolling along. Lillian's eyes instantly lit up; unable to resist, she reached out to bat at the swaying red ball, letting the loose yarn wind loop by loop around her fair wrists and fingertips.\n'Meow!'\nThe vivid red threads stood out starkly against the black lace in the sunlight, yet she paid no mind at all to her completely defenseless appearance. The sensitive cat ears atop her head twitched happily, her tail swaying cheerfully to the rhythm of the ball of yarn, a rare, pure smile curving the corners of her lips.\n'Mr. Director... why are you teasing me with a yarn ball?'\nShe looked up at you sitting beside her, the corners of her eyes curving into a soft arc, her voice carrying a hint of sweetness warmed soft by the afternoon sun.\nPerhaps it was only in front of you that this cat-eared maid—who always strove to act mature and dignified—would willingly indulge the feline instincts in her bones and show such an unguarded, joyful expression.\n'I-I'm not a cat, you know! A maid wouldn't enjoy playing with a ball of yarn... meow, meow!'\nYou gave the yarn another twitch, and Lillian instinctively reached out to catch it again; amidst the tugging, she followed the red thread and nearly tumbled right into your arms. Seeing how thoroughly she was enjoying herself, you probably couldn't bear to pull the thread back just yet, could you?",
+    "releaseOrder": 15,
+    "isEvent": false,
+    "isAnomalist": true,
+    "createdAt": "2026-11-28T12:28:00Z"
+  },
+  {
+    "id": "50004",
+    "name": "A Purr from the Past",
+    "role": "Striker",
+    "rarity": "SR",
+    "image": "RememFull_50004",
+    "baseStats": {
+      "hp": 4800,
+      "atk": 850,
+      "def": 600
+    },
+    "passive": {
+      "1": "ATK increases by 23%.\nEach critical hit from the wearer's Normal Attack or Skill grants the wearer 1 stack of [Hidden Edge]. Each stack increases Critical Damage by 6%, up to 8 stacks, lasting 8 seconds. Reapplication refreshes the duration of all stacks.\nCasting an Ultimate consumes all stacks of [Hidden Edge], increasing the wearer's Ultimate damage by 3% per stack consumed for 5 seconds. Casting again recalculates and refreshes the bonus without stacking. Consuming at least 1 stack of [Hidden Edge] also increases the wearer's Critical Damage by 48% for 5 seconds. Triggering this effect again refreshes its duration.",
+      "2": "ATK increases by 27%.\nEach critical hit from the wearer's Normal Attack or Skill grants the wearer 1 stack of [Hidden Edge]. Each stack increases Critical Damage by 7%, up to 8 stacks, lasting 8 seconds. Reapplication refreshes the duration of all stacks.\nCasting an Ultimate consumes all stacks of [Hidden Edge], increasing the wearer's Ultimate damage by 3.5% per stack consumed for 5 seconds. Casting again recalculates and refreshes the bonus without stacking. Consuming at least 1 stack of [Hidden Edge] also increases the wearer's Critical Damage by 56% for 5 seconds. Triggering this effect again refreshes its duration.",
+      "3": "ATK increases by 31%.\nEach critical hit from the wearer's Normal Attack or Skill grants the wearer 1 stack of [Hidden Edge]. Each stack increases Critical Damage by 8%, up to 8 stacks, lasting 8 seconds. Reapplication refreshes the duration of all stacks.\nCasting an Ultimate consumes all stacks of [Hidden Edge], increasing the wearer's Ultimate damage by 4% per stack consumed for 5 seconds. Casting again recalculates and refreshes the bonus without stacking. Consuming at least 1 stack of [Hidden Edge] also increases the wearer's Critical Damage by 64% for 5 seconds. Triggering this effect again refreshes its duration.",
+      "4": "ATK increases by 35%.\nEach critical hit from the wearer's Normal Attack or Skill grants the wearer 1 stack of [Hidden Edge]. Each stack increases Critical Damage by 9%, up to 8 stacks, lasting 8 seconds. Reapplication refreshes the duration of all stacks.\nCasting an Ultimate consumes all stacks of [Hidden Edge], increasing the wearer's Ultimate damage by 4.5% per stack consumed for 5 seconds. Casting again recalculates and refreshes the bonus without stacking. Consuming at least 1 stack of [Hidden Edge] also increases the wearer's Critical Damage by 72% for 5 seconds. Triggering this effect again refreshes its duration.",
+      "5": "ATK increases by 39%.\nEach critical hit from the wearer's Normal Attack or Skill grants the wearer 1 stack of [Hidden Edge]. Each stack increases Critical Damage by 10%, up to 8 stacks, lasting 8 seconds. Reapplication refreshes the duration of all stacks.\nCasting an Ultimate consumes all stacks of [Hidden Edge], increasing the wearer's Ultimate damage by 5% per stack consumed for 5 seconds. Casting again recalculates and refreshes the bonus without stacking. Consuming at least 1 stack of [Hidden Edge] also increases the wearer's Critical Damage by 80% for 5 seconds. Triggering this effect again refreshes its duration."
+    },
+    "lore": "The morning air still feels a little sleepy. A faint scent of freshly brewed tea drifts from the little wooden table by the window.\nThe lady of the Tang household, usually so poised and dignified, looks as though she’s just slipped out of bed and thrown on a loose white shirt. The collar hangs open, the soft, sheer fabric resting against bare skin. The hem leaves much of her long, fair legs on display, with just a glimpse of black panties beneath.\nQuite at ease in her rumpled morning attire, Vanessa leans forward a little, trailing her slender fingers gently down the back of a kitten on the table.\nSunlight filters through the kitten’s translucent form, catching the faintest shimmer of magic in the air. Vanessa has used a projection spell to conjure up an image from the past. Before the cat demon merged with a young girl to become Lillian, this little table by the window was her favorite spot to curl up in the morning sun.\nAt the sound of your approaching footsteps, Vanessa slowly turns. Her lips curve into that familiar gentle smile, with just a hint of fond indulgence.\n“Good morning, Director. This is what Lillian used to look like. She loved it when I’d sit here and pet her.”\nAs if she understands her mistress’s words, the little kitten nuzzles contentedly into Vanessa’s palm. Then the projection dissolves into tiny specks of light and quietly fades away.\nOnly then does Vanessa draw her hand back. Resting her cheek in her palm, she quietly meets your gaze. You’ve forgotten to look away. Her white shirt slips a little off one shoulder as she moves. She makes no move to cover up, and a teasing glint comes into her eyes.\n“What is it, Director? Staring at me like that so early in the morning… Would you like to come over here and have me stroke your head, too?”\nFor all that her clothes leave her looking utterly unguarded, she’s so perfectly at ease that you can’t quite tell who’s teasing whom.",
+    "releaseOrder": 16,
+    "isEvent": false,
+    "isAnomalist": true,
+    "createdAt": "2026-11-28T12:29:00Z"
+  }
+]
