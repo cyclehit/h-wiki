@@ -174,7 +174,11 @@
         "twoPieceEffect": "Critical Rate increases by 6%"
       }
     ],
-    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat."
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat.",
+    "runeSetBonuses": {
+      "atkPercent": 12,
+      "critRate": 6
+    }
   },
   "runeMainStats": {
     "slot0": [

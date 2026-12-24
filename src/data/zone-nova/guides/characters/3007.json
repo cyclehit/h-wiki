@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 11000,
       "atk": 1100,
-      "def": 1100
+      "def": 1100,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.594,
@@ -155,27 +158,31 @@
     },
     "remembrancePassiveNonSituational": {
       "critDamage": 36,
-      "source": "Halloween candy passive level 1"
+      "source": "Halloween candy passive level 1",
+      "remembranceId": "4039"
     },
     "runeSetsUsed": [
       {
         "set": "Zane [HP]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "HP increases by 8%",
+        "fourPieceEffect": "After casting an ULT, self damage taken decreases by 5% for 10 seconds"
       },
       {
         "set": "Hepha [Blaze Damage]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Blaze damage increased by 10%."
       }
     ],
     "runeSetBonuses": {
-      "hpPercent": 8,
       "sources": [
         "Zane 2pc: HP +8%",
         "Hepha 2pc: Blaze damage +10% (not a base stat)"
       ],
       "conditionalEffectsExcluded": [
         "Zane 4pc damage reduction requires an Ultimate; Hepha 4pc ATK/Crit Rate requires Blaze Ultimate damage. This build uses 4 Zane + 2 Hepha."
-      ]
+      ],
+      "hpPercent": 8
     },
     "notes": "A0 reference before skills/Combo. Skills’ HP-based damage/healing are excluded. Halloween candy L1 adds unconditional Crit Damage +36%; its damage/healing bonuses require HP above 30% and are excluded. HP is primary; Crit Rate supports crit-eligible damage. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },

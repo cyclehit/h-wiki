@@ -158,26 +158,30 @@
     },
     "remembrancePassiveNonSituational": {
       "defPercent": 48,
-      "source": "Eating secretly in a cafe passive level 1; conditional effects excluded"
+      "source": "Eating secretly in a cafe passive level 1; conditional effects excluded",
+      "remembranceId": "4038"
     },
     "runeSetsUsed": [
       {
         "set": "Poki [Def]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Defense increases by 12%",
+        "fourPieceEffect": "Shield effect increases by 20%"
       },
       {
         "set": "Kappa [Energy]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Defense increased by 12%"
       }
     ],
     "runeSetBonuses": {
-      "defPercent": 24,
       "shieldEffectPercent": 20,
       "sources": [
         "Poki 2pc: DEF +12%",
         "Kappa 2pc: DEF +12%",
         "Poki 4pc: shield effect +20%"
-      ]
+      ],
+      "defPercent": 24
     },
     "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. The combo caps at 3,000 starting DEF. Team shields after Neutralize scale from Samael's DEF. Wrath, auto-stack DEF and Ultimate effects are conditional; they are not permanent stats. Frenzy reduces enemy cooldowns rather than slowing them."
   },

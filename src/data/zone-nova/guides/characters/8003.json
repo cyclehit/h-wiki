@@ -3,7 +3,7 @@
   "name": "Reina",
   "generatedAt": "2026-12-22T11:28:00Z",
   "version": 1,
-  "playstyle": "Chaos Attacker who specializes in single-target burst and Pursue follow-ups. Her first Ultimate targets the enemy with the highest ATK and removes [Absolute Defense] before its main hit. This is Paimon's 2-second start-of-battle buff that reduces all damage taken to 0, not Medusa's [Tenacity], which prevents HP from falling below 1. Reina's first and enhanced Ultimates apply [Broken Seal], which increases Pursue damage taken. Pursues from the first Ultimate require the target to survive at the stated HP thresholds, and each can trigger only once per battle. Night Bell stacks enable an enhanced Ultimate and Echo follow-ups; A1 starts her with two Night Bell stacks. Her combo requires 2 Safir or 2 Chaos and grants 20% ATK and 10% CRIT Rate, plus Normal Attack/Pursue damage per 500 ATK. With the reference build's 5,509 pre-skill, pre-combo ATK, the conservative baseline already reaches the eight-increment cap; no combo or skill bonus is included in that count.",
+  "playstyle": "Chaos Attacker who specializes in single-target burst and Pursue follow-ups. Her first Ultimate targets the enemy with the highest ATK and removes [Absolute Defense] before its main hit. This is Paimon's 2-second start-of-battle buff that reduces all damage taken to 0, not Medusa's [Tenacity], which prevents HP from falling below 1. Reina's first and enhanced Ultimates apply [Broken Seal], which increases Pursue damage taken. Pursues from the first Ultimate require the target to survive at the stated HP thresholds, and each can trigger only once per battle. Night Bell stacks enable an enhanced Ultimate and Echo follow-ups; A1 starts her with two Night Bell stacks. Her combo requires 2 Safir or 2 Chaos and grants 20% ATK and 10% CRIT Rate, plus Normal Attack/Pursue damage per 500 ATK. With the reference build's 5,322 pre-skill, pre-combo ATK, the conservative baseline already reaches the eight-increment cap; no combo or skill bonus is included in that count.",
   "skillPriority": [
     {
       "skill": "ultimate",
@@ -28,12 +28,12 @@
     {
       "skill": "combo",
       "priority": 5,
-      "reason": "Does not level. Requires 2 Safir or 2 Chaos; its 500-ATK increments are capped at eight, already reached by the 5,509 pre-combo reference ATK."
+      "reason": "Does not level. Requires 2 Safir or 2 Chaos; its 500-ATK increments are capped at eight, already reached by the 5,322 pre-combo reference ATK."
     }
   ],
   "recommendedStats": {
     "hp": 13080,
-    "atk": 5509,
+    "atk": 5322,
     "def": 1048,
     "energyRecovery": 0.25,
     "critRate": 63.6,
@@ -50,7 +50,7 @@
     },
     "talentMultipliers": {
       "hp": 1,
-      "atk": 2.3474358974358974,
+      "atk": 2.3474358974358975,
       "def": 1
     },
     "runeMainsUsed": {
@@ -159,26 +159,24 @@
     "remembrancePassiveNonSituational": {
       "remembranceId": "8003",
       "source": "Xmas Temptation passive level 1",
-      "bonuses": {
-        "ATK Rate": 20,
-        "Crit Rate": 18
-      }
+      "atkPercent": 20,
+      "critRate": 18
     },
     "runeSetsUsed": [
       {
-        "setId": "114",
+        "set": "Het [Pursue]",
         "pieces": 4,
-        "permanentBonuses": {
-          "ATK Rate": 12
-        }
+        "twoPieceEffect": "Pursue Damage increased by 20%",
+        "fourPieceEffect": "After dealing Pursue Damage, critical rate increases by 15%, lasting 10 seconds"
       },
       {
-        "setId": "108",
+        "set": "Skota [Chaos Damage]",
         "pieces": 2,
-        "permanentBonuses": {}
+        "twoPieceEffect": "Chaos damage increased by 10%."
       }
     ],
-    "notes": "A0 reference using Xmas Temptation at passive level 1, 4 Skota and 2 Het. Calculate HP/ATK/DEF as (character minimum + remembrance base) × (maximum/minimum + equipment percentage points/100) + flat rune stats; only the final result is rounded. The remembrance's unconditional +20% ATK and +18 percentage points CRIT Rate are included. Its +24% Ultimate damage and conditional +24% damage against debuffed/controlled targets are not base stats; the latter also excludes Pursue and DoT triggers. Skota's 2-piece Chaos damage and Het's 2-piece Pursue damage are not base-stat fields. Skota's +12% Chaos RES Penetration is conditional on releasing an Ultimate and is excluded. All character skill and combo effects, including Lightless Hunt and the combo ATK/CRIT bonuses, are excluded. The 5,509 ATK baseline yields floor(5,509/500) = 11 increments before the combo cap of eight."
+    "notes": "A0 reference using Xmas Temptation at passive level 1, 4 Het and 2 Skota. Calculate HP/ATK/DEF as (character minimum + remembrance base) × (maximum/minimum + equipment percentage points/100) + flat rune stats; only the final result is rounded. The remembrance's unconditional +20% ATK and +18 percentage points CRIT Rate are included. Its +24% Ultimate damage and conditional +24% damage against debuffed/controlled targets are not base stats; the latter also excludes Pursue and DoT triggers. Skota's 2-piece Chaos damage and Het's 2-piece Pursue damage are not base-stat fields. Het's 4-piece Crit Rate requires Pursue damage and is excluded; Skota's 4-piece ATK and penetration are not equipped. All character skill and combo effects, including Lightless Hunt and the combo ATK/CRIT bonuses, are excluded. The 5,322 ATK baseline yields floor(5,322/500) = 10 increments before the combo cap of eight.",
+    "runeSetBonuses": {}
   },
   "runeMainStats": {
     "slot0": [

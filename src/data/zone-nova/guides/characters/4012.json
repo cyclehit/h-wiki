@@ -163,22 +163,25 @@
       "excludedConditionalEffect": "The additional Healing +24% requires healing within 1 second.",
       "remembranceId": "4012"
     },
-    "kitPassiveNonSituational": {},
     "runeSetBonuses": {
-      "twoPiece": {
-        "runeSetId": "107",
-        "runeSetName": "Zane [HP]",
-        "effect": "HP increases by 8%"
-      },
-      "fourPiece": {
-        "runeSetId": "110",
-        "runeSetName": "Kappa [Energy]",
-        "effect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled.",
-        "twoPieceEffect": "Defense increased by 12%"
-      },
-      "note": "Kappa's 4-piece Energy effect disables other 4-piece Daleth effects in the team."
+      "note": "Zane's 4-piece damage reduction applies to the wearer after an Ultimate; Kappa is equipped for its 2-piece DEF only.",
+      "hpPercent": 8,
+      "defPercent": 12
     },
-    "notes": "A0 reference with A Smile to Topple Cities level 1, 4 Kappa and 2 Zane. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Kappa's four-piece increases team energy gain efficiency for the first 10 seconds, does not alter Energy Recovery, and disables other Daleth four-piece effects. Its DEF and Zane's HP preserve the previous reference stats while replacing Poki, whose shield bonus has no direct shield in Gaia's kit. The remembrance's Healing Bonus is not a base stat; the extra bonus for healing within one second is conditional."
+    "notes": "A0 reference with A Smile to Topple Cities level 1, 4 Zane and 2 Kappa. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Zane's HP supports Gaia's healing and HP-buff caps; its four-piece reduces damage taken by Gaia after an Ultimate. Kappa contributes only its two-piece DEF, not its four-piece Energy effect. The remembrance's Healing Bonus is not a base stat; the extra bonus for healing within one second is conditional.",
+    "runeSetsUsed": [
+      {
+        "set": "Zane [HP]",
+        "pieces": 4,
+        "twoPieceEffect": "HP increases by 8%",
+        "fourPieceEffect": "After casting an ULT, self damage taken decreases by 5% for 10 seconds"
+      },
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 2,
+        "twoPieceEffect": "Defense increased by 12%"
+      }
+    ]
   },
   "runeMainStats": {
     "slot0": [

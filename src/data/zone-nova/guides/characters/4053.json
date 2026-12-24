@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 10080,
       "atk": 1560,
-      "def": 948
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.25,
@@ -156,16 +159,20 @@
     "remembrancePassiveNonSituational": {
       "source": "A Dream of Peace passive level 1",
       "atkPercent": 30,
-      "critDamage": 0
+      "critDamage": 0,
+      "remembranceId": "4053"
     },
     "runeSetsUsed": [
       {
         "set": "Hepha [Blaze Damage]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Blaze damage increased by 10%.",
+        "fourPieceEffect": "When dealing blaze attribute ultimate skill damage, critical rate is increased by 12% and attack power is increased by 16%."
       },
       {
         "set": "Beth [Crit]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Critical Rate increases by 6%"
       }
     ],
     "runeSetBonuses": {
@@ -173,7 +180,8 @@
         "Hepha [Blaze Damage]: 2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage.",
         "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
       ],
-      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats.",
+      "critRate": 6
     },
     "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Hepha 4pc can trigger from Blaze Ultimate damage during the channel; Beth 2pc contributes starting Crit Rate. Enemy shield coverage and interruption risk affect A Dream of Peace and actual Ultimate damage."
   },

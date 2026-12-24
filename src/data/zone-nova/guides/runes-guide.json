@@ -150,7 +150,7 @@
       {
         "characterId": "4034",
         "characterName": "Pride - Lucifer",
-        "score": 0.48,
+        "score": 0.47,
         "reason": "ATK does not scale her shields; Normal-Attack damage is not the core role."
       },
       {
@@ -216,13 +216,13 @@
       {
         "characterId": "4062",
         "characterName": "Nahema",
-        "score": 0.71,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. DEF scales her damage and protection; Covenant Flame adds shields, while A1 separately supplies starting Energy."
       },
       {
         "characterId": "3006",
         "characterName": "Lancelot",
-        "score": 0.71,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. His Basic, Auto shield and emergency heal all scale with max HP; the combo has no DEF threshold."
       },
       {
@@ -246,7 +246,7 @@
       {
         "characterId": "4008",
         "characterName": "Guinevere",
-        "score": 0.67,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. DEF scales her damage and Block-based survival; her Ultimate damage is explicitly Pursue."
       },
       {
@@ -264,8 +264,8 @@
       {
         "characterId": "8002",
         "characterName": "Mila",
-        "score": 0.15,
-        "reason": "Two-piece ATK helps the combo but is available from several sets; the four-piece Normal Attack bonus improves only her personal Normal Attack damage, not her team support."
+        "score": 0.61,
+        "reason": "Two-piece ATK can help Mila's battle-start combo thresholds, as can other ATK sets. The four-piece Normal Attack bonus improves only her personal damage, so it is generally less useful than a team-support effect."
       },
       {
         "characterId": "3002",
@@ -300,7 +300,7 @@
       {
         "characterId": "4056",
         "characterName": "Poseidon",
-        "score": 0.71,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. HP scales her damage and permanent Auto growth; the Sea Wall is positional and is not assumed to be a shield."
       },
       {
@@ -312,13 +312,13 @@
       {
         "characterId": "4003",
         "characterName": "Pennie",
-        "score": 0.71,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. DEF directly scales her team Ultimate shield, while Fortitude ramps only after hits."
       },
       {
         "characterId": "4021",
         "characterName": "Thor",
-        "score": 0.67,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. DEF scales her shields and Divine Judgment; the latter is periodic damage, not confirmed as the rune's DoT tag."
       },
       {
@@ -330,7 +330,7 @@
       {
         "characterId": "4038",
         "characterName": "Lily",
-        "score": 0.67,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. DEF supports her Neutralize-based survival, Resolve and max-HP shields."
       },
       {
@@ -396,7 +396,7 @@
       {
         "characterId": "4051",
         "characterName": "Veronica",
-        "score": 0.71,
+        "score": 0.5,
         "reason": "2pc ATK +8% is weak for this HP/DEF-scaled kit; 4pc adds Normal Attack damage, which is only a secondary part of the role. DEF scales her repeated team shields and the starting-DEF combo; the Ultimate is low-cost but still uses shared team energy."
       },
       {
@@ -666,14 +666,14 @@
       {
         "characterId": "4062",
         "characterName": "Nahema",
-        "score": 0.67,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. DEF scales her damage and protection; Covenant Flame adds shields, while A1 separately supplies starting Energy."
+        "score": 0.58,
+        "reason": "Crit Rate and conditional Crit Damage can improve Nahema's DEF-scaled attacks, but not the shields or protection from Covenant Flame. The 4-piece bonus requires her HP to remain above 80%."
       },
       {
         "characterId": "3006",
         "characterName": "Lancelot",
         "score": 0.63,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. His Basic, Auto shield and emergency heal all scale with max HP; the combo has no DEF threshold."
+        "reason": "Crit Rate and conditional Crit Damage can improve Lancelot's HP-scaled Basic, but not his self-shield, recovery or team damage reduction. The 4-piece bonus requires his HP to remain above 80%."
       },
       {
         "characterId": "4027",
@@ -697,7 +697,7 @@
         "characterId": "4008",
         "characterName": "Guinevere",
         "score": 0.59,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. DEF scales her damage and Block-based survival; her Ultimate damage is explicitly Pursue."
+        "reason": "Crit Rate and conditional Crit Damage can improve Guinevere's DEF-scaled attacks, including her Pursue Ultimate, but not her Block-based protection. The 4-piece bonus requires her HP to remain above 80%."
       },
       {
         "characterId": "4025",
@@ -750,8 +750,8 @@
       {
         "characterId": "4056",
         "characterName": "Poseidon",
-        "score": 0.67,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. HP scales her damage and permanent Auto growth; the Sea Wall is positional and is not assumed to be a shield."
+        "score": 0.58,
+        "reason": "Crit Rate and conditional Crit Damage can improve Poseidon's HP-scaled attacks, but not her positional Sea Wall protection or HP growth. The 4-piece bonus requires her HP to remain above 80%."
       },
       {
         "characterId": "4057",
@@ -762,14 +762,14 @@
       {
         "characterId": "4003",
         "characterName": "Pennie",
-        "score": 0.67,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. DEF directly scales her team Ultimate shield, while Fortitude ramps only after hits."
+        "score": 0.58,
+        "reason": "Crit Rate and conditional Crit Damage can improve Pennie's DEF-scaled attacks, but not her team shield or damage reduction. The 4-piece bonus requires her HP to remain above 80%."
       },
       {
         "characterId": "4021",
         "characterName": "Thor",
         "score": 0.63,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. DEF scales her shields and Divine Judgment; the latter is periodic damage, not confirmed as the rune's DoT tag."
+        "reason": "Crit Rate and conditional Crit Damage can improve Thor's DEF-scaled attacks, but not her team shields or damage reduction. The 4-piece bonus requires her HP to remain above 80%."
       },
       {
         "characterId": "4037",
@@ -781,7 +781,7 @@
         "characterId": "4038",
         "characterName": "Lily",
         "score": 0.63,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. DEF supports her Neutralize-based survival, Resolve and max-HP shields."
+        "reason": "Crit Rate and conditional Crit Damage can improve Lily's DEF-scaled attacks, but not her self-shields or Neutralize-based protection. The 4-piece bonus requires her HP to remain above 80%."
       },
       {
         "characterId": "4054",
@@ -804,8 +804,8 @@
       {
         "characterId": "4035",
         "characterName": "Wrath - Samael",
-        "score": 0.67,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. DEF scales his ally shields and starting-DEF combo; his key defensive trigger is Neutralize."
+        "score": 0.58,
+        "reason": "Crit Rate and conditional Crit Damage can improve Samael's DEF-scaled attacks, but not his ally shields or Neutralize-based protection. The 4-piece bonus requires his HP to remain above 80%."
       },
       {
         "characterId": "4036",
@@ -846,8 +846,8 @@
       {
         "characterId": "4051",
         "characterName": "Veronica",
-        "score": 0.67,
-        "reason": "Crit Rate/Crit Damage do not improve the kit's main defensive or HP/DEF-scaled effects. DEF scales her repeated team shields and the starting-DEF combo; the Ultimate is low-cost but still uses shared team energy."
+        "score": 0.58,
+        "reason": "Crit Rate and conditional Crit Damage can improve Veronica's DEF-scaled Basic, but not her repeated team shields or starting-DEF combo. The 4-piece bonus requires her HP to remain above 80%."
       },
       {
         "characterId": "4031",
@@ -1248,7 +1248,7 @@
       {
         "characterId": "4021",
         "characterName": "Thor",
-        "score": 0.75,
+        "score": 0.54,
         "reason": "The 2pc DoT bonus may help only if Divine Judgment is treated as DoT; the 4pc ATK stacks do not match Thor's DEF scaling. DEF scales her shields and Divine Judgment; the latter is periodic damage, not confirmed as the rune's DoT tag."
       },
       {
@@ -1320,7 +1320,7 @@
       {
         "characterId": "4035",
         "characterName": "Wrath - Samael",
-        "score": 0.71,
+        "score": 0.54,
         "reason": "The 2pc DoT bonus lacks a confirmed recurring DoT source here, and the 4pc ATK stacks do not match the DEF/HP scaling. DEF scales his ally shields and starting-DEF combo; his key defensive trigger is Neutralize."
       },
       {
@@ -2268,14 +2268,14 @@
       {
         "characterId": "4008",
         "characterName": "Guinevere",
-        "score": 0.96,
-        "reason": "2pc DEF +12% is direct; the 4pc +20% shield effect can support the 22% opening shield from her recommended Simple Birdcage remembrance, not an innate shield skill. DEF scales her damage and Block-based survival; her Ultimate damage is explicitly Pursue."
+        "score": 0.6,
+        "reason": "Two-piece DEF supports Guinevere's DEF-scaled damage, survival and starting-DEF combo. Her kit has no shield; the 4-piece may help the opening shield from Simple Birdcage, but that depends on the remembrance and the set's unspecified shield-effect rules. Kappa offers the same 2-piece DEF with team opening energy."
       },
       {
         "characterId": "4056",
         "characterName": "Poseidon",
-        "score": 0.79,
-        "reason": "2pc DEF +12% helps survival, but the 4pc shield-effect bonus has no explicit shield source in Poseidon's kit; do not equate Sea Wall with a shield. HP scales her damage and permanent Auto growth; the Sea Wall is positional and is not assumed to be a shield."
+        "score": 0.61,
+        "reason": "Two-piece DEF helps Poseidon survive, but her Sea Wall provides positional protection rather than a stated shield. The 4-piece requires a shield from another source, with its application unspecified; Kappa provides the same DEF and opening team energy."
       },
       {
         "characterId": "4003",
@@ -3156,7 +3156,7 @@
       {
         "characterId": "3007",
         "characterName": "Mordred",
-        "score": 0.1,
+        "score": 0.11,
         "reason": "Het 2pc/4pc bonuses require Pursue damage; the current character skill data does not identify a Pursue attack."
       },
       {
@@ -3210,7 +3210,7 @@
       {
         "characterId": "4041",
         "characterName": "Apep",
-        "score": 0.1,
+        "score": 0.11,
         "reason": "Het 2pc/4pc bonuses require Pursue damage; the current character skill data does not identify a Pursue attack."
       },
       {
@@ -3264,7 +3264,7 @@
       {
         "characterId": "4018",
         "characterName": "Aphrodite",
-        "score": 0.1,
+        "score": 0.05,
         "reason": "Het 2pc/4pc bonuses require Pursue damage; the current character skill data does not identify a Pursue attack."
       },
       {
@@ -3342,7 +3342,7 @@
       {
         "characterId": "4029",
         "characterName": "Keller",
-        "score": 0.1,
+        "score": 0.03,
         "reason": "Het 2pc/4pc bonuses require Pursue damage; the current character skill data does not identify a Pursue attack."
       },
       {
@@ -3372,7 +3372,7 @@
       {
         "characterId": "3006",
         "characterName": "Lancelot",
-        "score": 0.67,
+        "score": 0.54,
         "reason": "Pursue bonuses do not match a confirmed Pursue source in this kit. His Basic, Auto shield and emergency heal all scale with max HP; the combo has no DEF threshold."
       },
       {
@@ -3954,7 +3954,7 @@
       {
         "characterId": "4034",
         "characterName": "Pride - Lucifer",
-        "score": 0.1,
+        "score": 0.12,
         "reason": "Iota [Vulnerability]: Low priority for Warrior."
       },
       {
@@ -4596,32 +4596,32 @@
       {
         "characterId": "3001",
         "characterName": "Saya",
-        "score": 0.44,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider normal attacks and same-target Focus. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "3002",
         "characterName": "Clara",
-        "score": 0.33,
-        "reason": "Kryos [Frost Damage]: 2pc Frost damage +10%; 4pc needs normal-attack cooldown reduction and repeated attacks. Frost damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Clara's ATK-based targeted heals are strongest when she rescues a low-HP ally."
+        "score": 0.13,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "3003",
         "characterName": "Bastet",
-        "score": 0.4,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Storm damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "3004",
         "characterName": "Shu",
-        "score": 0.57,
-        "reason": "The Frost damage bonus does not match this character’s element."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Storm damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "3005",
         "characterName": "Tefnut",
-        "score": 0.39,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider Holy Corrosion, Light Scourge and an 8-energy Ultimate. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "3006",
@@ -4644,26 +4644,26 @@
       {
         "characterId": "3012",
         "characterName": "Behemoth",
-        "score": 0.44,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider Mark-consuming Pursue triggered by allied skills. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Storm damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "3013",
         "characterName": "Mammon",
-        "score": 0.37,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "3014",
         "characterName": "Belphegor",
-        "score": 0.57,
-        "reason": "The Frost damage bonus does not match this character’s element."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4002",
         "characterName": "Lyla",
-        "score": 0.37,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4003",
@@ -4674,26 +4674,26 @@
       {
         "characterId": "4006",
         "characterName": "Horus",
-        "score": 0.57,
-        "reason": "The Frost damage bonus does not match this character’s element."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4007",
         "characterName": "Anubis",
-        "score": 0.27,
-        "reason": "Kryos [Frost Damage]: 2pc Frost damage +10%; 4pc needs normal-attack cooldown reduction and repeated attacks. Frost damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Anubis needs DoT stacks to unlock the stronger team heal; his direct healing scales with ATK."
+        "score": 0.13,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4009",
         "characterName": "Arthur",
-        "score": 0.37,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4010",
         "characterName": "Merlin",
-        "score": 0.44,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider marked-target burst and Supporter-enhanced Ultimate. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4011",
@@ -4704,8 +4704,8 @@
       {
         "characterId": "4014",
         "characterName": "Hera",
-        "score": 0.39,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider flying-sword hits, Void Erosion and a team-supplied DoT threshold. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4015",
@@ -4728,26 +4728,26 @@
       {
         "characterId": "4022",
         "characterName": "Loki",
-        "score": 0.58,
-        "reason": "The Frost damage bonus does not match this character’s element."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4005",
         "characterName": "Cleopatra",
-        "score": 0.31,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4008",
         "characterName": "Guinevere",
-        "score": 0.45,
-        "reason": "The Frost damage bonus does not match the element, and 4pc needs Normal Attack cooldown reduction. DEF scales her damage and Block-based survival; her Ultimate damage is explicitly Pursue."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4013",
         "characterName": "Zeus",
-        "score": 0.39,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider Celestial Pivot and enhanced-Ultimate Pursue. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4017",
@@ -4758,38 +4758,38 @@
       {
         "characterId": "4012",
         "characterName": "Gaia",
-        "score": 0.33,
-        "reason": "Kryos [Frost Damage]: 2pc Frost damage +10%; 4pc needs normal-attack cooldown reduction and repeated attacks. Frost damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Gaia's support heals and HP cap scale with her own Max HP, not ATK."
+        "score": 0.13,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4020",
         "characterName": "Odin",
-        "score": 0.39,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider non-critical DoT and pre-battle critical-stat conversion. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4021",
         "characterName": "Thor",
-        "score": 0.35,
-        "reason": "The Frost damage bonus does not match the element, and 4pc needs Normal Attack cooldown reduction. DEF scales her shields and Divine Judgment; the latter is periodic damage, not confirmed as the rune's DoT tag."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4023",
         "characterName": "Frigga",
-        "score": 0.57,
-        "reason": "The Frost damage bonus does not match this character’s element."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4037",
         "characterName": "Lavinia",
-        "score": 0.27,
-        "reason": "Kryos [Frost Damage]: 2pc Frost damage +10%; 4pc needs normal-attack cooldown reduction and repeated attacks. Frost damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Lavinia's healing benefits from Crit Rate and ATK; Blaze Ultimate effects only improve her offensive hits."
+        "score": 0.13,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4019",
         "characterName": "Hela",
-        "score": 0.44,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider ally-energy-driven enhanced Ultimate and mode-dependent targeting. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4041",
@@ -4806,26 +4806,26 @@
       {
         "characterId": "4027",
         "characterName": "Ibaraki-doji",
-        "score": 0.57,
-        "reason": "The Frost damage bonus does not match this character’s element."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4028",
         "characterName": "Jorogumo",
-        "score": 0.33,
-        "reason": "Kryos [Frost Damage]: 2pc Frost damage +10%; 4pc needs normal-attack cooldown reduction and repeated attacks. Frost damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Jorogumo's Ultimate healing scales with ATK; her below-30% passive is Max-HP based."
+        "score": 0.13,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "8001",
         "characterName": "Sigurd",
-        "score": 0.44,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider Dragon Blood, enhanced burst and skill/Ultimate critical hits. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4026",
         "characterName": "Shuten-dōji",
-        "score": 0.31,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Storm damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4025",
@@ -4848,14 +4848,14 @@
       {
         "characterId": "4033",
         "characterName": "Lust - Asmodeus",
-        "score": 0.49,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider five-hit Armor Shatter and Desire cooldown reduction. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Storm damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4030",
         "characterName": "Hiyori",
-        "score": 0.37,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Chaos damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4031",
@@ -4872,26 +4872,26 @@
       {
         "characterId": "4050",
         "characterName": "Erika",
-        "score": 0.58,
-        "reason": "The Frost damage bonus does not match this character’s element."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Storm damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4051",
         "characterName": "Veronica",
-        "score": 0.35,
-        "reason": "The Frost damage bonus does not match the element, and 4pc needs Normal Attack cooldown reduction. DEF scales her repeated team shields and the starting-DEF combo; the Ultimate is low-cost but still uses shared team energy."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4052",
         "characterName": "Set",
-        "score": 0.39,
-        "reason": "2pc gives 10% Frost damage; 4pc requires actual normal-attack cooldown reduction, not merely attack speed, and benefits Frost damage. Consider Infernal Blaze and conditional single-target Pursue. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4053",
         "characterName": "Nephthys",
-        "score": 0.37,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4055",
@@ -4914,8 +4914,8 @@
       {
         "characterId": "4061",
         "characterName": "Suzuka Gozen",
-        "score": 0.37,
-        "reason": "2pc grants Frost damage; 4pc requires Normal Attack cooldown reduction, not merely attack speed. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "8002",
@@ -4926,14 +4926,14 @@
       {
         "characterId": "4062",
         "characterName": "Nahema",
-        "score": 0.63,
-        "reason": "The Frost damage bonus does not match the element, and 4pc needs Normal Attack cooldown reduction. DEF scales her damage and protection; Covenant Flame adds shields, while A1 separately supplies starting Energy."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Blaze damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4064",
         "characterName": "Yua",
-        "score": 0.55,
-        "reason": "Yua is Holy and has no documented Normal-Attack cooldown reduction, so neither Kryos’s 2pc Frost bonus nor its 4pc effect benefits her."
+        "score": 0.12,
+        "reason": "The 2-piece Frost damage does not improve the character's native Holy damage. The 4-piece can still provide Crit Damage if Normal Attack cooldown is reduced; do not assume that condition is met."
       },
       {
         "characterId": "4065",
@@ -5028,26 +5028,26 @@
       {
         "characterId": "3001",
         "characterName": "Saya",
-        "score": 0.49,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider normal attacks and same-target Focus. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3002",
         "characterName": "Clara",
-        "score": 0.27,
-        "reason": "Anemos [Storm Damage]: 2pc Storm damage +10%; 4pc needs Storm skill damage to stack Storm damage and DEF reduction. Storm damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Clara's ATK-based targeted heals are strongest when she rescues a low-HP ally."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3005",
         "characterName": "Tefnut",
-        "score": 0.44,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider Holy Corrosion, Light Scourge and an 8-energy Ultimate. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3006",
         "characterName": "Lancelot",
-        "score": 0.35,
-        "reason": "The Storm damage and post-Storm-skill DEF shred do not match this character's element. His Basic, Auto shield and emergency heal all scale with max HP; the combo has no DEF threshold."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3007",
@@ -5058,8 +5058,8 @@
       {
         "characterId": "3008",
         "characterName": "Yuki-onna",
-        "score": 0.27,
-        "reason": "Anemos [Storm Damage]: 2pc Storm damage +10%; 4pc needs Storm skill damage to stack Storm damage and DEF reduction. Storm damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Yuki-onna's ATK-based Auto/Ultimate heal all allies and her Ultimate adds recovery over time."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3009",
@@ -5070,26 +5070,26 @@
       {
         "characterId": "3010",
         "characterName": "Nini",
-        "score": 0.57,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3011",
         "characterName": "Rose",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3013",
         "characterName": "Mammon",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "3014",
         "characterName": "Belphegor",
-        "score": 0.56,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4001",
@@ -5100,14 +5100,14 @@
       {
         "characterId": "4002",
         "characterName": "Lyla",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4006",
         "characterName": "Horus",
-        "score": 0.56,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4007",
@@ -5118,20 +5118,20 @@
       {
         "characterId": "4009",
         "characterName": "Arthur",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4010",
         "characterName": "Merlin",
-        "score": 0.49,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider marked-target burst and Supporter-enhanced Ultimate. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4014",
         "characterName": "Hera",
-        "score": 0.44,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider flying-sword hits, Void Erosion and a team-supplied DoT threshold. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4015",
@@ -5148,20 +5148,20 @@
       {
         "characterId": "4022",
         "characterName": "Loki",
-        "score": 0.57,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4004",
         "characterName": "Cynia",
-        "score": 0.49,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider kill-dependent Focus and an enhanced Ultimate with 100% extra Crit Rate. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4005",
         "characterName": "Cleopatra",
-        "score": 0.4,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4008",
@@ -5172,20 +5172,20 @@
       {
         "characterId": "4013",
         "characterName": "Zeus",
-        "score": 0.44,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider Celestial Pivot and enhanced-Ultimate Pursue. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4012",
         "characterName": "Gaia",
-        "score": 0.27,
-        "reason": "Anemos [Storm Damage]: 2pc Storm damage +10%; 4pc needs Storm skill damage to stack Storm damage and DEF reduction. Storm damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Gaia's support heals and HP cap scale with her own Max HP, not ATK."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4020",
         "characterName": "Odin",
-        "score": 0.44,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider non-critical DoT and pre-battle critical-stat conversion. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4021",
@@ -5196,14 +5196,14 @@
       {
         "characterId": "4023",
         "characterName": "Frigga",
-        "score": 0.56,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4024",
         "characterName": "Freya",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4037",
@@ -5214,14 +5214,14 @@
       {
         "characterId": "4019",
         "characterName": "Hela",
-        "score": 0.49,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider ally-energy-driven enhanced Ultimate and mode-dependent targeting. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4038",
         "characterName": "Lily",
-        "score": 0.35,
-        "reason": "The Storm damage and post-Storm-skill DEF shred do not match this character's element. DEF supports her Neutralize-based survival, Resolve and max-HP shields."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4039",
@@ -5238,20 +5238,20 @@
       {
         "characterId": "4027",
         "characterName": "Ibaraki-doji",
-        "score": 0.56,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4028",
         "characterName": "Jorogumo",
-        "score": 0.27,
-        "reason": "Anemos [Storm Damage]: 2pc Storm damage +10%; 4pc needs Storm skill damage to stack Storm damage and DEF reduction. Storm damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Jorogumo's Ultimate healing scales with ATK; her below-30% passive is Max-HP based."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "8001",
         "characterName": "Sigurd",
-        "score": 0.49,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider Dragon Blood, enhanced burst and skill/Ultimate critical hits. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4025",
@@ -5274,14 +5274,14 @@
       {
         "characterId": "4036",
         "characterName": "Gluttony - Beelzebub",
-        "score": 0.57,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4030",
         "characterName": "Hiyori",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Chaos damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4031",
@@ -5292,8 +5292,8 @@
       {
         "characterId": "4032",
         "characterName": "Jill",
-        "score": 0.27,
-        "reason": "Anemos [Storm Damage]: 2pc Storm damage +10%; 4pc needs Storm skill damage to stack Storm damage and DEF reduction. Storm damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Jill's repeated team heals scale with ATK, and her Ultimate costs 6 energy."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4029",
@@ -5304,26 +5304,26 @@
       {
         "characterId": "4051",
         "characterName": "Veronica",
-        "score": 0.45,
-        "reason": "The Storm damage and post-Storm-skill DEF shred do not match this character's element. DEF scales her repeated team shields and the starting-DEF combo; the Ultimate is low-cost but still uses shared team energy."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4052",
         "characterName": "Set",
-        "score": 0.44,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider Infernal Blaze and conditional single-target Pursue. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4053",
         "characterName": "Nephthys",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4054",
         "characterName": "Bedivere",
-        "score": 0.57,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4055",
@@ -5334,8 +5334,8 @@
       {
         "characterId": "4056",
         "characterName": "Poseidon",
-        "score": 0.35,
-        "reason": "The Storm damage and post-Storm-skill DEF shred do not match this character's element. HP scales her damage and permanent Auto growth; the Sea Wall is positional and is not assumed to be a shield."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4058",
@@ -5346,20 +5346,20 @@
       {
         "characterId": "4059",
         "characterName": "Fenrir",
-        "score": 0.57,
-        "reason": "The Storm damage bonus does not match this character’s element."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4060",
         "characterName": "Ootakemaru",
-        "score": 0.44,
-        "reason": "2pc gives 10% Storm damage; Storm skill damage triggers stacking Storm damage and target DEF reduction for five seconds. Do not assume every hit generates a separate stack. Consider enemy-action Pursue counters, including an enemy-DEF-scaling hit. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4061",
         "characterName": "Suzuka Gozen",
-        "score": 0.46,
-        "reason": "2pc grants Storm damage; 4pc builds short Storm damage and target DEF reduction stacks after Storm Skill damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "8002",
@@ -5370,20 +5370,20 @@
       {
         "characterId": "4062",
         "characterName": "Nahema",
-        "score": 0.45,
-        "reason": "The Storm damage and post-Storm-skill DEF shred do not match this character's element. DEF scales her damage and protection; Covenant Flame adds shields, while A1 separately supplies starting Energy."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Blaze damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4063",
         "characterName": "Paimon",
-        "score": 0.33,
-        "reason": "Anemos [Storm Damage]: 2pc Storm damage +10%; 4pc needs Storm skill damage to stack Storm damage and DEF reduction. Storm damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Paimon uses ATK for support heals and HP for Ultimate shields; her combo checks opening ATK."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Frost damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4064",
         "characterName": "Yua",
-        "score": 0.54,
-        "reason": "Yua deals Holy damage rather than Storm damage, so Anemos’s 2pc Storm bonus and 4pc Storm-skill DEF reduction cannot trigger."
+        "score": 0.04,
+        "reason": "The 2-piece Storm damage does not improve the character's native Holy damage. The 4-piece requires Storm Skill damage; outside sources are not assumed."
       },
       {
         "characterId": "4065",
@@ -5514,20 +5514,20 @@
       {
         "characterId": "3003",
         "characterName": "Bastet",
-        "score": 0.37,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "3004",
         "characterName": "Shu",
-        "score": 0.56,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "3005",
         "characterName": "Tefnut",
-        "score": 0.34,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider Holy Corrosion, Light Scourge and an 8-energy Ultimate. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Holy damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "3006",
@@ -5544,32 +5544,32 @@
       {
         "characterId": "3010",
         "characterName": "Nini",
-        "score": 0.56,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "3011",
         "characterName": "Rose",
-        "score": 0.43,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "3012",
         "characterName": "Behemoth",
-        "score": 0.39,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider Mark-consuming Pursue triggered by allied skills. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "3013",
         "characterName": "Mammon",
-        "score": 0.43,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "3014",
         "characterName": "Belphegor",
-        "score": 0.55,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4001",
@@ -5580,14 +5580,14 @@
       {
         "characterId": "4003",
         "characterName": "Pennie",
-        "score": 0.63,
-        "reason": "The Blaze damage bonus does not match the element; 4pc ATK/Crit effects are not a tank priority. DEF directly scales her team Ultimate shield, while Fortitude ramps only after hits."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4006",
         "characterName": "Horus",
-        "score": 0.55,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Holy damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4007",
@@ -5598,20 +5598,20 @@
       {
         "characterId": "4009",
         "characterName": "Arthur",
-        "score": 0.43,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Holy damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4011",
         "characterName": "Joan of Arc",
-        "score": 0.27,
-        "reason": "Hepha [Blaze Damage]: 2pc Blaze damage +10%; 4pc grants ATK and Crit Rate after Blaze Ultimate damage. Blaze damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Joan's 8-energy Ultimate needs early energy and her heals scale with ATK."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4014",
         "characterName": "Hera",
-        "score": 0.34,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider flying-sword hits, Void Erosion and a team-supplied DoT threshold. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4016",
@@ -5628,26 +5628,26 @@
       {
         "characterId": "4022",
         "characterName": "Loki",
-        "score": 0.56,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4004",
         "characterName": "Cynia",
-        "score": 0.44,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider kill-dependent Focus and an enhanced Ultimate with 100% extra Crit Rate. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4005",
         "characterName": "Cleopatra",
-        "score": 0.37,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4013",
         "characterName": "Zeus",
-        "score": 0.34,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider Celestial Pivot and enhanced-Ultimate Pursue. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Holy damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4017",
@@ -5670,20 +5670,20 @@
       {
         "characterId": "4023",
         "characterName": "Frigga",
-        "score": 0.55,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4024",
         "characterName": "Freya",
-        "score": 0.43,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4019",
         "characterName": "Hela",
-        "score": 0.39,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider ally-energy-driven enhanced Ultimate and mode-dependent targeting. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4038",
@@ -5718,8 +5718,8 @@
       {
         "characterId": "4026",
         "characterName": "Shuten-dōji",
-        "score": 0.37,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4034",
@@ -5736,26 +5736,26 @@
       {
         "characterId": "4036",
         "characterName": "Gluttony - Beelzebub",
-        "score": 0.56,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4033",
         "characterName": "Lust - Asmodeus",
-        "score": 0.44,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider five-hit Armor Shatter and Desire cooldown reduction. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4030",
         "characterName": "Hiyori",
-        "score": 0.43,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Chaos damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4032",
         "characterName": "Jill",
-        "score": 0.33,
-        "reason": "Hepha [Blaze Damage]: 2pc Blaze damage +10%; 4pc grants ATK and Crit Rate after Blaze Ultimate damage. Blaze damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Jill's repeated team heals scale with ATK, and her Ultimate costs 6 energy."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Holy damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4029",
@@ -5766,8 +5766,8 @@
       {
         "characterId": "4050",
         "characterName": "Erika",
-        "score": 0.57,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Storm damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4051",
@@ -5778,8 +5778,8 @@
       {
         "characterId": "4054",
         "characterName": "Bedivere",
-        "score": 0.56,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4056",
@@ -5802,20 +5802,20 @@
       {
         "characterId": "4059",
         "characterName": "Fenrir",
-        "score": 0.56,
-        "reason": "The Blaze damage bonus does not match this character’s element."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4060",
         "characterName": "Ootakemaru",
-        "score": 0.39,
-        "reason": "2pc gives 10% Blaze damage; 4pc activates Crit Rate and ATK bonuses when dealing Blaze Ultimate damage. Do not assume uptime beyond the source. Consider enemy-action Pursue counters, including an enemy-DEF-scaling hit. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4061",
         "characterName": "Suzuka Gozen",
-        "score": 0.43,
-        "reason": "2pc grants Blaze damage; 4pc triggers Crit Rate and ATK when dealing Blaze Ultimate damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Holy damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "8002",
@@ -5826,14 +5826,14 @@
       {
         "characterId": "4063",
         "characterName": "Paimon",
-        "score": 0.27,
-        "reason": "Hepha [Blaze Damage]: 2pc Blaze damage +10%; 4pc grants ATK and Crit Rate after Blaze Ultimate damage. Blaze damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Paimon uses ATK for support heals and HP for Ultimate shields; her combo checks opening ATK."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Frost damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4064",
         "characterName": "Yua",
-        "score": 0.53,
-        "reason": "Yua deals Holy damage rather than Blaze damage, so Hepha’s 2pc Blaze bonus and 4pc Blaze-Ultimate trigger do not apply."
+        "score": 0.05,
+        "reason": "The 2-piece Blaze damage does not improve the character's native Holy damage. The 4-piece requires Blaze Ultimate damage; outside sources are not assumed."
       },
       {
         "characterId": "4065",
@@ -5928,38 +5928,38 @@
       {
         "characterId": "8002",
         "characterName": "Mila",
-        "score": 0.72,
-        "reason": "Two pieces increase Mila's personal Chaos damage; four also grant 12% ATK for her battle-start combo and Chaos resistance penetration during her Ultimate. This trades team utility or opening ATK from other sets for personal damage."
+        "score": 0.62,
+        "reason": "Two pieces increase Mila's personal Chaos damage; four grant 12% ATK that can help her battle-start combo and Chaos resistance penetration during her Ultimate. The four-piece occupies slots that could instead provide stronger opening ATK or team utility."
       },
       {
         "characterId": "3001",
         "characterName": "Saya",
-        "score": 0.39,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider normal attacks and same-target Focus. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3002",
         "characterName": "Clara",
-        "score": 0.38,
-        "reason": "Skota [Chaos Damage]: 2pc Chaos damage +10%; 4pc ATK +12% and Chaos resistance penetration during Ultimate. Chaos damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Clara's ATK-based targeted heals are strongest when she rescues a low-HP ally."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Holy damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3003",
         "characterName": "Bastet",
-        "score": 0.46,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3004",
         "characterName": "Shu",
-        "score": 0.55,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3005",
         "characterName": "Tefnut",
-        "score": 0.29,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider Holy Corrosion, Light Scourge and an 8-energy Ultimate. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Holy damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3006",
@@ -5976,8 +5976,8 @@
       {
         "characterId": "3008",
         "characterName": "Yuki-onna",
-        "score": 0.33,
-        "reason": "Skota [Chaos Damage]: 2pc Chaos damage +10%; 4pc ATK +12% and Chaos resistance penetration during Ultimate. Chaos damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Yuki-onna's ATK-based Auto/Ultimate heal all allies and her Ultimate adds recovery over time."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3009",
@@ -5988,20 +5988,20 @@
       {
         "characterId": "3010",
         "characterName": "Nini",
-        "score": 0.55,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3011",
         "characterName": "Rose",
-        "score": 0.4,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "3012",
         "characterName": "Behemoth",
-        "score": 0.34,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider Mark-consuming Pursue triggered by allied skills. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4001",
@@ -6012,8 +6012,8 @@
       {
         "characterId": "4002",
         "characterName": "Lyla",
-        "score": 0.43,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4003",
@@ -6024,20 +6024,20 @@
       {
         "characterId": "4006",
         "characterName": "Horus",
-        "score": 0.54,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Holy damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4009",
         "characterName": "Arthur",
-        "score": 0.4,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Holy damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4010",
         "characterName": "Merlin",
-        "score": 0.39,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider marked-target burst and Supporter-enhanced Ultimate. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4011",
@@ -6066,8 +6066,8 @@
       {
         "characterId": "4004",
         "characterName": "Cynia",
-        "score": 0.39,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider kill-dependent Focus and an enhanced Ultimate with 100% extra Crit Rate. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4008",
@@ -6078,8 +6078,8 @@
       {
         "characterId": "4013",
         "characterName": "Zeus",
-        "score": 0.29,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider Celestial Pivot and enhanced-Ultimate Pursue. The 2pc elemental bonus does not improve the character’s native Holy damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Holy damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4017",
@@ -6096,8 +6096,8 @@
       {
         "characterId": "4020",
         "characterName": "Odin",
-        "score": 0.34,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider non-critical DoT and pre-battle critical-stat conversion. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4021",
@@ -6108,8 +6108,8 @@
       {
         "characterId": "4024",
         "characterName": "Freya",
-        "score": 0.4,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4037",
@@ -6144,20 +6144,20 @@
       {
         "characterId": "4027",
         "characterName": "Ibaraki-doji",
-        "score": 0.55,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "8001",
         "characterName": "Sigurd",
-        "score": 0.39,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider Dragon Blood, enhanced burst and skill/Ultimate critical hits. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4026",
         "characterName": "Shuten-dōji",
-        "score": 0.4,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4025",
@@ -6168,14 +6168,14 @@
       {
         "characterId": "4036",
         "characterName": "Gluttony - Beelzebub",
-        "score": 0.55,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4033",
         "characterName": "Lust - Asmodeus",
-        "score": 0.39,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider five-hit Armor Shatter and Desire cooldown reduction. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4031",
@@ -6198,8 +6198,8 @@
       {
         "characterId": "4050",
         "characterName": "Erika",
-        "score": 0.56,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4051",
@@ -6210,20 +6210,20 @@
       {
         "characterId": "4052",
         "characterName": "Set",
-        "score": 0.34,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider Infernal Blaze and conditional single-target Pursue. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4053",
         "characterName": "Nephthys",
-        "score": 0.43,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Blaze damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4054",
         "characterName": "Bedivere",
-        "score": 0.55,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4055",
@@ -6240,8 +6240,8 @@
       {
         "characterId": "4057",
         "characterName": "Medusa",
-        "score": 0.38,
-        "reason": "Skota [Chaos Damage]: 2pc Chaos damage +10%; 4pc ATK +12% and Chaos resistance penetration during Ultimate. Chaos damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Medusa uses ATK for Auto/emergency healing and Max HP for team durability; her combo checks opening ATK."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4058",
@@ -6252,20 +6252,20 @@
       {
         "characterId": "4059",
         "characterName": "Fenrir",
-        "score": 0.55,
-        "reason": "Chaos damage and penetration bonuses do not match this character’s element."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4060",
         "characterName": "Ootakemaru",
-        "score": 0.34,
-        "reason": "2pc gives 10% Chaos damage; 4pc gives 12% ATK and conditional Chaos resistance penetration during an Ultimate, with a five-second trigger limit. Consider enemy-action Pursue counters, including an enemy-DEF-scaling hit. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.25,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4061",
         "characterName": "Suzuka Gozen",
-        "score": 0.4,
-        "reason": "2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Holy damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4062",
@@ -6276,20 +6276,20 @@
       {
         "characterId": "4063",
         "characterName": "Paimon",
-        "score": 0.43,
-        "reason": "Skota [Chaos Damage]: 2pc Chaos damage +10%; 4pc ATK +12% and Chaos resistance penetration during Ultimate. Chaos damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Paimon uses ATK for support heals and HP for Ultimate shields; her combo checks opening ATK."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Frost damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4064",
         "characterName": "Yua",
-        "score": 0.58,
-        "reason": "2pc Chaos damage and 4pc Chaos resistance penetration are wasted on a Holy character, leaving only an inefficient 4pc +12% ATK bonus."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Holy damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "4065",
         "characterName": "Jenny",
-        "score": 0.63,
-        "reason": "Minor: 2pc Chaos damage and the 4pc's Chaos RES Penetration during Ultimate do not match Storm. Only the 4pc's 12% ATK applies, so the set-specific benefit is limited."
+        "score": 0.24,
+        "reason": "The Chaos damage and penetration bonuses do not improve the character's native Storm damage. The 4-piece also grants 12% ATK, which can help ATK-based effects but costs four rune slots."
       },
       {
         "characterId": "8003",
@@ -6390,20 +6390,20 @@
       {
         "characterId": "3001",
         "characterName": "Saya",
-        "score": 0.34,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider normal attacks and same-target Focus. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3003",
         "characterName": "Bastet",
-        "score": 0.43,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3004",
         "characterName": "Shu",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3007",
@@ -6414,8 +6414,8 @@
       {
         "characterId": "3008",
         "characterName": "Yuki-onna",
-        "score": 0.43,
-        "reason": "Aether [Holy Damage]: 2pc Holy damage +10%; 4pc stacks Holy damage and penetration after dealing Holy damage. Holy damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Yuki-onna's ATK-based Auto/Ultimate heal all allies and her Ultimate adds recovery over time."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3009",
@@ -6426,32 +6426,32 @@
       {
         "characterId": "3010",
         "characterName": "Nini",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3011",
         "characterName": "Rose",
-        "score": 0.37,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3012",
         "characterName": "Behemoth",
-        "score": 0.29,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider Mark-consuming Pursue triggered by allied skills. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3013",
         "characterName": "Mammon",
-        "score": 0.4,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "3014",
         "characterName": "Belphegor",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4001",
@@ -6462,38 +6462,38 @@
       {
         "characterId": "4002",
         "characterName": "Lyla",
-        "score": 0.4,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4003",
         "characterName": "Pennie",
-        "score": 0.35,
-        "reason": "The Holy damage bonus does not match the element, and the 4pc offensive stacks do not improve the primary tank function. DEF directly scales her team Ultimate shield, while Fortitude ramps only after hits."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4007",
         "characterName": "Anubis",
-        "score": 0.33,
-        "reason": "Aether [Holy Damage]: 2pc Holy damage +10%; 4pc stacks Holy damage and penetration after dealing Holy damage. Holy damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Anubis needs DoT stacks to unlock the stronger team heal; his direct healing scales with ATK."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4010",
         "characterName": "Merlin",
-        "score": 0.34,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider marked-target burst and Supporter-enhanced Ultimate. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4011",
         "characterName": "Joan of Arc",
-        "score": 0.33,
-        "reason": "Aether [Holy Damage]: 2pc Holy damage +10%; 4pc stacks Holy damage and penetration after dealing Holy damage. Holy damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Joan's 8-energy Ultimate needs early energy and her heals scale with ATK."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4014",
         "characterName": "Hera",
-        "score": 0.29,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider flying-sword hits, Void Erosion and a team-supplied DoT threshold. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4015",
@@ -6510,26 +6510,26 @@
       {
         "characterId": "4022",
         "characterName": "Loki",
-        "score": 0.55,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4004",
         "characterName": "Cynia",
-        "score": 0.34,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider kill-dependent Focus and an enhanced Ultimate with 100% extra Crit Rate. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4005",
         "characterName": "Cleopatra",
-        "score": 0.34,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4008",
         "characterName": "Guinevere",
-        "score": 0.63,
-        "reason": "The Holy damage bonus does not match the element, and the 4pc offensive stacks do not improve the primary tank function. DEF scales her damage and Block-based survival; her Ultimate damage is explicitly Pursue."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4017",
@@ -6540,37 +6540,37 @@
       {
         "characterId": "4020",
         "characterName": "Odin",
-        "score": 0.29,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider non-critical DoT and pre-battle critical-stat conversion. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4023",
         "characterName": "Frigga",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4024",
         "characterName": "Freya",
-        "score": 0.37,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4037",
         "characterName": "Lavinia",
-        "score": 0.38,
-        "reason": "Aether [Holy Damage]: 2pc Holy damage +10%; 4pc stacks Holy damage and penetration after dealing Holy damage. Holy damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Lavinia's healing benefits from Crit Rate and ATK; Blaze Ultimate effects only improve her offensive hits."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4019",
         "characterName": "Hela",
-        "score": 0.34,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider ally-energy-driven enhanced Ultimate and mode-dependent targeting. The 2pc elemental bonus does not improve the character’s native Chaos damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4038",
         "characterName": "Lily",
-        "score": 0.71,
+        "score": 0.18,
         "reason": "The Holy damage bonus does not match the element, and the 4pc offensive stacks do not improve the primary tank function. DEF supports her Neutralize-based survival, Resolve and max-HP shields."
       },
       {
@@ -6588,8 +6588,8 @@
       {
         "characterId": "4027",
         "characterName": "Ibaraki-doji",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4028",
@@ -6600,14 +6600,14 @@
       {
         "characterId": "8001",
         "characterName": "Sigurd",
-        "score": 0.34,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider Dragon Blood, enhanced burst and skill/Ultimate critical hits. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4026",
         "characterName": "Shuten-dōji",
-        "score": 0.34,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4025",
@@ -6624,26 +6624,26 @@
       {
         "characterId": "4035",
         "characterName": "Wrath - Samael",
-        "score": 0.45,
-        "reason": "The Holy damage bonus does not match the element, and the 4pc offensive stacks do not improve the primary tank function. DEF scales his ally shields and starting-DEF combo; his key defensive trigger is Neutralize."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4036",
         "characterName": "Gluttony - Beelzebub",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4033",
         "characterName": "Lust - Asmodeus",
-        "score": 0.34,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider five-hit Armor Shatter and Desire cooldown reduction. The 2pc elemental bonus does not improve the character’s native Storm damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4030",
         "characterName": "Hiyori",
-        "score": 0.4,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Chaos damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4031",
@@ -6660,26 +6660,26 @@
       {
         "characterId": "4050",
         "characterName": "Erika",
-        "score": 0.55,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4052",
         "characterName": "Set",
-        "score": 0.29,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider Infernal Blaze and conditional single-target Pursue. The 2pc elemental bonus does not improve the character’s native Blaze damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4053",
         "characterName": "Nephthys",
-        "score": 0.4,
-        "reason": "2pc grants Holy damage; 4pc builds Holy damage and penetration stacks for 3.5 seconds after Holy damage. Compare its trigger, base stats and opportunity cost with the selected build."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4054",
         "characterName": "Bedivere",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4055",
@@ -6690,26 +6690,26 @@
       {
         "characterId": "4056",
         "characterName": "Poseidon",
-        "score": 0.63,
-        "reason": "The Holy damage bonus does not match the element, and the 4pc offensive stacks do not improve the primary tank function. HP scales her damage and permanent Auto growth; the Sea Wall is positional and is not assumed to be a shield."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4057",
         "characterName": "Medusa",
-        "score": 0.33,
-        "reason": "Aether [Holy Damage]: 2pc Holy damage +10%; 4pc stacks Holy damage and penetration after dealing Holy damage. Holy damage is not a healing stat; matching element alone does not make the damage-focused 4pc a healer upgrade. Kit link: Medusa uses ATK for Auto/emergency healing and Max HP for team durability; her combo checks opening ATK."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Storm damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4059",
         "characterName": "Fenrir",
-        "score": 0.54,
-        "reason": "The Holy damage bonus does not match this character’s element."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4060",
         "characterName": "Ootakemaru",
-        "score": 0.29,
-        "reason": "2pc gives 10% Holy damage; repeated Holy damage grants stacking Holy damage and penetration for 3.5 seconds; stacks depend on hit timing. Consider enemy-action Pursue counters, including an enemy-DEF-scaling hit. The 2pc elemental bonus does not improve the character’s native Frost damage."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Frost damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "8002",
@@ -6720,8 +6720,8 @@
       {
         "characterId": "4062",
         "characterName": "Nahema",
-        "score": 0.35,
-        "reason": "The Holy damage bonus does not match the element, and the 4pc offensive stacks do not improve the primary tank function. DEF scales her damage and protection; Covenant Flame adds shields, while A1 separately supplies starting Energy."
+        "score": 0.03,
+        "reason": "The 2-piece Holy damage does not improve the character's native Blaze damage. The 4-piece requires Holy damage to build stacks; outside sources are not assumed."
       },
       {
         "characterId": "4063",
@@ -7098,7 +7098,7 @@
       {
         "characterId": "4016",
         "characterName": "Artemis",
-        "score": 0.1,
+        "score": 0.14,
         "reason": "Harmonia [Support Boost]: Low priority for Warrior."
       },
       {
@@ -7177,7 +7177,7 @@
         "characterId": "4063",
         "characterName": "Paimon",
         "score": 0.68,
-        "reason": "Four-piece equipped ATK can improve opening ATK-scaled heals, but Paimon's 3,769-ATK reference already reaches her 3,500 combo cap before combo effects. The 50% decays, Healers do not transfer ATK, and replacing HP or defensive sets sacrifices shield strength or protection."
+        "reason": "Four-piece equipped ATK can improve opening ATK-scaled heals, but Paimon's 3,673-ATK reference already reaches her 3,500 combo cap before combo effects. The 50% decays, Healers do not transfer ATK, and replacing HP or defensive sets sacrifices shield strength or protection."
       },
       {
         "characterId": "4064",

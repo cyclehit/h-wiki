@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 13200,
       "atk": 960,
-      "def": 1380
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.6739393939393938,
@@ -156,20 +159,23 @@
     "remembrancePassiveNonSituational": {
       "hpPercent": 16,
       "defPercent": 44,
-      "source": "Pride or Tsundere? passive level 1"
+      "source": "Pride or Tsundere? passive level 1",
+      "remembranceId": "4034"
     },
     "runeSetsUsed": [
       {
         "set": "Poki [Def]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Defense increases by 12%",
+        "fourPieceEffect": "Shield effect increases by 20%"
       },
       {
         "set": "Kappa [Energy]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Defense increased by 12%"
       }
     ],
     "runeSetBonuses": {
-      "defPercent": 24,
       "sources": [
         "Poki 2pc: DEF +12%",
         "Kappa 2pc: DEF +12%",
@@ -177,7 +183,8 @@
       ],
       "conditionalEffectsExcluded": [
         "Kappa 4pc team Energy-gain efficiency is first-10-seconds only and disables other Daleth 4pc effects; this build uses Kappa 2pc only."
-      ]
+      ],
+      "defPercent": 24
     },
     "notes": "A0 reference before skills/Combo. Pride or Tsundere? L1 contributes unconditional HP +16% and DEF +44%; ally mitigation only triggers when hit by a Normal Attack. Exclude skill DEF stacks, shields, and Combo bonuses. Keep HP sufficient for the 30%-Max-HP shield cap. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },

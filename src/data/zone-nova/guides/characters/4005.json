@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 10080,
       "atk": 1560,
-      "def": 948
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.5938492063492065,
@@ -156,16 +159,20 @@
     "remembrancePassiveNonSituational": {
       "source": "Unreserved love passive level 1",
       "atkPercent": 24,
-      "critDamage": 0
+      "critDamage": 0,
+      "remembranceId": "4026"
     },
     "runeSetsUsed": [
       {
         "set": "Gimel [DOT]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Damage Over Time increased by 20%",
+        "fourPieceEffect": "After dealing Damage Over Time, own Attack Power increases by 2%, stacking up to 10 times, lasting 5 seconds"
       },
       {
         "set": "Skota [Chaos Damage]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Chaos damage increased by 10%."
       }
     ],
     "runeSetBonuses": {

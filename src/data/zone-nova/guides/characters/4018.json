@@ -3,7 +3,7 @@
   "name": "Aphrodite",
   "generatedAt": "2026-12-21T19:08:54-03:00",
   "version": 4,
-  "playstyle": "ATK-scaling Holy Warrior whose Normal Attacks charge an enhanced Ultimate. Every 10 Normal Attacks enables an enhanced version; its final hit restores 2 energy and its damage is treated as Normal Attack damage. Auto increases attack speed; Passive gives Crit Rate above 50% HP and DEF when taking damage below 50%. Her 8-energy Ultimate qualifies for Secret Garden’s 8+ energy effect. Combo needs 2 Otis or 2 Holy and converts initial ATK into Holy damage in 500-ATK steps, up to 3,000.",
+  "playstyle": "ATK-scaling Holy Warrior whose Normal Attacks charge an enhanced Ultimate. Every 10 Normal Attacks enables an enhanced version; its final hit restores 2 energy and its damage is treated as Normal Attack damage. Auto increases attack speed; Passive gives Crit Rate above 50% HP and DEF when taking damage below 50%. Her 8-energy Ultimate qualifies for the alternative Secret Garden’s 8+ energy effect. Combo needs 2 Otis or 2 Holy and converts initial ATK into Holy damage in 500-ATK steps, up to 3,000.",
   "skillPriority": [
     {
       "skill": "ultimate",
@@ -32,18 +32,21 @@
     }
   ],
   "recommendedStats": {
-    "hp": 19066,
-    "atk": 4457,
-    "def": 1160,
+    "hp": 21552,
+    "atk": 3720,
+    "def": 1402,
     "energyRecovery": 0.25,
     "critRate": 43.2,
-    "critDamage": 112.4
+    "critDamage": 162.4
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
-      "hp": 10080,
-      "atk": 1560,
-      "def": 948
+      "hp": 11640,
+      "atk": 1260,
+      "def": 1164,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.5938492063492065,
@@ -154,30 +157,35 @@
       ]
     },
     "remembrancePassiveNonSituational": {
-      "atkPercent": 24,
-      "source": "Secret Garden passive level 1"
+      "atkPercent": 32,
+      "critDamage": 50,
+      "source": "Afternoon tantrums passive level 1",
+      "remembranceId": "4029"
     },
     "runeSetsUsed": [
       {
         "set": "Aether [Holy Damage]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Holy damage increases by 10%.",
+        "fourPieceEffect": "When dealing Holy damage, increases own Holy damage by 1% and penetration by 0.5% for 3.5 seconds, stacking up to 20 times."
       },
       {
         "set": "Alpha [Attack]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
       }
     ],
     "runeSetBonuses": {
-      "atkPercent": 8,
       "sources": [
         "Aether 2pc: Holy damage +10% (not a base stat)",
         "Alpha 2pc: ATK +8%"
       ],
       "conditionalEffectsExcluded": [
         "Aether 4pc Holy-damage/penetration stacks require Holy hits; Alpha 4pc Normal Attack damage is not included."
-      ]
+      ],
+      "atkPercent": 8
     },
-    "notes": "A0 reference before skills/Combo. Secret Garden L1 contributes unconditional ATK +24%; its additional damage requires an Ultimate costing at least 8 energy and is excluded. Her Passive Crit Rate is a skill effect and is not included. Combo cap is 3,000 initial ATK. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Afternoon tantrums L1 contributes unconditional ATK +32% and Crit Damage +50%; its Normal Attack damage and every-third-attack effect are not base stats. Her Passive Crit Rate is a skill effect and is not included. Combo cap is 3,000 initial ATK. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
   "runeMainStats": {
     "slot0": [

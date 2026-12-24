@@ -159,28 +159,32 @@
     "remembrancePassiveNonSituational": {
       "hpPercent": 8,
       "defPercent": 44,
-      "source": "Under the Holy Armor passive level 1; conditional effects excluded"
+      "source": "Under the Holy Armor passive level 1; conditional effects excluded",
+      "remembranceId": "4051"
     },
     "runeSetsUsed": [
       {
         "set": "Zane [HP]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "HP increases by 8%",
+        "fourPieceEffect": "After casting an ULT, self damage taken decreases by 5% for 10 seconds"
       },
       {
         "set": "Kappa [Energy]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Defense increased by 12%"
       }
     ],
     "runeSetBonuses": {
-      "hpPercent": 8,
-      "defPercent": 12,
       "sources": [
         "Zane 2pc: HP +8%",
         "Kappa 2pc: DEF +12%"
       ],
       "conditionalEffectsExcluded": [
         "Zane 4pc: wearer takes 5% less damage for 10 seconds after casting an Ultimate."
-      ]
+      ],
+      "hpPercent": 8,
+      "defPercent": 12
     },
     "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. HP is primary: his Basic, self-shield and emergency recovery use max HP. The combo has no DEF threshold. Zane's post-Ultimate damage reduction is conditional and is not included in the stat total."
   },

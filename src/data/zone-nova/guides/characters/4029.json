@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 13200,
       "atk": 960,
-      "def": 1380
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 10.8,
+      "critDamage": 62
     },
     "talentMultipliers": {
       "hp": 1.45,
@@ -156,27 +159,31 @@
     "remembrancePassiveNonSituational": {
       "atkPercent": 32,
       "critDamage": 50,
-      "source": "Afternoon tantrums passive level 1"
+      "source": "Afternoon tantrums passive level 1",
+      "remembranceId": "4029"
     },
     "runeSetsUsed": [
       {
         "set": "Kryos [Frost Damage]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Frost damage increased by 10%.",
+        "fourPieceEffect": "For every 10% reduction in normal attack cooldown, Frost damage is increased by 4% and critical hit damage is increased by 3.6% when attacking, up to a maximum of 5 stacks."
       },
       {
         "set": "Alpha [Attack]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
       }
     ],
     "runeSetBonuses": {
-      "atkPercent": 8,
       "sources": [
         "Kryos 2pc: Frost damage +10% (not a base stat)",
         "Alpha 2pc: ATK +8%"
       ],
       "conditionalEffectsExcluded": [
         "Kryos 4pc stacks Frost/Crit Damage from Normal-Attack cooldown reduction; uptime depends on Dance of the Glacier. Alpha 4pc Normal-Attack damage is not included."
-      ]
+      ],
+      "atkPercent": 8
     },
     "notes": "A0 reference before skills/Combo. Afternoon tantrums L1 gives unconditional ATK +32% and Crit Damage +50%; Normal-Attack damage and every-third-hit effects are not base stats. Exclude Ice Giant, Dance stacks, A1 Crit Rate, and Combo buffs. Combo thresholds are 4,000 initial ATK/75% initial Crit Rate; this reference reaches 5 team ATK steps and 4 self Crit Rate steps before Combo/A1 bonuses, so it is not fully capped. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
@@ -204,7 +211,6 @@
     "ATK Rate",
     "Crit Rate",
     "Crit Damage",
-    "Frost Damage",
     "ATK",
     "DEF Rate"
   ],

@@ -159,25 +159,25 @@
     "remembrancePassiveNonSituational": {
       "remembranceId": "4039",
       "source": "Halloween candy passive level 1",
-      "bonuses": {
-        "Crit Damage": 36
-      }
+      "critDamage": 36
     },
     "runeSetsUsed": [
       {
-        "setId": "112",
+        "set": "Anemos [Storm Damage]",
         "pieces": 4,
-        "permanentBonuses": {}
+        "twoPieceEffect": "Storm damage increased by 10%.",
+        "fourPieceEffect": "After dealing storm attribute skill damage, the user's storm damage is increased by 4%, and the target's defense is reduced by 6% for 5 seconds, stacking up to 5 times."
       },
       {
-        "setId": "102",
+        "set": "Beth [Crit]",
         "pieces": 2,
-        "permanentBonuses": {
-          "Crit Rate": 6
-        }
+        "twoPieceEffect": "Critical Rate increases by 6%"
       }
     ],
-    "notes": "A0 personal-DPS reference using Halloween candy at level 1, 4 Anemos and 2 Beth. Calculate HP/ATK/DEF as (character minimum + remembrance base) × (maximum/minimum + equipment percentage points/100) + flat rune stats; only the final result is rounded. The remembrance's unconditional +36% Crit Damage is included; its +24% all damage and 1% Max-HP recovery after attacking require HP above 30% and are excluded from the reference stats, with no uptime assumed. Beth's 2-piece +6% Crit Rate is included; its 4-piece Crit Damage requires HP above 80% and is not equipped. Anemos's 2-piece Storm damage bonus is not a supported base-stat field; its 4-piece Storm-damage stacks and target DEF reduction are conditional and excluded. The build prioritizes ATK and Crit while retaining only the flat HP main. Max HP supports her Basic healing and shields, but the project documentation describes a usual shield ceiling of about 30% of the recipient's Max HP; Jenny's individual skill text does not specify that cap, so do not invest HP to increase a shield already at its target's ceiling. All character skill and combo bonuses are excluded."
+    "notes": "A0 personal-DPS reference using Halloween candy at level 1, 4 Anemos and 2 Beth. Calculate HP/ATK/DEF as (character minimum + remembrance base) × (maximum/minimum + equipment percentage points/100) + flat rune stats; only the final result is rounded. The remembrance's unconditional +36% Crit Damage is included; its +24% all damage and 1% Max-HP recovery after attacking require HP above 30% and are excluded from the reference stats, with no uptime assumed. Beth's 2-piece +6% Crit Rate is included; its 4-piece Crit Damage requires HP above 80% and is not equipped. Anemos's 2-piece Storm damage bonus is not a supported base-stat field; its 4-piece Storm-damage stacks and target DEF reduction are conditional and excluded. The build prioritizes ATK and Crit while retaining only the flat HP main. Max HP supports her Basic healing and shields, but the project documentation describes a usual shield ceiling of about 30% of the recipient's Max HP; Jenny's individual skill text does not specify that cap, so do not invest HP to increase a shield already at its target's ceiling. All character skill and combo bonuses are excluded.",
+    "runeSetBonuses": {
+      "critRate": 6
+    }
   },
   "runeMainStats": {
     "slot0": [

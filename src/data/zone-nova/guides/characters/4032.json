@@ -162,22 +162,25 @@
       "excludedConditionalEffect": "Military Order stacks and Ultimate conversion are conditional.",
       "remembranceId": "4032"
     },
-    "kitPassiveNonSituational": {},
     "runeSetBonuses": {
-      "twoPiece": {
-        "runeSetId": "105",
-        "runeSetName": "Epsilon [Attack]",
-        "effect": "Attack increases by 8%"
-      },
-      "fourPiece": {
-        "runeSetId": "110",
-        "runeSetName": "Kappa [Energy]",
-        "effect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled.",
-        "twoPieceEffect": "Defense increased by 12%"
-      },
-      "note": "Kappa's 4-piece Energy effect disables other 4-piece Daleth effects in the team."
+      "note": "Kappa's 4-piece Energy effect disables other 4-piece Daleth effects in the team.",
+      "defPercent": 12,
+      "atkPercent": 8
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Epsilon [Attack]. Kappa supports team Energy and DEF; ATK supports Jill's healing and combo. Healing Bonus remains a situational main, not the default."
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Epsilon [Attack]. Kappa supports team Energy and DEF; ATK supports Jill's healing and combo. Healing Bonus remains a situational main, not the default.",
+    "runeSetsUsed": [
+      {
+        "set": "Kappa [Energy]",
+        "pieces": 4,
+        "twoPieceEffect": "Defense increased by 12%",
+        "fourPieceEffect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled."
+      },
+      {
+        "set": "Epsilon [Attack]",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ]
   },
   "runeMainStats": {
     "slot0": [

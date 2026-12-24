@@ -174,7 +174,10 @@
         "twoPieceEffect": "Attack increases by 8%"
       }
     ],
-    "notes": "Reference build: 4pc Gimel [DOT] + 2pc Epsilon [Attack]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited."
+    "notes": "Reference build: 4pc Gimel [DOT] + 2pc Epsilon [Attack]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited.",
+    "runeSetBonuses": {
+      "atkPercent": 8
+    }
   },
   "runeMainStats": {
     "slot0": [

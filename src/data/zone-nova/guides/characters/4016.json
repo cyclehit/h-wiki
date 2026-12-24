@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 10080,
       "atk": 1560,
-      "def": 948
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.5938492063492065,
@@ -155,27 +158,31 @@
     },
     "remembrancePassiveNonSituational": {
       "atkPercent": 24,
-      "source": "The World Seems to Stand Still passive level 1"
+      "source": "The World Seems to Stand Still passive level 1",
+      "remembranceId": "4016"
     },
     "runeSetsUsed": [
       {
         "set": "Anemos [Storm Damage]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Storm damage increased by 10%.",
+        "fourPieceEffect": "After dealing storm attribute skill damage, the user's storm damage is increased by 4%, and the target's defense is reduced by 6% for 5 seconds, stacking up to 5 times."
       },
       {
         "set": "Alpha [Attack]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
       }
     ],
     "runeSetBonuses": {
-      "atkPercent": 8,
       "sources": [
         "Anemos 2pc: Storm damage +10% (not a base stat)",
         "Alpha 2pc: ATK +8%"
       ],
       "conditionalEffectsExcluded": [
         "Anemos 4pc Storm-damage/DEF-reduction stacks require repeated Storm skill hits; Alpha 4pc Normal Attack damage is not included."
-      ]
+      ],
+      "atkPercent": 8
     },
     "notes": "A0 reference before skills/Combo. Do not count her HP-costing Ultimate or below-50% Passive in recommendedStats. The World Seems to Stand Still L1 contributes unconditional ATK +24%; its below-50% all-damage bonus is conditional. HP also matters to the Combo threshold and survival; this reference has 24,804 starting HP (all 6 steps), trading some damage substats for HP and survival. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },

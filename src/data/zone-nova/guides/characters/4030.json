@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 10080,
       "atk": 1560,
-      "def": 948
+      "def": 948,
+      "energyRecovery": 0.25,
+      "critRate": 57,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1,
@@ -156,16 +159,20 @@
     "remembrancePassiveNonSituational": {
       "source": "A Dream of Peace passive level 1",
       "atkPercent": 30,
-      "critDamage": 0
+      "critDamage": 0,
+      "remembranceId": "4053"
     },
     "runeSetsUsed": [
       {
         "set": "Skota [Chaos Damage]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Chaos damage increased by 10%.",
+        "fourPieceEffect": "Attack power increased by 12%. Chaos resistance penetration increased by 12% during the release of the ultimate skill. This effect can only be triggered once every 5 seconds."
       },
       {
         "set": "Epsilon [Attack]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
       }
     ],
     "runeSetBonuses": {
@@ -173,7 +180,8 @@
         "Skota [Chaos Damage]: 2pc grants Chaos damage; 4pc grants ATK and conditional Chaos resistance penetration during Ultimate.",
         "Epsilon [Attack]: 2pc grants 8% ATK; 4pc grants team damage for 10 seconds after Ultimate and identical effects do not stack."
       ],
-      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats."
+      "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats.",
+      "atkPercent": 20
     },
     "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Skota 4pc adds ATK and conditional Chaos resistance penetration during Ultimate; Epsilon 2pc adds ATK. Hiyori already has 57% base Crit Rate at max growth and 114% more during Ultimate, so invest in ATK/Crit Damage rather than overbuilding Crit Rate for that hit."
   },

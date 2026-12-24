@@ -34,7 +34,7 @@
   "recommendedStats": {
     "hp": 35500,
     "atk": 1492,
-    "def": 5251,
+    "def": 5086,
     "energyRecovery": 0.25,
     "critRate": 0,
     "critDamage": 50
@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 13200,
       "atk": 960,
-      "def": 1380
+      "def": 1380,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.593939393939394,
@@ -155,30 +158,33 @@
     },
     "remembrancePassiveNonSituational": {
       "defPercent": 48,
-      "source": "Wrong time of appearance passive level 1"
+      "source": "Wrong time of appearance passive level 1",
+      "remembranceId": "4041"
     },
     "runeSetsUsed": [
       {
-        "set": "Poki [Def]",
-        "pieces": 4
+        "set": "Anemos [Storm Damage]",
+        "pieces": 4,
+        "twoPieceEffect": "Storm damage increased by 10%.",
+        "fourPieceEffect": "After dealing storm attribute skill damage, the user's storm damage is increased by 4%, and the target's defense is reduced by 6% for 5 seconds, stacking up to 5 times."
       },
       {
-        "set": "Kappa [Energy]",
-        "pieces": 2
+        "set": "Poki [Def]",
+        "pieces": 2,
+        "twoPieceEffect": "Defense increases by 12%"
       }
     ],
     "runeSetBonuses": {
-      "defPercent": 24,
       "sources": [
-        "Poki 2pc: DEF +12%",
-        "Kappa 2pc: DEF +12%",
-        "Poki 4pc: shield effect +20% (not a base stat)"
+        "Anemos 2pc: Storm damage +10% (not a base stat)",
+        "Poki 2pc: DEF +12%"
       ],
       "conditionalEffectsExcluded": [
-        "Kappa 4pc team Energy-gain efficiency lasts only for the first 10 seconds and disables other Daleth 4pc effects; this build uses Kappa 2pc only."
-      ]
+        "Anemos 4pc Storm damage and target DEF reduction require Storm skill damage."
+      ],
+      "defPercent": 12
     },
-    "notes": "A0 reference before skills/Combo. Wrong time of appearance L1 contributes unconditional DEF +48%; HP-triggered healing, damage reduction, and damage bonus are conditional. Exclude Passive DEF-to-HP conversion and shield-state bonuses. DEF also advances the 3,000-DEF Combo threshold. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Wrong time of appearance L1 contributes unconditional DEF +48%; HP-triggered healing, damage reduction, and damage bonus are conditional. Exclude Passive DEF-to-HP conversion and shield-state bonuses. DEF also advances the 3,000-DEF Combo threshold. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. The reference uses 4 Anemos and 2 Poki; Poki's 4-piece shield effect is not equipped."
   },
   "runeMainStats": {
     "slot0": [

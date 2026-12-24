@@ -162,22 +162,25 @@
       "excludedConditionalEffect": "The healed-target ATK buff is conditional and is not included in base stats.",
       "remembranceId": "4007"
     },
-    "kitPassiveNonSituational": {},
     "runeSetBonuses": {
-      "twoPiece": {
-        "runeSetId": "107",
-        "runeSetName": "Zane [HP]",
-        "effect": "HP increases by 8%"
-      },
-      "fourPiece": {
-        "runeSetId": "105",
-        "runeSetName": "Epsilon [Attack]",
-        "effect": "After casting an ULT, team damage increases by 10% for 10 seconds, identical passive effects do not stack",
-        "twoPieceEffect": "Attack increases by 8%"
-      },
-      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects."
+      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects.",
+      "atkPercent": 8,
+      "hpPercent": 8
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Zane [HP]. ATK supports Jorogumo's Ultimate healing and combo; HP/DEF support survival. Healing Bonus is situational, not the default."
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Zane [HP]. ATK supports Jorogumo's Ultimate healing and combo; HP/DEF support survival. Healing Bonus is situational, not the default.",
+    "runeSetsUsed": [
+      {
+        "set": "Epsilon [Attack]",
+        "pieces": 4,
+        "twoPieceEffect": "Attack increases by 8%",
+        "fourPieceEffect": "After casting an ULT, team damage increases by 10% for 10 seconds, identical passive effects do not stack"
+      },
+      {
+        "set": "Zane [HP]",
+        "pieces": 2,
+        "twoPieceEffect": "HP increases by 8%"
+      }
+    ]
   },
   "runeMainStats": {
     "slot0": [

@@ -575,8 +575,8 @@
         "characterId": "4056",
         "characterName": "Poseidon",
         "characterRole": "Tank",
-        "score": 0.92,
-        "reason": "Pennie Trying on New Clothes gives HP +12% and 6% self damage reduction for 5 seconds after an Ultimate, but its base stats are below the stronger SR choices and the reduction depends on Ultimate timing; for Poseidon, max HP scales her damage and growth; her combo's healing-received thresholds use max HP, while Sea Wall protection is positional."
+        "score": 0.73,
+        "reason": "The level-1 HP bonus helps Poseidon's HP-based damage and survival, and casting an Ultimate grants 6% personal damage reduction for 5 seconds. Its 5,500 base HP and 575 base DEF are lower than the 6,600 HP and 690 DEF of the SR tank alternatives."
       },
       {
         "characterId": "3006",
@@ -610,8 +610,8 @@
         "characterId": "4008",
         "characterName": "Guinevere",
         "characterRole": "Tank",
-        "score": 0.92,
-        "reason": "Pennie Trying on New Clothes gives HP +12% and 6% self damage reduction for 5 seconds after an Ultimate, but its base stats are below the stronger SR choices and the reduction depends on Ultimate timing; for Guinevere, DEF scales her Pursue damage and survival; her relevant defensive trigger is Block, not Neutralize or Parry."
+        "score": 0.68,
+        "reason": "The level-1 HP bonus and post-Ultimate personal damage reduction help survival, but the lower base DEF and absence of a DEF bonus make it less suitable for Guinevere's DEF-scaled damage and combo than SR alternatives."
       },
       {
         "characterId": "4003",
@@ -3221,7 +3221,7 @@
         "characterId": "4058",
         "characterName": "Brynhild",
         "characterRole": "Warrior",
-        "score": 0.27,
+        "score": 0.26,
         "reason": "ATK and low-HP damage are mismatched with her DEF scaling."
       },
       {
@@ -4502,15 +4502,15 @@
         "characterId": "4056",
         "characterName": "Poseidon",
         "characterRole": "Tank",
-        "score": 0.58,
-        "reason": "Eating secretly in a cafe gives DEF +48%, 6% self damage reduction after a successful Neutralize, and 10% damage reduction while the wearer holds a shield; for Poseidon, max HP scales her damage and growth; her combo's healing-received thresholds use max HP, while Sea Wall protection is positional."
+        "score": 0.74,
+        "reason": "Its SR base stats and unconditional 48% DEF help Poseidon survive. Her kit does not state a Neutralize trigger or grant a shield, so the two additional damage-reduction effects require outside sources; unlike HP-focused alternatives, DEF does not improve her HP-scaled damage or combo."
       },
       {
         "characterId": "4008",
         "characterName": "Guinevere",
         "characterRole": "Tank",
-        "score": 0.58,
-        "reason": "Eating secretly in a cafe gives DEF +48%, 6% self damage reduction after a successful Neutralize, and 10% damage reduction while the wearer holds a shield; for Guinevere, DEF scales her Pursue damage and survival; her relevant defensive trigger is Block, not Neutralize or Parry."
+        "score": 0.78,
+        "reason": "The SR base stats and unconditional 48% DEF support Guinevere's damage, survival and combo. Her Block is not Neutralize, and her kit grants no shield, so the additional damage reductions require outside sources."
       }
     ]
   },
@@ -4628,7 +4628,7 @@
         "characterId": "4039",
         "characterName": "Nini",
         "characterRole": "Warrior",
-        "score": 0.38,
+        "score": 0.39,
         "reason": "DEF and conditional defense/healing do not improve Frost damage directly."
       },
       {
@@ -5237,15 +5237,15 @@
         "characterId": "4056",
         "characterName": "Poseidon",
         "characterRole": "Tank",
-        "score": 0.5,
-        "reason": "Suffocating Grace gives DEF +48%, 6% damage reduction after a successful Parry, and resistance from Stigmata stacks; do not assume Neutralize or Block counts as Parry; for Poseidon, max HP scales her damage and growth; her combo's healing-received thresholds use max HP, while Sea Wall protection is positional."
+        "score": 0.71,
+        "reason": "The SR base stats and unconditional 48% DEF help Poseidon survive, but the kit does not establish a Parry trigger for the 6% damage reduction. The supplied text does not explain how Stigmata stacks are gained, so their resistance benefit is uncertain."
       },
       {
         "characterId": "4008",
         "characterName": "Guinevere",
         "characterRole": "Tank",
-        "score": 0.5,
-        "reason": "Suffocating Grace gives DEF +48%, 6% damage reduction after a successful Parry, and resistance from Stigmata stacks; do not assume Neutralize or Block counts as Parry; for Guinevere, DEF scales her Pursue damage and survival; her relevant defensive trigger is Block, not Neutralize or Parry."
+        "score": 0.75,
+        "reason": "The SR base stats and unconditional 48% DEF support Guinevere's damage, survival and combo. Block is not Parry, and the supplied text does not explain how Stigmata stacks are gained, so do not assume the additional effects are active."
       },
       {
         "characterId": "4062",

@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 12000,
       "atk": 1200,
-      "def": 1200
+      "def": 1200,
+      "energyRecovery": 0.25,
+      "critRate": 6,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1.45,
@@ -155,28 +158,32 @@
     },
     "remembrancePassiveNonSituational": {
       "critDamage": 36,
-      "source": "Halloween candy passive level 1"
+      "source": "Halloween candy passive level 1",
+      "remembranceId": "4039"
     },
     "runeSetsUsed": [
       {
         "set": "Beth [Crit]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Critical Rate increases by 6%",
+        "fourPieceEffect": "When HP is above 80%, Critical Damage increases by 24%"
       },
       {
         "set": "Epsilon [Attack]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
       }
     ],
     "runeSetBonuses": {
-      "atkPercent": 8,
-      "critRate": 6,
       "sources": [
         "Epsilon 2pc: ATK +8%",
         "Beth 2pc: Crit Rate +6%"
       ],
       "conditionalEffectsExcluded": [
         "Beth 4pc grants Crit Damage +24% only while HP is above 80%; it is included as a healer-supported option, not in the unconditional stat reference."
-      ]
+      ],
+      "critRate": 6,
+      "atkPercent": 8
     },
     "notes": "A0 reference before skills/Combo. Halloween candy L1 adds unconditional Crit Damage +36%; its all-damage/healing bonuses require HP above 30% and are excluded. Beth 2pc adds Crit Rate +6%; Beth 4pc's Crit Damage +24% requires HP above 80% and is excluded from this unconditional reference. With reliable healer sustain, Beth 4pc + Epsilon 2pc is a strong personal-damage build; without it, Epsilon 4pc + Kryos 2pc offers more consistent damage/team utility. The substat example keeps ATK above the 3,000 Combo threshold and adds Crit Rate; reassess it against the Ultimate's +50% Crit Rate in combat. Do not include Ultimate or Combo effects in the stat reference. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
@@ -204,7 +211,6 @@
     "ATK Rate",
     "Crit Rate",
     "Crit Damage",
-    "Frost Damage",
     "ATK",
     "HP Rate",
     "DEF Rate"

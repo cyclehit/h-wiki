@@ -157,25 +157,27 @@
       ]
     },
     "remembrancePassiveNonSituational": {
-      "source": "The Loneliest Moment passive level 1"
+      "source": "The Loneliest Moment passive level 1",
+      "remembranceId": "4015"
     },
     "runeSetsUsed": [
       {
-        "set": "Kappa",
+        "set": "Kappa [Energy]",
         "pieces": 4,
-        "permanentTwoPiece": {
-          "DEF Rate": 12
-        }
+        "twoPieceEffect": "Defense increased by 12%",
+        "fourPieceEffect": "Within 10 seconds of battle start, our team’s Energy gain efficiency increases by 30%. This effect cannot stack.\n\nOther 4-piece Daleth set effects in the team will be disabled."
       },
       {
-        "set": "Epsilon",
+        "set": "Epsilon [Attack]",
         "pieces": 2,
-        "permanentTwoPiece": {
-          "ATK Rate": 8
-        }
+        "twoPieceEffect": "Attack increases by 8%"
       }
     ],
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Epsilon [Attack]. Kappa's opening Energy effect is not a base stat; conditional effects are excluded."
+    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Epsilon [Attack]. Kappa's opening Energy effect is not a base stat; conditional effects are excluded.",
+    "runeSetBonuses": {
+      "defPercent": 12,
+      "atkPercent": 8
+    }
   },
   "runeMainStats": {
     "slot0": [

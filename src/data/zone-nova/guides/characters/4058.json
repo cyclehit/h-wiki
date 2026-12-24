@@ -43,7 +43,10 @@
     "baseCharacterPlusRemembrance": {
       "hp": 12600,
       "atk": 1080,
-      "def": 1290
+      "def": 1290,
+      "energyRecovery": 0.25,
+      "critRate": 55.8,
+      "critDamage": 50
     },
     "talentMultipliers": {
       "hp": 1,
@@ -155,27 +158,31 @@
     },
     "remembrancePassiveNonSituational": {
       "defPercent": 41,
-      "source": "Afternoon Waiting passive level 1"
+      "source": "Afternoon Waiting passive level 1",
+      "remembranceId": "4058"
     },
     "runeSetsUsed": [
       {
         "set": "Aether [Holy Damage]",
-        "pieces": 4
+        "pieces": 4,
+        "twoPieceEffect": "Holy damage increases by 10%.",
+        "fourPieceEffect": "When dealing Holy damage, increases own Holy damage by 1% and penetration by 0.5% for 3.5 seconds, stacking up to 20 times."
       },
       {
         "set": "Kappa [Energy]",
-        "pieces": 2
+        "pieces": 2,
+        "twoPieceEffect": "Defense increased by 12%"
       }
     ],
     "runeSetBonuses": {
-      "defPercent": 12,
       "sources": [
         "Aether 2pc: Holy damage +10% (not a base stat)",
         "Kappa 2pc: DEF +12%"
       ],
       "conditionalEffectsExcluded": [
         "Aether 4pc Holy-damage/penetration stacks require repeated Holy hits; Kappa 4pc energy efficiency is first-10-seconds only and disables other Daleth 4pc effects. This build uses Kappa 2pc only."
-      ]
+      ],
+      "defPercent": 12
     },
     "notes": "A0 reference before skills/Combo. Afternoon Waiting L1 gives unconditional DEF +41%; Holy damage +20% is a damage bonus, not a base stat. Its after-Ultimate shield is action-triggered and excluded. Exclude Soul Hue, Combo DEF/Holy damage, and conditional Ultimate penetration. Base Crit Rate is already high. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
