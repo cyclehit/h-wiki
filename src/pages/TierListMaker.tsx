@@ -2,17 +2,13 @@ import { useMemo, useRef, useState } from 'react'
 import type { DragEvent } from 'react'
 import { ArrowDown, ArrowUp, BookOpen, ChevronDown, Download, HardDrive, Layers3, Search, Trophy, Trash2, Upload, Users, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { characters, remembrances, tierList } from '../data/zone-nova'
-import type { TierList } from '../data/zone-nova'
-import type { Character, Remembrance, Role } from '../types'
+import type { Character, Remembrance, Role, TierList } from '../types'
 import DataImage from '../components/DataImage'
+import { useGame } from '../hooks/useGame'
+import RoleIcon from '../components/RoleIcon'
 
-const chars = characters as Character[]
-const remems = remembrances as Remembrance[]
 const ranks = ['UR', 'S', 'A', 'B', 'C'] as const
 const categories = ['pvp', 'pve', 'remembrances'] as const
-const roles: Role[] = ['Attacker', 'Destroyer', 'Disruptor', 'Healer', 'Supporter', 'Tank', 'Warrior']
-const storageKey = 'h-wiki-tier-list-maker-v1'
 
 type Rank = typeof ranks[number]
 type Category = typeof categories[number]
@@ -37,7 +33,7 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
 }
 
-function isRole(value: unknown): value is Role {
+function isRole(value: unknown, roles: Role[]): value is Role {
   return typeof value === 'string' && roles.some((role) => role === value)
 }
 
@@ -46,7 +42,7 @@ function isPersonalTierList(value: unknown): value is PersonalTierList {
     Array.isArray(value[rank]) && value[rank].every((id) => typeof id === 'string'))
 }
 
-function isFullTierList(value: unknown): value is TierList {
+function isFullTierList(value: unknown, roles: Role[]): value is TierList {
   if (!isRecord(value)) return false
 
   return categories.every((category) => {
@@ -54,7 +50,7 @@ function isFullTierList(value: unknown): value is TierList {
     if (!Array.isArray(entries) || entries.length !== roles.length) return false
 
     const validEntries = entries.every((entry) => {
-      if (!isRecord(entry) || !isRole(entry.role)) {
+      if (!isRecord(entry) || !isRole(entry.role, roles)) {
         return false
       }
 
@@ -103,8 +99,8 @@ function cloneFullTierList(source: TierList): TierList {
   }
 }
 
-function createDefaultLists(): SavedLists {
-  const full = isFullTierList(tierList) ? cloneFullTierList(tierList) : {
+function createDefaultLists(tierList: TierList, roles: Role[]): SavedLists {
+  const full = isFullTierList(tierList, roles) ? cloneFullTierList(tierList) : {
     pvp: roles.map((role) => ({ role, ranks: emptyPersonalList() })),
     pve: roles.map((role) => ({ role, ranks: emptyPersonalList() })),
     remembrances: roles.map((role) => ({ role, ranks: emptyPersonalList() })),
@@ -117,8 +113,8 @@ function createDefaultLists(): SavedLists {
   }
 }
 
-function loadSavedLists(): { lists: SavedLists; notice: string } {
-  const defaults = createDefaultLists()
+function loadSavedLists(storageKey: string, tierList: TierList, roles: Role[]): { lists: SavedLists; notice: string } {
+  const defaults = createDefaultLists(tierList, roles)
 
   try {
     const stored = localStorage.getItem(storageKey)
@@ -129,7 +125,7 @@ function loadSavedLists(): { lists: SavedLists; notice: string } {
       !isRecord(parsed) ||
       !isPersonalTierList(parsed.character) ||
       !isPersonalTierList(parsed.remembrances) ||
-      !isFullTierList(parsed.full)
+      !isFullTierList(parsed.full, roles)
     ) {
       return { lists: defaults, notice: 'Saved tier lists could not be read. Starting with fresh lists.' }
     }
@@ -217,7 +213,12 @@ function clearFullTierList(list: TierList): TierList {
 
 export default function TierListMaker() {
   const { t } = useTranslation()
-  const [initialState] = useState(loadSavedLists)
+  const game = useGame()
+  const chars = game.characters as Character[]
+  const remems = game.remembrances as Remembrance[]
+  const roles = [...new Set([...chars, ...remems].map((item) => item.role))]
+  const storageKey = `h-wiki-tier-list-maker-${game.id}-v1`
+  const [initialState] = useState(() => loadSavedLists(storageKey, game.tierList, roles))
   const [lists, setLists] = useState(initialState.lists)
   const listsRef = useRef(lists)
   const [tab, setTab] = useState<MakerTab>('character')
@@ -368,7 +369,7 @@ export default function TierListMaker() {
 
     try {
       const parsed: unknown = JSON.parse(await file.text())
-      if (!isFullTierList(parsed)) {
+      if (!isFullTierList(parsed, roles)) {
         setFeedback(t('tierMaker.invalidFile'))
         return
       }
@@ -503,7 +504,7 @@ export default function TierListMaker() {
     <div className="page tier-maker-page">
       <header className="tier-page-heading">
         <div>
-          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <span className="eyebrow">{t(game.translationKey)}</span>
           <h1>{t('tierMaker.title')}</h1>
           <p className="page-intro">{t('tierMaker.subtitle')}</p>
         </div>
@@ -620,7 +621,7 @@ export default function TierListMaker() {
                     onClick={() => setCollapsedRoles((current) =>
                       collapsed ? current.filter((key) => key !== roleKey) : [...current, roleKey])}
                   >
-                    <img className="maker-role-icon" src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${entry.role}.png`} alt="" />
+                    <RoleIcon className="maker-role-icon" role={entry.role} />
                     <span className="maker-role-title">
                       <strong>{entry.role}</strong>
                       <small>{formatCount(roleCount)}</small>

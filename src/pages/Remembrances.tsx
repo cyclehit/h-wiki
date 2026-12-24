@@ -2,29 +2,35 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { BookOpen, MoveHorizontal, Search, SlidersHorizontal } from 'lucide-react'
 import SortableHeader from '../components/SortableHeader'
-import { remembrances } from '../data/zone-nova'
 import type { Remembrance, SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
 import { compareIds } from '../utils/sort'
 import { formatSteamReleaseDate } from '../utils/steamReleaseDate'
 import DataImage from '../components/DataImage'
+import { useGame } from '../hooks/useGame'
+import RoleIcon from '../components/RoleIcon'
 
-const rems = remembrances as Remembrance[]
 type RemembranceSortKey = 'name' | 'role' | 'rarity' | 'hp' | 'atk' | 'def' | 'expectedSteamReleaseDate' | 'releaseOrder'
 
 export default function Remembrances() {
   const { t } = useTranslation()
+  const game = useGame()
+  const rems = game.remembrances as Remembrance[]
+  const hasReleaseOrder = rems.some((item) => item.releaseOrder !== undefined)
+  const hasSteamReleaseDate = game.hasSteamReleaseDate && rems.some((item) =>
+    item.expectedSteamReleaseDate !== undefined,
+  )
   const [search, setSearch] = useState('')
   const [role, setRole] = useState('')
   const [rarity, setRarity] = useState('')
-  const [sortKey, setSortKey] = useState<RemembranceSortKey>('releaseOrder')
+  const [sortKey, setSortKey] = useState<RemembranceSortKey>(hasReleaseOrder ? 'releaseOrder' : 'name')
   const [sortDirection, setSortDirection] = useState<SortDirection>('desc')
 
   const filtered = useMemo(() => rems.filter((item) =>
     [item.name, item.role].some((value) => value.toLowerCase().includes(search.toLowerCase())) &&
     (!role || item.role === role) &&
-    (!rarity || item.rarity === rarity)), [search, role, rarity])
+    (!rarity || item.rarity === rarity)), [rems, search, role, rarity])
 
   const sorted = useMemo(() => [...filtered].sort((left, right) => {
     if (sortKey === 'releaseOrder') {
@@ -38,8 +44,8 @@ export default function Remembrances() {
       hp: left.baseStats.hp,
       atk: left.baseStats.atk,
       def: left.baseStats.def,
-      expectedSteamReleaseDate: left.expectedSteamReleaseDate,
-      releaseOrder: left.releaseOrder,
+      expectedSteamReleaseDate: left.expectedSteamReleaseDate ?? null,
+      releaseOrder: left.releaseOrder ?? 0,
     }
     const otherValues: Record<RemembranceSortKey, string | number | null> = {
       name: right.name,
@@ -48,8 +54,8 @@ export default function Remembrances() {
       hp: right.baseStats.hp,
       atk: right.baseStats.atk,
       def: right.baseStats.def,
-      expectedSteamReleaseDate: right.expectedSteamReleaseDate,
-      releaseOrder: right.releaseOrder,
+      expectedSteamReleaseDate: right.expectedSteamReleaseDate ?? null,
+      releaseOrder: right.releaseOrder ?? 0,
     }
     const leftValue = values[sortKey]
     const rightValue = otherValues[sortKey]
@@ -73,7 +79,7 @@ export default function Remembrances() {
     <div className="page database-page">
       <header className="tier-page-heading">
         <div>
-          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <span className="eyebrow">{t(game.translationKey)}</span>
           <h1>{t('game.remembrances')}</h1>
           <p className="page-intro">{t('database.remembrancesDescription')}</p>
         </div>
@@ -107,23 +113,29 @@ export default function Remembrances() {
             <SortableHeader label={t('common.hp')} sortKey="hp" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
             <SortableHeader label={t('common.atk')} sortKey="atk" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
             <SortableHeader label={t('common.def')} sortKey="def" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
-            <SortableHeader label={t('common.expectedSteamReleaseDate')} sortKey="expectedSteamReleaseDate" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
-            <SortableHeader label={t('common.releaseOrder')} sortKey="releaseOrder" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
+            {hasSteamReleaseDate && <SortableHeader label={t('common.expectedSteamReleaseDate')} sortKey="expectedSteamReleaseDate" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />}
+            {hasReleaseOrder && <SortableHeader label={t('common.releaseOrder')} sortKey="releaseOrder" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />}
           </tr></thead>
           <tbody>
             {sorted.map((item) => (
               <tr key={item.id}>
-                <td><Link className="table-character" to={`/zone-nova/remembrances/${item.id}`}><DataImage image={item.image} type="remembrance" variant="s" alt="" /><span>{item.name}</span></Link></td>
-                <td><span className="database-role"><img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${item.role}.png`} alt="" />{item.role}</span></td>
-                <td><span className={`rarity ${item.rarity.toLowerCase()}`}>{item.rarity}</span>{item.isEvent && <span className="event-tag">{t('common.event')}</span>}</td>
+                <td><Link className="table-character" to={`/${game.id}/remembrances/${item.id}`}><DataImage image={item.image} type="remembrance" variant="s" alt="" /><span>{item.name}</span></Link></td>
+                <td><span className="database-role"><RoleIcon role={item.role} />{item.role}</span></td>
+                <td>
+                  <div className="table-tags">
+                    <span className={`rarity ${item.rarity.toLowerCase()}`}>{item.rarity}</span>
+                    {item.isAnomalist && <span className="anomalist-tag">{t('common.anomalist')}</span>}
+                    {item.isEvent && <span className="event-tag">{t('common.event')}</span>}
+                  </div>
+                </td>
                 <td>{item.baseStats.hp.toLocaleString()}</td>
                 <td>{item.baseStats.atk.toLocaleString()}</td>
                 <td>{item.baseStats.def.toLocaleString()}</td>
-                <td>{formatSteamReleaseDate(item.expectedSteamReleaseDate)}</td>
-                <td>{item.releaseOrder}</td>
+                {hasSteamReleaseDate && <td>{formatSteamReleaseDate(item.expectedSteamReleaseDate)}</td>}
+                {hasReleaseOrder && <td>{item.releaseOrder ?? '?'}</td>}
               </tr>
             ))}
-            {sorted.length === 0 && <tr><td className="no-results" colSpan={8}><span>{t('common.noResults')}</span></td></tr>}
+            {sorted.length === 0 && <tr><td className="no-results" colSpan={6 + Number(hasSteamReleaseDate) + Number(hasReleaseOrder)}><span>{t('common.noResults')}</span></td></tr>}
           </tbody>
         </table>
       </div>

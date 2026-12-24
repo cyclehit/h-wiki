@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next'
 import { formatRecommendedStat, getCharacterGuideDisplayData, getReferenceCalculation } from '../data/zone-nova/guideData'
 import type { Character } from '../types'
 import DataImage from './DataImage'
+import { useGame } from '../hooks/useGame'
 
 interface CharacterGuideProps {
   character: Character
@@ -57,10 +58,11 @@ function isOutsideDialog(dialog: HTMLDialogElement, x: number, y: number) {
 
 export default function CharacterGuide({ character, noGuideText, contributeText }: CharacterGuideProps) {
   const { t } = useTranslation()
+  const game = useGame()
   const infoDialog = useRef<HTMLDialogElement>(null)
   const backdropPointerDown = useRef(false)
   const infoTitleId = useId()
-  const displayData = getCharacterGuideDisplayData(character)
+  const displayData = game.hasGuides ? getCharacterGuideDisplayData(character) : null
   if (!displayData) {
     return (
       <>
@@ -264,7 +266,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
                   <article className="recommended-rune-card" key={`${runeSet.id}-${pieces}`}>
                     <span className="recommended-rune-pieces">{pieces}-piece</span>
                     <div className="recommended-rune-heading">
-                      <img src={`${import.meta.env.BASE_URL}zone-nova/runes/${runeSet.image}.png`} alt="" />
+                      <img src={`${import.meta.env.BASE_URL}${game.id}/runes/${runeSet.image}.png`} alt="" />
                       <h4>{runeSet.name}</h4>
                     </div>
                     <ul>
@@ -286,7 +288,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
               {group.recommendations.map(({ runeSet }) => (
                 <article className="recommended-rune-card" key={runeSet.id}>
                   <div className="recommended-rune-heading">
-                    <img src={`${import.meta.env.BASE_URL}zone-nova/runes/${runeSet.image}.png`} alt="" />
+                    <img src={`${import.meta.env.BASE_URL}${game.id}/runes/${runeSet.image}.png`} alt="" />
                     <h4>{runeSet.name}</h4>
                   </div>
                   <ul>
@@ -348,7 +350,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
                 <Link
                   className="recommended-remembrance-card"
                   key={remembrance.id}
-                  to={`/zone-nova/remembrances/${remembrance.id}`}
+                  to={`/${game.id}/remembrances/${remembrance.id}`}
                 >
                   <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
                   <div className="recommended-remembrance-content">

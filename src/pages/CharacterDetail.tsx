@@ -1,16 +1,15 @@
 import { lazy, Suspense, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import { ArrowLeft, BookOpen, Info } from 'lucide-react'
-import { characters, remembrances } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
 import TierSummary from '../components/TierSummary'
+import { useGame } from '../hooks/useGame'
+import RoleIcon from '../components/RoleIcon'
 
 const CharacterGuide = lazy(() => import('../components/CharacterGuide'))
 
-const chars = characters as Character[]
-const remems = remembrances as Remembrance[]
 const talentOrder = ['ultimate', 'auto', 'passive', 'combo', 'basic']
 
 function formatStat(value: number, suffix = '') {
@@ -39,6 +38,9 @@ function talentDescription(levels: Record<string, string>, level: number) {
 export default function CharacterDetail() {
   const { id } = useParams()
   const { t } = useTranslation()
+  const game = useGame()
+  const chars = game.characters as Character[]
+  const remems = game.remembrances as Remembrance[]
   const [searchParams, setSearchParams] = useSearchParams()
   const char = chars.find((item) => item.id === id)
   const tab = searchParams.get('tab')?.toLowerCase() === 'guide' ? 'guide' : 'information'
@@ -55,14 +57,15 @@ export default function CharacterDetail() {
 
   return (
     <div className="page detail-page character-detail-page">
-      <Link className="back-link" to="/zone-nova/characters"><ArrowLeft size={15} aria-hidden="true" />{t('common.back')}</Link>
+      <Link className="back-link" to={`/${game.id}/characters`}><ArrowLeft size={15} aria-hidden="true" />{t('common.back')}</Link>
       <header className="character-header">
         <DataImage image={char.image} type="character" alt={char.name} />
         <div className="detail-hero-copy">
-          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <span className="eyebrow">{t(game.translationKey)}</span>
           <h1>{char.name}</h1>
           <div className="detail-hero-badges">
             <span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>
+            {char.isAnomalist && <span className="anomalist-tag">{t('common.anomalist')}</span>}
             {char.isEvent && <span className="event-tag">{t('common.event')}</span>}
           </div>
         </div>
@@ -70,7 +73,7 @@ export default function CharacterDetail() {
       <div className="attribute-bar">
         <div><small>{t('common.element')}</small><strong>{char.element}</strong></div>
         <div><small>{t('common.faction')}</small><strong>{char.faction}</strong></div>
-        <div><small>{t('common.role')}</small><strong className="detail-role"><img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />{char.role}</strong></div>
+        <div><small>{t('common.role')}</small><strong className="detail-role"><RoleIcon role={char.role} />{char.role}</strong></div>
         <div><small>{t('common.rarity')}</small><strong>{char.rarity}</strong></div>
       </div>
       <TierSummary id={char.id} type="character" />
@@ -161,7 +164,7 @@ export default function CharacterDetail() {
           {remembrance && (
             <section className="detail-section">
               <h2>{t('character.remembrance')}</h2>
-              <Link className="linked-remembrance" to={`/zone-nova/remembrances/${remembrance.id}`}>
+              <Link className="linked-remembrance" to={`/${game.id}/remembrances/${remembrance.id}`}>
                 <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
                 <div>
                   <h3>{remembrance.name}</h3>

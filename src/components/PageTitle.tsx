@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { characters, remembrances } from '../data/zone-nova'
+import { gameIds, games } from '../data/games'
 
 interface PageTitleProps {
   ageAccepted: boolean
@@ -9,13 +9,6 @@ interface PageTitleProps {
 
 const staticPageTitles: Record<string, string> = {
   '/contribute': 'nav.contribute',
-  '/zone-nova': 'games.zoneNova',
-  '/zone-nova/guides/beginner': 'nav.beginner',
-  '/zone-nova/tier-list': 'nav.tier',
-  '/zone-nova/characters': 'nav.characters',
-  '/zone-nova/remembrances': 'nav.remembrances',
-  '/zone-nova/tools/team-building': 'nav.teamBuilding',
-  '/zone-nova/tools/tier-list-maker': 'nav.tierListMaker',
 }
 
 export default function PageTitle({ ageAccepted }: PageTitleProps) {
@@ -28,7 +21,7 @@ export default function PageTitle({ ageAccepted }: PageTitleProps) {
       return
     }
 
-    let pageTitle: string
+    let pageTitle = t('brand')
     const pathname = location.pathname.replace(/\/+$/, '') || '/'
 
     const staticTitleKey = Object.entries(staticPageTitles)
@@ -37,16 +30,32 @@ export default function PageTitle({ ageAccepted }: PageTitleProps) {
     if (staticTitleKey) {
       pageTitle = t(staticTitleKey)
     } else {
-      const characterId = pathname.match(/^\/zone-nova\/characters\/([^/]+)$/)?.[1]
-      const remembranceId = pathname.match(/^\/zone-nova\/remembrances\/([^/]+)$/)?.[1]
+      const routeMatch = pathname.match(/^\/([^/]+)(?:\/([^/]+))?(?:\/([^/]+))?/)
+      const gameId = gameIds.find((id) => id === routeMatch?.[1])
+      const game = gameId ? games[gameId] : undefined
+      if (game && routeMatch?.[2] === undefined) {
+        pageTitle = t(game.translationKey)
+      } else if (game && routeMatch?.[2]) {
+        const pageKeys: Record<string, string> = {
+          'tier-list': 'nav.tier',
+          characters: 'nav.characters',
+          remembrances: 'nav.remembrances',
+          guides: 'nav.beginner',
+          tools: routeMatch[3] === 'tier-list-maker' ? 'nav.tierListMaker' : 'nav.teamBuilding',
+        }
+        pageTitle = t(pageKeys[routeMatch[2]] ?? game.translationKey)
+      }
+      const characterId = game && routeMatch?.[2] === 'characters' ? routeMatch?.[3] : undefined
+      const remembranceId = game && routeMatch?.[2] === 'remembrances' ? routeMatch?.[3] : undefined
       const character = characterId
-        ? characters.find((item) => item.id === decodeURIComponent(characterId))
+        ? game?.characters.find((item) => item.id === decodeURIComponent(characterId))
         : undefined
       const remembrance = remembranceId
-        ? remembrances.find((item) => item.id === decodeURIComponent(remembranceId))
+        ? game?.remembrances.find((item) => item.id === decodeURIComponent(remembranceId))
         : undefined
 
-      pageTitle = character?.name ?? remembrance?.name ?? t('brand')
+      if (character?.name) pageTitle = character.name
+      else if (remembrance?.name) pageTitle = remembrance.name
     }
 
     document.title = pathname === '/' || pageTitle === t('brand')

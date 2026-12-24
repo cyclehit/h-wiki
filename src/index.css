@@ -64,6 +64,8 @@ button { cursor: pointer; }
 .card-arrow { margin-left:auto; color:var(--gold); }
 .game-logo { width:160px; height:auto; flex:none; border-radius:8px; image-rendering:auto; image-rendering:smooth; }
 .game-logo.large { width:270px; }
+.game-wordmark { width:160px; flex:none; color:var(--gold); font-size:34px; font-weight:900; letter-spacing:-.04em; text-align:center; }
+.sin-phantom-card { background:linear-gradient(135deg, rgba(32,65,91,.52), rgba(18,16,22,.92)); }
 .contribute-card { display:flex; align-items:center; gap:18px; padding:22px; border:1px solid var(--border); border-radius:12px; background:var(--panel); }
 .contribute-card > svg { margin-left:auto; color:var(--gold); }
 .contribute-card h2 { margin:0 0 4px; font-size:18px; }
@@ -71,6 +73,7 @@ button { cursor: pointer; }
 .contribute-icon { width:48px; height:48px; display:grid; place-items:center; border-radius:10px; background:var(--purple); color:var(--gold); }
 
 .game-header { display:flex; flex-direction:column; align-items:center; gap:22px; padding:30px 0 38px; border-bottom:1px solid var(--border); }
+.game-title { margin:18px 0 0; color:var(--gold); font-size:52px; letter-spacing:-.04em; text-align:center; }
 .game-description { max-width:760px; margin:0; color:#bbb5c2; line-height:1.75; text-align:center; }
 .content-section { padding:28px 0; border-bottom:1px solid var(--border); }
 .section-heading { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }
@@ -128,6 +131,9 @@ button { cursor: pointer; }
 .rarity { display:inline-block; padding:3px 7px; border-radius:4px; font-size:10px; font-weight:900; letter-spacing:.08em; background:#3a2d42; color:#ddd5e4; }
 .rarity.sr { background:var(--gold); color:#17110a; }
 .event-tag { display:inline-block; margin-left:6px; padding:3px 7px; border-radius:4px; background:var(--purple-light); color:#e7c6ff; font-size:10px; font-weight:800; letter-spacing:.04em; }
+.anomalist-tag { display:inline-block; margin-left:6px; padding:3px 7px; border-radius:4px; background:#183a3c; color:#9ce9df; font-size:10px; font-weight:800; letter-spacing:.04em; }
+.table-tags { display:flex; flex-direction:column; align-items:flex-start; gap:5px; }
+.table-tags .event-tag, .table-tags .anomalist-tag { margin-left:0; }
 .character-image, .data-image-s { image-rendering:auto; image-rendering:smooth; }
 
 .back-link { display:inline-block; margin-bottom:16px; color:var(--muted); font-size:13px; }
@@ -562,7 +568,7 @@ button { cursor: pointer; }
 .detail-hero-copy { position:relative; z-index:1; min-width:0; }
 .detail-page .character-header h1 { margin:8px 0 12px; font-size:36px; overflow-wrap:anywhere; }
 .detail-hero-badges { display:flex; flex-wrap:wrap; gap:6px; }
-.detail-hero-badges .event-tag { margin:0; }
+.detail-hero-badges .event-tag, .detail-hero-badges .anomalist-tag { margin:0; }
 .detail-page .attribute-bar { border-radius:12px; background:linear-gradient(145deg,#19141e,var(--panel)); }
 .remembrance-detail-page .attribute-bar { grid-template-columns:repeat(2,1fr); }
 .detail-page .attribute-bar > div { min-width:0; }

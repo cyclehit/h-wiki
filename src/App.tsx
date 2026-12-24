@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Navigate, Route, Routes } from 'react-router-dom'
+import { Navigate, Outlet, Route, Routes, useParams } from 'react-router-dom'
 import Layout from './components/Layout'
 import AgeWarning from './pages/AgeWarning'
 import Home from './pages/Home'
@@ -14,8 +14,14 @@ import RemembranceDetail from './pages/RemembranceDetail'
 import TeamBuilding from './pages/TeamBuilding'
 import TierListMaker from './pages/TierListMaker'
 import PageTitle from './components/PageTitle'
+import { gameIds, type GameId } from './data/games'
 
 const ageAcceptedStorageKey = 'h-wiki-age-18-accepted'
+
+function ValidGameRoute() {
+  const { gameId } = useParams()
+  return gameIds.includes(gameId as GameId) ? <Outlet /> : <Navigate to="/" replace />
+}
 
 export default function App() {
   const [ageAccepted, setAgeAccepted] = useState(
@@ -46,15 +52,17 @@ export default function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/contribute" element={<Contribute />} />
-          <Route path="/zone-nova" element={<ZoneNova />} />
-          <Route path="/zone-nova/guides/beginner" element={<BeginnerGuide />} />
-          <Route path="/zone-nova/tier-list" element={<TierList />} />
-          <Route path="/zone-nova/characters" element={<Characters />} />
-          <Route path="/zone-nova/characters/:id" element={<CharacterDetail />} />
-          <Route path="/zone-nova/remembrances" element={<Remembrances />} />
-          <Route path="/zone-nova/remembrances/:id" element={<RemembranceDetail />} />
-          <Route path="/zone-nova/tools/team-building" element={<TeamBuilding />} />
-          <Route path="/zone-nova/tools/tier-list-maker" element={<TierListMaker />} />
+          <Route path="/:gameId" element={<ValidGameRoute />}>
+            <Route index element={<ZoneNova />} />
+            <Route path="guides/beginner" element={<BeginnerGuide />} />
+            <Route path="tier-list" element={<TierList />} />
+            <Route path="characters" element={<Characters />} />
+            <Route path="characters/:id" element={<CharacterDetail />} />
+            <Route path="remembrances" element={<Remembrances />} />
+            <Route path="remembrances/:id" element={<RemembranceDetail />} />
+            <Route path="tools/team-building" element={<TeamBuilding />} />
+            <Route path="tools/tier-list-maker" element={<TierListMaker />} />
+          </Route>
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useGame } from '../hooks/useGame'
 
 interface UpcomingCharacterImageProps {
   filename: string
@@ -8,10 +9,11 @@ interface UpcomingCharacterImageProps {
 const base = import.meta.env.BASE_URL
 
 export default function UpcomingCharacterImage({ filename, name }: UpcomingCharacterImageProps) {
+  const game = useGame()
   const [failedSources, setFailedSources] = useState<string[]>([])
   const candidates = [
-    `${base}zone-nova/icons/${filename}.png`,
-    `${base}zone-nova/characters/${filename}.png`,
+    `${base}${game.id}/icons/${filename}.png`,
+    `${base}${game.id}/characters/${filename}.png`,
   ]
   const fallback = `${base}zone-nova/placeholders/coming-soon.svg`
   const source = candidates.find((candidate) => !failedSources.includes(candidate)) ?? fallback

@@ -1,17 +1,21 @@
 import { Link, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { BookOpen, Compass, Swords, Trophy } from 'lucide-react'
-import { characters, remembrances, tierList } from '../data/zone-nova'
 import type { Character, Remembrance } from '../types'
 import DataImage from '../components/DataImage'
+import { useGame } from '../hooks/useGame'
+import RoleIcon from '../components/RoleIcon'
+import type { TierCategory } from '../types'
 
-const chars = characters as Character[]
-const remems = remembrances as Remembrance[]
-type Category = keyof typeof tierList
+type Category = TierCategory
 const categoryIcons = { pvp: Swords, pve: Compass, remembrances: BookOpen }
 
 export default function TierList() {
   const { t } = useTranslation()
+  const game = useGame()
+  const chars = game.characters as Character[]
+  const remems = game.remembrances as Remembrance[]
+  const tierList = game.tierList
   const [searchParams, setSearchParams] = useSearchParams()
   const requestedCategory = (
     searchParams.get('tab') ??
@@ -32,7 +36,7 @@ export default function TierList() {
     <div className="page rankings-page">
       <header className="tier-page-heading">
         <div>
-          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <span className="eyebrow">{t(game.translationKey)}</span>
           <h1>{t('game.tier')}</h1>
           <p className="page-intro">{t('common.tierDescription')}</p>
         </div>
@@ -60,7 +64,7 @@ export default function TierList() {
         {rankings.map(({ role, ranks }) => (
           <section className="tier-role" key={role}>
             <h2 className="tier-role-title">
-              <img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${role}.png`} alt="" />
+              <RoleIcon role={role} />
               {role}
             </h2>
             {Object.entries(ranks).map(([rank, ids]) => (
@@ -72,7 +76,7 @@ export default function TierList() {
                     if (remembranceMode) {
                       const remembrance = remems.find((item) => item.id === id)
                       return remembrance ? (
-                        <Link to={`/zone-nova/remembrances/${remembrance.id}`} className="tier-character" title={remembrance.name} key={id}>
+                        <Link to={`/${game.id}/remembrances/${remembrance.id}`} className="tier-character" title={remembrance.name} key={id}>
                           <DataImage image={remembrance.image} type="remembrance" variant="s" alt="" />
                           <span>{remembrance.name}</span>
                         </Link>
@@ -80,7 +84,7 @@ export default function TierList() {
                     }
                     const character = chars.find((item) => item.id === id)
                     return character ? (
-                      <Link to={`/zone-nova/characters/${character.id}`} className="tier-character" title={character.name} key={id}>
+                      <Link to={`/${game.id}/characters/${character.id}`} className="tier-character" title={character.name} key={id}>
                         <DataImage image={character.image} type="character" variant="s" alt="" />
                         <span>{character.name}</span>
                       </Link>

@@ -31,3 +31,10 @@ public/zone-nova/characters
 public/zone-nova/runes
 public/zone-nova/remembrances
 public/zone-nova/icons
+
+src/data/sin-phantom/*.json
+src/data/sin-phantom/guides
+public/sin-phantom/characters
+public/sin-phantom/runes
+public/sin-phantom/remembrances
+public/sin-phantom/icons

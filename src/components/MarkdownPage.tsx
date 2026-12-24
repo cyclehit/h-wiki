@@ -2,16 +2,18 @@ import { useEffect, useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { useTranslation } from 'react-i18next'
+import { useGame } from '../hooks/useGame'
 
 export default function MarkdownPage({ path }: { path: string }) {
   const [content, setContent] = useState('')
   const { i18n } = useTranslation()
+  const game = useGame()
 
   useEffect(() => {
     const loadContent = async () => {
       const language = i18n.resolvedLanguage ?? 'en'
       const fetchMarkdown = async (locale: string) => {
-        const response = await fetch(`${import.meta.env.BASE_URL}zone-nova/content/${locale}/${path}.md`)
+        const response = await fetch(`${import.meta.env.BASE_URL}${game.id}/content/${locale}/${path}.md`)
         if (!response.ok) return null
         return response.text()
       }
@@ -28,7 +30,7 @@ export default function MarkdownPage({ path }: { path: string }) {
     }
 
     void loadContent()
-  }, [i18n.resolvedLanguage, path])
+  }, [game.id, i18n.resolvedLanguage, path])
 
   return (
     <article className="markdown">

@@ -1,11 +1,6 @@
-import type { Character, Remembrance, Role, UpcomingCharacter } from '../../types'
+import type { Character, Remembrance, TierList, UpcomingCharacter } from '../../types'
 
-type TierRank = 'UR' | 'S' | 'A' | 'B' | 'C'
-type TierCategory = 'pve' | 'pvp' | 'remembrances'
-export type TierList = Record<
-  TierCategory,
-  { role: Role; ranks: Record<TierRank, string[]> }[]
->
+export type { TierList } from '../../types'
 
 const rootData = import.meta.glob('./*.json', { eager: true, import: 'default' })
 const localData = import.meta.env.DEV

@@ -1,11 +1,11 @@
 import { useTranslation } from 'react-i18next'
 import { Trophy } from 'lucide-react'
-import { tierList } from '../data/zone-nova'
-
-type TierCategory = keyof typeof tierList
+import { useGame } from '../hooks/useGame'
+import type { TierCategory } from '../types'
 
 export default function TierSummary({ id, type }: { id: string; type: 'character' | 'remembrance' }) {
   const { t } = useTranslation()
+  const { tierList } = useGame()
   const categories: TierCategory[] = type === 'character' ? ['pvp', 'pve'] : ['remembrances']
 
   return (

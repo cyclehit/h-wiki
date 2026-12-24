@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, GitPullRequest } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import { games, gameIds } from '../data/games'
 
 const base = import.meta.env.BASE_URL
 
@@ -13,14 +14,21 @@ export default function Home() {
         <p>{t('home.subtitle')}</p>
       </header>
       <section className="game-grid">
-        <Link className="game-card zone-card" to="/zone-nova">
-          <img className="game-logo" src={`${base}zone-nova/game/ZoneNova_ICON_EN.png`} alt={t('games.zoneNova')} />
-          <div>
-            <h2>{t('games.zoneNova')}</h2>
-            <p>{t('home.gameDescription')}</p>
-          </div>
-          <ArrowRight className="card-arrow" size={22} />
-        </Link>
+        {gameIds.map((gameId) => {
+          const game = games[gameId]
+          return (
+            <Link className={`game-card ${game.id}-card`} to={`/${game.id}`} key={game.id}>
+              {game.logo
+                ? <img className="game-logo" src={`${base}${game.id}/${game.logo}`} alt={t(game.translationKey)} />
+                : <div className="game-wordmark">{game.name}</div>}
+              <div>
+                <h2>{t(game.translationKey)}</h2>
+                <p>{t('home.gameDescription')}</p>
+              </div>
+              <ArrowRight className="card-arrow" size={22} />
+            </Link>
+          )
+        })}
       </section>
       <Link className="contribute-card" to="/contribute">
         <div className="contribute-icon"><GitPullRequest size={24} /></div>

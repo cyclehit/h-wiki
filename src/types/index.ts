@@ -1,6 +1,6 @@
 export type Rarity = 'R' | 'SR'
-export type Element = 'Fire' | 'Water' | 'Wind' | 'Light' | 'Dark'
-export type Role = 'Attacker' | 'Destroyer' | 'Disruptor' | 'Healer' | 'Supporter' | 'Tank' | 'Warrior'
+export type Element = string
+export type Role = string
 export type SortDirection = 'asc' | 'desc'
 
 export interface BaseStatValues {
@@ -38,10 +38,11 @@ export interface Character {
   remembranceId: string | null
   lore: string
   guide: string
-  createdAt: string
-  releaseOrder: number
-  isEvent: boolean
-  expectedSteamReleaseDate: string | null
+  createdAt?: string
+  releaseOrder?: number
+  isEvent?: boolean
+  isAnomalist?: boolean
+  expectedSteamReleaseDate?: string | null
 }
 
 export interface CharacterGuide {
@@ -71,10 +72,11 @@ export interface Remembrance {
   baseStats: { hp: number; atk: number; def: number }
   passive: Record<string, string>
   lore: string
-  createdAt: string
-  releaseOrder: number
-  isEvent: boolean
-  expectedSteamReleaseDate: string | null
+  createdAt?: string
+  releaseOrder?: number
+  isEvent?: boolean
+  isAnomalist?: boolean
+  expectedSteamReleaseDate?: string | null
 }
 
 export interface UpcomingCharacter {
@@ -83,3 +85,10 @@ export interface UpcomingCharacter {
   filename: string
   createdAt: string
 }
+
+export type TierRank = 'UR' | 'S' | 'A' | 'B' | 'C'
+export type TierCategory = 'pve' | 'pvp' | 'remembrances'
+export type TierList = Record<
+  TierCategory,
+  { role: Role; ranks: Record<TierRank, string[]> }[]
+>

@@ -15,6 +15,7 @@ import {
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import './BeginnerGuide.css'
+import { useGame } from '../hooks/useGame'
 
 const firstTeam = [
   {
@@ -64,6 +65,22 @@ const quickLinks = [
 ]
 
 export default function BeginnerGuide() {
+  const game = useGame()
+  if (!game.hasGuides) {
+    return (
+      <div className="page">
+        <header className="tier-page-heading">
+          <div>
+            <span className="eyebrow">{game.name}</span>
+            <h1>Beginner Guide</h1>
+            <p className="page-intro">There are no guides for this game yet.</p>
+          </div>
+        </header>
+        <Link className="primary-button" to="/contribute">Help contribute</Link>
+      </div>
+    )
+  }
+
   return (
     <div className="page beginner-page">
       <header className="beginner-hero">

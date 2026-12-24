@@ -1,17 +1,18 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
-import { remembrances } from '../data/zone-nova'
 import type { Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
 import TierSummary from '../components/TierSummary'
-
-const rems = remembrances as Remembrance[]
+import { useGame } from '../hooks/useGame'
+import RoleIcon from '../components/RoleIcon'
 
 export default function RemembranceDetail() {
   const { id } = useParams()
   const { t } = useTranslation()
+  const game = useGame()
+  const rems = game.remembrances as Remembrance[]
   const [level, setLevel] = useState(5)
   const remembrance = rems.find((item) => item.id === id)
 
@@ -19,20 +20,21 @@ export default function RemembranceDetail() {
 
   return (
     <div className="page detail-page remembrance-detail-page">
-      <Link className="back-link" to="/zone-nova/remembrances"><ArrowLeft size={15} aria-hidden="true" />{t('common.back')}</Link>
+      <Link className="back-link" to={`/${game.id}/remembrances`}><ArrowLeft size={15} aria-hidden="true" />{t('common.back')}</Link>
       <header className="character-header remembrance-header">
         <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
         <div className="detail-hero-copy">
-          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <span className="eyebrow">{t(game.translationKey)}</span>
           <h1>{remembrance.name}</h1>
           <div className="detail-hero-badges">
             <span className={`rarity ${remembrance.rarity.toLowerCase()}`}>{remembrance.rarity}</span>
+            {remembrance.isAnomalist && <span className="anomalist-tag">{t('common.anomalist')}</span>}
             {remembrance.isEvent && <span className="event-tag">{t('common.event')}</span>}
           </div>
         </div>
       </header>
       <div className="attribute-bar">
-        <div><small>{t('remembrance.usableBy')}</small><strong className="detail-role"><img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${remembrance.role}.png`} alt="" />{remembrance.role}</strong></div>
+        <div><small>{t('remembrance.usableBy')}</small><strong className="detail-role"><RoleIcon role={remembrance.role} />{remembrance.role}</strong></div>
         <div><small>{t('common.rarity')}</small><strong>{remembrance.rarity}</strong></div>
       </div>
       <TierSummary id={remembrance.id} type="remembrance" />

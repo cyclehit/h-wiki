@@ -1,13 +1,11 @@
 import { useMemo, useState } from 'react'
 import { Check, ChevronDown, HardDrive, Plus, Search, Sparkles, Trash2, Users, X } from 'lucide-react'
-import { characters } from '../data/zone-nova'
 import type { Character } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
+import { useGame } from '../hooks/useGame'
+import RoleIcon from '../components/RoleIcon'
 
-const chars = characters as Character[]
-const storageKey = 'h-wiki-team-building-v1'
-const characterById = new Map(chars.map((char) => [char.id, char]))
 const emptyTeam = () => [null, null, null, null] as (Character | null)[]
 
 type Team = { id: number; slots: (Character | null)[] }
@@ -18,7 +16,7 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
 }
 
-function loadTeams(): { state: TeamState; notice: string } {
+function loadTeams(storageKey: string, characterById: Map<string, Character>): { state: TeamState; notice: string } {
   const defaults = { teams: [{ id: 1, slots: emptyTeam() }], activeTeamId: 1 }
 
   try {
@@ -83,7 +81,11 @@ function loadTeams(): { state: TeamState; notice: string } {
 
 export default function TeamBuilding() {
   const { t } = useTranslation()
-  const [initialState] = useState(loadTeams)
+  const game = useGame()
+  const chars = game.characters as Character[]
+  const storageKey = `h-wiki-team-building-${game.id}-v1`
+  const characterById = new Map(chars.map((char) => [char.id, char]))
+  const [initialState] = useState(() => loadTeams(storageKey, characterById))
   const [teams, setTeams] = useState(initialState.state.teams)
   const [activeTeamId, setActiveTeamId] = useState(initialState.state.activeTeamId)
   const [selectedSlot, setSelectedSlot] = useState(0)
@@ -118,7 +120,7 @@ export default function TeamBuilding() {
     [char.name, char.element, char.faction].some((value) => value.toLowerCase().includes(search.toLowerCase())) &&
     (!element || char.element === element) &&
     (!faction || char.faction === faction) &&
-    (!role || char.role === role)), [search, element, faction, role])
+    (!role || char.role === role)), [chars, search, element, faction, role])
 
   const activeComboCharacters = useMemo(() => {
     const selectedCharacters = team.filter((char): char is Character => char !== null)
@@ -190,7 +192,7 @@ export default function TeamBuilding() {
     <div className="page team-page">
       <header className="tier-page-heading">
         <div>
-          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <span className="eyebrow">{t(game.translationKey)}</span>
           <h1>{t('team.title')}</h1>
           <p className="page-intro">{t('team.subtitle')}</p>
         </div>
@@ -258,7 +260,7 @@ export default function TeamBuilding() {
                     <div className="slot-character-details">
                       <strong>{char.name}</strong>
                       <small className="slot-role">
-                        <img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />
+                        <RoleIcon role={char.role} />
                         {char.role}
                       </small>
                       <small>{char.element} · {char.faction}</small>
@@ -279,7 +281,7 @@ export default function TeamBuilding() {
           ))}
         </section>
       </section>
-      <section className="active-combos">
+      {game.hasComboPassives && <section className="active-combos">
         <button
           type="button"
           className="active-combos-toggle"
@@ -312,7 +314,7 @@ export default function TeamBuilding() {
             ))}
           </div>
         ))}
-      </section>
+      </section>}
       <section className="roster">
         <h2>{t('team.roster')}</h2>
         <div className="toolbar team-toolbar">
@@ -331,7 +333,7 @@ export default function TeamBuilding() {
                 <div>
                   <strong>{char.name}</strong>
                   <small className="team-roster-role">
-                    <img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />
+                    <RoleIcon role={char.role} />
                     {char.role} · {char.element}
                   </small>
                   <small>{char.faction}</small>

@@ -2,25 +2,31 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { MoveHorizontal, Search, SlidersHorizontal, Users } from 'lucide-react'
 import SortableHeader from '../components/SortableHeader'
-import { characters } from '../data/zone-nova'
 import type { Character, SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
 import { compareIds } from '../utils/sort'
 import { formatSteamReleaseDate } from '../utils/steamReleaseDate'
 import DataImage from '../components/DataImage'
+import { useGame } from '../hooks/useGame'
+import RoleIcon from '../components/RoleIcon'
 
-const chars = characters as Character[]
 type CharacterSortKey = 'name' | 'element' | 'rarity' | 'faction' | 'hp' | 'atk' | 'def' | 'critRate' | 'critDamage' | 'expectedSteamReleaseDate' | 'releaseOrder'
 
 export default function Characters() {
   const { t } = useTranslation()
+  const game = useGame()
+  const chars = game.characters as Character[]
+  const hasReleaseOrder = chars.some((item) => item.releaseOrder !== undefined)
+  const hasSteamReleaseDate = game.hasSteamReleaseDate && chars.some((item) =>
+    item.expectedSteamReleaseDate !== undefined,
+  )
   const [search, setSearch] = useState('')
   const [element, setElement] = useState('')
   const [role, setRole] = useState('')
   const [faction, setFaction] = useState('')
   const [rarity, setRarity] = useState('')
-  const [sortKey, setSortKey] = useState<CharacterSortKey>('releaseOrder')
+  const [sortKey, setSortKey] = useState<CharacterSortKey>(hasReleaseOrder ? 'releaseOrder' : 'name')
   const [sortDirection, setSortDirection] = useState<SortDirection>('desc')
 
   const filtered = useMemo(() => chars.filter((item) =>
@@ -28,7 +34,7 @@ export default function Characters() {
     (!element || item.element === element) &&
     (!role || item.role === role) &&
     (!faction || item.faction === faction) &&
-    (!rarity || item.rarity === rarity)), [search, element, role, faction, rarity])
+    (!rarity || item.rarity === rarity)), [chars, search, element, role, faction, rarity])
 
   const sorted = useMemo(() => [...filtered].sort((left, right) => {
     if (sortKey === 'releaseOrder') {
@@ -45,8 +51,8 @@ export default function Characters() {
       def: left.baseStats.max.def,
       critRate: left.baseStats.max.critRate,
       critDamage: left.baseStats.max.critDamage,
-      expectedSteamReleaseDate: left.expectedSteamReleaseDate,
-      releaseOrder: left.releaseOrder,
+      expectedSteamReleaseDate: left.expectedSteamReleaseDate ?? null,
+      releaseOrder: left.releaseOrder ?? 0,
     }
     const otherValues: Record<CharacterSortKey, string | number | null> = {
       name: right.name,
@@ -58,8 +64,8 @@ export default function Characters() {
       def: right.baseStats.max.def,
       critRate: right.baseStats.max.critRate,
       critDamage: right.baseStats.max.critDamage,
-      expectedSteamReleaseDate: right.expectedSteamReleaseDate,
-      releaseOrder: right.releaseOrder,
+      expectedSteamReleaseDate: right.expectedSteamReleaseDate ?? null,
+      releaseOrder: right.releaseOrder ?? 0,
     }
     const leftValue = values[sortKey]
     const rightValue = otherValues[sortKey]
@@ -83,7 +89,7 @@ export default function Characters() {
     <div className="page database-page">
       <header className="tier-page-heading">
         <div>
-          <span className="eyebrow">{t('common.zoneNova')}</span>
+          <span className="eyebrow">{t(game.translationKey)}</span>
           <h1>{t('game.characters')}</h1>
           <p className="page-intro">{t('database.charactersDescription')}</p>
         </div>
@@ -128,26 +134,32 @@ export default function Characters() {
             <SortableHeader label={t('common.def')} sortKey="def" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
             <SortableHeader label={t('common.critRate')} sortKey="critRate" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
             <SortableHeader label={t('common.critDamage')} sortKey="critDamage" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
-            <SortableHeader label={t('common.expectedSteamReleaseDate')} sortKey="expectedSteamReleaseDate" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
-            <SortableHeader label={t('common.releaseOrder')} sortKey="releaseOrder" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />
+            {hasSteamReleaseDate && <SortableHeader label={t('common.expectedSteamReleaseDate')} sortKey="expectedSteamReleaseDate" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />}
+            {hasReleaseOrder && <SortableHeader label={t('common.releaseOrder')} sortKey="releaseOrder" activeKey={sortKey} direction={sortDirection} onSort={handleSort} />}
           </tr></thead>
           <tbody>
             {sorted.map((char) => (
               <tr key={char.id}>
-                <td><Link className="table-character" to={`/zone-nova/characters/${char.id}`}><DataImage image={char.image} type="character" variant="s" alt="" /><span>{char.name}<small className="database-role"><img src={`${import.meta.env.BASE_URL}zone-nova/game/roles/Class_${char.role}.png`} alt="" />{char.role}</small></span></Link></td>
+                <td><Link className="table-character" to={`/${game.id}/characters/${char.id}`}><DataImage image={char.image} type="character" variant="s" alt="" /><span>{char.name}<small className="database-role"><RoleIcon role={char.role} />{char.role}</small></span></Link></td>
                 <td>{char.element}</td>
-                <td><span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>{char.isEvent && <span className="event-tag">{t('common.event')}</span>}</td>
+                <td>
+                  <div className="table-tags">
+                    <span className={`rarity ${char.rarity.toLowerCase()}`}>{char.rarity}</span>
+                    {char.isAnomalist && <span className="anomalist-tag">{t('common.anomalist')}</span>}
+                    {char.isEvent && <span className="event-tag">{t('common.event')}</span>}
+                  </div>
+                </td>
                 <td>{char.faction}</td>
                 <td>{char.baseStats.max.hp.toLocaleString()}</td>
                 <td>{char.baseStats.max.atk.toLocaleString()}</td>
                 <td>{char.baseStats.max.def.toLocaleString()}</td>
                 <td>{char.baseStats.max.critRate}%</td>
                 <td>{char.baseStats.max.critDamage}%</td>
-                <td>{formatSteamReleaseDate(char.expectedSteamReleaseDate)}</td>
-                <td>{char.releaseOrder}</td>
+                {hasSteamReleaseDate && <td>{formatSteamReleaseDate(char.expectedSteamReleaseDate)}</td>}
+                {hasReleaseOrder && <td>{char.releaseOrder ?? '?'}</td>}
               </tr>
             ))}
-            {sorted.length === 0 && <tr><td className="no-results" colSpan={11}><span>{t('common.noResults')}</span></td></tr>}
+            {sorted.length === 0 && <tr><td className="no-results" colSpan={9 + Number(hasSteamReleaseDate) + Number(hasReleaseOrder)}><span>{t('common.noResults')}</span></td></tr>}
           </tbody>
         </table>
       </div>
