@@ -2,7 +2,7 @@ import runeData from './runes.json'
 import runeGuideData from './guides/runes-guide.json'
 import remembranceGuideData from './guides/remembrances-guide.json'
 import { remembrances } from './index'
-import type { BaseStatValues, Character, CharacterGuide, Remembrance } from '../../types'
+import type { BaseStatValues, Character, CharacterGuide, RemembranceListItem } from '../../types'
 
 interface RuneSet {
   id: string
@@ -48,7 +48,7 @@ export interface RuneSetRecommendation {
 }
 
 export interface RemembranceRecommendation {
-  remembrance: Remembrance
+  remembrance: RemembranceListItem
   score: number
 }
 

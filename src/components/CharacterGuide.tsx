@@ -1,11 +1,17 @@
-import { useId, useRef } from 'react'
+import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronDown, ChevronRight, Info, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { formatRecommendedStat, getCharacterGuideDisplayData, getReferenceCalculation } from '../data/zone-nova/guideData'
+import {
+  formatRecommendedStat,
+  getCharacterGuideDisplayData,
+  getReferenceCalculation,
+  type CharacterGuideDisplayData,
+} from '../data/zone-nova/guideData'
 import type { Character } from '../types'
 import DataImage from './DataImage'
 import { useGame } from '../hooks/useGame'
+import type { Remembrance } from '../types'
 
 interface CharacterGuideProps {
   character: Character
@@ -54,6 +60,91 @@ function formatRuneStat(stat: string, value: number) {
 function isOutsideDialog(dialog: HTMLDialogElement, x: number, y: number) {
   const rect = dialog.getBoundingClientRect()
   return x < rect.left || x > rect.right || y < rect.top || y > rect.bottom
+}
+
+function RemembranceRecommendations({
+  groups,
+}: {
+  groups: CharacterGuideDisplayData['remembrances']
+}) {
+  const game = useGame()
+  const recommendations = useMemo(
+    () => [...groups.highSynergy, ...groups.other],
+    [groups],
+  )
+  const ids = recommendations.map(({ remembrance }) => remembrance.id).join(',')
+  const [result, setResult] = useState<{
+    ids: string
+    details: Map<string, Remembrance>
+    error: Error | null
+  }>({ ids, details: new Map(), error: null })
+
+  useEffect(() => {
+    let active = true
+    Promise.all(recommendations.map(({ remembrance }) => game.loadRemembrance(remembrance.id))).then(
+      (details) => {
+        if (active) {
+          setResult({ ids, details: new Map(details.map((item) => [item.id, item])), error: null })
+        }
+      },
+      (error: unknown) => {
+        if (active) {
+          setResult({
+            ids,
+            details: new Map(),
+            error: error instanceof Error ? error : new Error(String(error)),
+          })
+        }
+      },
+    )
+    return () => {
+      active = false
+    }
+  }, [game, ids, recommendations])
+
+  if (recommendations.length === 0) {
+    return <p>No Remembrance recommendations available yet.</p>
+  }
+
+  const details = result.ids === ids ? result.details : new Map<string, Remembrance>()
+  const error = result.ids === ids ? result.error : null
+
+  return (
+    <>
+      {error && <p role="alert">{error.message}</p>}
+      {[groups.highSynergy, groups.other]
+        .filter((group) => group.length > 0)
+        .map((group) => (
+          <div className="remembrance-recommendation-group" key={group[0].remembrance.id}>
+            <h4>{group === groups.highSynergy
+              ? `High synergy${groups.highSynergyIsFallback ? ' · best available' : ''}`
+              : 'Others'}</h4>
+            <div className="guide-recommendation-grid">
+              {group.map(({ remembrance }) => {
+                const detail = details.get(remembrance.id)
+                return (
+                  <Link
+                    className="recommended-remembrance-card"
+                    key={remembrance.id}
+                    to={`/${game.id}/remembrances/${remembrance.id}`}
+                  >
+                    <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
+                    <div className="recommended-remembrance-content">
+                      <h4>{remembrance.name}</h4>
+                      <span>{remembrance.rarity} · {remembrance.role}</span>
+                      <p>
+                        <strong>Lv. 5 passive</strong>
+                        {detail?.passive['5'] ?? (error ? 'Unavailable' : 'Loading...')}
+                      </p>
+                    </div>
+                  </Link>
+                )
+              })}
+            </div>
+          </div>
+        ))}
+    </>
+  )
 }
 
 export default function CharacterGuide({ character, noGuideText, contributeText }: CharacterGuideProps) {
@@ -339,30 +430,11 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             <p>Options compatible with this character's role.</p>
           </div>
         </div>
-        {remembranceGroups.every((group) => group.recommendations.length === 0) && (
-          <p>No Remembrance recommendations available yet.</p>
-        )}
-        {remembranceGroups.filter((group) => group.recommendations.length > 0).map((group) => (
-          <div className="remembrance-recommendation-group" key={group.title}>
-            <h4>{group.title}</h4>
-            <div className="guide-recommendation-grid">
-              {group.recommendations.map(({ remembrance }) => (
-                <Link
-                  className="recommended-remembrance-card"
-                  key={remembrance.id}
-                  to={`/${game.id}/remembrances/${remembrance.id}`}
-                >
-                  <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
-                  <div className="recommended-remembrance-content">
-                    <h4>{remembrance.name}</h4>
-                    <span>{remembrance.rarity} · {remembrance.role}</span>
-                    <p><strong>Lv. 5 passive</strong>{remembrance.passive['5']}</p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        ))}
+        <RemembranceRecommendations groups={{
+          highSynergy: remembranceGroups[0].recommendations,
+          other: remembranceGroups[1].recommendations,
+          highSynergyIsFallback: displayData.remembrances.highSynergyIsFallback,
+        }} />
       </section>
 
       <section className="guide-section">

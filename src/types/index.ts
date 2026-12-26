@@ -24,7 +24,7 @@ export interface Talent {
   energyCost?: number
 }
 
-export interface Character {
+export interface CharacterListItem {
   id: string
   name: string
   element: Element
@@ -32,17 +32,25 @@ export interface Character {
   role: Role
   rarity: Rarity
   image: string
+  baseStats: {
+    min?: BaseStatValues
+    max: BaseStatValues
+  }
+  talents?: Record<string, Pick<Talent, 'levels'>>
+  createdAt?: string
+  releaseOrder?: number
+  isEvent?: boolean
+  isAnomalist?: boolean
+  expectedSteamReleaseDate?: string | null
+}
+
+export interface Character extends CharacterListItem {
   baseStats: BaseStats
   talents: Record<string, Talent>
   awakenings: Array<{ level: number; description: string }>
   remembranceId: string | null
   lore: string
   guide: string
-  createdAt?: string
-  releaseOrder?: number
-  isEvent?: boolean
-  isAnomalist?: boolean
-  expectedSteamReleaseDate?: string | null
 }
 
 export interface CharacterGuide {
@@ -63,20 +71,23 @@ export interface CharacterGuide {
   investmentNotes: Record<string, string>
 }
 
-export interface Remembrance {
+export interface RemembranceListItem {
   id: string
   name: string
   role: Role
   rarity: Rarity
   image: string
   baseStats: { hp: number; atk: number; def: number }
-  passive: Record<string, string>
-  lore: string
   createdAt?: string
   releaseOrder?: number
   isEvent?: boolean
   isAnomalist?: boolean
   expectedSteamReleaseDate?: string | null
+}
+
+export interface Remembrance extends RemembranceListItem {
+  passive: Record<string, string>
+  lore: string
 }
 
 export interface UpcomingCharacter {

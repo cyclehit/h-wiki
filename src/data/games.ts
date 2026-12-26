@@ -1,6 +1,13 @@
 import * as sinPhantom from './sin-phantom'
 import * as zoneNova from './zone-nova'
-import type { Character, Remembrance, TierList, UpcomingCharacter } from '../types'
+import type {
+  Character,
+  CharacterListItem,
+  Remembrance,
+  RemembranceListItem,
+  TierList,
+  UpcomingCharacter,
+} from '../types'
 
 export type GameId = 'zone-nova' | 'sin-phantom'
 
@@ -14,10 +21,12 @@ interface GameData {
   hasGuides: boolean
   hasComboPassives: boolean
   hasSteamReleaseDate: boolean
-  characters: Character[]
-  remembrances: Remembrance[]
+  characters: CharacterListItem[]
+  remembrances: RemembranceListItem[]
   upcomingCharacters: UpcomingCharacter[]
   tierList: TierList
+  loadCharacter: (id: string) => Promise<Character>
+  loadRemembrance: (id: string) => Promise<Remembrance>
 }
 
 export const games: Record<GameId, GameData> = {
@@ -43,6 +52,8 @@ export const games: Record<GameId, GameData> = {
     remembrances: zoneNova.remembrances,
     upcomingCharacters: zoneNova.upcomingCharacters,
     tierList: zoneNova.tierList,
+    loadCharacter: zoneNova.loadCharacter,
+    loadRemembrance: zoneNova.loadRemembrance,
   },
   'sin-phantom': {
     id: 'sin-phantom',
@@ -66,6 +77,8 @@ export const games: Record<GameId, GameData> = {
     remembrances: sinPhantom.remembrances,
     upcomingCharacters: sinPhantom.upcomingCharacters,
     tierList: sinPhantom.tierList,
+    loadCharacter: sinPhantom.loadCharacter,
+    loadRemembrance: sinPhantom.loadRemembrance,
   },
 }
 

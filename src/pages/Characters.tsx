@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { MoveHorizontal, Search, SlidersHorizontal, Users } from 'lucide-react'
 import SortableHeader from '../components/SortableHeader'
-import type { Character, SortDirection } from '../types'
+import type { SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
 import { compareIds } from '../utils/sort'
@@ -16,7 +16,7 @@ type CharacterSortKey = 'name' | 'element' | 'rarity' | 'faction' | 'hp' | 'atk'
 export default function Characters() {
   const { t } = useTranslation()
   const game = useGame()
-  const chars = game.characters as Character[]
+  const chars = game.characters
   const hasReleaseOrder = chars.some((item) => item.releaseOrder !== undefined)
   const hasSteamReleaseDate = game.hasSteamReleaseDate && chars.some((item) =>
     item.expectedSteamReleaseDate !== undefined,

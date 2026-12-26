@@ -1,12 +1,12 @@
 import { lazy, Suspense, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import { ArrowLeft, BookOpen, Info } from 'lucide-react'
-import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
 import TierSummary from '../components/TierSummary'
 import { useGame } from '../hooks/useGame'
 import RoleIcon from '../components/RoleIcon'
+import { useDetailData } from '../hooks/useDetailData'
 
 const CharacterGuide = lazy(() => import('../components/CharacterGuide'))
 
@@ -39,12 +39,16 @@ export default function CharacterDetail() {
   const { id } = useParams()
   const { t } = useTranslation()
   const game = useGame()
-  const chars = game.characters as Character[]
-  const remems = game.remembrances as Remembrance[]
   const [searchParams, setSearchParams] = useSearchParams()
-  const char = chars.find((item) => item.id === id)
   const tab = searchParams.get('tab')?.toLowerCase() === 'guide' ? 'guide' : 'information'
   const [talentLevel, setTalentLevel] = useState(1)
+  const characterExists = game.characters.some((item) => item.id === id)
+  const { data: char, error, loading } = useDetailData(id, game.loadCharacter)
+  const {
+    data: remembranceDetail,
+    error: remembranceError,
+    loading: remembranceLoading,
+  } = useDetailData(char?.remembranceId ?? undefined, game.loadRemembrance)
 
   const selectTab = (nextTab: 'information' | 'guide') => {
     const nextParams = new URLSearchParams(searchParams)
@@ -52,8 +56,13 @@ export default function CharacterDetail() {
     setSearchParams(nextParams)
   }
 
-  if (!char) return <Navigate to="/" replace />
-  const remembrance = remems.find((item) => item.id === char.remembranceId)
+  if (!characterExists) return <Navigate to="/" replace />
+  if (loading || !char) {
+    return <div className="page detail-page" role={error ? 'alert' : 'status'}>
+      {error ? error.message : 'Loading character...'}
+    </div>
+  }
+  const remembrance = game.remembrances.find((item) => item.id === char.remembranceId)
 
   return (
     <div className="page detail-page character-detail-page">
@@ -85,6 +94,7 @@ export default function CharacterDetail() {
         <section className="detail-section guide-empty">
           <Suspense fallback={<div role="status">Loading guide...</div>}>
             <CharacterGuide
+              key={char.id}
               character={char}
               noGuideText={t('character.noGuide')}
               contributeText={t('character.contribute')}
@@ -169,10 +179,16 @@ export default function CharacterDetail() {
                 <div>
                   <h3>{remembrance.name}</h3>
                   <p>{remembrance.rarity} · {remembrance.role}</p>
-                  <p className="linked-remembrance-passive">
-                    <strong>{t('remembrance.passive')} · Lv. 5</strong>
-                    {remembrance.passive['5']}
-                  </p>
+                  {remembranceDetail ? (
+                    <p className="linked-remembrance-passive">
+                      <strong>{t('remembrance.passive')} · Lv. 5</strong>
+                      {remembranceDetail.passive['5']}
+                    </p>
+                  ) : remembranceError ? (
+                    <p role="alert">{remembranceError.message}</p>
+                  ) : remembranceLoading && (
+                    <p>Loading passive...</p>
+                  )}
                 </div>
               </Link>
             </section>
