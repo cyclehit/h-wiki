@@ -1,0 +1,40 @@
+{
+  "id": "4016",
+  "name": "A vending machine in the night",
+  "role": "Fighter",
+  "rarity": "SR",
+  "image": "RememFull_4016",
+  "baseStats": {
+    "hp": 6060,
+    "atk": 595,
+    "def": 606
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10521,
+      10522,
+      10523
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 422,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Increases DEF by 20%.\nIncreases ATK by 20%.\nIncreases own Normal Attack Speed by 17%.",
+    "2": "Increases DEF by 24%.\nIncreases ATK by 24%.\nIncreases own Normal Attack Speed by 19%.",
+    "3": "Increases DEF by 28%.\nIncreases ATK by 28%.\nIncreases own Normal Attack Speed by 21%.",
+    "4": "Increases DEF by 32%.\nIncreases ATK by 32%.\nIncreases own Normal Attack Speed by 23%.",
+    "5": "Increases DEF by 36%.\nIncreases ATK by 36%.\nIncreases own Normal Attack Speed by 25%."
+  },
+  "lore": "Night settles over the streets of Jiuhuajing, leaving the pale glow of an old roadside vending machine as the brightest spot in the area.\n\nChing Li leans forward, carefully examining the rows of drinks behind the glass. This machine seems strangely attuned to a Taoist's tastes—nestled among ordinary sodas and teas are canned beverages printed with talismans, Eight Trigrams, and alchemy cauldrons, each bearing a name weirder than the last.\n\nAs a member of the Xuanlü Bureau, she is well-accustomed to confronting dangerous spellcraft, cursed relics, and inexplicable anomalies. Lately, pursuing leads through the underground occult world has kept the two of you constantly on the move, where every decision risks drawing you deeper into trouble.\n\nYet, what truly leaves her standing here in hesitation is simply deciding which flavor to drink tonight. A night breeze sweeps through the intersection, letting a stray lock of hair drift across her cheek. Ching Li reaches up, gently brushing it behind her ear with her fingertips, her gaze still fixed on the colorful cans.\n\nHaving a hard time choosing?\n\nA little. These drinks... are quite novel.\n\nIn the distance, the occasional glare of headlights cuts through the dark, only to vanish around the corner just as quickly. In the midst of this dangerous, drawn-out investigation, a few quiet minutes spent agonizing over a canned drink by the roadside feels like a rare moment of peace.\n\nAt last, Ching Li reaches out and presses the button for Foundation-Establishment Peach.",
+  "releaseOrder": 10,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:23:00Z"
+}

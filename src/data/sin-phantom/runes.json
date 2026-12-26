@@ -378,7 +378,7 @@
             },
             {
               "id": 25,
-              "name": "Dark Damage",
+              "name": "Light Damage",
               "unit": "%",
               "valuesByLevel": [
                 2.1,
@@ -395,7 +395,7 @@
             },
             {
               "id": 26,
-              "name": "Light Damage",
+              "name": "Dark Damage",
               "unit": "%",
               "valuesByLevel": [
                 2.1,
@@ -904,7 +904,7 @@
             },
             {
               "id": 25,
-              "name": "Dark Damage",
+              "name": "Light Damage",
               "unit": "%",
               "valuesByLevel": [
                 5.2,
@@ -924,7 +924,7 @@
             },
             {
               "id": 26,
-              "name": "Light Damage",
+              "name": "Dark Damage",
               "unit": "%",
               "valuesByLevel": [
                 5.2,
@@ -1496,7 +1496,7 @@
             },
             {
               "id": 25,
-              "name": "Dark Damage",
+              "name": "Light Damage",
               "unit": "%",
               "valuesByLevel": [
                 7.8,
@@ -1519,7 +1519,7 @@
             },
             {
               "id": 26,
-              "name": "Light Damage",
+              "name": "Dark Damage",
               "unit": "%",
               "valuesByLevel": [
                 7.8,

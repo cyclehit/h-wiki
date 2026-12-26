@@ -1,0 +1,851 @@
+{
+  "id": "4008",
+  "name": "Blue Lament",
+  "element": "Dark",
+  "faction": "Jiuhua Detective Agency",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "CharIcon_4008",
+  "baseStats": {
+    "min": {
+      "hp": 7160,
+      "atk": 590,
+      "def": 590,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 7389,
+      "atk": 689,
+      "def": 608,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 10.8,
+      "darkDamage": 14.0,
+      "dotAttackTypeDamage": 14.0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 30,
+          "name": "DOT Attack Type Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 26,
+          "name": "Dark Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 30,
+          "name": "DOT Attack Type Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 21,
+          "name": "Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 26,
+          "name": "Dark Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107404,
+          "name": "Hundred-Leg Face Shell",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 13,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107404,
+          "name": "Hundred-Leg Face Shell",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 30,
+          "name": "DOT Attack Type Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107404,
+          "name": "Hundred-Leg Face Shell",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 21,
+          "name": "Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 20
+        },
+        {
+          "id": 107404,
+          "name": "Hundred-Leg Face Shell",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        },
+        {
+          "id": 26,
+          "name": "Dark Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 20
+        },
+        {
+          "id": 107404,
+          "name": "Hundred-Leg Face Shell",
+          "quantity": 3
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10461,
+      10462,
+      10463
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107303,
+      107404
+    ],
+    "training": [
+      10804,
+      10861,
+      10862,
+      10863
+    ],
+    "awakening": [
+      1104008
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 416
+  },
+  "talents": {
+    "basic": {
+      "name": "Entropy Flame",
+      "levels": {
+        "1": "Deals Dark damage equal to 55% of ATK to the frontmost enemy.",
+        "2": "Deals Dark damage equal to 60% of ATK to the frontmost enemy.",
+        "3": "Deals Dark damage equal to 65% of ATK to the frontmost enemy.",
+        "4": "Deals Dark damage equal to 70% of ATK to the frontmost enemy.",
+        "5": "Deals Dark damage equal to 75% of ATK to the frontmost enemy.",
+        "6": "Deals Dark damage equal to 80% of ATK to the frontmost enemy.",
+        "7": "Deals Dark damage equal to 85% of ATK to the frontmost enemy.",
+        "8": "Deals Dark damage equal to 90% of ATK to the frontmost enemy.",
+        "9": "Deals Dark damage equal to 95% of ATK to the frontmost enemy.",
+        "10": "Deals Dark damage equal to 100% of ATK to the frontmost enemy.",
+        "11": "Deals Dark damage equal to 105% of ATK to the frontmost enemy.",
+        "12": "Deals Dark damage equal to 110% of ATK to the frontmost enemy.",
+        "13": "Deals Dark damage equal to 115% of ATK to the frontmost enemy.",
+        "14": "Deals Dark damage equal to 120% of ATK to the frontmost enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Dark Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Twin Corpse Poison Curse",
+      "levels": {
+        "1": "Deals Dark damage equal to 75% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "2": "Deals Dark damage equal to 83.3% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "3": "Deals Dark damage equal to 91.6% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "4": "Deals Dark damage equal to 99.9% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "5": "Deals Dark damage equal to 108.2% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "6": "Deals Dark damage equal to 116.5% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "7": "Deals Dark damage equal to 124.8% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "8": "Deals Dark damage equal to 133.1% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "9": "Deals Dark damage equal to 141.4% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "10": "Deals Dark damage equal to 150% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "11": "Deals Dark damage equal to 158% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "12": "Deals Dark damage equal to 166.3% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "13": "Deals Dark damage equal to 174.6% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets.",
+        "14": "Deals Dark damage equal to 182.9% of ATK to the 2 enemy units with the lowest HP percentage and applies 2 stacks of [Corpse Poison] to the targets."
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Dark Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Corrosive Funeral Tone",
+      "levels": {
+        "1": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 12% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 15% and DEF by 15% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "2": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 13.4% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 16.1% and DEF by 16.1% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "3": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 14.8% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 17.2% and DEF by 17.2% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "4": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 16.2% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 18.3% and DEF by 18.3% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "5": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 17.6% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 19.4% and DEF by 19.4% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "6": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 19% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 20.5% and DEF by 20.5% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "7": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 20.4% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 21.6% and DEF by 21.6% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "8": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 21.8% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 22.7% and DEF by 22.7% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "9": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 23.2% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 23.8% and DEF by 23.8% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "10": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 25% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 25% and DEF by 25% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "11": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 26% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 26% and DEF by 26% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "12": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 27.4% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 27.1% and DEF by 27.1% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "13": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 28.8% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 28.2% and DEF by 28.2% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team.",
+        "14": "Applies 1 stack of [Corpse Poison] and [Corrosion] to all enemy units.\n[Corrosion]: Damage over time taken increases by 30.2% for 12 seconds.\n[Enhanced Ultimate]: Additionally reduces all enemy units ATK by 29.3% and DEF by 29.3% for 12 seconds, and restores HP equal to 25% of Max HP to the allied unit with the lowest HP in the team."
+      },
+      "energyCost": 3.0,
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Dark Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Guiding Bell Poison",
+      "levels": {
+        "1": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 2.5% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "2": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 2.6% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "3": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 2.7% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "4": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 2.8% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "5": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 2.9% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "6": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "7": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3.1% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "8": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3.2% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "9": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3.3% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "10": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 4% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "11": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3.5% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "12": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3.6% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "13": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3.7% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times.",
+        "14": "When an enemy target is in [Corpse Poison] state and takes damage over time once, Blue Lament gains 1 stack of [Corpse Art].\nWhen [Corpse Art] reaches 20 stacks, Blue Lament can consume all stacks to cast [Enhanced Ultimate].\n[Corpse Poison]: Each stack deals Dark damage over time equal to 3.8% of the caster’s ATK once every 2 seconds for 12 seconds. Stacks up to 6 times."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Dark Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Dark Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Dark Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Damage dealt by self [Damage over Time] +35%."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "When [Skill] hits a target, additionally applies 1 stack of [Corpse Poison] to that target."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "Damage dealt by each [Corpse Poison] stack per tick is adjusted to 2.5/4% of self ATK."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "[Ultimate] additionally applies 1 stack of [Corpse Poison] to all enemy units."
+    }
+  ],
+  "remembranceId": "4008",
+  "lore": "【Guiding Bell】\nA musician in a funeral band who always hides herself behind a large black mourning cloak and a huge tambourine. She is the descendant of the ancient corpse-driving Lan Clan, but because she was born with severe social anxiety, she was unable to inherit the family trade and fell into life as a wanderer scavenging along the edges of the Netherworld. Because she is always around the dead, she has developed a severe fear of living people. Whenever she speaks with the living, she becomes nervous and trembles, but when speaking with the dead, she can talk with remarkable eloquence. She is also an extreme miser, willing to crawl on the ground without regard for appearances just to search for a few coins. She carries a female zombie with her at all times and has an attachment and protective desire toward her that transcends life and death. In order to earn more money and find a way to revive the female zombie, she works up the courage to enter the protagonist’s agency and seek guidance for exploring the deeper layers of the Netherworld.\n【I am Blue Lament. Wan as in elegy, wan as in pulling a hearse... If you have no money, do not call this name.】",
+  "guide": "4008",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:13:00Z"
+}

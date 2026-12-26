@@ -1,0 +1,40 @@
+{
+  "id": "5006",
+  "name": "Dawn Bound by Ties",
+  "role": "Support",
+  "rarity": "SR",
+  "image": "RememFull_5006",
+  "baseStats": {
+    "hp": 5780,
+    "atk": 565,
+    "def": 578
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10551,
+      10552,
+      10553
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 425,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Team DMG +7%",
+    "2": "Team DMG +9%",
+    "3": "Team DMG +11%",
+    "4": "Team DMG +13%",
+    "5": "Team DMG +15%"
+  },
+  "lore": "Morning light slips through the curtains and falls over a bed decorated in a style full of girlish charm, driving away a little of the room's usual gloom.\nLeina sits at the edge of the bed, hooking her pale fingertips around the edge of a stocking and slowly drawing it up along her slender leg.\nUsually she is defensive and prickly like a hedgehog, but right now her brows and eyes are touched by a sweetness and excitement she cannot hide.\nTo anyone else, it would be nothing more than an ordinary morning. To her, however, it means a whole day in which she can shamelessly monopolize that person's gaze.\nThe moment she thinks of seeing him soon—of seeing the helplessness and indulgence in his eyes that belong only to her—the darkness and restlessness with nowhere to go inside her seem to be smoothed flat by that burning anticipation.\nShe carefully straightens the straps on her leg and lets a fond smile curl at her lips, then picks up the old stitched-up doll lying beside her.\nEven if this bond is tinged with something twisted and heavy, it is still the lifeline she seized with all her strength.\nSo today as well, please leave all your time and all your heartbeats to me alone.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T11:58:00Z"
+}

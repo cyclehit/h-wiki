@@ -1,0 +1,40 @@
+{
+  "id": "4008",
+  "name": "Cross-Industry Business Panic",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "RememFull_4008",
+  "baseStats": {
+    "hp": 6060,
+    "atk": 595,
+    "def": 606
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10561,
+      10562,
+      10563
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 426,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "ATK increases by 19%. When attacking a target with [Corpse Poison], increases its damage over time taken by 9% for 6 seconds.",
+    "2": "ATK increases by 22%. When attacking a target with [Corpse Poison], increases its damage over time taken by 11.5% for 6 seconds.",
+    "3": "ATK increases by 25%. When attacking a target with [Corpse Poison], increases its damage over time taken by 14% for 6 seconds.",
+    "4": "ATK increases by 28%. When attacking a target with [Corpse Poison], increases its damage over time taken by 16.5% for 6 seconds.",
+    "5": "ATK increases by 31%. When attacking a target with [Corpse Poison], increases its damage over time taken by 19% for 6 seconds."
+  },
+  "lore": "B-Boss... are we really going in there? Those... those jiangshi inside look really vicious...\nHiding in a dark street corner, Blue Lament clutches the soul-calming drum that is nearly bigger than she is, her voice trembling.\nAs the last descendant of an ancient corpse-driving family, she has spent more time dealing with the dead than with the living. Under normal circumstances, she can command corpses with effortless eloquence. But faced with the pack of out-of-control, roaring, rabid jiangshi ahead, her severe social anxiety has flared up again.\nM-My corpse-driving arts only work on reasonable corpses! This kind... the kind that's already gone berserk costs extra... no, wait! Even for extra pay it's way too dangerous... Boss, can't we go back to taking those simple commissions where we just escort ordinary corpses instead?",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:13:00Z"
+}

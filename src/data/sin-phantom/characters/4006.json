@@ -1,0 +1,851 @@
+{
+  "id": "4006",
+  "name": "Yuan Jade",
+  "element": "Wind",
+  "faction": "Wangliang Gang",
+  "role": "Support",
+  "rarity": "SR",
+  "image": "CharIcon_4006",
+  "baseStats": {
+    "min": {
+      "hp": 5820,
+      "atk": 670,
+      "def": 670,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 6634,
+      "atk": 804,
+      "def": 691,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "windDamage": 14.0,
+      "skillAttackTypeDamage": 10.8,
+      "damage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 22,
+          "name": "Wind Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 28,
+          "name": "Skill Attack Type Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 22,
+          "name": "Wind Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 13,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 28,
+          "name": "Skill Attack Type Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 20
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        },
+        {
+          "id": 22,
+          "name": "Wind Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 20
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 3
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10451,
+      10452,
+      10453
+    ],
+    "talents": [
+      10611,
+      10612,
+      10613,
+      107304,
+      107403
+    ],
+    "training": [
+      10804,
+      10851,
+      10852,
+      10853
+    ],
+    "awakening": [
+      1104006
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 415
+  },
+  "talents": {
+    "basic": {
+      "name": "Holy Radiance Arrow",
+      "levels": {
+        "1": "Deals Wind damage equal to 55% of ATK to the frontmost enemy.",
+        "2": "Deals Wind damage equal to 60% of ATK to the frontmost enemy.",
+        "3": "Deals Wind damage equal to 65% of ATK to the frontmost enemy.",
+        "4": "Deals Wind damage equal to 70% of ATK to the frontmost enemy.",
+        "5": "Deals Wind damage equal to 75% of ATK to the frontmost enemy.",
+        "6": "Deals Wind damage equal to 80% of ATK to the frontmost enemy.",
+        "7": "Deals Wind damage equal to 85% of ATK to the frontmost enemy.",
+        "8": "Deals Wind damage equal to 90% of ATK to the frontmost enemy.",
+        "9": "Deals Wind damage equal to 95% of ATK to the frontmost enemy.",
+        "10": "Deals Wind damage equal to 100% of ATK to the frontmost enemy.",
+        "11": "Deals Wind damage equal to 105% of ATK to the frontmost enemy.",
+        "12": "Deals Wind damage equal to 110% of ATK to the frontmost enemy.",
+        "13": "Deals Wind damage equal to 115% of ATK to the frontmost enemy.",
+        "14": "Deals Wind damage equal to 120% of ATK to the frontmost enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Arrow of Atum",
+      "levels": {
+        "1": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 18% for 12 seconds.",
+        "2": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 19.6% for 12 seconds.",
+        "3": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 21.2% for 12 seconds.",
+        "4": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 22.8% for 12 seconds.",
+        "5": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 24.4% for 12 seconds.",
+        "6": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 26% for 12 seconds.",
+        "7": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 27.6% for 12 seconds.",
+        "8": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 29.2% for 12 seconds.",
+        "9": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 30.8% for 12 seconds.",
+        "10": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 33% for 12 seconds.",
+        "11": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 34% for 12 seconds.",
+        "12": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 35.6% for 12 seconds.",
+        "13": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 37.2% for 12 seconds.",
+        "14": "The allied unit with the highest base ATK gains [Dark Force].\n[Dark Force]: ATK increases by 38.8% for 12 seconds."
+      },
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Eye of Wadjet",
+      "levels": {
+        "1": "Increases damage dealt by all allied units by 20% for 12 seconds.",
+        "2": "Increases damage dealt by all allied units by 21.6% for 12 seconds.",
+        "3": "Increases damage dealt by all allied units by 23.2% for 12 seconds.",
+        "4": "Increases damage dealt by all allied units by 24.8% for 12 seconds.",
+        "5": "Increases damage dealt by all allied units by 26.4% for 12 seconds.",
+        "6": "Increases damage dealt by all allied units by 28% for 12 seconds.",
+        "7": "Increases damage dealt by all allied units by 29.6% for 12 seconds.",
+        "8": "Increases damage dealt by all allied units by 31.2% for 12 seconds.",
+        "9": "Increases damage dealt by all allied units by 32.8% for 12 seconds.",
+        "10": "Increases damage dealt by all allied units by 35% for 12 seconds.",
+        "11": "Increases damage dealt by all allied units by 36% for 12 seconds.",
+        "12": "Increases damage dealt by all allied units by 37.6% for 12 seconds.",
+        "13": "Increases damage dealt by all allied units by 39.2% for 12 seconds.",
+        "14": "Increases damage dealt by all allied units by 40.8% for 12 seconds."
+      },
+      "energyCost": 3.0,
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Solar Judgment",
+      "levels": {
+        "1": "After entering battle, converts 16% of self ATK to the allied unit with the highest ATK other than self.",
+        "2": "After entering battle, converts 17% of self ATK to the allied unit with the highest ATK other than self.",
+        "3": "After entering battle, converts 18% of self ATK to the allied unit with the highest ATK other than self.",
+        "4": "After entering battle, converts 19% of self ATK to the allied unit with the highest ATK other than self.",
+        "5": "After entering battle, converts 20% of self ATK to the allied unit with the highest ATK other than self.",
+        "6": "After entering battle, converts 21% of self ATK to the allied unit with the highest ATK other than self.",
+        "7": "After entering battle, converts 22% of self ATK to the allied unit with the highest ATK other than self.",
+        "8": "After entering battle, converts 23% of self ATK to the allied unit with the highest ATK other than self.",
+        "9": "After entering battle, converts 24% of self ATK to the allied unit with the highest ATK other than self.",
+        "10": "After entering battle, converts 25% of self ATK to the allied unit with the highest ATK other than self.",
+        "11": "After entering battle, converts 26% of self ATK to the allied unit with the highest ATK other than self.",
+        "12": "After entering battle, converts 27% of self ATK to the allied unit with the highest ATK other than self.",
+        "13": "After entering battle, converts 28% of self ATK to the allied unit with the highest ATK other than self.",
+        "14": "After entering battle, converts 29% of self ATK to the allied unit with the highest ATK other than self."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Self ATK +25%, and this increase is transferred to the target unit through [Passive]."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "Units that gain [Hidden Force] additionally gain 12% ATK."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "During [Ultimate], all allied units additionally gain 15% elemental resistance penetration."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "During [Ultimate], all allied characters gain 40% normal attack speed."
+    }
+  ],
+  "remembranceId": "4006",
+  "lore": "【Netherworld Baguazhang】\nThe leader of the “Wangliang Gang,” a kung fu girl with highly distinctive twin ponytails of jade green and silver white, always wearing brown-tinted sunglasses. In this city where the strong prey on the weak, she protected many orphans with her superb kung fu and formed the “Wangliang Gang,” surviving through illegal activities in the Netherworld. She is the youngest daughter of Jiuhua-kyo’s long-established martial arts school “Yuan Bagua Sect,” and also the sole survivor of the horrific “Blood-Stained Ghost Festival.” After that day, she put on the sunglasses left by her brother, took up her father’s famous weapon, and transformed from the beloved junior sister of the school into the big sister who cares for orphans who share the same fate as her.\n【This palm strike is for my father!】",
+  "guide": "4006",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:12:00Z"
+}

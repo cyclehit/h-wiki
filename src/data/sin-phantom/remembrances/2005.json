@@ -1,0 +1,40 @@
+{
+  "id": "2005",
+  "name": "A Moment's Sleep",
+  "role": "Support",
+  "rarity": "R",
+  "image": "RememFull_2005",
+  "baseStats": {
+    "hp": 4020,
+    "atk": 395,
+    "def": 405
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10551,
+      10552,
+      10553
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 225,
+    "experienceRarity": 2
+  },
+  "passive": {
+    "1": "Increases damage dealt by all allies by 9%.",
+    "2": "Increases damage dealt by all allies by 11.5%.",
+    "3": "Increases damage dealt by all allies by 14%.",
+    "4": "Increases damage dealt by all allies by 16.5%.",
+    "5": "Increases damage dealt by all allies by 19%."
+  },
+  "lore": "The surface of the antique recliner has long since worn down, yet it knows the weight of that exhausted body better than anything.\nFor those who spend the whole night battling the bizarre and walking the edge of life and death, the greatest luxury is not money, but a deep sleep without nightmares.\nA pair of legs stretched carelessly across the footstool, and a blanket someone quietly draped over them.\nA faint scent of laundry detergent still lingers on the fabric, gently keeping out the cold and the smell of blood.\nNo one says a word to disturb this rare peace.\nBecause everyone knows that only on this old recliner can the one who always runs at the very front briefly put down every defense and become an ordinary person who can fall fast asleep from sheer exhaustion.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T11:49:00Z"
+}

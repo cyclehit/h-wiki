@@ -1,0 +1,1321 @@
+[
+  {
+    "id": 111,
+    "name": "Universal Rank-Up Chip",
+    "category": "universalRankUp",
+    "typeId": 11,
+    "rarity": 3,
+    "image": "Icon_Common_Rankup_Item",
+    "description": "A universal character rank-up material.\nA general chip shaped like an old communication card, able to store multiple class parameters. Less precise than dedicated chips, but reliable for most rank-up synchronization."
+  },
+  {
+    "id": 112,
+    "name": "Primary Rune Seal",
+    "category": "equipmentCrafting",
+    "typeId": 12,
+    "rarity": 4,
+    "image": "Icon_Equipment_Specific_Item",
+    "description": "Used to designate the main attribute when crafting Legendary Runes.\nA six-sided rune seal formed from Keystone powder and cinnabar. Each face bears a different primary pattern; when activated, the faces light in sequence and press the chosen pattern into the Rune core."
+  },
+  {
+    "id": 1011,
+    "name": "Echo Tape",
+    "category": "characterLevel",
+    "typeId": 1,
+    "rarity": 1,
+    "image": "Icon_Character_Levelup_1",
+    "description": "Provides 1000 character EXP.\nA damaged cassette containing brief combat signals left by explorers in the Netherworld. When replayed, its noise converts into usable training data."
+  },
+  {
+    "id": 1012,
+    "name": "Spirit-Signal Tape",
+    "category": "characterLevel",
+    "typeId": 1,
+    "rarity": 2,
+    "image": "Icon_Character_Levelup_2",
+    "description": "Provides 5000 character EXP.\nA spirit-signal tape compiled by Tianshu, holding several Netherworld combat logs. The spiritual frequency in its magnetic powder helps awaken practical battle memory."
+  },
+  {
+    "id": 1013,
+    "name": "Netherworld Tape",
+    "category": "characterLevel",
+    "typeId": 1,
+    "rarity": 3,
+    "image": "Icon_Character_Levelup_3",
+    "description": "Provides 20000 character EXP.\nA high-density Netherworld tape sealed through a Keystone terminal. It contains a full abnormal battlefield replay, readable only by explorers with enough tolerance."
+  },
+  {
+    "id": 1021,
+    "name": "Afterimage Remembrance Strip",
+    "category": "remembranceLevel",
+    "typeId": 7,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Levelup_1",
+    "description": "Provides 500 Remembrance EXP.\nA thin translucent strip that preserves the afterglow of an inner image. When loaded, the scene flickers like a dream about to wake."
+  },
+  {
+    "id": 1022,
+    "name": "Echo Remembrance Roll",
+    "category": "remembranceLevel",
+    "typeId": 7,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Levelup_2",
+    "description": "Provides 2000 Remembrance EXP.\nA rolled remembrance film whose surface repeats a single emotional waveform. Unfurling it lets a Remembrance catch a clearer echo from the character heart."
+  },
+  {
+    "id": 1023,
+    "name": "Trueform Remembrance Tape",
+    "category": "remembranceLevel",
+    "typeId": 7,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Levelup_3",
+    "description": "Provides 6000 Remembrance EXP.\nA tape sealing a complete sequence of inner images, capable of joining broken scenes back into one memory. A moon-blue glow leaks from its edge when activated."
+  },
+  {
+    "id": 1031,
+    "name": "Raw Cinnabar",
+    "category": "equipmentLevel",
+    "typeId": 8,
+    "rarity": 1,
+    "image": "Icon_Equipment_Levelup_1",
+    "description": "Provides 100 Rune EXP.\nUnrefined cinnabar powder that leaves faint spiritual traces on rune patterns. Often used to repair lightly unstable circuits."
+  },
+  {
+    "id": 1032,
+    "name": "Refined Cinnabar",
+    "category": "equipmentLevel",
+    "typeId": 8,
+    "rarity": 2,
+    "image": "Icon_Equipment_Levelup_2",
+    "description": "Provides 500 Rune EXP.\nCinnabar repeatedly refined in a Keystone field. When scattered over a Rune, it steadies dormant patterns and makes them glow again."
+  },
+  {
+    "id": 1033,
+    "name": "Profound Cinnabar",
+    "category": "equipmentLevel",
+    "typeId": 8,
+    "rarity": 3,
+    "image": "Icon_Equipment_Levelup_3",
+    "description": "Provides 1000 Rune EXP.\nHigh-purity cinnabar mixed with Netherworld mineral dust. It can endure intense Liangyi-Sixiang calculations without burning through high-grade Runes."
+  },
+  {
+    "id": 1041,
+    "name": "Advanced Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "MISC_Pickbox_Lv1"
+  },
+  {
+    "id": 1042,
+    "name": "Rare Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "MISC_Pickbox_Lv2"
+  },
+  {
+    "id": 1043,
+    "name": "Epic Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "MISC_Pickbox_Lv3"
+  },
+  {
+    "id": 1051,
+    "name": "Advanced Remembrance Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "MISC_Pickbox_Lv1"
+  },
+  {
+    "id": 1052,
+    "name": "Rare Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "MISC_Pickbox_Lv2"
+  },
+  {
+    "id": 1053,
+    "name": "Epic Remembrance Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "MISC_Pickbox_Lv3"
+  },
+  {
+    "id": 1061,
+    "name": "Advanced Attribute Talent Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "MISC_Pickbox_Lv1"
+  },
+  {
+    "id": 1062,
+    "name": "Rare Attribute Talent Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "MISC_Pickbox_Lv2"
+  },
+  {
+    "id": 1063,
+    "name": "Epic Attribute Talent Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "MISC_Pickbox_Lv3"
+  },
+  {
+    "id": 1081,
+    "name": "Advanced Class Training Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "MISC_Pickbox_Lv1"
+  },
+  {
+    "id": 1082,
+    "name": "Rare Class Training Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "MISC_Pickbox_Lv2"
+  },
+  {
+    "id": 1083,
+    "name": "Epic Class Training Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "MISC_Pickbox_Lv3"
+  },
+  {
+    "id": 1091,
+    "name": "Rare Runes Frag.",
+    "category": "equipmentShard",
+    "typeId": 9,
+    "rarity": 2,
+    "image": "Icon_Equipment_Shard_Rare",
+    "description": "A fragment left from crafting or dismantling rare Runes, its edge still glowing faintly. Gather enough to craft mid-grade Runes."
+  },
+  {
+    "id": 1092,
+    "name": "Epic Runes Frag.",
+    "category": "equipmentShard",
+    "typeId": 9,
+    "rarity": 3,
+    "image": "Icon_Equipment_Shard_Epic",
+    "description": "A core fragment from a broken epic Rune, retaining a more complete Liangyi-Sixiang pattern. Used to craft higher-grade Runes."
+  },
+  {
+    "id": 1093,
+    "name": "Legendary Runes Frag.",
+    "category": "equipmentShard",
+    "typeId": 9,
+    "rarity": 4,
+    "image": "Icon_Equipment_Shard_Legendary",
+    "description": "A rare fragment produced only when a legendary Rune collapses. Its light is stable as if pinned by a Keystone, suitable for legendary Rune core calculations."
+  },
+  {
+    "id": 9001,
+    "name": "Remembrance Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Battle_Pass_Remem_Pickbox"
+  },
+  {
+    "id": 9002,
+    "name": "Selectable Permanent Memory",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Battle_Pass_Remem_Pickbox",
+    "description": "Can select one Permanent Memory"
+  },
+  {
+    "id": 9250,
+    "name": "Destined Pact",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Fate_Pick_Char",
+    "description": "Spend 33 Red Threads of Fate in [Shop → Fate Pavilion → Thread Exchange] to obtain this item. Use this item to choose 1 of 22 available characters."
+  },
+  {
+    "id": 9251,
+    "name": "Destined Memory",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Fate_Pick_Remem_4001",
+    "description": "Spend 24 Red Threads of Fate in [Shop → Fate Pavilion → Thread Exchange] to obtain this item. Use this item to choose 1 of 22 available Memories."
+  },
+  {
+    "id": 10411,
+    "name": "Tank ID Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Tank_1",
+    "description": "A rank-up chip as thin as a talisman slip, sealed with baseline sync data for the Tank role. Once set into a terminal, it steadies an explorer's rank-up signal."
+  },
+  {
+    "id": 10412,
+    "name": "Tank Logic Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Tank_2",
+    "description": "A denser rank-up chip loaded with advanced parameters for the Tank class. It helps realign the body with Netherworld data flow."
+  },
+  {
+    "id": 10413,
+    "name": "Tank Core Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Tank_3",
+    "description": "A core-grade rank-up chip etched with talisman-like traces. When activated, it compresses the Tank class potential into a stable breakthrough."
+  },
+  {
+    "id": 10421,
+    "name": "Fighter ID Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Warrior_1",
+    "description": "A rank-up chip as thin as a talisman slip, sealed with baseline sync data for the Fighter role. Once set into a terminal, it steadies an explorer's rank-up signal."
+  },
+  {
+    "id": 10422,
+    "name": "Fighter Logic Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Warrior_2",
+    "description": "A denser rank-up chip loaded with advanced parameters for the Fighter class. It helps realign the body with Netherworld data flow."
+  },
+  {
+    "id": 10423,
+    "name": "Fighter Core Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Warrior_3",
+    "description": "A core-grade rank-up chip etched with talisman-like traces. When activated, it compresses the Fighter class potential into a stable breakthrough."
+  },
+  {
+    "id": 10431,
+    "name": "Striker ID Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Attacker_1",
+    "description": "A rank-up chip as thin as a talisman slip, sealed with baseline sync data for the Striker role. Once set into a terminal, it steadies an explorer's rank-up signal."
+  },
+  {
+    "id": 10432,
+    "name": "Striker Logic Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Attacker_2",
+    "description": "A denser rank-up chip loaded with advanced parameters for the Striker class. It helps realign the body with Netherworld data flow."
+  },
+  {
+    "id": 10433,
+    "name": "Striker Core Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Attacker_3",
+    "description": "A core-grade rank-up chip etched with talisman-like traces. When activated, it compresses the Striker class potential into a stable breakthrough."
+  },
+  {
+    "id": 10441,
+    "name": "Destroyer ID Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Destroyer_1",
+    "description": "A rank-up chip as thin as a talisman slip, sealed with baseline sync data for the Destroyer role. Once set into a terminal, it steadies an explorer's rank-up signal."
+  },
+  {
+    "id": 10442,
+    "name": "Destroyer Logic Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Destroyer_2",
+    "description": "A denser rank-up chip loaded with advanced parameters for the Destroyer class. It helps realign the body with Netherworld data flow."
+  },
+  {
+    "id": 10443,
+    "name": "Destroyer Core Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Destroyer_3",
+    "description": "A core-grade rank-up chip etched with talisman-like traces. When activated, it compresses the Destroyer class potential into a stable breakthrough."
+  },
+  {
+    "id": 10451,
+    "name": "Support ID Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Supporter_1",
+    "description": "A rank-up chip as thin as a talisman slip, sealed with baseline sync data for the Support role. Once set into a terminal, it steadies an explorer's rank-up signal."
+  },
+  {
+    "id": 10452,
+    "name": "Support Logic Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Supporter_2",
+    "description": "A denser rank-up chip loaded with advanced parameters for the Support class. It helps realign the body with Netherworld data flow."
+  },
+  {
+    "id": 10453,
+    "name": "Support Core Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Supporter_3",
+    "description": "A core-grade rank-up chip etched with talisman-like traces. When activated, it compresses the Support class potential into a stable breakthrough."
+  },
+  {
+    "id": 10461,
+    "name": "Disruptor ID Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Disruptor_1",
+    "description": "A rank-up chip as thin as a talisman slip, sealed with baseline sync data for the Disruptor role. Once set into a terminal, it steadies an explorer's rank-up signal."
+  },
+  {
+    "id": 10462,
+    "name": "Disruptor Logic Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Disruptor_2",
+    "description": "A denser rank-up chip loaded with advanced parameters for the Disruptor class. It helps realign the body with Netherworld data flow."
+  },
+  {
+    "id": 10463,
+    "name": "Disruptor Core Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Disruptor_3",
+    "description": "A core-grade rank-up chip etched with talisman-like traces. When activated, it compresses the Disruptor class potential into a stable breakthrough."
+  },
+  {
+    "id": 10471,
+    "name": "Healer ID Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Healer_1",
+    "description": "A rank-up chip as thin as a talisman slip, sealed with baseline sync data for the Healer role. Once set into a terminal, it steadies an explorer's rank-up signal."
+  },
+  {
+    "id": 10472,
+    "name": "Healer Logic Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Healer_2",
+    "description": "A denser rank-up chip loaded with advanced parameters for the Healer class. It helps realign the body with Netherworld data flow."
+  },
+  {
+    "id": 10473,
+    "name": "Healer Core Chip",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Healer_3",
+    "description": "A core-grade rank-up chip etched with talisman-like traces. When activated, it compresses the Healer class potential into a stable breakthrough."
+  },
+  {
+    "id": 10511,
+    "name": "Tank Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Tank_1",
+    "description": "A chip that emits soft light seals the memory fragments of the Tank and can awaken the sleeping power of the Tank."
+  },
+  {
+    "id": 10512,
+    "name": "Tank Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Tank_2",
+    "description": "A round crystal disk, with the image of the Tank appearing inside, which can summon the Tank soul when activated."
+  },
+  {
+    "id": 10513,
+    "name": "Tank Remembrance Insert",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Tank_3",
+    "description": "A thin insert for Remembrance terminals, holding the clearest inner-image afterglow of the Tank class. When activated, broken scenes reconnect into a complete track."
+  },
+  {
+    "id": 10521,
+    "name": "Fighter Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Warrior_1",
+    "description": "A burning-hot chip seals the battle memory of the Fighter and can ignite the holder's fighting spirit."
+  },
+  {
+    "id": 10522,
+    "name": "Fighter Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Warrior_2",
+    "description": "A crystal disk that flashes red light contains the heroic deeds of the Fighter, giving it destructive power."
+  },
+  {
+    "id": 10523,
+    "name": "Fighter Remembrance Insert",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Warrior_3",
+    "description": "A thin insert for Remembrance terminals, holding the clearest inner-image afterglow of the Fighter class. When activated, broken scenes reconnect into a complete track."
+  },
+  {
+    "id": 10531,
+    "name": "Striker Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Attacker_1",
+    "description": "A light chip hides the sneak memory of the Striker, allowing the holder to follow him wherever he goes."
+  },
+  {
+    "id": 10532,
+    "name": "Striker Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Attacker_2",
+    "description": "A crystal disk with flashing dark light seals the Striker's agility and gives him the ability to kill enemies silently."
+  },
+  {
+    "id": 10533,
+    "name": "Striker Remembrance Insert",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Attacker_3",
+    "description": "A thin insert for Remembrance terminals, holding the clearest inner-image afterglow of the Striker class. When activated, broken scenes reconnect into a complete track."
+  },
+  {
+    "id": 10541,
+    "name": "Destroyer Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Destroyer_1",
+    "description": "A chip that emits dark red light seals the cruel memories of the Destroyer. When activated, it can release a devastating impact, making the holder a disaster on the battlefield."
+  },
+  {
+    "id": 10542,
+    "name": "Destroyer Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Destroyer_2",
+    "description": "A crystal disk with a surface full of cracks, and the phantom of the Destroyer appears inside. When activated, it can summon the power to destroy the world and devour all life."
+  },
+  {
+    "id": 10543,
+    "name": "Destroyer Remembrance Insert",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Destroyer_3",
+    "description": "A thin insert for Remembrance terminals, holding the clearest inner-image afterglow of the Destroyer class. When activated, broken scenes reconnect into a complete track."
+  },
+  {
+    "id": 10551,
+    "name": "Support Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Supporter_1",
+    "description": "A warm chip seals the Support's care and can bring hope to allies."
+  },
+  {
+    "id": 10552,
+    "name": "Support Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Supporter_2",
+    "description": "A crystal disc that emits soft light and contains the Support's blessing, which can boost the morale of the team."
+  },
+  {
+    "id": 10553,
+    "name": "Support Remembrance Insert",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Supporter_3",
+    "description": "A thin insert for Remembrance terminals, holding the clearest inner-image afterglow of the Support class. When activated, broken scenes reconnect into a complete track."
+  },
+  {
+    "id": 10561,
+    "name": "Disruptor Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Disruptor_1",
+    "description": "A chaotic chip seals the tricks of the Disruptor and can confuse the enemy."
+  },
+  {
+    "id": 10562,
+    "name": "Disruptor Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Disruptor_2",
+    "description": "A crystal disk with flickering light contains the illusion of the Disruptor, which can create chaos on the battlefield."
+  },
+  {
+    "id": 10563,
+    "name": "Disruptor Remembrance Insert",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Disruptor_3",
+    "description": "A thin insert for Remembrance terminals, holding the clearest inner-image afterglow of the Disruptor class. When activated, broken scenes reconnect into a complete track."
+  },
+  {
+    "id": 10571,
+    "name": "Healer Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Healer_1",
+    "description": "A warm chip seals the memory of the Healer and can relieve pain."
+  },
+  {
+    "id": 10572,
+    "name": "Healer Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Healer_2",
+    "description": "A crystal disc that exudes the breath of life contains the secret method of the Healer, which can repair wounds."
+  },
+  {
+    "id": 10573,
+    "name": "Healer Remembrance Insert",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Healer_3",
+    "description": "A thin insert for Remembrance terminals, holding the clearest inner-image afterglow of the Healer class. When activated, broken scenes reconnect into a complete track."
+  },
+  {
+    "id": 10611,
+    "name": "Wind Glimmer Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Wind_1",
+    "description": "A newly condensed Wind orb with clear wind-current flowing inside. It opens the first meridian circuit for talents of the matching element."
+  },
+  {
+    "id": 10612,
+    "name": "Wind Condensed Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Wind_2",
+    "description": "A stabilized Wind orb whose surface reveals faint patterns with each pulse. It condenses scattered talent energy into a usable form."
+  },
+  {
+    "id": 10613,
+    "name": "Wind Profound Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Wind_3",
+    "description": "A high-purity Wind orb with light fixed at its core as if anchored by a Keystone. Only seasoned explorers can bear its surge into talent circuits."
+  },
+  {
+    "id": 10621,
+    "name": "Fire Glimmer Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Fire_1",
+    "description": "A newly condensed Fire orb with burning fireglow flowing inside. It opens the first meridian circuit for talents of the matching element."
+  },
+  {
+    "id": 10622,
+    "name": "Fire Condensed Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Fire_2",
+    "description": "A stabilized Fire orb whose surface reveals faint patterns with each pulse. It condenses scattered talent energy into a usable form."
+  },
+  {
+    "id": 10623,
+    "name": "Fire Profound Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Fire_3",
+    "description": "A high-purity Fire orb with light fixed at its core as if anchored by a Keystone. Only seasoned explorers can bear its surge into talent circuits."
+  },
+  {
+    "id": 10631,
+    "name": "Ice Glimmer Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Ice_1",
+    "description": "A newly condensed Ice orb with deep chilling tide-light flowing inside. It opens the first meridian circuit for talents of the matching element."
+  },
+  {
+    "id": 10632,
+    "name": "Ice Condensed Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Ice_2",
+    "description": "A stabilized Ice orb whose surface reveals faint patterns with each pulse. It condenses scattered talent energy into a usable form."
+  },
+  {
+    "id": 10633,
+    "name": "Ice Profound Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Ice_3",
+    "description": "A high-purity Ice orb with light fixed at its core as if anchored by a Keystone. Only seasoned explorers can bear its surge into talent circuits."
+  },
+  {
+    "id": 10641,
+    "name": "Dark Glimmer Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Dark_1",
+    "description": "A newly condensed Dark orb with dim shadow-current flowing inside. It opens the first meridian circuit for talents of the matching element."
+  },
+  {
+    "id": 10642,
+    "name": "Dark Condensed Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Dark_2",
+    "description": "A stabilized Dark orb whose surface reveals faint patterns with each pulse. It condenses scattered talent energy into a usable form."
+  },
+  {
+    "id": 10643,
+    "name": "Dark Profound Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Dark_3",
+    "description": "A high-purity Dark orb with light fixed at its core as if anchored by a Keystone. Only seasoned explorers can bear its surge into talent circuits."
+  },
+  {
+    "id": 10651,
+    "name": "Light Glimmer Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Light_1",
+    "description": "A newly condensed Light orb with pure solar radiance flowing inside. It opens the first meridian circuit for talents of the matching element."
+  },
+  {
+    "id": 10652,
+    "name": "Light Condensed Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Light_2",
+    "description": "A stabilized Light orb whose surface reveals faint patterns with each pulse. It condenses scattered talent energy into a usable form."
+  },
+  {
+    "id": 10653,
+    "name": "Light Profound Orb",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Light_3",
+    "description": "A high-purity Light orb with light fixed at its core as if anchored by a Keystone. Only seasoned explorers can bear its surge into talent circuits."
+  },
+  {
+    "id": 10804,
+    "name": "Xuanyang Thrusting Machine",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 4,
+    "image": "Icon_Train_Common_Legendary",
+    "description": "An automatic thrusting device that repeatedly drives into the body, continuously infusing it with pure yang energy."
+  },
+  {
+    "id": 10811,
+    "name": "Charm-Sealing Ball Gag",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Tank_1",
+    "description": "A device used to fill the mouth, effectively sealing the voice while increasing oral wetness and shame."
+  },
+  {
+    "id": 10812,
+    "name": "Enslaving Collar",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Tank_2",
+    "description": "A collar worn around the neck that marks the wearer as subordinate, evoking a sense of domination and shame."
+  },
+  {
+    "id": 10813,
+    "name": "Limb Charm Restraints",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Tank_3",
+    "description": "Restraints used to secure the limbs, limiting movement and leaving the body unable to resist pleasure."
+  },
+  {
+    "id": 10821,
+    "name": "Xuanyang Phallic Root",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Warrior_1",
+    "description": "A substitute tool for penetration, suitable for infusing xuanyang energy and assisting dual cultivation."
+  },
+  {
+    "id": 10822,
+    "name": "Nether-Cavity Vibrating Rod",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Warrior_2",
+    "description": "A rod that vibrates against sensitive inner points, guiding pleasure and demonic energy through the body."
+  },
+  {
+    "id": 10823,
+    "name": "Yin-Suction Charm Device",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Warrior_3",
+    "description": "A suction device for the clitoris; continuous use can make the user tremble and lose focus from intense stimulation."
+  },
+  {
+    "id": 10831,
+    "name": "Charm Wax Tears",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Attacker_1",
+    "description": "A tool for wax play; hot wax falling onto the skin brings a searing stimulus."
+  },
+  {
+    "id": 10832,
+    "name": "Nipple Charm Clamps",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Attacker_2",
+    "description": "Clamps used on the nipples, applying constant pressure to keep them sensitive and heated."
+  },
+  {
+    "id": 10833,
+    "name": "Petal Lock Clamps",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Attacker_3",
+    "description": "Clamps used on the labia, forcing the private area open and increasing the feeling of exposure and wetness."
+  },
+  {
+    "id": 10841,
+    "name": "Charm-Flesh Training Whip",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Destroyer_1",
+    "description": "A whip for striking the body, leaving red marks on the skin and blending pain with pleasure."
+  },
+  {
+    "id": 10842,
+    "name": "Spirit Wrist Locks",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Destroyer_2",
+    "description": "A device used to restrain the wrists, limiting both hands and intensifying the feeling of being controlled."
+  },
+  {
+    "id": 10843,
+    "name": "Cavity-Straddling Wooden Horse",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Destroyer_3",
+    "description": "A device made to be straddled, creating pressure and friction against the private area."
+  },
+  {
+    "id": 10851,
+    "name": "Clitoral Vibration Bead",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Supporter_1",
+    "description": "A small device placed on the clitoris to vibrate, delivering dense and continuous stimulation."
+  },
+  {
+    "id": 10852,
+    "name": "Nipple Spirit Sucker",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Supporter_2",
+    "description": "A suction device attached to the nipples, keeping them raised through continuous suction."
+  },
+  {
+    "id": 10853,
+    "name": "Charm Fragrance Spray",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Supporter_3",
+    "description": "A spray that quickly heats the body after application, heightening overall sensitivity."
+  },
+  {
+    "id": 10861,
+    "name": "Xuanyang Anal Plug",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Disruptor_1",
+    "description": "A tool inserted into the rear, bringing a sensation of fullness, pressure, and pleasure."
+  },
+  {
+    "id": 10862,
+    "name": "Charm-Binding Rope",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Disruptor_2",
+    "description": "Rope used to bind the body, fixing it into various poses."
+  },
+  {
+    "id": 10863,
+    "name": "Nether Anal Infusion Device",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Disruptor_3",
+    "description": "A device that infuses liquid into the rear, where the feeling of fullness brings intense shame and stimulation."
+  },
+  {
+    "id": 10871,
+    "name": "Solo Charm Rod",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Healer_1",
+    "description": "A vibrating rod suited for solo use, made to stimulate sensitive inner points."
+  },
+  {
+    "id": 10872,
+    "name": "Cavity-Teasing Feather Quill",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Healer_2",
+    "description": "A feather tool used to lightly tease the body, bringing subtle yet unbearable ticklish pleasure."
+  },
+  {
+    "id": 10873,
+    "name": "Vibrating Nipple Restraint Clamps",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Healer_3",
+    "description": "Nipple clamps combining pressure and vibration, making the nipples heat and swell under continuous stimulation."
+  },
+  {
+    "id": 107301,
+    "name": "Chilling Aura",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_1",
+    "description": "A chilling aura sealed in a talisman-thin film, like cold mist seeping from the depths of the Netherworld. Drawing near numbs the fingertips, making it useful for stabilizing yin-aligned talent circuits."
+  },
+  {
+    "id": 107302,
+    "name": "Xuanstone Ore",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_2",
+    "description": "A heavy dark stone flake marked with natural stabilizing patterns. Once ground down, it serves as a pressure-bearing core for talent circuits."
+  },
+  {
+    "id": 107303,
+    "name": "Demon Crystal Eye",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_3",
+    "description": "A crystal eye holding a faint sorcerous glow, with sigil-like lines turning slowly within. When fed into the talent system, it amplifies perception and curse-energy conduction."
+  },
+  {
+    "id": 107304,
+    "name": "Black-White Demon Cloth",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_4",
+    "description": "A demon cloth woven in alternating black and white, turning by itself in Netherworld currents. It is used to calibrate the boundary between life and death within a talent."
+  },
+  {
+    "id": 107401,
+    "name": "Xuanyang Essence Orb",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 4,
+    "image": "Icon_Talent_Rankup_Special",
+    "description": "An essence orb condensed from Xuanyang source qi, with a tiny undying sun burning at its core. It neutralizes Netherworld yin corrosion and supports stronger talent breakthroughs."
+  },
+  {
+    "id": 107402,
+    "name": "Liejin Stone Slab",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_1",
+    "description": "A slab fragment broken from Liejin Tiger, its edges still shining like torn metal. As an advanced talent material, it compresses feral power into stable attack circuits."
+  },
+  {
+    "id": 107403,
+    "name": "Demon Command Token",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_2",
+    "description": "A demon token held by the Hundred-Tale Bride, covered in marriage-contract-like curses. It compels lingering demon thoughts to obey, guiding advanced talent sorcery."
+  },
+  {
+    "id": 107404,
+    "name": "Hundred-Leg Face Shell",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_3",
+    "description": "A face shell shed from the Centipede King mask-like carapace. Its inner lines branch like countless legs, dispersing impact through advanced talent channels."
+  },
+  {
+    "id": 107405,
+    "name": "Demon-Subduing Bell",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_4",
+    "description": "A small bell Yanshi used to subdue corpse puppets. It makes no audible sound, yet briefly stills Netherworld miasma, serving as a soul-stabilizing medium."
+  },
+  {
+    "id": 1103001,
+    "name": "Vivian Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3001",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103002,
+    "name": "Nini Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3002",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103003,
+    "name": "Meira Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3003",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103004,
+    "name": "Seris Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3004",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103005,
+    "name": "Kalavinka Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3005",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103006,
+    "name": "Leina Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3006",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103007,
+    "name": "Lucira Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3007",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103008,
+    "name": "Nyara Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3008",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104001,
+    "name": "Ling Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4001",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104002,
+    "name": "Mokuren Mitsumune Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4002",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104003,
+    "name": "Asano Akane Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4003",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104004,
+    "name": "Cao Yanshi Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4004",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104005,
+    "name": "Roxy Valentine Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4005",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104006,
+    "name": "Yuan Jade Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4006",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104007,
+    "name": "Cool Breeze Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4007",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104008,
+    "name": "Blue Lament Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4008",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104009,
+    "name": "Verena Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4009",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104010,
+    "name": "Sylvia Cross Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4010",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104011,
+    "name": "Ruka Soyogi Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4011",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104012,
+    "name": "Roka Zuikoin Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4012",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104013,
+    "name": "Kira Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4013",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104014,
+    "name": "Zhoga Lhamo Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4014",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104015,
+    "name": "Yip Tsz Ning Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4015",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104016,
+    "name": "Ching Li Xuanmai Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4016",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104021,
+    "name": "Aroya's Meridian Sigil",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4021",
+    "description": "Used to unlock Aroya's Constellations."
+  },
+  {
+    "id": 1104022,
+    "name": "Ling Si Meridian Mark",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4022",
+    "description": "A circular mark that exists between tangible stone and metal and a higher-dimensional stream of information. At its core, a small flame from the Netherworld slowly turns, radiating an aura of unbreakable causality.\n\nThis is the projection of this Explorer's fate, forcibly anchored by your Xuanyang Bloodline within Jiuhua-kyo's intricate network of spiritual meridians. Absorbing this mark into their body channels vast, pure primordial energy into their sealed spiritual gates, advancing their Meridian rank and fully unleashing their rare, innate combat potential."
+  },
+  {
+    "id": 1105001,
+    "name": "Fan Hongxiao's Meridian Sigil",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_5001",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1105002,
+    "name": "Xie Jingshu's Meridian Sigil",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_5002",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1105003,
+    "name": "Lillian's Meridian Sigil",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "icon_Character_Awaken_5003",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1105004,
+    "name": "Vanessa's Meridian Sigil",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "icon_Character_Awaken_5004",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  }
+]

@@ -1,0 +1,936 @@
+{
+  "id": "4022",
+  "name": "Ling Si",
+  "element": "Ice",
+  "faction": "None",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "CharIcon_4022",
+  "baseStats": {
+    "min": {
+      "hp": 6720,
+      "atk": 720,
+      "def": 650,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 6720,
+      "atk": 927,
+      "def": 650,
+      "energyRecovery": 0.25,
+      "critRate": 19.2,
+      "critDamage": 88.4,
+      "iceDamage": 14.4,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Ice Damage",
+          "unit": "%",
+          "value": 2.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 2
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 2
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 5
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 8
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Ice Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 8
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 12.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        },
+        {
+          "id": 107405,
+          "name": "Demon-Subduing Bell",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 14.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 12
+        },
+        {
+          "id": 107405,
+          "name": "Demon-Subduing Bell",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Ice Damage",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 12
+        },
+        {
+          "id": 107405,
+          "name": "Demon-Subduing Bell",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        },
+        {
+          "id": 107405,
+          "name": "Demon-Subduing Bell",
+          "quantity": 2
+        },
+        {
+          "id": 107401,
+          "name": "Xuanyang Essence Orb",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 19.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        },
+        {
+          "id": 107405,
+          "name": "Demon-Subduing Bell",
+          "quantity": 3
+        },
+        {
+          "id": 107401,
+          "name": "Xuanyang Essence Orb",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10461,
+      10462,
+      10463
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107304,
+      107401,
+      107405
+    ],
+    "training": [
+      10804,
+      10861,
+      10862,
+      10863
+    ],
+    "awakening": [
+      1104022
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 416
+  },
+  "talents": {
+    "basic": {
+      "name": "Dust-Sweeping Banner",
+      "levels": {
+        "1": "Deals Ice Normal Attack damage equal to 50% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 75% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "2": "Deals Ice Normal Attack damage equal to 55.5% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 83.3% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "3": "Deals Ice Normal Attack damage equal to 61% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 91.6% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "4": "Deals Ice Normal Attack damage equal to 66.5% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 99.9% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "5": "Deals Ice Normal Attack damage equal to 72% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 108.2% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "6": "Deals Ice Normal Attack damage equal to 77.5% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 116.5% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "7": "Deals Ice Normal Attack damage equal to 83% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 124.8% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "8": "Deals Ice Normal Attack damage equal to 88.5% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 133.1% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "9": "Deals Ice Normal Attack damage equal to 94% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 141.4% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "10": "Deals Ice Normal Attack damage equal to 100% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 150% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "11": "Deals Ice Normal Attack damage equal to 105% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 158% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "12": "Deals Ice Normal Attack damage equal to 110.5% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 166.3% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "13": "Deals Ice Normal Attack damage equal to 116% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 174.6% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner].",
+        "14": "Deals Ice Normal Attack damage equal to 121.5% of ATK to one enemy. After every 2 Normal Attacks, the next Normal Attack is replaced with the Enhanced Normal Attack [Soul-Guiding Sweep].\n\nEnhanced Normal Attack [Soul-Guiding Sweep]: Deals Ice Follow-up Attack DMG equal to 182.9% of ATK to one enemy, then reverts to the Normal Attack [Dust-Sweeping Banner]."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Talisman of the Nether Path",
+      "levels": {
+        "1": "Deals Ice Follow-up Attack DMG equal to 100% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 10% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "2": "Deals Ice Follow-up Attack DMG equal to 111.1% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 11.1% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "3": "Deals Ice Follow-up Attack DMG equal to 122.2% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 12.2% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "4": "Deals Ice Follow-up Attack DMG equal to 133.3% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 13.3% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "5": "Deals Ice Follow-up Attack DMG equal to 144.4% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 14.4% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "6": "Deals Ice Follow-up Attack DMG equal to 155.5% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 15.5% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "7": "Deals Ice Follow-up Attack DMG equal to 166.6% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 16.6% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "8": "Deals Ice Follow-up Attack DMG equal to 177.7% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 17.7% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "9": "Deals Ice Follow-up Attack DMG equal to 188.8% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 18.8% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "10": "Deals Ice Follow-up Attack DMG equal to 200% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 20% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "11": "Deals Ice Follow-up Attack DMG equal to 211% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 21% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "12": "Deals Ice Follow-up Attack DMG equal to 222.1% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 22.1% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "13": "Deals Ice Follow-up Attack DMG equal to 233.2% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 23.2% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again.",
+        "14": "Deals Ice Follow-up Attack DMG equal to 244.3% of ATK to one enemy and applies [Abyssal Mark], increasing Ice damage taken by 24.3% for 8s. Reapplication refreshes its duration. If the target's Follow-up Attack DMG taken increase is already at least 20% before this damage resolves, deals one additional instance of Ice Follow-up Attack DMG with the same multiplier to the same target after 1.05s. This additional attack cannot trigger this effect again."
+      },
+      "cooldown": 6.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Homecoming of Myriad Souls",
+      "levels": {
+        "1": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 5%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 100% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "2": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 5.5%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 111.1% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "3": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 6%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 122.2% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "4": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 6.5%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 133.3% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "5": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 7%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 144.4% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "6": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 7.5%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 155.5% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "7": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 8%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 166.6% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "8": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 8.5%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 177.7% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "9": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 9%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 188.8% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "10": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 10%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 200% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "11": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 10%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 211% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "12": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 10.5%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 222.1% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "13": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 11%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 233.2% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies.",
+        "14": "Applies 4 stacks of [Worlds Apart] to all enemies. Each stack reduces healing received by 11.5%, up to 9 stacks. Loses 1 stack every second; adding stacks does not reset the decay timer. Consumes all [Soul-Guiding Talisman] stacks. For each stack consumed, deals Ice Follow-up Attack DMG equal to 244.3% of ATK to one random enemy and applies 1 stack of [Worlds Apart] to that target. The first hit has 0% additional DEF penetration; each subsequent hit gains another 10 percentage points, up to 80%. The first hit on a given target uses the full damage multiplier. Each repeat hit on that target reduces the multiplier by 20% of the original multiplier, down to a minimum of 40% of the original. Can still be used without [Soul-Guiding Talisman] stacks, in which case it only applies 4 stacks of [Worlds Apart] to all enemies."
+      },
+      "energyCost": 6.0,
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Gathering Lost Souls",
+      "levels": {
+        "1": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 2.5%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "2": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 2.7%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "3": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 3%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "4": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 3.3%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "5": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 3.6%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "6": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 3.8%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "7": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 4.1%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "8": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 4.4%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "9": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 4.7%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "10": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 5%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "11": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 5.2%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "12": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 5.5%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "13": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 5.8%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second.",
+        "14": "When an allied unit deals Follow-up Attack DMG, Ling Si gains 1 stack of [Soul-Guiding Talisman], up to 9 stacks. These stacks last until consumed by her Ultimate. Can gain at most 1 stack per second, with a team-wide shared cooldown. Ling Si cannot gain [Soul-Guiding Talisman] stacks while casting her Ultimate. Enemies hit by Follow-up Attacks gain 1 stack of [Soul Trace]. Each stack increases Follow-up Attack DMG taken by 6.1%, up to 9 stacks, lasting 6s. Reapplication refreshes the duration of all stacks. Each enemy can gain at most 1 stack per second."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Demon-Subduing Bell",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Gains 5 stacks of [Soul-Guiding Talisman] upon entering battle. Reduces the team-wide shared cooldown for gaining [Soul-Guiding Talisman] stacks to 0.5s."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "Immediately gains 1 stack of [Soul-Guiding Talisman] when her Ultimate ends normally. When an allied unit deals Follow-up Attack DMG, if Ling Si already has 9 stacks of [Soul-Guiding Talisman], she gains 1 stack of [Lingering Wish], up to 3 stacks, at most once per second. Casting the Ultimate consumes all [Lingering Wish] stacks. Each stack consumed increases Ice resistance penetration for that Ultimate by 10%."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "Increases Skill and Normal Attack levels by 4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "Restores 1 Energy when the Ultimate animation begins. If this cast consumes 9 stacks of [Soul-Guiding Talisman], restores 1 additional Energy. When the additional Follow-up Attack from [Talisman of the Nether Path] hits, it also applies [Soul Seal] to the target, increasing damage taken by 20%, and applies a control effect that prevents the use of Skills and Ultimates. The two effects are checked independently. Both last 3s and do not stack; reapplication refreshes each effect's own duration."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "Increases Ultimate and Passive levels by 4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "After the Ultimate begins, applies 1 stack of [Soul Rift] to all enemies every 0.5s, 4 times in total, with the first application at 0.5s. [Soul Rift]: Each stack reduces CRIT resistance by 8% for 1s, up to 4 stacks. Reapplication refreshes the duration of all stacks. Repeated Ultimate hits on the same target no longer reduce the damage multiplier."
+    }
+  ],
+  "remembranceId": "4022",
+  "lore": "Ling Si is a shaman who specializes in maintaining the soul paths, capable of perceiving the routes taken by departed spirits as they travel between the mortal realm and the Netherworld. Whenever a soul path becomes fractured or misaligned due to anomalies, miasma, or external interference, she heads out to repair it and point the lost souls back in the right direction. She always carries a talisman-staff with her, which can temporarily anchor, connect, or redraw soul paths.",
+  "guide": "4022",
+  "releaseOrder": 14,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:27:00Z"
+}

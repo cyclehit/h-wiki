@@ -1,0 +1,851 @@
+{
+  "id": "3007",
+  "name": "Lucira",
+  "element": "Wind",
+  "faction": "Jiuhua Detective Agency",
+  "role": "Fighter",
+  "rarity": "R",
+  "image": "CharIcon_3007",
+  "baseStats": {
+    "min": {
+      "hp": 5600,
+      "atk": 510,
+      "def": 535,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 6585,
+      "atk": 534,
+      "def": 646,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "windDamage": 12.8,
+      "damage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 22,
+          "name": "Wind Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 3
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 22,
+          "name": "Wind Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 8
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 13,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        },
+        {
+          "id": 22,
+          "name": "Wind Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Black-White Demon Cloth",
+          "quantity": 15
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 2
+        }
+      ],
+      "gold": 128000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10421,
+      10422,
+      10423
+    ],
+    "talents": [
+      10611,
+      10612,
+      10613,
+      107304,
+      107402
+    ],
+    "training": [
+      10804,
+      10821,
+      10822,
+      10823
+    ],
+    "awakening": [
+      1103007
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 312
+  },
+  "talents": {
+    "basic": {
+      "name": "Blade of the Trickster",
+      "levels": {
+        "1": "Deals Wind damage equal to 55% of ATK to the targeted enemy.",
+        "2": "Deals Wind damage equal to 60% of ATK to the targeted enemy.",
+        "3": "Deals Wind damage equal to 65% of ATK to the targeted enemy.",
+        "4": "Deals Wind damage equal to 70% of ATK to the targeted enemy.",
+        "5": "Deals Wind damage equal to 75% of ATK to the targeted enemy.",
+        "6": "Deals Wind damage equal to 80% of ATK to the targeted enemy.",
+        "7": "Deals Wind damage equal to 85% of ATK to the targeted enemy.",
+        "8": "Deals Wind damage equal to 90% of ATK to the targeted enemy.",
+        "9": "Deals Wind damage equal to 95% of ATK to the targeted enemy.",
+        "10": "Deals Wind damage equal to 100% of ATK to the targeted enemy.",
+        "11": "Deals Wind damage equal to 105% of ATK to the targeted enemy.",
+        "12": "Deals Wind damage equal to 110% of ATK to the targeted enemy.",
+        "13": "Deals Wind damage equal to 115% of ATK to the targeted enemy.",
+        "14": "Deals Wind damage equal to 120% of ATK to the targeted enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Vengeance Blade",
+      "levels": {
+        "1": "Strikes enemy units 3 times, dealing total Wind damage equal to 90% of ATK.",
+        "2": "Strikes enemy units 3 times, dealing total Wind damage equal to 100% of ATK.",
+        "3": "Strikes enemy units 3 times, dealing total Wind damage equal to 110% of ATK.",
+        "4": "Strikes enemy units 3 times, dealing total Wind damage equal to 120% of ATK.",
+        "5": "Strikes enemy units 3 times, dealing total Wind damage equal to 130% of ATK.",
+        "6": "Strikes enemy units 3 times, dealing total Wind damage equal to 140% of ATK.",
+        "7": "Strikes enemy units 3 times, dealing total Wind damage equal to 150% of ATK.",
+        "8": "Strikes enemy units 3 times, dealing total Wind damage equal to 160% of ATK.",
+        "9": "Strikes enemy units 3 times, dealing total Wind damage equal to 170% of ATK.",
+        "10": "Strikes enemy units 3 times, dealing total Wind damage equal to 180% of ATK.",
+        "11": "Strikes enemy units 3 times, dealing total Wind damage equal to 190% of ATK.",
+        "12": "Strikes enemy units 3 times, dealing total Wind damage equal to 200% of ATK.",
+        "13": "Strikes enemy units 3 times, dealing total Wind damage equal to 210% of ATK.",
+        "14": "Strikes enemy units 3 times, dealing total Wind damage equal to 220% of ATK."
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Wrath of Destruction",
+      "levels": {
+        "1": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 100% of ATK. During this time, damage taken by self is reduced by 15%.",
+        "2": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 111.1% of ATK. During this time, damage taken by self is reduced by 16.6%.",
+        "3": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 122.2% of ATK. During this time, damage taken by self is reduced by 18.2%.",
+        "4": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 133.3% of ATK. During this time, damage taken by self is reduced by 19.8%.",
+        "5": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 144.4% of ATK. During this time, damage taken by self is reduced by 21.4%.",
+        "6": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 155.5% of ATK. During this time, damage taken by self is reduced by 23%.",
+        "7": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 166.6% of ATK. During this time, damage taken by self is reduced by 24.6%.",
+        "8": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 177.7% of ATK. During this time, damage taken by self is reduced by 26.2%.",
+        "9": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 188.8% of ATK. During this time, damage taken by self is reduced by 27.8%.",
+        "10": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 200% of ATK. During this time, damage taken by self is reduced by 30%.",
+        "11": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 211% of ATK. During this time, damage taken by self is reduced by 31%.",
+        "12": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 222.1% of ATK. During this time, damage taken by self is reduced by 32.6%.",
+        "13": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 233.2% of ATK. During this time, damage taken by self is reduced by 34.2%.",
+        "14": "Continuously strikes enemy units within 2 meters around self 8 times, dealing total Wind damage equal to 244.3% of ATK. During this time, damage taken by self is reduced by 35.8%."
+      },
+      "energyCost": 3.0,
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Deep-Seated Vendetta",
+      "levels": {
+        "1": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 8% for 8 seconds.",
+        "2": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 8.7% for 8 seconds.",
+        "3": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 9.4% for 8 seconds.",
+        "4": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 10.1% for 8 seconds.",
+        "5": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 10.8% for 8 seconds.",
+        "6": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 11.5% for 8 seconds.",
+        "7": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 12.2% for 8 seconds.",
+        "8": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 12.9% for 8 seconds.",
+        "9": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 13.6% for 8 seconds.",
+        "10": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 15% for 8 seconds.",
+        "11": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 15% for 8 seconds.",
+        "12": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 15.7% for 8 seconds.",
+        "13": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 16.4% for 8 seconds.",
+        "14": "Each time self attacks, gain 1 stack of [A]. When [A] reaches 10 stacks, consume 10 stacks of [A] and reduce damage taken by self by 17.1% for 8 seconds."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Wind Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Wind Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Wind Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Damage reduction gained from [Passive] is increased by an additional 5%."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "Self ATK and DEF +10%."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "[Skill] additionally reduces the target's DEF by 8% for 8 seconds."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "After casting [Ultimate], self gains an additional 15% damage reduction for 5 seconds."
+    }
+  ],
+  "remembranceId": "3007",
+  "lore": "【Alchemist】\n\nLucira is the mysterious owner of the dilapidated traditional Chinese medicine shop “Come Get a Prescription” in the ruins of Jiuhua-kyo’s old district, and also one of the underworld’s most sought-after doctors. She suddenly appeared in Jiuhua-kyo after the “Blood-Stained Ghost Festival” tragedy. No one knows where she came from, and she never speaks of it. Her shop sells many suspicious medicinal tonic packs of unknown origin, which often produce miraculous effects after being consumed. Behind the medicine cabinets is her hidden alchemy room. Roxy’s special anti-aberration bullets were purchased from her. She is also a master of the three-section staff. Ever since she beat a group of thugs who tried to extort protection money from her so badly they lost teeth, no one has dared cause trouble for this medicine shop.\n\n【Would you like a powerful tonic? It is on sale right now!】",
+  "guide": "3007",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:06:00Z"
+}

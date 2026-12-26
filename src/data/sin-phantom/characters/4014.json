@@ -1,0 +1,942 @@
+{
+  "id": "4014",
+  "name": "Zhoga Lhamo",
+  "element": "Ice",
+  "faction": "Jiuhua Detective Agency",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "CharIcon_4014",
+  "baseStats": {
+    "min": {
+      "hp": 6280,
+      "atk": 620,
+      "def": 715,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 7686,
+      "atk": 828,
+      "def": 875,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "healingBonus": 22.4,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 59,
+          "name": "Healing Bonus",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 59,
+          "name": "Healing Bonus",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 12.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 14.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 14.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "Xuanyang Essence Orb",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 12.8
+        },
+        {
+          "id": 59,
+          "name": "Healing Bonus",
+          "unit": "%",
+          "value": 14.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        },
+        {
+          "id": 107401,
+          "name": "Xuanyang Essence Orb",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10471,
+      10472,
+      10473
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107303,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10871,
+      10872,
+      10873
+    ],
+    "awakening": [
+      1104014
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 417
+  },
+  "talents": {
+    "basic": {
+      "name": "Frost-Drum Chime",
+      "levels": {
+        "1": "Deals Ice damage equal to 55% ATK to the designated enemy.",
+        "2": "Deals Ice damage equal to 60% ATK to the designated enemy.",
+        "3": "Deals Ice damage equal to 65% ATK to the designated enemy.",
+        "4": "Deals Ice damage equal to 70% ATK to the designated enemy.",
+        "5": "Deals Ice damage equal to 75% ATK to the designated enemy.",
+        "6": "Deals Ice damage equal to 80% ATK to the designated enemy.",
+        "7": "Deals Ice damage equal to 85% ATK to the designated enemy.",
+        "8": "Deals Ice damage equal to 90% ATK to the designated enemy.",
+        "9": "Deals Ice damage equal to 95% ATK to the designated enemy.",
+        "10": "Deals Ice damage equal to 100% ATK to the designated enemy.",
+        "11": "Deals Ice damage equal to 105% ATK to the designated enemy.",
+        "12": "Deals Ice damage equal to 110% ATK to the designated enemy.",
+        "13": "Deals Ice damage equal to 115% ATK to the designated enemy.",
+        "14": "Deals Ice damage equal to 120% ATK to the designated enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Frostwheel Rite",
+      "levels": {
+        "1": "Deals Ice damage equal to 75% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 55% of Zhoga Lhamo's ATK + 500.",
+        "2": "Deals Ice damage equal to 83.3% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 58.8% of Zhoga Lhamo's ATK + 500.",
+        "3": "Deals Ice damage equal to 91.6% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 62.6% of Zhoga Lhamo's ATK + 500.",
+        "4": "Deals Ice damage equal to 99.9% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 66.4% of Zhoga Lhamo's ATK + 500.",
+        "5": "Deals Ice damage equal to 108.2% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 70.2% of Zhoga Lhamo's ATK + 500.",
+        "6": "Deals Ice damage equal to 116.5% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 74% of Zhoga Lhamo's ATK + 500.",
+        "7": "Deals Ice damage equal to 124.8% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 77.8% of Zhoga Lhamo's ATK + 500.",
+        "8": "Deals Ice damage equal to 133.1% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 81.6% of Zhoga Lhamo's ATK + 500.",
+        "9": "Deals Ice damage equal to 141.4% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 85.4% of Zhoga Lhamo's ATK + 500.",
+        "10": "Deals Ice damage equal to 150% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 90% of Zhoga Lhamo's ATK + 1500.",
+        "11": "Deals Ice damage equal to 158% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 93% of Zhoga Lhamo's ATK + 500.",
+        "12": "Deals Ice damage equal to 166.3% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 96.8% of Zhoga Lhamo's ATK + 500.",
+        "13": "Deals Ice damage equal to 174.6% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 100.6% of Zhoga Lhamo's ATK + 500.",
+        "14": "Deals Ice damage equal to 182.9% ATK to enemies within 2 meters of the target and applies 4 stacks of 【Frost】.\n\nAfter dealing damage, restores HP to the ally with the lowest current HP percentage equal to 104.4% of Zhoga Lhamo's ATK + 500."
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Snowfield Heavenly Wheel",
+      "levels": {
+        "1": "Restores HP to all allies equal to 25% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 25%.",
+        "2": "Restores HP to all allies equal to 27.7% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 27.7%.",
+        "3": "Restores HP to all allies equal to 30.4% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 30.4%.",
+        "4": "Restores HP to all allies equal to 33.1% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 33.1%.",
+        "5": "Restores HP to all allies equal to 35.8% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 35.8%.",
+        "6": "Restores HP to all allies equal to 38.5% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 38.5%.",
+        "7": "Restores HP to all allies equal to 41.2% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 41.2%.",
+        "8": "Restores HP to all allies equal to 43.9% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 43.9%.",
+        "9": "Restores HP to all allies equal to 46.6% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 46.6%.",
+        "10": "Restores HP to all allies equal to 50% of Zhoga Lhamo's ATK + 2000, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 50%.",
+        "11": "Restores HP to all allies equal to 52% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 52%.",
+        "12": "Restores HP to all allies equal to 54.7% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 54.7%.",
+        "13": "Restores HP to all allies equal to 57.4% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 57.4%.",
+        "14": "Restores HP to all allies equal to 60.1% of Zhoga Lhamo's ATK + 800, then creates 【Snowfield】 for 6 seconds.\n\n【Snowfield】: While active, applies 1 stack of 【Frost】 to all enemies every second and increases their Damage over Time taken by 60.1%."
+      },
+      "energyCost": 3.0,
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Cycle of Snow Omens",
+      "levels": {
+        "1": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 10% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 4% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "2": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 11.1% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 4.4% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "3": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 12.2% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 4.8% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "4": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 13.3% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 5.2% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "5": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 14.4% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 5.6% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "6": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 15.5% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 6% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "7": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 16.6% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 6.4% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "8": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 17.7% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 6.8% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "9": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 18.8% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 7.2% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "10": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 20% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 8% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "11": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 21% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 8% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "12": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 22.1% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 8.4% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "13": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 23.2% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 8.8% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times.",
+        "14": "Upon entering battle, Zhoga Lhamo gains 4 stacks of 【Snow Omen】.\nWhenever any ally deals Damage over Time to an enemy, Zhoga Lhamo gains 1 stack of 【Snow Omen】, up to 20 stacks.\n\nAfter gaining 【Snow Omen】, if she has at least 10 stacks, consumes 10 stacks to restore HP to all allies equal to 24.3% of Zhoga Lhamo's ATK + 1000.\n\nThis healing effect can trigger at most once every 6 seconds.\n\nDrolgaram's 【Skill】 and 【Ultimate】 also apply 【Frost】:\n\n【Frost】: Deals Ice Damage over Time equal to 9.2% of Zhoga Lhamo's ATK + 100 every 2 seconds for 10 seconds. Stacks up to 10 times."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Demon Command Token",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Reduces the 【Snow Omen】 stacks required and consumed by 【Passive】 healing from 10 to 8, and increases the maximum stacks to 24."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "Enhances 【Snowfield】: affected targets take 35% more Damage over Time."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "Increases healing by 25%."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "Enhances 【Snowfield】: affected targets deal 20% less damage and take an additional 35% more Damage over Time."
+    }
+  ],
+  "remembranceId": "4014",
+  "lore": "Zhoga Lhamo comes from a distant snow mountain and is still training as an exorcist. She speaks with theatrical intensity, turning the smallest daily event into a revelation of fate while maintaining an utterly serious expression through complete nonsense. Sent by her father to train in Jiuhua-kyo, she must survive the trials of this chaotic city before she can stand on her own. Her dramatic monologues are often incomprehensible, but the passion behind them makes her impossible to ignore.",
+  "guide": "4014",
+  "releaseOrder": 8,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:21:00Z"
+}

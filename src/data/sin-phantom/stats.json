@@ -1,0 +1,98 @@
+[
+  {
+    "key": "MOD_HP_RATE",
+    "name": "HP %",
+    "id": 6,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_ATK_RATE",
+    "name": "ATK%",
+    "id": 8,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_DEF_RATE",
+    "name": "DEF%",
+    "id": 9,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_CRITICAL_CHANCE_ADD",
+    "name": "Critical Chance",
+    "id": 14,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_CRITICAL_DAMAGE_ADD",
+    "name": "Critical Damage",
+    "id": 15,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_DAMAGE_GAIN",
+    "name": "Damage",
+    "id": 21,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_WIND_DAMAGE_GAIN",
+    "name": "Wind Damage",
+    "id": 22,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_FIRE_DAMAGE_GAIN",
+    "name": "Fire Damage",
+    "id": 23,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_ICE_DAMAGE_GAIN",
+    "name": "Ice Damage",
+    "id": 24,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_LIGHT_DAMAGE_GAIN",
+    "name": "Light Damage",
+    "id": 25,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_DARK_DAMAGE_GAIN",
+    "name": "Dark Damage",
+    "id": 26,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_SKILL_ATK_DAMAGE_GAIN",
+    "name": "Skill Attack Type Damage",
+    "id": 28,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_ULTIMATE_ATK_DAMAGE_GAIN",
+    "name": "Ultimate Attack Type Damage",
+    "id": 29,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_DOT_ATK_DAMAGE_GAIN",
+    "name": "DOT Attack Type Damage",
+    "id": 30,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_PURSUE_ATK_DAMAGE_GAIN",
+    "name": "Pursue Attack Type Damage",
+    "id": 31,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_HP_HEAL_GAIN",
+    "name": "Healing%",
+    "id": 59,
+    "unit": "%"
+  }
+]

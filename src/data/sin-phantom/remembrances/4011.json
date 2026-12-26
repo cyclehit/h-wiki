@@ -1,0 +1,40 @@
+{
+  "id": "4011",
+  "name": "A Hint of Sweetness in a Narrow Tub",
+  "role": "Striker",
+  "rarity": "SR",
+  "image": "RememFull_4011",
+  "baseStats": {
+    "hp": 5100,
+    "atk": 775,
+    "def": 480
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10531,
+      10532,
+      10533
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 423,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Increases Damage over Time dealt by 23%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 75%.",
+    "2": "Increases Damage over Time dealt by 27%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 87.5%.",
+    "3": "Increases Damage over Time dealt by 31%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 100%.",
+    "4": "Increases Damage over Time dealt by 35%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 112.5%.",
+    "5": "Increases Damage over Time dealt by 39%.\nWhen triggering 【DoT Catalysis】, increases that Catalysis Damage by an additional 125%."
+  },
+  "lore": "The afternoon sun squeezes through a grimy narrow window and barely reaches this cheap rental room that doesn't even have a bathtub.\nRuka Soyogi crouches in the cramped basin of a washing machine, holding a hose taken from the sink in one hand and splashing cool water over herself as a luxurious bath after a day of toil.\nLife never stops pressing down on her, yet even in such straitened circumstances, not a trace of self-pity can be found on her face.\nWater droplets dampen the strands of hair clinging to her cheek. She lifts her head slightly and looks, shyly yet with infinite care, at the skewer of grilled dumplings protected in her other hand.\nYou gave it to her earlier as a snack. To anyone else it is only a cheap street food found anywhere, but to her—someone who must always budget carefully just to survive, and keep overextending herself for the sake of her companions—this unexpected kindness is a miracle rarely seen in her weary life.\nShe carefully bites into one dumpling, and the sweet-salty sauce spreads through her mouth, as though dissolving the weight of unpaid bills and fatigue along with it.\nEven if you are not by her side right now, as long as she remembers the look on your face when you handed her that skewer, the heart that is always straining beneath the burden of reality fills once more with the courage to smile and face tomorrow.",
+  "releaseOrder": 5,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:18:00Z"
+}

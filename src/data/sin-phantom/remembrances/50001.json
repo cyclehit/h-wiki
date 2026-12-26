@@ -1,0 +1,40 @@
+{
+  "id": "50001",
+  "name": "Time Beyond Work",
+  "role": "Destroyer",
+  "rarity": "SR",
+  "image": "RememFull_50001",
+  "baseStats": {
+    "hp": 6060,
+    "atk": 775,
+    "def": 606
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10541,
+      10542,
+      10543
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 424,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "ATK increases by 23%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 10% Dark Resistance.\nCritical Damage increases by 20%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+    "2": "ATK increases by 27%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 13% Dark Resistance.\nCritical Damage increases by 24%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+    "3": "ATK increases by 31%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 15% Dark Resistance.\nCritical Damage increases by 28%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+    "4": "ATK increases by 35%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 17% Dark Resistance.\nCritical Damage increases by 32%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance.",
+    "5": "ATK increases by 39%.\n\nAfter casting 【Soulbinding Edict】, gains 【Edict in Force】 until the next cast of 【Return to the Nether】 ends.\n\n【Edict in Force】:\nIgnores 20% Dark Resistance.\nCritical Damage increases by 36%.\n\nEach 【Normal Attack】 or 【Skill】 hit applies 1 additional stack of 【Edict Seal】 to the enemy hit.\n\nAt 10 【Soul】 stacks, this cast of 【Return to the Nether】 gains 100% Critical Chance."
+  },
+  "lore": "Night had settled in. Only a few warm, amber lamps lit the hotel room. Beyond the window, the neon lights of Jiuhua-kyo shone through the glass and fell across the neatly arranged documents on the desk.\nFan Hongxiao stood on the other side, both hands resting on the desktop as she leaned forward slightly to read a page.\nThey were the work records she had brought back that evening.\nTo this woman who called herself a civil servant, the deaths of the living, missing souls, and matters of life and death forcibly altered by spells were simply cases that had to be dealt with, one by one.\nBut she seemed less than focused now. Her gaze slowly rose from the page and finally came to rest on you, seated opposite her.\nStill leaning over, her long hair fell loosely along her shoulders, making the already small distance between you feel closer still.\nYou had never expected to go on a business trip with Fan Hongxiao. Commissions from the other side hardly came along every day.\nWeren't we going to talk about work?\nWe've been busy all day. Surely it can wait a little longer?\nThen what did you have in mind?\nA little rest first... Hehe.\nThe corners of Fan Hongxiao's lips lifted slightly, but she showed no intention of pulling away.\nThe documents remained spread out on the desk. Yet, judging by the way she was looking at you, whether you would ever finish discussing work tonight no longer seemed quite so important.",
+  "releaseOrder": 11,
+  "isEvent": false,
+  "isAnomalist": true,
+  "createdAt": "2026-11-28T12:24:00Z"
+}

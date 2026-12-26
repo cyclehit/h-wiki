@@ -1,0 +1,40 @@
+{
+  "id": "5003",
+  "name": "A Morning Without Armor",
+  "role": "Destroyer",
+  "rarity": "SR",
+  "image": "RememFull_5003",
+  "baseStats": {
+    "hp": 4880,
+    "atk": 735,
+    "def": 462
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10541,
+      10542,
+      10543
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 424,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "ATK +17%\nUltimate DMG +8% when there are 2 or more enemies on the battlefield",
+    "2": "ATK +21%\nUltimate DMG +10% when there are 2 or more enemies on the battlefield",
+    "3": "ATK +25%\nUltimate DMG +12% when there are 2 or more enemies on the battlefield",
+    "4": "ATK +29%\nUltimate DMG +14% when there are 2 or more enemies on the battlefield",
+    "5": "ATK +33%\nUltimate DMG +16% when there are 2 or more enemies on the battlefield"
+  },
+  "lore": "Morning in Jiuhua-kyo is rarely this quiet. Pale golden light passes through the gauze curtains and falls across rumpled white sheets. Roxy lounges on her back, her white hair like fresh snow spilling over the pillow, while the black coat that usually carries the scent of gunpowder and oppressive force lies discarded on the carpet.\nThe scarlet eyes that normally belong to a mafia empress have lost their cold calculation, gazing without guard at the man seated at the foot of the bed. The air still holds the faint warmth left behind by the fierce tangle of the night before, while the dim red marks on her pale skin silently speak of an intimacy that crossed the line long ago.\nFor a woman accustomed to dancing on the edge of a blade and using fear as currency, exposing her weakest side to someone else should be fatal. And yet, in this softly sunlit morning, the dangerous alliance that was once built on profit and mutual exploitation seems to have changed without either of you noticing.\nA lazy smile curves her lips. She does not resent being wholly possessed like this; if anything, she has begun to crave this dangerous, intoxicating descent that belongs to the two of you alone.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T11:55:00Z"
+}

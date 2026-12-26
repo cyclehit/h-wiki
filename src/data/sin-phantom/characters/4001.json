@@ -1,0 +1,851 @@
+{
+  "id": "4001",
+  "name": "Ling",
+  "element": "Ice",
+  "faction": "Yinglong Heavy Industries",
+  "role": "Fighter",
+  "rarity": "SR",
+  "image": "CharIcon_4001",
+  "baseStats": {
+    "min": {
+      "hp": 6320,
+      "atk": 715,
+      "def": 750,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 6901,
+      "atk": 858,
+      "def": 855,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 4.8,
+      "iceDamage": 14.0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Ice Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 21,
+          "name": "Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Ice Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 13,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 15
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 15
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 20
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        },
+        {
+          "id": 24,
+          "name": "Ice Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Chilling Aura",
+          "quantity": 20
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 3
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10421,
+      10422,
+      10423
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107301,
+      107402
+    ],
+    "training": [
+      10804,
+      10821,
+      10822,
+      10823
+    ],
+    "awakening": [
+      1104001
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 412
+  },
+  "talents": {
+    "basic": {
+      "name": "Light Art Shot",
+      "levels": {
+        "1": "Deals Ice damage equal to 55% of ATK to the targeted enemy.",
+        "2": "Deals Ice damage equal to 60% of ATK to the targeted enemy.",
+        "3": "Deals Ice damage equal to 65% of ATK to the targeted enemy.",
+        "4": "Deals Ice damage equal to 70% of ATK to the targeted enemy.",
+        "5": "Deals Ice damage equal to 75% of ATK to the targeted enemy.",
+        "6": "Deals Ice damage equal to 80% of ATK to the targeted enemy.",
+        "7": "Deals Ice damage equal to 85% of ATK to the targeted enemy.",
+        "8": "Deals Ice damage equal to 90% of ATK to the targeted enemy.",
+        "9": "Deals Ice damage equal to 95% of ATK to the targeted enemy.",
+        "10": "Deals Ice damage equal to 100% of ATK to the targeted enemy.",
+        "11": "Deals Ice damage equal to 105% of ATK to the targeted enemy.",
+        "12": "Deals Ice damage equal to 110% of ATK to the targeted enemy.",
+        "13": "Deals Ice damage equal to 115% of ATK to the targeted enemy.",
+        "14": "Deals Ice damage equal to 120% of ATK to the targeted enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Precision Deployment",
+      "levels": {
+        "1": "Slashes within 2 meters around self, dealing Ice damage equal to 100% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 10% for 6 seconds.",
+        "2": "Slashes within 2 meters around self, dealing Ice damage equal to 111.1% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 11.1% for 6 seconds.",
+        "3": "Slashes within 2 meters around self, dealing Ice damage equal to 122.2% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 12.2% for 6 seconds.",
+        "4": "Slashes within 2 meters around self, dealing Ice damage equal to 133.3% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 13.3% for 6 seconds.",
+        "5": "Slashes within 2 meters around self, dealing Ice damage equal to 144.4% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 14.4% for 6 seconds.",
+        "6": "Slashes within 2 meters around self, dealing Ice damage equal to 155.5% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 15.5% for 6 seconds.",
+        "7": "Slashes within 2 meters around self, dealing Ice damage equal to 166.6% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 16.6% for 6 seconds.",
+        "8": "Slashes within 2 meters around self, dealing Ice damage equal to 177.7% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 17.7% for 6 seconds.",
+        "9": "Slashes within 2 meters around self, dealing Ice damage equal to 188.8% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 18.8% for 6 seconds.",
+        "10": "Slashes within 2 meters around self, dealing Ice damage equal to 200% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 20% for 6 seconds.",
+        "11": "Slashes within 2 meters around self, dealing Ice damage equal to 211% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 21% for 6 seconds.",
+        "12": "Slashes within 2 meters around self, dealing Ice damage equal to 222.1% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 22.1% for 6 seconds.",
+        "13": "Slashes within 2 meters around self, dealing Ice damage equal to 233.2% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 23.2% for 6 seconds.",
+        "14": "Slashes within 2 meters around self, dealing Ice damage equal to 244.3% of ATK to enemy units in range.\nApplies [Vulnerable] to targets, increasing damage taken by 24.3% for 6 seconds."
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Zero Lock",
+      "levels": {
+        "1": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 15% and DEF increases by 15% for 10 seconds.",
+        "2": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 16.1% and DEF increases by 16.1% for 10 seconds.",
+        "3": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 17.2% and DEF increases by 17.2% for 10 seconds.",
+        "4": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 18.3% and DEF increases by 18.3% for 10 seconds.",
+        "5": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 19.4% and DEF increases by 19.4% for 10 seconds.",
+        "6": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 20.5% and DEF increases by 20.5% for 10 seconds.",
+        "7": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 21.6% and DEF increases by 21.6% for 10 seconds.",
+        "8": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 22.7% and DEF increases by 22.7% for 10 seconds.",
+        "9": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 23.8% and DEF increases by 23.8% for 10 seconds.",
+        "10": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 25% and DEF increases by 25% for 10 seconds.",
+        "11": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 26% and DEF increases by 26% for 10 seconds.",
+        "12": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 27.1% and DEF increases by 27.1% for 10 seconds.",
+        "13": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 28.2% and DEF increases by 28.2% for 10 seconds.",
+        "14": "On cast, allied units within 2.5 meters around self gain [Aether Overclock].\n[Aether Overclock]: ATK increases by 29.3% and DEF increases by 29.3% for 10 seconds."
+      },
+      "energyCost": 3.0,
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Battle Intent Synergy",
+      "levels": {
+        "1": "When dealing damage, if self HP is above 50%, damage dealt is increased by 7% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 7% for that hit.",
+        "2": "When dealing damage, if self HP is above 50%, damage dealt is increased by 7.8% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 7.8% for that hit.",
+        "3": "When dealing damage, if self HP is above 50%, damage dealt is increased by 8.6% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 8.6% for that hit.",
+        "4": "When dealing damage, if self HP is above 50%, damage dealt is increased by 9.4% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 9.4% for that hit.",
+        "5": "When dealing damage, if self HP is above 50%, damage dealt is increased by 10.2% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 10.2% for that hit.",
+        "6": "When dealing damage, if self HP is above 50%, damage dealt is increased by 11% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 11% for that hit.",
+        "7": "When dealing damage, if self HP is above 50%, damage dealt is increased by 11.8% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 11.8% for that hit.",
+        "8": "When dealing damage, if self HP is above 50%, damage dealt is increased by 12.6% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 12.6% for that hit.",
+        "9": "When dealing damage, if self HP is above 50%, damage dealt is increased by 13.4% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 13.4% for that hit.",
+        "10": "When dealing damage, if self HP is above 50%, damage dealt is increased by 15% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 15% for that hit.",
+        "11": "When dealing damage, if self HP is above 50%, damage dealt is increased by 15% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 15% for that hit.",
+        "12": "When dealing damage, if self HP is above 50%, damage dealt is increased by 15.8% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 15.8% for that hit.",
+        "13": "When dealing damage, if self HP is above 50%, damage dealt is increased by 16.6% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 16.6% for that hit.",
+        "14": "When dealing damage, if self HP is above 50%, damage dealt is increased by 17.4% for that hit.\nWhen attacked, if self HP is below 50%, damage taken is reduced by 17.4% for that hit."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Self Ice damage +30%."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "While self is in [Aether Overclock], normal attack speed additionally +35%."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "On entering battle, additionally gain 15% ATK and 15% DEF."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "While self is in [Aether Overclock], all self damage penetrates 25% Ice resistance; normal attacks/skills additionally deal Ice damage equal to 30% ATK."
+    }
+  ],
+  "remembranceId": "4001",
+  "lore": "【Brain of Yinglong】Ling\nChief Secretary of the emerging military-industrial complex 【Yinglong Heavy Industries】, and also the sole legitimate heir of the fallen prestigious house 【Huangfu Clan】, once praised as the “Dragon-Quelling Artisans.” She is proficient in the family’s inherited “Aether Feng Shui.” Although she is a civilian secretary by position, she did not choose to hide in the rear. Instead, she integrated feng shui formulas into martial arts and created a long-handled battle blade wrapped in special talismans: 【Zhen Long Ya】. This weapon combines high-tech alloy with ancient sealing arts. Its shape resembles a huge zanbatō, and the talismans wrapped around the blade can sever an aberration’s “qi channels” according to her calculations. Compared with other explorers who rely on overwhelming firepower, Ling is like a deadly dancer on the battlefield. She uses high-speed calculations to predict enemy movements, wielding a massive long blade completely mismatched with her slender body to precisely cut down aberrations. In order to clear the injustice of the “Blood-Stained Ghost Festival” seven years ago, which caused her family’s downfall, she endured humiliation and entered the company that had absorbed her family’s assets. Using the convenience of her position, she mobilized vast resources and, through data calculations, found the “key variable” capable of helping her enter the forbidden zones of the Netherworld.\n【I see. This is an excellent and reasonable judgment... So you are not merely a penniless detective with no business after all?】",
+  "guide": "4001",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:08:00Z"
+}

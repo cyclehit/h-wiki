@@ -1,0 +1,851 @@
+{
+  "id": "4005",
+  "name": "Roxy Valentine",
+  "element": "Fire",
+  "faction": "Prohibition",
+  "role": "Destroyer",
+  "rarity": "SR",
+  "image": "CharIcon_4005",
+  "baseStats": {
+    "min": {
+      "hp": 5640,
+      "atk": 755,
+      "def": 755,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 5820,
+      "atk": 906,
+      "def": 755,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "fireDamage": 14.0,
+      "skillAttackTypeDamage": 14.0,
+      "ultimateAttackTypeDamage": 10.8,
+      "damage": 0,
+      "windDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 28,
+          "name": "Skill Attack Type Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 28,
+          "name": "Skill Attack Type Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 29,
+          "name": "Ultimate Attack Type Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 13,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 28,
+          "name": "Skill Attack Type Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 29,
+          "name": "Ultimate Attack Type Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 20
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.0
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 20
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 3
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10441,
+      10442,
+      10443
+    ],
+    "talents": [
+      10621,
+      10622,
+      10623,
+      107303,
+      107403
+    ],
+    "training": [
+      10804,
+      10841,
+      10842,
+      10843
+    ],
+    "awakening": [
+      1104005
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 414
+  },
+  "talents": {
+    "basic": {
+      "name": "Mad Shadow Corruption",
+      "levels": {
+        "1": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 55% of ATK as Fire damage.",
+        "2": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 60% of ATK as Fire damage.",
+        "3": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 65% of ATK as Fire damage.",
+        "4": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 70% of ATK as Fire damage.",
+        "5": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 75% of ATK as Fire damage.",
+        "6": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 80% of ATK as Fire damage.",
+        "7": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 85% of ATK as Fire damage.",
+        "8": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 90% of ATK as Fire damage.",
+        "9": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 95% of ATK as Fire damage.",
+        "10": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 100% of ATK as Fire damage.",
+        "11": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 105% of ATK as Fire damage.",
+        "12": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 110% of ATK as Fire damage.",
+        "13": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 115% of ATK as Fire damage.",
+        "14": "Deals 4 instances of Fire damage to the frontmost enemy, totaling 120% of ATK as Fire damage."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Hymn of the Sinister",
+      "levels": {
+        "1": "Throws a bomb, dealing Fire damage equal to 70% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "2": "Throws a bomb, dealing Fire damage equal to 76.6% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "3": "Throws a bomb, dealing Fire damage equal to 83.2% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "4": "Throws a bomb, dealing Fire damage equal to 89.8% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "5": "Throws a bomb, dealing Fire damage equal to 96.4% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "6": "Throws a bomb, dealing Fire damage equal to 103% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "7": "Throws a bomb, dealing Fire damage equal to 109.6% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "8": "Throws a bomb, dealing Fire damage equal to 116.2% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "9": "Throws a bomb, dealing Fire damage equal to 122.8% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "10": "Throws a bomb, dealing Fire damage equal to 130% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "11": "Throws a bomb, dealing Fire damage equal to 136% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "12": "Throws a bomb, dealing Fire damage equal to 142.6% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "13": "Throws a bomb, dealing Fire damage equal to 149.2% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn].",
+        "14": "Throws a bomb, dealing Fire damage equal to 155.8% of ATK to the target and enemy units within 2 meters around it, and applies 2 stacks of [Burn]."
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Dominion Authority: Supreme Rule",
+      "levels": {
+        "1": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 80% of ATK and applying 3 stacks of [Burn] to the target.",
+        "2": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 88.8% of ATK and applying 3 stacks of [Burn] to the target.",
+        "3": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 97.6% of ATK and applying 3 stacks of [Burn] to the target.",
+        "4": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 106.4% of ATK and applying 3 stacks of [Burn] to the target.",
+        "5": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 115.2% of ATK and applying 3 stacks of [Burn] to the target.",
+        "6": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 124% of ATK and applying 3 stacks of [Burn] to the target.",
+        "7": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 132.8% of ATK and applying 3 stacks of [Burn] to the target.",
+        "8": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 141.6% of ATK and applying 3 stacks of [Burn] to the target.",
+        "9": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 150.4% of ATK and applying 3 stacks of [Burn] to the target.",
+        "10": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 160% of ATK and applying 3 stacks of [Burn] to the target.",
+        "11": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 168% of ATK and applying 3 stacks of [Burn] to the target.",
+        "12": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 176.8% of ATK and applying 3 stacks of [Burn] to the target.",
+        "13": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 185.6% of ATK and applying 3 stacks of [Burn] to the target.",
+        "14": "Fires 5 consecutive barrages at the target and enemy units within 2 meters around it, dealing total Fire damage equal to 194.4% of ATK and applying 3 stacks of [Burn] to the target."
+      },
+      "energyCost": 3.0,
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Foul Whispers",
+      "levels": {
+        "1": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 6%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 2.5% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "2": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 6.7%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 2.7% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "3": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 7.3%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 2.8% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "4": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 8%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 3% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "5": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 8.7%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 3.2% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "6": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 9.3%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 3.3% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "7": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 10%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 3.5% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "8": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 10.7%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 3.7% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "9": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 11.3%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 3.8% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "10": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 12%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 4% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "11": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 12.7%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 4.2% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "12": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 13.3%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 4.3% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "13": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 14%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 4.5% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times.",
+        "14": "When Roxy Valentine attacks targets affected by [Burn], her damage dealt increases by 14.7%.\n[Burn]: Every 2 seconds, deals Fire Damage over Time equal to 4.7% of Roxy Valentine's ATK for 10 seconds. Stacks up to 5 times."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Self ATK +20%."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "Damage dealt by self [Damage over Time] +35%."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "[Ultimate] damage +30%."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "Damage dealt by [Ultimate] ignores 35% Fire resistance."
+    }
+  ],
+  "remembranceId": "4005",
+  "lore": "【Chicago Rain】\nA mafia empress with long hair as white as fresh snow and crimson pupils, always wearing a long black coat and ruling the battlefield with an elegant yet cruel bearing. She is the number-one gold-ranked killer of the old international mafia 【Prohibition】, sent to Jiuhua-kyo under the orders of the organization’s boss to expand its influence. Unlike ordinary street thugs, she possesses the composure and strategic mind of a military commander. Within only a few months of arriving in Jiuhua-kyo, she single-handedly slaughtered several local gangs that refused to submit. With absolute firepower and fear, she reorganized the underworld forces of the western district and became an overlord in this chaotic city whom no one dares provoke. Because of her fighting style, in which she dual-wields Thompson submachine guns and pours out ammunition until shell casings fall like a storm, she is feared in the underworld as “Chicago Rain.”\n【My eyes? They used to be amber. Maybe I killed too many people and stained them with their blood.】",
+  "guide": "4005",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:11:00Z"
+}

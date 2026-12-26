@@ -1,0 +1,1002 @@
+{
+  "id": "4015",
+  "name": "Yip Tsz Ning",
+  "element": "Fire",
+  "faction": "Yinglong Heavy Industries",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "CharIcon_4015",
+  "baseStats": {
+    "min": {
+      "hp": 6280,
+      "atk": 715,
+      "def": 715,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 7686,
+      "atk": 995,
+      "def": 855,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "fireDamage": 19.6,
+      "damage": 0,
+      "windDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 1.6
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 1.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 2.4
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 2.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 3
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 7.2
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.6
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 3.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 5
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 8.0
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.0
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 4.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "Xuanyang Essence Orb",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 9.6
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "Xuanstone Ore",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Liejin Stone Slab",
+          "quantity": 2
+        },
+        {
+          "id": 107401,
+          "name": "Xuanyang Essence Orb",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10461,
+      10462,
+      10463
+    ],
+    "talents": [
+      10621,
+      10622,
+      10623,
+      107302,
+      107401,
+      107402
+    ],
+    "training": [
+      10804,
+      10861,
+      10862,
+      10863
+    ],
+    "awakening": [
+      1104015
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 416
+  },
+  "talents": {
+    "basic": {
+      "name": "Hexfire",
+      "levels": {
+        "1": "Deals Fire damage equal to 55% ATK to the target.",
+        "2": "Deals Fire damage equal to 60% ATK to the target.",
+        "3": "Deals Fire damage equal to 65% ATK to the target.",
+        "4": "Deals Fire damage equal to 70% ATK to the target.",
+        "5": "Deals Fire damage equal to 75% ATK to the target.",
+        "6": "Deals Fire damage equal to 80% ATK to the target.",
+        "7": "Deals Fire damage equal to 85% ATK to the target.",
+        "8": "Deals Fire damage equal to 90% ATK to the target.",
+        "9": "Deals Fire damage equal to 95% ATK to the target.",
+        "10": "Deals Fire damage equal to 100% ATK to the target.",
+        "11": "Deals Fire damage equal to 105% ATK to the target.",
+        "12": "Deals Fire damage equal to 110% ATK to the target.",
+        "13": "Deals Fire damage equal to 115% ATK to the target.",
+        "14": "Deals Fire damage equal to 120% ATK to the target."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Flamebind Hex",
+      "levels": {
+        "1": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 110% ATK to those enemies once.",
+        "2": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 122.2% ATK to those enemies once.",
+        "3": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 134.4% ATK to those enemies once.",
+        "4": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 146.6% ATK to those enemies once.",
+        "5": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 158.8% ATK to those enemies once.",
+        "6": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 171% ATK to those enemies once.",
+        "7": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 183.2% ATK to those enemies once.",
+        "8": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 195.4% ATK to those enemies once.",
+        "9": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 207.6% ATK to those enemies once.",
+        "10": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 220% ATK to those enemies once.",
+        "11": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 232% ATK to those enemies once.",
+        "12": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 244.2% ATK to those enemies once.",
+        "13": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 256.4% ATK to those enemies once.",
+        "14": "Increases the Skill Cooldown of the target and enemies within 2 meters of the target by 25% for 8 seconds.\n\nThen deals Fire damage equal to 268.6% ATK to those enemies once."
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Life-Scorching Pact",
+      "levels": {
+        "1": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 150% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 15% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "2": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 166.6% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 16.6% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "3": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 183.2% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 18.2% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "4": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 199.8% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 19.8% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "5": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 216.4% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 21.4% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "6": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 233% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 23% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "7": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 249.6% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 24.6% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "8": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 266.2% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 26.2% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "9": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 282.8% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 27.8% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "10": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 300% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 30% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "11": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 316% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 31% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "12": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 332.6% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 32.6% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "13": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 349.2% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 34.2% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle.",
+        "14": "Applies 【Calamity Pact】 to the target and enemies within 2 meters of the target, then deals Fire damage equal to 365.8% ATK to those enemies once.\n【Calamity Pact】: A 【Special State】 that cannot be removed. Increases Fire damage taken by 35.8% until the end of battle.\n\nWhen any ally defeats an enemy with 【Calamity Pact】, increases all allies' Fire damage dealt by 10%. Stacks up to 2 times, for a total of 20%, and lasts until the end of battle."
+      },
+      "energyCost": 3.0,
+      "cooldown": 12.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Rekindled Curse",
+      "levels": {
+        "1": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 10% for 10 seconds, then deals Fire damage equal to 75% ATK to those targets once.",
+        "2": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 11.1% for 10 seconds, then deals Fire damage equal to 83.3% ATK to those targets once.",
+        "3": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 12.2% for 10 seconds, then deals Fire damage equal to 91.6% ATK to those targets once.",
+        "4": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 13.3% for 10 seconds, then deals Fire damage equal to 99.9% ATK to those targets once.",
+        "5": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 14.4% for 10 seconds, then deals Fire damage equal to 108.2% ATK to those targets once.",
+        "6": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 15.5% for 10 seconds, then deals Fire damage equal to 116.5% ATK to those targets once.",
+        "7": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 16.6% for 10 seconds, then deals Fire damage equal to 124.8% ATK to those targets once.",
+        "8": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 17.7% for 10 seconds, then deals Fire damage equal to 133.1% ATK to those targets once.",
+        "9": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 18.8% for 10 seconds, then deals Fire damage equal to 141.4% ATK to those targets once.",
+        "10": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 20% for 10 seconds, then deals Fire damage equal to 150% ATK to those targets once.",
+        "11": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 21% for 10 seconds, then deals Fire damage equal to 158% ATK to those targets once.",
+        "12": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 22.1% for 10 seconds, then deals Fire damage equal to 166.3% ATK to those targets once.",
+        "13": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 23.2% for 10 seconds, then deals Fire damage equal to 174.6% ATK to those targets once.",
+        "14": "Yip Tsz Ning gains 【Curse Charge】 upon entering battle. While she has 【Curse Charge】, her next attack that hits an enemy consumes this status to cast 【Cursed Flame】 once on that target and enemies within 2 meters.\nAfter 【Curse Charge】 is consumed, she regains it every 10 seconds, up to 1 stack.\n\n【Cursed Flame】: Increases Fire damage taken by targets in the area by 24.3% for 10 seconds, then deals Fire damage equal to 182.9% ATK to those targets once."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Liejin Stone Slab",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "Xuanyang Essence Orb",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "Enhances 【Calamity Pact】: Enemies with 【Calamity Pact】 have their 【Ultimate】 Cooldown increased by 25% until the end of battle.\nApplying 【Calamity Pact】 also reduces that enemy's Energy Recovery Efficiency by 30% for 8 seconds."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "When her 【Skill】 hits an enemy, inflicts 【Stun】 for 2 seconds.\n【Stun】: Considered a 【Control】 effect. While active, cannot move or use 【Normal Attacks】, 【Skills】, or 【Ultimates】."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "Increases 【Skill】 and 【Normal Attack】 levels by 4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "Increases her Fire damage dealt by 25%."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "Increases 【Passive】 and 【Ultimate】 levels by 4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "Enhances 【Calamity Pact】: When any ally defeats an enemy with 【Calamity Pact】, triggers an explosion centered on the defeated enemy's position. It deals Fire damage equal to 300% of Yip Tsz Ning's ATK to enemies within 3 meters and applies 【Calamity Pact】.\n\nIf this explosion defeats an enemy with 【Calamity Pact】, this effect triggers again."
+    }
+  ],
+  "remembranceId": "4015",
+  "lore": "A longtime external consultant for Yinglong Heavy Industries' supernatural experiments, specializing in curses, divination, and tracing causal connections. She moves through Jiuhua-kyo's underground occult circles with a constant smile and words that are only half serious. But when faced with a truly dangerous spell, she drops the jokes at once and treats it with the utmost care.",
+  "guide": "4015",
+  "releaseOrder": 9,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:22:00Z"
+}

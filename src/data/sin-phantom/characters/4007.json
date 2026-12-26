@@ -1,0 +1,869 @@
+{
+  "id": "4007",
+  "name": "Cool Breeze",
+  "element": "Ice",
+  "faction": "Jiuhua Detective Agency",
+  "role": "Tank",
+  "rarity": "SR",
+  "image": "CharIcon_4007",
+  "baseStats": {
+    "min": {
+      "hp": 8060,
+      "atk": 440,
+      "def": 595,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 11348,
+      "atk": 519,
+      "def": 844,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 12.0
+        },
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 2.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 13,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 9.6
+        },
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 8.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 20
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 9.6
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 6.0
+        },
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 8.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 20
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 3
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10411,
+      10412,
+      10413
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107303,
+      107403
+    ],
+    "training": [
+      10804,
+      10811,
+      10812,
+      10813
+    ],
+    "awakening": [
+      1104007
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 411
+  },
+  "talents": {
+    "basic": {
+      "name": "Touch of the Underworld",
+      "levels": {
+        "1": "Deals Ice damage equal to 55% ATK to the frontmost enemy.",
+        "2": "Deals Ice damage equal to 60% ATK to the frontmost enemy.",
+        "3": "Deals Ice damage equal to 65% ATK to the frontmost enemy.",
+        "4": "Deals Ice damage equal to 70% ATK to the frontmost enemy.",
+        "5": "Deals Ice damage equal to 75% ATK to the frontmost enemy.",
+        "6": "Deals Ice damage equal to 80% ATK to the frontmost enemy.",
+        "7": "Deals Ice damage equal to 85% ATK to the frontmost enemy.",
+        "8": "Deals Ice damage equal to 90% ATK to the frontmost enemy.",
+        "9": "Deals Ice damage equal to 95% ATK to the frontmost enemy.",
+        "10": "Deals Ice damage equal to 100% ATK to the frontmost enemy.",
+        "11": "Deals Ice damage equal to 105% ATK to the frontmost enemy.",
+        "12": "Deals Ice damage equal to 110% ATK to the frontmost enemy.",
+        "13": "Deals Ice damage equal to 115% ATK to the frontmost enemy.",
+        "14": "Deals Ice damage equal to 120% ATK to the frontmost enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Rain of Divine Punishment",
+      "levels": {
+        "1": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 7% Max HP. She then deals damage equal to 80% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "2": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 7.8% Max HP. She then deals damage equal to 88.8% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "3": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 8.6% Max HP. She then deals damage equal to 97.6% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "4": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 9.4% Max HP. She then deals damage equal to 106.4% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "5": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 10.2% Max HP. She then deals damage equal to 115.2% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "6": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 11% Max HP. She then deals damage equal to 124% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "7": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 11.8% Max HP. She then deals damage equal to 132.8% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "8": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 12.6% Max HP. She then deals damage equal to 141.6% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "9": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 13.4% Max HP. She then deals damage equal to 150.4% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "10": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 15% Max HP. She then deals damage equal to 160% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "11": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 15% Max HP. She then deals damage equal to 168% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "12": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 15.8% Max HP. She then deals damage equal to 176.8% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "13": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 16.6% Max HP. She then deals damage equal to 185.6% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s.",
+        "14": "Liang Liang leaps into the air and slams the ground with her cannon like a piledriver, restoring 17.4% Max HP. She then deals damage equal to 194.4% DEF to enemies within 3 m, inflicting Stagger. Stagger: Basic Attack SPD -50% for 6s."
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Fated Reversal",
+      "levels": {
+        "1": "Liang Liang fires her cannon, dealing Ice damage equal to 100% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 12%.",
+        "2": "Liang Liang fires her cannon, dealing Ice damage equal to 111.1% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 13.1%.",
+        "3": "Liang Liang fires her cannon, dealing Ice damage equal to 122.2% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 14.2%.",
+        "4": "Liang Liang fires her cannon, dealing Ice damage equal to 133.3% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 15.3%.",
+        "5": "Liang Liang fires her cannon, dealing Ice damage equal to 144.4% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 16.4%.",
+        "6": "Liang Liang fires her cannon, dealing Ice damage equal to 155.5% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 17.5%.",
+        "7": "Liang Liang fires her cannon, dealing Ice damage equal to 166.6% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 18.6%.",
+        "8": "Liang Liang fires her cannon, dealing Ice damage equal to 177.7% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 19.7%.",
+        "9": "Liang Liang fires her cannon, dealing Ice damage equal to 188.8% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 20.8%.",
+        "10": "Liang Liang fires her cannon, dealing Ice damage equal to 200% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 22%.",
+        "11": "Liang Liang fires her cannon, dealing Ice damage equal to 211% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 23%.",
+        "12": "Liang Liang fires her cannon, dealing Ice damage equal to 222.1% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 24.1%.",
+        "13": "Liang Liang fires her cannon, dealing Ice damage equal to 233.2% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 25.2%.",
+        "14": "Liang Liang fires her cannon, dealing Ice damage equal to 244.3% DEF to all enemies and inflicting Firepower Exhaustion for 10s. Firepower Exhaustion: Damage dealt is reduced by 26.3%."
+      },
+      "energyCost": 3.0,
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Corpse-Cold Guard",
+      "levels": {
+        "1": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 7% for 6 seconds.",
+        "2": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 7.8% for 6 seconds.",
+        "3": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 8.6% for 6 seconds.",
+        "4": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 9.4% for 6 seconds.",
+        "5": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 10.2% for 6 seconds.",
+        "6": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 11% for 6 seconds.",
+        "7": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 11.8% for 6 seconds.",
+        "8": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 12.6% for 6 seconds.",
+        "9": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 13.4% for 6 seconds.",
+        "10": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 15% for 6 seconds.",
+        "11": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 15% for 6 seconds.",
+        "12": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 15.8% for 6 seconds.",
+        "13": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 16.6% for 6 seconds.",
+        "14": "When Cool Breeze takes damage, she gains damage reduction based on the number of negative statuses on the attacker. Each negative status reduces damage taken by 5%, up to 30%.\nEvery 12 seconds in battle, Cool Breeze releases zombie chill, applying [Corpse Chill] to all enemies.\n[Corpse Chill]: ATK decreases by 17.4% for 6 seconds."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Ice Glimmer Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Ice Condensed Orb",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Ice Profound Orb",
+              "quantity": 14
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "DEF +25%."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "When [Skill] hits a target, additionally applies [Armor Break], reducing the target's DEF by 15% for 8 seconds."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "Cool Breeze gains healing received based on current lost HP. For every 10% current HP lost, healing received +5%, up to 30%."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "When Cool Breeze falls, she releases zombie chill toward enemies, applying [Bone-Chilling Corpse Cold] to all enemy units.\n[Bone-Chilling Corpse Cold]: ATK -15% for 12 seconds."
+    }
+  ],
+  "remembranceId": "4007",
+  "lore": "【Living Zombie】\nBefore death, she was an explorer active in the shallow layers of the Netherworld. She was an athletic prodigy with a perfect body. Two years ago, she met Blue Lament in the Netherworld, and through a twist of fate, became the first living friend Blue Lament recognized. While protecting Wan-wan, she was attacked by an aberration, causing her S.I.N. level to surge. As she was about to transform into an aberration, she begged Blue Lament to kill her, because she did not want to become one. When she woke up again, she discovered that she had been modified into a zombie. After learning that Blue Lament had taken on a large debt to save her and still had not given up on trying to bring her back to life, she resolved to stay by Blue Lament’s side forever. During the protagonist’s process of clearing her S.I.N. level, she feels extreme pleasure, so she also likes staying by the protagonist’s side very much.\n【Wan-wan... is my best friend. Cool Breeze... will protect everyone.】",
+  "guide": "4007",
+  "releaseOrder": 2,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:15:00Z"
+}

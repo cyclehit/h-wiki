@@ -1,0 +1,851 @@
+{
+  "id": "3005",
+  "name": "Kalavinka",
+  "element": "Fire",
+  "faction": "None",
+  "role": "Support",
+  "rarity": "R",
+  "image": "CharIcon_3005",
+  "baseStats": {
+    "min": {
+      "hp": 5260,
+      "atk": 510,
+      "def": 510,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "max": {
+      "hp": 5428,
+      "atk": 583,
+      "def": 526,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 9.6,
+      "fireDamage": 12.8,
+      "pursueAttackTypeDamage": 12.8,
+      "windDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 31,
+          "name": "Pursue Attack Type Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 3
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 31,
+          "name": "Pursue Attack Type Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 11,
+      "modifiers": [
+        {
+          "id": 21,
+          "name": "Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 12,
+      "modifiers": [
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 8
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 13,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 14,
+      "modifiers": [
+        {
+          "id": 31,
+          "name": "Pursue Attack Type Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 15,
+      "modifiers": [
+        {
+          "id": 21,
+          "name": "Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 16,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        },
+        {
+          "id": 23,
+          "name": "Fire Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Demon Crystal Eye",
+          "quantity": 15
+        },
+        {
+          "id": 107403,
+          "name": "Demon Command Token",
+          "quantity": 2
+        }
+      ],
+      "gold": 128000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10451,
+      10452,
+      10453
+    ],
+    "talents": [
+      10621,
+      10622,
+      10623,
+      107303,
+      107403
+    ],
+    "training": [
+      10804,
+      10851,
+      10852,
+      10853
+    ],
+    "awakening": [
+      1103005
+    ],
+    "rankUpAlternatives": [
+      111
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 315
+  },
+  "talents": {
+    "basic": {
+      "name": "Rending Claw",
+      "levels": {
+        "1": "Deals Fire damage equal to 55% of ATK to the targeted enemy.",
+        "2": "Deals Fire damage equal to 60% of ATK to the targeted enemy.",
+        "3": "Deals Fire damage equal to 65% of ATK to the targeted enemy.",
+        "4": "Deals Fire damage equal to 70% of ATK to the targeted enemy.",
+        "5": "Deals Fire damage equal to 75% of ATK to the targeted enemy.",
+        "6": "Deals Fire damage equal to 80% of ATK to the targeted enemy.",
+        "7": "Deals Fire damage equal to 85% of ATK to the targeted enemy.",
+        "8": "Deals Fire damage equal to 90% of ATK to the targeted enemy.",
+        "9": "Deals Fire damage equal to 95% of ATK to the targeted enemy.",
+        "10": "Deals Fire damage equal to 100% of ATK to the targeted enemy.",
+        "11": "Deals Fire damage equal to 105% of ATK to the targeted enemy.",
+        "12": "Deals Fire damage equal to 110% of ATK to the targeted enemy.",
+        "13": "Deals Fire damage equal to 115% of ATK to the targeted enemy.",
+        "14": "Deals Fire damage equal to 120% of ATK to the targeted enemy."
+      },
+      "cooldown": 2.5,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Merciless Hunt",
+      "levels": {
+        "1": "Deals Fire damage equal to 90% of ATK to the targeted enemy.",
+        "2": "Deals Fire damage equal to 100% of ATK to the targeted enemy.",
+        "3": "Deals Fire damage equal to 110% of ATK to the targeted enemy.",
+        "4": "Deals Fire damage equal to 120% of ATK to the targeted enemy.",
+        "5": "Deals Fire damage equal to 130% of ATK to the targeted enemy.",
+        "6": "Deals Fire damage equal to 140% of ATK to the targeted enemy.",
+        "7": "Deals Fire damage equal to 150% of ATK to the targeted enemy.",
+        "8": "Deals Fire damage equal to 160% of ATK to the targeted enemy.",
+        "9": "Deals Fire damage equal to 170% of ATK to the targeted enemy.",
+        "10": "Deals Fire damage equal to 180% of ATK to the targeted enemy.",
+        "11": "Deals Fire damage equal to 190% of ATK to the targeted enemy.",
+        "12": "Deals Fire damage equal to 200% of ATK to the targeted enemy.",
+        "13": "Deals Fire damage equal to 210% of ATK to the targeted enemy.",
+        "14": "Deals Fire damage equal to 220% of ATK to the targeted enemy."
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Bloodthirsty Slaughter",
+      "levels": {
+        "1": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 15% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 7% for 8 seconds.",
+        "2": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 16.1% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 7.5% for 8 seconds.",
+        "3": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 17.2% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 8% for 8 seconds.",
+        "4": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 18.3% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 8.5% for 8 seconds.",
+        "5": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 19.4% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 9% for 8 seconds.",
+        "6": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 20.5% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 9.5% for 8 seconds.",
+        "7": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 21.6% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 10% for 8 seconds.",
+        "8": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 22.7% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 10.5% for 8 seconds.",
+        "9": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 23.8% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 11% for 8 seconds.",
+        "10": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 25% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 12% for 8 seconds.",
+        "11": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 26% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 12% for 8 seconds.",
+        "12": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 27.1% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 12.5% for 8 seconds.",
+        "13": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 28.2% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 13% for 8 seconds.",
+        "14": "Self gains [Melody of the Sun Wheel].\nWhile in [Melody of the Sun Wheel], self attack speed increases by 29.3% for 10 seconds.\nEnemy targets hit by self attacks enter [Vulnerable], increasing damage taken by 13.5% for 8 seconds."
+      },
+      "energyCost": 3.0,
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Phantom Dream Flowing Light",
+      "levels": {
+        "1": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 40% of ATK.",
+        "2": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 44.4% of ATK.",
+        "3": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 48.8% of ATK.",
+        "4": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 53.2% of ATK.",
+        "5": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 57.6% of ATK.",
+        "6": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 62% of ATK.",
+        "7": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 66.4% of ATK.",
+        "8": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 70.8% of ATK.",
+        "9": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 75.2% of ATK.",
+        "10": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 80% of ATK.",
+        "11": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 84% of ATK.",
+        "12": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 88.4% of ATK.",
+        "13": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 92.8% of ATK.",
+        "14": "Each normal attack grants 1 stack of [Phantom Dream], stacking up to 3 times.\nWhen [Phantom Dream] reaches 3 stacks, the next attack triggers 2 [Flowing Light] attacks. Each [Flowing Light] deals [Follow-up Attack] DMG equal to 97.2% of ATK."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Fire Glimmer Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Fire Condensed Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Fire Profound Orb",
+              "quantity": 11
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "name": "Meridian First Opening",
+      "description": "When [Flowing Light] hits an enemy, that enemy's DEF is reduced by 8% for 6 seconds. Cannot stack."
+    },
+    {
+      "level": 2,
+      "name": "Meridian Second Purification",
+      "description": "At battle start, gain 2 stacks of [Phantom Dream]."
+    },
+    {
+      "level": 3,
+      "name": "Meridian Third Union",
+      "description": "[Skill] and [Normal Attack] level +4."
+    },
+    {
+      "level": 4,
+      "name": "Meridian Fourth Refinement",
+      "description": "[Melody of the Sun Wheel] additionally increases normal attack speed by 15%."
+    },
+    {
+      "level": 5,
+      "name": "Meridian Fifth Pinnacle",
+      "description": "[Ultimate] and [Passive] level +4."
+    },
+    {
+      "level": 6,
+      "name": "Meridian Sixth Completion",
+      "description": "[Melody of the Sun Wheel] duration is extended by an additional 5 seconds."
+    }
+  ],
+  "remembranceId": "3005",
+  "lore": "【Jiuhua Dream】\n\nKalavinka is the most expensive dream of Jiuhua-kyo’s nights. She wears boldly designed dancewear full of ethnic flair, with the sleeves of her broad costume recording the totems of a lost civilization. She uses her identity as the lead dancer of the Golden Lotus Seat as a cover, but in truth she is a shamaness from a mysterious country. She dances with ribbons engraved with flowing-light runes, weaving energy fields in graceful movements across chaotic battlefields and granting her allies ultimate soul enhancement.",
+  "guide": "3005",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "isAnomalist": false,
+  "createdAt": "2026-11-28T12:04:00Z"
+}

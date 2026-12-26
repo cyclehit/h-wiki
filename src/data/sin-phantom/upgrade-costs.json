@@ -1,0 +1,4430 @@
+{
+  "characters": {
+    "experienceItems": [
+      {
+        "id": 1011,
+        "experience": 1000
+      },
+      {
+        "id": 1012,
+        "experience": 5000
+      },
+      {
+        "id": 1013,
+        "experience": 20000
+      }
+    ],
+    "currencyPercent": 10,
+    "levels": [
+      {
+        "level": 2,
+        "experience": 200,
+        "currency": 20
+      },
+      {
+        "level": 3,
+        "experience": 300,
+        "currency": 30
+      },
+      {
+        "level": 4,
+        "experience": 500,
+        "currency": 50
+      },
+      {
+        "level": 5,
+        "experience": 600,
+        "currency": 60
+      },
+      {
+        "level": 6,
+        "experience": 1050,
+        "currency": 105
+      },
+      {
+        "level": 7,
+        "experience": 1670,
+        "currency": 167
+      },
+      {
+        "level": 8,
+        "experience": 2320,
+        "currency": 232
+      },
+      {
+        "level": 9,
+        "experience": 3060,
+        "currency": 306
+      },
+      {
+        "level": 10,
+        "experience": 3860,
+        "currency": 386
+      },
+      {
+        "level": 11,
+        "experience": 4740,
+        "currency": 474
+      },
+      {
+        "level": 12,
+        "experience": 5710,
+        "currency": 571
+      },
+      {
+        "level": 13,
+        "experience": 6730,
+        "currency": 673
+      },
+      {
+        "level": 14,
+        "experience": 7830,
+        "currency": 783
+      },
+      {
+        "level": 15,
+        "experience": 9000,
+        "currency": 900
+      },
+      {
+        "level": 16,
+        "experience": 10240,
+        "currency": 1024
+      },
+      {
+        "level": 17,
+        "experience": 11550,
+        "currency": 1155
+      },
+      {
+        "level": 18,
+        "experience": 12920,
+        "currency": 1292
+      },
+      {
+        "level": 19,
+        "experience": 14360,
+        "currency": 1436
+      },
+      {
+        "level": 20,
+        "experience": 15870,
+        "currency": 1587
+      },
+      {
+        "level": 21,
+        "experience": 16580,
+        "currency": 1658
+      },
+      {
+        "level": 22,
+        "experience": 16840,
+        "currency": 1684
+      },
+      {
+        "level": 23,
+        "experience": 17100,
+        "currency": 1710
+      },
+      {
+        "level": 24,
+        "experience": 17370,
+        "currency": 1737
+      },
+      {
+        "level": 25,
+        "experience": 17640,
+        "currency": 1764
+      },
+      {
+        "level": 26,
+        "experience": 17910,
+        "currency": 1791
+      },
+      {
+        "level": 27,
+        "experience": 18190,
+        "currency": 1819
+      },
+      {
+        "level": 28,
+        "experience": 18480,
+        "currency": 1848
+      },
+      {
+        "level": 29,
+        "experience": 18760,
+        "currency": 1876
+      },
+      {
+        "level": 30,
+        "experience": 19040,
+        "currency": 1904
+      },
+      {
+        "level": 31,
+        "experience": 19340,
+        "currency": 1934
+      },
+      {
+        "level": 32,
+        "experience": 19630,
+        "currency": 1963
+      },
+      {
+        "level": 33,
+        "experience": 19930,
+        "currency": 1993
+      },
+      {
+        "level": 34,
+        "experience": 20220,
+        "currency": 2022
+      },
+      {
+        "level": 35,
+        "experience": 20530,
+        "currency": 2053
+      },
+      {
+        "level": 36,
+        "experience": 20840,
+        "currency": 2084
+      },
+      {
+        "level": 37,
+        "experience": 21140,
+        "currency": 2114
+      },
+      {
+        "level": 38,
+        "experience": 21450,
+        "currency": 2145
+      },
+      {
+        "level": 39,
+        "experience": 21760,
+        "currency": 2176
+      },
+      {
+        "level": 40,
+        "experience": 22080,
+        "currency": 2208
+      },
+      {
+        "level": 41,
+        "experience": 22390,
+        "currency": 2239
+      },
+      {
+        "level": 42,
+        "experience": 25550,
+        "currency": 2555
+      },
+      {
+        "level": 43,
+        "experience": 29140,
+        "currency": 2914
+      },
+      {
+        "level": 44,
+        "experience": 32830,
+        "currency": 3283
+      },
+      {
+        "level": 45,
+        "experience": 36600,
+        "currency": 3660
+      },
+      {
+        "level": 46,
+        "experience": 40470,
+        "currency": 4047
+      },
+      {
+        "level": 47,
+        "experience": 44430,
+        "currency": 4443
+      },
+      {
+        "level": 48,
+        "experience": 48480,
+        "currency": 4848
+      },
+      {
+        "level": 49,
+        "experience": 52630,
+        "currency": 5263
+      },
+      {
+        "level": 50,
+        "experience": 56870,
+        "currency": 5687
+      },
+      {
+        "level": 51,
+        "experience": 61190,
+        "currency": 6119
+      },
+      {
+        "level": 52,
+        "experience": 65620,
+        "currency": 6562
+      },
+      {
+        "level": 53,
+        "experience": 70130,
+        "currency": 7013
+      },
+      {
+        "level": 54,
+        "experience": 74740,
+        "currency": 7474
+      },
+      {
+        "level": 55,
+        "experience": 79450,
+        "currency": 7945
+      },
+      {
+        "level": 56,
+        "experience": 84240,
+        "currency": 8424
+      },
+      {
+        "level": 57,
+        "experience": 89120,
+        "currency": 8912
+      },
+      {
+        "level": 58,
+        "experience": 94110,
+        "currency": 9411
+      },
+      {
+        "level": 59,
+        "experience": 99190,
+        "currency": 9919
+      },
+      {
+        "level": 60,
+        "experience": 104350,
+        "currency": 10435
+      },
+      {
+        "level": 61,
+        "experience": 106240,
+        "currency": 10624
+      },
+      {
+        "level": 62,
+        "experience": 111830,
+        "currency": 11183
+      },
+      {
+        "level": 63,
+        "experience": 117530,
+        "currency": 11753
+      },
+      {
+        "level": 64,
+        "experience": 123320,
+        "currency": 12332
+      },
+      {
+        "level": 65,
+        "experience": 129210,
+        "currency": 12921
+      },
+      {
+        "level": 66,
+        "experience": 135200,
+        "currency": 13520
+      },
+      {
+        "level": 67,
+        "experience": 141290,
+        "currency": 14129
+      },
+      {
+        "level": 68,
+        "experience": 147480,
+        "currency": 14748
+      },
+      {
+        "level": 69,
+        "experience": 153780,
+        "currency": 15378
+      },
+      {
+        "level": 70,
+        "experience": 160170,
+        "currency": 16017
+      },
+      {
+        "level": 71,
+        "experience": 179260,
+        "currency": 17926
+      },
+      {
+        "level": 72,
+        "experience": 199920,
+        "currency": 19992
+      },
+      {
+        "level": 73,
+        "experience": 220920,
+        "currency": 22092
+      },
+      {
+        "level": 74,
+        "experience": 242260,
+        "currency": 24226
+      },
+      {
+        "level": 75,
+        "experience": 263930,
+        "currency": 26393
+      },
+      {
+        "level": 76,
+        "experience": 285950,
+        "currency": 28595
+      },
+      {
+        "level": 77,
+        "experience": 308300,
+        "currency": 30830
+      },
+      {
+        "level": 78,
+        "experience": 331000,
+        "currency": 33100
+      },
+      {
+        "level": 79,
+        "experience": 354040,
+        "currency": 35404
+      },
+      {
+        "level": 80,
+        "experience": 377420,
+        "currency": 37742
+      }
+    ],
+    "levelRanges": [
+      {
+        "fromLevel": 1,
+        "toLevel": 20,
+        "experience": 112510,
+        "minimumItemExperience": 113000,
+        "currency": 11251
+      },
+      {
+        "fromLevel": 20,
+        "toLevel": 30,
+        "experience": 177910,
+        "minimumItemExperience": 178000,
+        "currency": 17791
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 40,
+        "experience": 206920,
+        "minimumItemExperience": 207000,
+        "currency": 20692
+      },
+      {
+        "fromLevel": 40,
+        "toLevel": 50,
+        "experience": 389390,
+        "minimumItemExperience": 390000,
+        "currency": 38939
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 60,
+        "experience": 822140,
+        "minimumItemExperience": 823000,
+        "currency": 82214
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 70,
+        "experience": 1326050,
+        "minimumItemExperience": 1327000,
+        "currency": 132605
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 80,
+        "experience": 2763000,
+        "minimumItemExperience": 2763000,
+        "currency": 276300
+      }
+    ],
+    "ascensionGroups": {
+      "311": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3200,
+          "materials": [
+            {
+              "id": 10411,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6400,
+          "materials": [
+            {
+              "id": 10411,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12800,
+          "materials": [
+            {
+              "id": 10412,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 32000,
+          "materials": [
+            {
+              "id": 10412,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10413,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10413,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "312": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3200,
+          "materials": [
+            {
+              "id": 10421,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6400,
+          "materials": [
+            {
+              "id": 10421,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12800,
+          "materials": [
+            {
+              "id": 10422,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 32000,
+          "materials": [
+            {
+              "id": 10422,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10423,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10423,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "313": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3200,
+          "materials": [
+            {
+              "id": 10431,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6400,
+          "materials": [
+            {
+              "id": 10431,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12800,
+          "materials": [
+            {
+              "id": 10432,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 32000,
+          "materials": [
+            {
+              "id": 10432,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10433,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10433,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "314": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3200,
+          "materials": [
+            {
+              "id": 10441,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6400,
+          "materials": [
+            {
+              "id": 10441,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12800,
+          "materials": [
+            {
+              "id": 10442,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 32000,
+          "materials": [
+            {
+              "id": 10442,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10443,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10443,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "315": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3200,
+          "materials": [
+            {
+              "id": 10451,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6400,
+          "materials": [
+            {
+              "id": 10451,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12800,
+          "materials": [
+            {
+              "id": 10452,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 32000,
+          "materials": [
+            {
+              "id": 10452,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10453,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10453,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "316": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3200,
+          "materials": [
+            {
+              "id": 10461,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6400,
+          "materials": [
+            {
+              "id": 10461,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12800,
+          "materials": [
+            {
+              "id": 10462,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 32000,
+          "materials": [
+            {
+              "id": 10462,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10463,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10463,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "317": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3200,
+          "materials": [
+            {
+              "id": 10471,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6400,
+          "materials": [
+            {
+              "id": 10471,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12800,
+          "materials": [
+            {
+              "id": 10472,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 32000,
+          "materials": [
+            {
+              "id": 10472,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10473,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10473,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "411": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10411,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10411,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10412,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10412,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10413,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10413,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "412": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10421,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10421,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10422,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10422,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10423,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10423,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "413": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10431,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10431,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10432,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10432,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10433,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10433,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "414": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10441,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10441,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10442,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10442,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10443,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10443,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "415": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10451,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10451,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10452,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10452,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10453,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10453,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "416": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10461,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10461,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10462,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10462,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10463,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10463,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "417": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10471,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10471,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10472,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10472,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10473,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10473,
+              "quantity": 20
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "remembrances": {
+    "experienceItems": [
+      {
+        "id": 1021,
+        "experience": 500
+      },
+      {
+        "id": 1022,
+        "experience": 2000
+      },
+      {
+        "id": 1023,
+        "experience": 6000
+      }
+    ],
+    "currencyPercent": 50,
+    "rarities": {
+      "2": {
+        "levels": [
+          {
+            "level": 2,
+            "experience": 40,
+            "currency": 20
+          },
+          {
+            "level": 3,
+            "experience": 60,
+            "currency": 30
+          },
+          {
+            "level": 4,
+            "experience": 100,
+            "currency": 50
+          },
+          {
+            "level": 5,
+            "experience": 160,
+            "currency": 80
+          },
+          {
+            "level": 6,
+            "experience": 220,
+            "currency": 110
+          },
+          {
+            "level": 7,
+            "experience": 300,
+            "currency": 150
+          },
+          {
+            "level": 8,
+            "experience": 380,
+            "currency": 190
+          },
+          {
+            "level": 9,
+            "experience": 480,
+            "currency": 240
+          },
+          {
+            "level": 10,
+            "experience": 580,
+            "currency": 290
+          },
+          {
+            "level": 11,
+            "experience": 700,
+            "currency": 350
+          },
+          {
+            "level": 12,
+            "experience": 820,
+            "currency": 410
+          },
+          {
+            "level": 13,
+            "experience": 950,
+            "currency": 475
+          },
+          {
+            "level": 14,
+            "experience": 1090,
+            "currency": 545
+          },
+          {
+            "level": 15,
+            "experience": 1240,
+            "currency": 620
+          },
+          {
+            "level": 16,
+            "experience": 1390,
+            "currency": 695
+          },
+          {
+            "level": 17,
+            "experience": 1560,
+            "currency": 780
+          },
+          {
+            "level": 18,
+            "experience": 1730,
+            "currency": 865
+          },
+          {
+            "level": 19,
+            "experience": 1910,
+            "currency": 955
+          },
+          {
+            "level": 20,
+            "experience": 2090,
+            "currency": 1045
+          },
+          {
+            "level": 21,
+            "experience": 2170,
+            "currency": 1085
+          },
+          {
+            "level": 22,
+            "experience": 2260,
+            "currency": 1130
+          },
+          {
+            "level": 23,
+            "experience": 2350,
+            "currency": 1175
+          },
+          {
+            "level": 24,
+            "experience": 2430,
+            "currency": 1215
+          },
+          {
+            "level": 25,
+            "experience": 2520,
+            "currency": 1260
+          },
+          {
+            "level": 26,
+            "experience": 2620,
+            "currency": 1310
+          },
+          {
+            "level": 27,
+            "experience": 2710,
+            "currency": 1355
+          },
+          {
+            "level": 28,
+            "experience": 2800,
+            "currency": 1400
+          },
+          {
+            "level": 29,
+            "experience": 2900,
+            "currency": 1450
+          },
+          {
+            "level": 30,
+            "experience": 2990,
+            "currency": 1495
+          },
+          {
+            "level": 31,
+            "experience": 3100,
+            "currency": 1550
+          },
+          {
+            "level": 32,
+            "experience": 3200,
+            "currency": 1600
+          },
+          {
+            "level": 33,
+            "experience": 3300,
+            "currency": 1650
+          },
+          {
+            "level": 34,
+            "experience": 3400,
+            "currency": 1700
+          },
+          {
+            "level": 35,
+            "experience": 3510,
+            "currency": 1755
+          },
+          {
+            "level": 36,
+            "experience": 3620,
+            "currency": 1810
+          },
+          {
+            "level": 37,
+            "experience": 3730,
+            "currency": 1865
+          },
+          {
+            "level": 38,
+            "experience": 3830,
+            "currency": 1915
+          },
+          {
+            "level": 39,
+            "experience": 3950,
+            "currency": 1975
+          },
+          {
+            "level": 40,
+            "experience": 4060,
+            "currency": 2030
+          },
+          {
+            "level": 41,
+            "experience": 4170,
+            "currency": 2085
+          },
+          {
+            "level": 42,
+            "experience": 4580,
+            "currency": 2290
+          },
+          {
+            "level": 43,
+            "experience": 4840,
+            "currency": 2420
+          },
+          {
+            "level": 44,
+            "experience": 5110,
+            "currency": 2555
+          },
+          {
+            "level": 45,
+            "experience": 5380,
+            "currency": 2690
+          },
+          {
+            "level": 46,
+            "experience": 5660,
+            "currency": 2830
+          },
+          {
+            "level": 47,
+            "experience": 5950,
+            "currency": 2975
+          },
+          {
+            "level": 48,
+            "experience": 6230,
+            "currency": 3115
+          },
+          {
+            "level": 49,
+            "experience": 6530,
+            "currency": 3265
+          },
+          {
+            "level": 50,
+            "experience": 6830,
+            "currency": 3415
+          },
+          {
+            "level": 51,
+            "experience": 7140,
+            "currency": 3570
+          },
+          {
+            "level": 52,
+            "experience": 7450,
+            "currency": 3725
+          },
+          {
+            "level": 53,
+            "experience": 7760,
+            "currency": 3880
+          },
+          {
+            "level": 54,
+            "experience": 8090,
+            "currency": 4045
+          },
+          {
+            "level": 55,
+            "experience": 8410,
+            "currency": 4205
+          },
+          {
+            "level": 56,
+            "experience": 8750,
+            "currency": 4375
+          },
+          {
+            "level": 57,
+            "experience": 9080,
+            "currency": 4540
+          },
+          {
+            "level": 58,
+            "experience": 9430,
+            "currency": 4715
+          },
+          {
+            "level": 59,
+            "experience": 9770,
+            "currency": 4885
+          },
+          {
+            "level": 60,
+            "experience": 10130,
+            "currency": 5065
+          },
+          {
+            "level": 61,
+            "experience": 10480,
+            "currency": 5240
+          },
+          {
+            "level": 62,
+            "experience": 10970,
+            "currency": 5485
+          },
+          {
+            "level": 63,
+            "experience": 11560,
+            "currency": 5780
+          },
+          {
+            "level": 64,
+            "experience": 12160,
+            "currency": 6080
+          },
+          {
+            "level": 65,
+            "experience": 12760,
+            "currency": 6380
+          },
+          {
+            "level": 66,
+            "experience": 13370,
+            "currency": 6685
+          },
+          {
+            "level": 67,
+            "experience": 13990,
+            "currency": 6995
+          },
+          {
+            "level": 68,
+            "experience": 14620,
+            "currency": 7310
+          },
+          {
+            "level": 69,
+            "experience": 15260,
+            "currency": 7630
+          },
+          {
+            "level": 70,
+            "experience": 15910,
+            "currency": 7955
+          },
+          {
+            "level": 71,
+            "experience": 16570,
+            "currency": 8285
+          },
+          {
+            "level": 72,
+            "experience": 18490,
+            "currency": 9245
+          },
+          {
+            "level": 73,
+            "experience": 20230,
+            "currency": 10115
+          },
+          {
+            "level": 74,
+            "experience": 22000,
+            "currency": 11000
+          },
+          {
+            "level": 75,
+            "experience": 23790,
+            "currency": 11895
+          },
+          {
+            "level": 76,
+            "experience": 25610,
+            "currency": 12805
+          },
+          {
+            "level": 77,
+            "experience": 27450,
+            "currency": 13725
+          },
+          {
+            "level": 78,
+            "experience": 29320,
+            "currency": 14660
+          },
+          {
+            "level": 79,
+            "experience": 31220,
+            "currency": 15610
+          },
+          {
+            "level": 80,
+            "experience": 33140,
+            "currency": 16570
+          }
+        ],
+        "levelRanges": [
+          {
+            "fromLevel": 1,
+            "toLevel": 20,
+            "experience": 15800,
+            "minimumItemExperience": 16000,
+            "currency": 7900
+          },
+          {
+            "fromLevel": 20,
+            "toLevel": 30,
+            "experience": 25750,
+            "minimumItemExperience": 26000,
+            "currency": 12875
+          },
+          {
+            "fromLevel": 30,
+            "toLevel": 40,
+            "experience": 35700,
+            "minimumItemExperience": 36000,
+            "currency": 17850
+          },
+          {
+            "fromLevel": 40,
+            "toLevel": 50,
+            "experience": 55280,
+            "minimumItemExperience": 55500,
+            "currency": 27640
+          },
+          {
+            "fromLevel": 50,
+            "toLevel": 60,
+            "experience": 86010,
+            "minimumItemExperience": 86500,
+            "currency": 43005
+          },
+          {
+            "fromLevel": 60,
+            "toLevel": 70,
+            "experience": 131080,
+            "minimumItemExperience": 131500,
+            "currency": 65540
+          },
+          {
+            "fromLevel": 70,
+            "toLevel": 80,
+            "experience": 247820,
+            "minimumItemExperience": 248000,
+            "currency": 123910
+          }
+        ]
+      },
+      "3": {
+        "levels": [
+          {
+            "level": 2,
+            "experience": 50,
+            "currency": 25
+          },
+          {
+            "level": 3,
+            "experience": 80,
+            "currency": 40
+          },
+          {
+            "level": 4,
+            "experience": 140,
+            "currency": 70
+          },
+          {
+            "level": 5,
+            "experience": 210,
+            "currency": 105
+          },
+          {
+            "level": 6,
+            "experience": 300,
+            "currency": 150
+          },
+          {
+            "level": 7,
+            "experience": 400,
+            "currency": 200
+          },
+          {
+            "level": 8,
+            "experience": 510,
+            "currency": 255
+          },
+          {
+            "level": 9,
+            "experience": 640,
+            "currency": 320
+          },
+          {
+            "level": 10,
+            "experience": 780,
+            "currency": 390
+          },
+          {
+            "level": 11,
+            "experience": 930,
+            "currency": 465
+          },
+          {
+            "level": 12,
+            "experience": 1090,
+            "currency": 545
+          },
+          {
+            "level": 13,
+            "experience": 1260,
+            "currency": 630
+          },
+          {
+            "level": 14,
+            "experience": 1460,
+            "currency": 730
+          },
+          {
+            "level": 15,
+            "experience": 1650,
+            "currency": 825
+          },
+          {
+            "level": 16,
+            "experience": 1860,
+            "currency": 930
+          },
+          {
+            "level": 17,
+            "experience": 2080,
+            "currency": 1040
+          },
+          {
+            "level": 18,
+            "experience": 2300,
+            "currency": 1150
+          },
+          {
+            "level": 19,
+            "experience": 2540,
+            "currency": 1270
+          },
+          {
+            "level": 20,
+            "experience": 2790,
+            "currency": 1395
+          },
+          {
+            "level": 21,
+            "experience": 2900,
+            "currency": 1450
+          },
+          {
+            "level": 22,
+            "experience": 3010,
+            "currency": 1505
+          },
+          {
+            "level": 23,
+            "experience": 3130,
+            "currency": 1565
+          },
+          {
+            "level": 24,
+            "experience": 3240,
+            "currency": 1620
+          },
+          {
+            "level": 25,
+            "experience": 3360,
+            "currency": 1680
+          },
+          {
+            "level": 26,
+            "experience": 3490,
+            "currency": 1745
+          },
+          {
+            "level": 27,
+            "experience": 3610,
+            "currency": 1805
+          },
+          {
+            "level": 28,
+            "experience": 3740,
+            "currency": 1870
+          },
+          {
+            "level": 29,
+            "experience": 3860,
+            "currency": 1930
+          },
+          {
+            "level": 30,
+            "experience": 3990,
+            "currency": 1995
+          },
+          {
+            "level": 31,
+            "experience": 4130,
+            "currency": 2065
+          },
+          {
+            "level": 32,
+            "experience": 4260,
+            "currency": 2130
+          },
+          {
+            "level": 33,
+            "experience": 4400,
+            "currency": 2200
+          },
+          {
+            "level": 34,
+            "experience": 4540,
+            "currency": 2270
+          },
+          {
+            "level": 35,
+            "experience": 4680,
+            "currency": 2340
+          },
+          {
+            "level": 36,
+            "experience": 4820,
+            "currency": 2410
+          },
+          {
+            "level": 37,
+            "experience": 4970,
+            "currency": 2485
+          },
+          {
+            "level": 38,
+            "experience": 5110,
+            "currency": 2555
+          },
+          {
+            "level": 39,
+            "experience": 5260,
+            "currency": 2630
+          },
+          {
+            "level": 40,
+            "experience": 5410,
+            "currency": 2705
+          },
+          {
+            "level": 41,
+            "experience": 5560,
+            "currency": 2780
+          },
+          {
+            "level": 42,
+            "experience": 6100,
+            "currency": 3050
+          },
+          {
+            "level": 43,
+            "experience": 6450,
+            "currency": 3225
+          },
+          {
+            "level": 44,
+            "experience": 6810,
+            "currency": 3405
+          },
+          {
+            "level": 45,
+            "experience": 7180,
+            "currency": 3590
+          },
+          {
+            "level": 46,
+            "experience": 7550,
+            "currency": 3775
+          },
+          {
+            "level": 47,
+            "experience": 7930,
+            "currency": 3965
+          },
+          {
+            "level": 48,
+            "experience": 8310,
+            "currency": 4155
+          },
+          {
+            "level": 49,
+            "experience": 8710,
+            "currency": 4355
+          },
+          {
+            "level": 50,
+            "experience": 9110,
+            "currency": 4555
+          },
+          {
+            "level": 51,
+            "experience": 9520,
+            "currency": 4760
+          },
+          {
+            "level": 52,
+            "experience": 9940,
+            "currency": 4970
+          },
+          {
+            "level": 53,
+            "experience": 10350,
+            "currency": 5175
+          },
+          {
+            "level": 54,
+            "experience": 10780,
+            "currency": 5390
+          },
+          {
+            "level": 55,
+            "experience": 11220,
+            "currency": 5610
+          },
+          {
+            "level": 56,
+            "experience": 11660,
+            "currency": 5830
+          },
+          {
+            "level": 57,
+            "experience": 12110,
+            "currency": 6055
+          },
+          {
+            "level": 58,
+            "experience": 12570,
+            "currency": 6285
+          },
+          {
+            "level": 59,
+            "experience": 13030,
+            "currency": 6515
+          },
+          {
+            "level": 60,
+            "experience": 13500,
+            "currency": 6750
+          },
+          {
+            "level": 61,
+            "experience": 13980,
+            "currency": 6990
+          },
+          {
+            "level": 62,
+            "experience": 14630,
+            "currency": 7315
+          },
+          {
+            "level": 63,
+            "experience": 15420,
+            "currency": 7710
+          },
+          {
+            "level": 64,
+            "experience": 16210,
+            "currency": 8105
+          },
+          {
+            "level": 65,
+            "experience": 17010,
+            "currency": 8505
+          },
+          {
+            "level": 66,
+            "experience": 17830,
+            "currency": 8915
+          },
+          {
+            "level": 67,
+            "experience": 18660,
+            "currency": 9330
+          },
+          {
+            "level": 68,
+            "experience": 19500,
+            "currency": 9750
+          },
+          {
+            "level": 69,
+            "experience": 20350,
+            "currency": 10175
+          },
+          {
+            "level": 70,
+            "experience": 21220,
+            "currency": 10610
+          },
+          {
+            "level": 71,
+            "experience": 22100,
+            "currency": 11050
+          },
+          {
+            "level": 72,
+            "experience": 24650,
+            "currency": 12325
+          },
+          {
+            "level": 73,
+            "experience": 26970,
+            "currency": 13485
+          },
+          {
+            "level": 74,
+            "experience": 29330,
+            "currency": 14665
+          },
+          {
+            "level": 75,
+            "experience": 31720,
+            "currency": 15860
+          },
+          {
+            "level": 76,
+            "experience": 34140,
+            "currency": 17070
+          },
+          {
+            "level": 77,
+            "experience": 36600,
+            "currency": 18300
+          },
+          {
+            "level": 78,
+            "experience": 39100,
+            "currency": 19550
+          },
+          {
+            "level": 79,
+            "experience": 41620,
+            "currency": 20810
+          },
+          {
+            "level": 80,
+            "experience": 44180,
+            "currency": 22090
+          }
+        ],
+        "levelRanges": [
+          {
+            "fromLevel": 1,
+            "toLevel": 20,
+            "experience": 21070,
+            "minimumItemExperience": 21500,
+            "currency": 10535
+          },
+          {
+            "fromLevel": 20,
+            "toLevel": 30,
+            "experience": 34330,
+            "minimumItemExperience": 34500,
+            "currency": 17165
+          },
+          {
+            "fromLevel": 30,
+            "toLevel": 40,
+            "experience": 47580,
+            "minimumItemExperience": 48000,
+            "currency": 23790
+          },
+          {
+            "fromLevel": 40,
+            "toLevel": 50,
+            "experience": 73710,
+            "minimumItemExperience": 74000,
+            "currency": 36855
+          },
+          {
+            "fromLevel": 50,
+            "toLevel": 60,
+            "experience": 114680,
+            "minimumItemExperience": 115000,
+            "currency": 57340
+          },
+          {
+            "fromLevel": 60,
+            "toLevel": 70,
+            "experience": 174810,
+            "minimumItemExperience": 175000,
+            "currency": 87405
+          },
+          {
+            "fromLevel": 70,
+            "toLevel": 80,
+            "experience": 330410,
+            "minimumItemExperience": 330500,
+            "currency": 165205
+          }
+        ]
+      },
+      "4": {
+        "levels": [
+          {
+            "level": 2,
+            "experience": 60,
+            "currency": 30
+          },
+          {
+            "level": 3,
+            "experience": 100,
+            "currency": 50
+          },
+          {
+            "level": 4,
+            "experience": 170,
+            "currency": 85
+          },
+          {
+            "level": 5,
+            "experience": 260,
+            "currency": 130
+          },
+          {
+            "level": 6,
+            "experience": 370,
+            "currency": 185
+          },
+          {
+            "level": 7,
+            "experience": 500,
+            "currency": 250
+          },
+          {
+            "level": 8,
+            "experience": 640,
+            "currency": 320
+          },
+          {
+            "level": 9,
+            "experience": 800,
+            "currency": 400
+          },
+          {
+            "level": 10,
+            "experience": 970,
+            "currency": 485
+          },
+          {
+            "level": 11,
+            "experience": 1160,
+            "currency": 580
+          },
+          {
+            "level": 12,
+            "experience": 1360,
+            "currency": 680
+          },
+          {
+            "level": 13,
+            "experience": 1580,
+            "currency": 790
+          },
+          {
+            "level": 14,
+            "experience": 1820,
+            "currency": 910
+          },
+          {
+            "level": 15,
+            "experience": 2060,
+            "currency": 1030
+          },
+          {
+            "level": 16,
+            "experience": 2320,
+            "currency": 1160
+          },
+          {
+            "level": 17,
+            "experience": 2600,
+            "currency": 1300
+          },
+          {
+            "level": 18,
+            "experience": 2880,
+            "currency": 1440
+          },
+          {
+            "level": 19,
+            "experience": 3180,
+            "currency": 1590
+          },
+          {
+            "level": 20,
+            "experience": 3490,
+            "currency": 1745
+          },
+          {
+            "level": 21,
+            "experience": 3620,
+            "currency": 1810
+          },
+          {
+            "level": 22,
+            "experience": 3760,
+            "currency": 1880
+          },
+          {
+            "level": 23,
+            "experience": 3910,
+            "currency": 1955
+          },
+          {
+            "level": 24,
+            "experience": 4050,
+            "currency": 2025
+          },
+          {
+            "level": 25,
+            "experience": 4200,
+            "currency": 2100
+          },
+          {
+            "level": 26,
+            "experience": 4360,
+            "currency": 2180
+          },
+          {
+            "level": 27,
+            "experience": 4510,
+            "currency": 2255
+          },
+          {
+            "level": 28,
+            "experience": 4670,
+            "currency": 2335
+          },
+          {
+            "level": 29,
+            "experience": 4830,
+            "currency": 2415
+          },
+          {
+            "level": 30,
+            "experience": 4990,
+            "currency": 2495
+          },
+          {
+            "level": 31,
+            "experience": 5160,
+            "currency": 2580
+          },
+          {
+            "level": 32,
+            "experience": 5330,
+            "currency": 2665
+          },
+          {
+            "level": 33,
+            "experience": 5500,
+            "currency": 2750
+          },
+          {
+            "level": 34,
+            "experience": 5670,
+            "currency": 2835
+          },
+          {
+            "level": 35,
+            "experience": 5850,
+            "currency": 2925
+          },
+          {
+            "level": 36,
+            "experience": 6030,
+            "currency": 3015
+          },
+          {
+            "level": 37,
+            "experience": 6210,
+            "currency": 3105
+          },
+          {
+            "level": 38,
+            "experience": 6390,
+            "currency": 3195
+          },
+          {
+            "level": 39,
+            "experience": 6580,
+            "currency": 3290
+          },
+          {
+            "level": 40,
+            "experience": 6760,
+            "currency": 3380
+          },
+          {
+            "level": 41,
+            "experience": 6950,
+            "currency": 3475
+          },
+          {
+            "level": 42,
+            "experience": 7630,
+            "currency": 3815
+          },
+          {
+            "level": 43,
+            "experience": 8060,
+            "currency": 4030
+          },
+          {
+            "level": 44,
+            "experience": 8510,
+            "currency": 4255
+          },
+          {
+            "level": 45,
+            "experience": 8970,
+            "currency": 4485
+          },
+          {
+            "level": 46,
+            "experience": 9440,
+            "currency": 4720
+          },
+          {
+            "level": 47,
+            "experience": 9910,
+            "currency": 4955
+          },
+          {
+            "level": 48,
+            "experience": 10390,
+            "currency": 5195
+          },
+          {
+            "level": 49,
+            "experience": 10890,
+            "currency": 5445
+          },
+          {
+            "level": 50,
+            "experience": 11390,
+            "currency": 5695
+          },
+          {
+            "level": 51,
+            "experience": 11900,
+            "currency": 5950
+          },
+          {
+            "level": 52,
+            "experience": 12420,
+            "currency": 6210
+          },
+          {
+            "level": 53,
+            "experience": 12940,
+            "currency": 6470
+          },
+          {
+            "level": 54,
+            "experience": 13480,
+            "currency": 6740
+          },
+          {
+            "level": 55,
+            "experience": 14020,
+            "currency": 7010
+          },
+          {
+            "level": 56,
+            "experience": 14580,
+            "currency": 7290
+          },
+          {
+            "level": 57,
+            "experience": 15140,
+            "currency": 7570
+          },
+          {
+            "level": 58,
+            "experience": 15710,
+            "currency": 7855
+          },
+          {
+            "level": 59,
+            "experience": 16290,
+            "currency": 8145
+          },
+          {
+            "level": 60,
+            "experience": 16880,
+            "currency": 8440
+          },
+          {
+            "level": 61,
+            "experience": 17470,
+            "currency": 8735
+          },
+          {
+            "level": 62,
+            "experience": 18290,
+            "currency": 9145
+          },
+          {
+            "level": 63,
+            "experience": 19270,
+            "currency": 9635
+          },
+          {
+            "level": 64,
+            "experience": 20260,
+            "currency": 10130
+          },
+          {
+            "level": 65,
+            "experience": 21260,
+            "currency": 10630
+          },
+          {
+            "level": 66,
+            "experience": 22290,
+            "currency": 11145
+          },
+          {
+            "level": 67,
+            "experience": 23320,
+            "currency": 11660
+          },
+          {
+            "level": 68,
+            "experience": 24370,
+            "currency": 12185
+          },
+          {
+            "level": 69,
+            "experience": 25440,
+            "currency": 12720
+          },
+          {
+            "level": 70,
+            "experience": 26520,
+            "currency": 13260
+          },
+          {
+            "level": 71,
+            "experience": 27620,
+            "currency": 13810
+          },
+          {
+            "level": 72,
+            "experience": 30810,
+            "currency": 15405
+          },
+          {
+            "level": 73,
+            "experience": 33710,
+            "currency": 16855
+          },
+          {
+            "level": 74,
+            "experience": 36660,
+            "currency": 18330
+          },
+          {
+            "level": 75,
+            "experience": 39650,
+            "currency": 19825
+          },
+          {
+            "level": 76,
+            "experience": 42680,
+            "currency": 21340
+          },
+          {
+            "level": 77,
+            "experience": 45750,
+            "currency": 22875
+          },
+          {
+            "level": 78,
+            "experience": 48870,
+            "currency": 24435
+          },
+          {
+            "level": 79,
+            "experience": 52030,
+            "currency": 26015
+          },
+          {
+            "level": 80,
+            "experience": 55230,
+            "currency": 27615
+          }
+        ],
+        "levelRanges": [
+          {
+            "fromLevel": 1,
+            "toLevel": 20,
+            "experience": 26320,
+            "minimumItemExperience": 26500,
+            "currency": 13160
+          },
+          {
+            "fromLevel": 20,
+            "toLevel": 30,
+            "experience": 42900,
+            "minimumItemExperience": 43000,
+            "currency": 21450
+          },
+          {
+            "fromLevel": 30,
+            "toLevel": 40,
+            "experience": 59480,
+            "minimumItemExperience": 59500,
+            "currency": 29740
+          },
+          {
+            "fromLevel": 40,
+            "toLevel": 50,
+            "experience": 92140,
+            "minimumItemExperience": 92500,
+            "currency": 46070
+          },
+          {
+            "fromLevel": 50,
+            "toLevel": 60,
+            "experience": 143360,
+            "minimumItemExperience": 143500,
+            "currency": 71680
+          },
+          {
+            "fromLevel": 60,
+            "toLevel": 70,
+            "experience": 218490,
+            "minimumItemExperience": 218500,
+            "currency": 109245
+          },
+          {
+            "fromLevel": 70,
+            "toLevel": 80,
+            "experience": 413010,
+            "minimumItemExperience": 413500,
+            "currency": 206505
+          }
+        ]
+      }
+    },
+    "ascensionGroups": {
+      "221": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3000,
+          "materials": [
+            {
+              "id": 10511,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6000,
+          "materials": [
+            {
+              "id": 10511,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12000,
+          "materials": [
+            {
+              "id": 10512,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10512,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 60000,
+          "materials": [
+            {
+              "id": 10513,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 120000,
+          "materials": [
+            {
+              "id": 10513,
+              "quantity": 12
+            }
+          ]
+        }
+      ],
+      "222": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3000,
+          "materials": [
+            {
+              "id": 10521,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6000,
+          "materials": [
+            {
+              "id": 10521,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12000,
+          "materials": [
+            {
+              "id": 10522,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10522,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 60000,
+          "materials": [
+            {
+              "id": 10523,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 120000,
+          "materials": [
+            {
+              "id": 10523,
+              "quantity": 12
+            }
+          ]
+        }
+      ],
+      "223": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3000,
+          "materials": [
+            {
+              "id": 10531,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6000,
+          "materials": [
+            {
+              "id": 10531,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12000,
+          "materials": [
+            {
+              "id": 10532,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10532,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 60000,
+          "materials": [
+            {
+              "id": 10533,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 120000,
+          "materials": [
+            {
+              "id": 10533,
+              "quantity": 12
+            }
+          ]
+        }
+      ],
+      "224": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3000,
+          "materials": [
+            {
+              "id": 10541,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6000,
+          "materials": [
+            {
+              "id": 10541,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12000,
+          "materials": [
+            {
+              "id": 10542,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10542,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 60000,
+          "materials": [
+            {
+              "id": 10543,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 120000,
+          "materials": [
+            {
+              "id": 10543,
+              "quantity": 12
+            }
+          ]
+        }
+      ],
+      "225": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3000,
+          "materials": [
+            {
+              "id": 10551,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6000,
+          "materials": [
+            {
+              "id": 10551,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12000,
+          "materials": [
+            {
+              "id": 10552,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10552,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 60000,
+          "materials": [
+            {
+              "id": 10553,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 120000,
+          "materials": [
+            {
+              "id": 10553,
+              "quantity": 12
+            }
+          ]
+        }
+      ],
+      "226": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3000,
+          "materials": [
+            {
+              "id": 10561,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6000,
+          "materials": [
+            {
+              "id": 10561,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12000,
+          "materials": [
+            {
+              "id": 10562,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10562,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 60000,
+          "materials": [
+            {
+              "id": 10563,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 120000,
+          "materials": [
+            {
+              "id": 10563,
+              "quantity": 12
+            }
+          ]
+        }
+      ],
+      "227": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 3000,
+          "materials": [
+            {
+              "id": 10571,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 6000,
+          "materials": [
+            {
+              "id": 10571,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 12000,
+          "materials": [
+            {
+              "id": 10572,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10572,
+              "quantity": 12
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 60000,
+          "materials": [
+            {
+              "id": 10573,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 120000,
+          "materials": [
+            {
+              "id": 10573,
+              "quantity": 12
+            }
+          ]
+        }
+      ],
+      "321": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10511,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10511,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10512,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10512,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10513,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10513,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "322": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10521,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10521,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10522,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10522,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10523,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10523,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "323": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10531,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10531,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10532,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10532,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10533,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10533,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "324": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10541,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10541,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10542,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10542,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10543,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10543,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "325": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10551,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10551,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10552,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10552,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10553,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10553,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "326": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10561,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10561,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10562,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10562,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10563,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10563,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "327": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10571,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10571,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10572,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 40000,
+          "materials": [
+            {
+              "id": 10572,
+              "quantity": 16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10573,
+              "quantity": 8
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10573,
+              "quantity": 16
+            }
+          ]
+        }
+      ],
+      "421": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10511,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10511,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10512,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 50000,
+          "materials": [
+            {
+              "id": 10512,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 100000,
+          "materials": [
+            {
+              "id": 10513,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 200000,
+          "materials": [
+            {
+              "id": 10513,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "422": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10521,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10521,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10522,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 50000,
+          "materials": [
+            {
+              "id": 10522,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 100000,
+          "materials": [
+            {
+              "id": 10523,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 200000,
+          "materials": [
+            {
+              "id": 10523,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "423": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10531,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10531,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10532,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 50000,
+          "materials": [
+            {
+              "id": 10532,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 100000,
+          "materials": [
+            {
+              "id": 10533,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 200000,
+          "materials": [
+            {
+              "id": 10533,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "424": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10541,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10541,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10542,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 50000,
+          "materials": [
+            {
+              "id": 10542,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 100000,
+          "materials": [
+            {
+              "id": 10543,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 200000,
+          "materials": [
+            {
+              "id": 10543,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "425": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10551,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10551,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10552,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 50000,
+          "materials": [
+            {
+              "id": 10552,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 100000,
+          "materials": [
+            {
+              "id": 10553,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 200000,
+          "materials": [
+            {
+              "id": 10553,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "426": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10561,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10561,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10562,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 50000,
+          "materials": [
+            {
+              "id": 10562,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 100000,
+          "materials": [
+            {
+              "id": 10563,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 200000,
+          "materials": [
+            {
+              "id": 10563,
+              "quantity": 20
+            }
+          ]
+        }
+      ],
+      "427": [
+        {
+          "rank": 1,
+          "requiredLevel": 20,
+          "levelCap": 30,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10571,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "requiredLevel": 30,
+          "levelCap": 40,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10571,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "requiredLevel": 40,
+          "levelCap": 50,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10572,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "requiredLevel": 50,
+          "levelCap": 60,
+          "currency": 50000,
+          "materials": [
+            {
+              "id": 10572,
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "requiredLevel": 60,
+          "levelCap": 70,
+          "currency": 100000,
+          "materials": [
+            {
+              "id": 10573,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "requiredLevel": 70,
+          "levelCap": 80,
+          "currency": 200000,
+          "materials": [
+            {
+              "id": 10573,
+              "quantity": 20
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
