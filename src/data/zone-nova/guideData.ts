@@ -2,6 +2,7 @@ import runeData from './runes.json'
 import runeGuideData from './guides/runes-guide.json'
 import remembranceGuideData from './guides/remembrances-guide.json'
 import { remembrances } from './index'
+import { getTalentStats } from './guideStats'
 import type { BaseStatValues, Character, CharacterGuide, RemembranceListItem } from '../../types'
 
 interface RuneSet {
@@ -153,12 +154,6 @@ export function getCharacterGuideDisplayData(character: Character): CharacterGui
   }
 }
 
-export function formatRecommendedStat(value: number, key: string) {
-  if (key === 'energyRecovery') return `${value * 100}%`
-  if (key === 'critRate' || key === 'critDamage') return `${value}%`
-  return value.toLocaleString()
-}
-
 function isRecord(value: unknown): value is Record<string, unknown> {
   return value !== null && typeof value === 'object' && !Array.isArray(value)
 }
@@ -182,12 +177,8 @@ export function getReferenceCalculation(value: unknown) {
     else if (['hp', 'atk', 'def'].includes(key) || rawBase[key] !== undefined) issues.push('starting stats')
   }
 
-  const talentMultipliers: Partial<Pick<BaseStatValues, 'hp' | 'atk' | 'def'>> = {}
-  const rawMultipliers = isRecord(value.talentMultipliers) ? value.talentMultipliers : {}
-  for (const key of ['hp', 'atk', 'def'] as const) {
-    if (isNumber(rawMultipliers[key]) && rawMultipliers[key] > 0) talentMultipliers[key] = rawMultipliers[key]
-    else issues.push('talent multipliers')
-  }
+  const { stats: talentMultipliers, invalid: invalidTalentStats } = getTalentStats(value.talentMultipliers)
+  if (invalidTalentStats) issues.push('talent multipliers')
 
   const remembrance = isRecord(value.remembrancePassiveNonSituational) && isText(value.remembrancePassiveNonSituational.source)
     ? value.remembrancePassiveNonSituational.source : null

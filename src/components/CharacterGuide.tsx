@@ -3,11 +3,18 @@ import { Link } from 'react-router-dom'
 import { ChevronDown, ChevronRight, Info, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import {
-  formatRecommendedStat,
   getCharacterGuideDisplayData,
   getReferenceCalculation,
   type CharacterGuideDisplayData,
 } from '../data/zone-nova/guideData'
+import {
+  coreStatLabels,
+  formatRecommendedStat,
+  formatTalentStat,
+  getRecommendedStatLabels,
+  talentAdditionalStatLabels,
+  talentCoreStatLabels,
+} from '../data/zone-nova/guideStats'
 import type { Character } from '../types'
 import DataImage from './DataImage'
 import { useGame } from '../hooks/useGame'
@@ -27,30 +34,8 @@ const skillLabels: Record<string, string> = {
   combo: 'Combo',
 }
 
-const talentStatLabels = [
-  ['HP', 'hp'],
-  ['ATK', 'atk'],
-  ['DEF', 'def'],
-] as const
-
-const criticalStatLabels = [
-  ['Crit Rate', 'critRate'],
-  ['Crit Damage', 'critDamage'],
-] as const
-
-const statLabels = [
-  ...talentStatLabels,
-  ['Energy Recovery', 'energyRecovery'],
-  ...criticalStatLabels,
-] as const
-
 function formatInfoNumber(value: number) {
   return value.toLocaleString(undefined, { maximumFractionDigits: 2 })
-}
-
-function formatInfoStat(value: number, key: typeof statLabels[number][1]) {
-  const formatted = formatInfoNumber(key === 'energyRecovery' ? value * 100 : value)
-  return ['energyRecovery', 'critRate', 'critDamage'].includes(key) ? `${formatted}%` : formatted
 }
 
 function formatRuneStat(stat: string, value: number) {
@@ -165,6 +150,12 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
 
   const { guide } = displayData
   const calc = getReferenceCalculation(guide.recommendedStatsCalc)
+  const additionalTalentStats = calc
+    ? talentAdditionalStatLabels.filter(([, key]) => {
+      const value = calc.talentMultipliers[key]
+      return value !== undefined && value !== 0
+    })
+    : []
   const runeGroups = [
     {
       title: displayData.runeSets.highSynergyIsFallback ? 'High synergy · best available' : 'High synergy',
@@ -244,10 +235,10 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
                 <h4>Starting stats for the calculation</h4>
                 <p>These are the maximum-level character's stats plus the recommended remembrance's base stats. Talents, rune bonuses and passive effects are considered separately.</p>
                 <div className="guide-info-base-stats">
-                  {talentStatLabels.map(([label, key]) => {
+                  {coreStatLabels.map(([label, key]) => {
                     const value = calc.base[key]
                     return value === undefined ? null : (
-                      <div key={key}><span>{label}</span><strong>{formatInfoStat(value, key)}</strong></div>
+                      <div key={key}><span>{label}</span><strong>{formatInfoNumber(value)}</strong></div>
                     )
                   })}
                 </div>
@@ -256,27 +247,28 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             {calc && (
               <section>
                 <h4>Talent multipliers</h4>
-                <p>These are the ratios between the character's stats with and without upgraded talents.</p>
+                <p>These are the stat bonuses from upgraded talents. HP, ATK and DEF bonuses apply to their starting stats; other bonuses are additive.</p>
                 <div className="guide-info-base-stats">
-                  {talentStatLabels.map(([label, key]) => {
+                  {talentCoreStatLabels.map(([label, key]) => {
                     const value = calc.talentMultipliers[key]
                     return (
-                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : `×${formatInfoNumber(value)}`}</strong></div>
+                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : formatTalentStat(value, key)}</strong></div>
                     )
                   })}
                 </div>
-                <p className="guide-info-critical-note">Critical talent bonuses are additive percentage points, not multipliers.</p>
-                <div className="guide-info-base-stats">
-                  {criticalStatLabels.map(([label, key]) => {
-                    const min = character.baseStats?.min?.[key]
-                    const max = character.baseStats?.max?.[key]
-                    const value = typeof min === 'number' && Number.isFinite(min) && typeof max === 'number' && Number.isFinite(max)
-                      ? max - min : undefined
-                    return (
-                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : `${value >= 0 ? '+' : ''}${formatInfoNumber(value)} pp`}</strong></div>
-                    )
-                  })}
-                </div>
+                {additionalTalentStats.length > 0 && (
+                  <>
+                    <p className="guide-info-critical-note">Other talent stats</p>
+                    <div className="guide-info-base-stats">
+                      {additionalTalentStats.map(([label, key]) => {
+                        const value = calc.talentMultipliers[key]
+                        return value === undefined ? null : (
+                          <div key={key}><span>{label}</span><strong>{formatTalentStat(value, key)}</strong></div>
+                        )
+                      })}
+                    </div>
+                  </>
+                )}
               </section>
             )}
             <section>
@@ -327,10 +319,10 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
           </div>
         </div>
         <div className="guide-stat-grid">
-          {statLabels.map(([label, key]) => (
+          {getRecommendedStatLabels(guide.recommendedStats).map(([label, key]) => (
             <div className="guide-stat" key={key}>
               <span>{label}</span>
-              <strong>{formatRecommendedStat(guide.recommendedStats[key], key)}</strong>
+              <strong>{guide.recommendedStats[key] === undefined ? 'Not available' : formatRecommendedStat(guide.recommendedStats[key], key)}</strong>
             </div>
           ))}
         </div>

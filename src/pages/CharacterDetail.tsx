@@ -7,6 +7,7 @@ import TierSummary from '../components/TierSummary'
 import { useGame } from '../hooks/useGame'
 import RoleIcon from '../components/RoleIcon'
 import { useDetailData } from '../hooks/useDetailData'
+import { getNonzeroStatLabels, sinPhantomAdditionalStatLabels, zoneNovaAdditionalStatLabels } from '../utils/characterStats'
 
 const CharacterGuide = lazy(() => import('../components/CharacterGuide'))
 const UpgradeMaterials = lazy(() => import('../components/UpgradeMaterials'))
@@ -115,6 +116,15 @@ export default function CharacterDetail() {
               [t('common.critRate'), formatStat(char.baseStats.max.critRate, '%')],
               [t('common.critDamage'), formatStat(char.baseStats.max.critDamage, '%')],
               ].map(([label, value]) => <div className="stat" key={String(label)}><span>{label}</span><strong>{value}</strong></div>)}
+              {getNonzeroStatLabels(
+                char.baseStats.max,
+                game.id === 'zone-nova' ? zoneNovaAdditionalStatLabels : sinPhantomAdditionalStatLabels,
+              ).map(([label, key]) => {
+                const value = char.baseStats.max[key]
+                return value === undefined ? null : (
+                  <div className="stat" key={key}><span>{label}</span><strong>{formatStat(value, '%')}</strong></div>
+                )
+              })}
             </div>
           </section>
           <section className="detail-section">

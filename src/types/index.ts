@@ -10,7 +10,26 @@ export interface BaseStatValues {
   energyRecovery: number
   critRate: number
   critDamage: number
+  penetrationRate?: number
+  stormDamage?: number
+  blazeDamage?: number
+  frostDamage?: number
+  chaosDamage?: number
+  holyDamage?: number
+  healingBonus?: number
+  damage?: number
+  windDamage?: number
+  fireDamage?: number
+  iceDamage?: number
+  lightDamage?: number
+  darkDamage?: number
+  skillAttackTypeDamage?: number
+  ultimateAttackTypeDamage?: number
+  dotAttackTypeDamage?: number
+  pursueAttackTypeDamage?: number
 }
+
+export type RecommendedStats = BaseStatValues
 
 export interface BaseStats {
   min: BaseStatValues
@@ -98,7 +117,7 @@ export interface CharacterGuide {
     priority: number
     reason: string
   }>
-  recommendedStats: BaseStatValues
+  recommendedStats: RecommendedStats
   recommendedStatsCalc?: unknown
   runeMainStats: Record<string, string[]>
   runeSubStatsPriority: string[]
