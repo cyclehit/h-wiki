@@ -98,11 +98,13 @@ export default function GameTimers() {
         <section className="team-workspace timers-workspace" aria-label={t('timers.guildBattle')}>
           <span className="eyebrow">{t('timers.guildBattle')}</span>
           <div className="timers-grid">
-            {(['erolabs', 'nutaku', 'steam'] as const).map((platform) => (
-              <TimerCard key={platform} title={t(`timers.${platform}Guild`)} schedule={t('timers.guildSchedule')} icon={Shield}
-                target={platform === 'steam' ? events.steamGuildBattle : events.guildBattle}
-                now={now} nextLabel={t('timers.nextStart')} formatter={localFormatter} />
-            ))}
+            {(['erolabs', 'nutaku', 'steam'] as const).map((platform) => {
+              const guild = platform === 'steam' ? events.steamGuildBattle : events.guildBattle
+              return (
+                <TimerCard key={platform} title={t(`timers.${platform}Guild`)} schedule={t('timers.guildSchedule')} icon={Shield}
+                  target={guild.next} ongoing={guild.ongoing} now={now} nextLabel={t('timers.nextStart')} formatter={localFormatter} />
+              )
+            })}
           </div>
         </section>
       )}

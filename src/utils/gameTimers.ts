@@ -4,6 +4,7 @@ const SERVER_OFFSET = 8 * 60 * 60 * 1000
 const DAY = 24 * 60 * 60 * 1000
 const TOURNAMENT_CYCLE = 28 * DAY
 const GUILD_CYCLE = 14 * DAY
+const GUILD_DURATION = 3 * DAY - 60 * 60 * 1000
 
 // Reference starts are absolute times, independent of the visitor's time zone.
 const TOURNAMENT_START = Date.UTC(2026, 11, 26, 20)
@@ -22,10 +23,11 @@ function tournament(now: number, reference: number) {
 }
 
 function guildBattle(now: number, reference: number) {
-  return Math.min(
-    nextCycleStart(now, reference, GUILD_CYCLE),
-    nextCycleStart(now, reference + 4 * DAY, GUILD_CYCLE),
-  )
+  const first = nextCycleStart(now, reference, GUILD_CYCLE)
+  const second = nextCycleStart(now, reference + 4 * DAY, GUILD_CYCLE)
+  const lastStart = Math.max(first, second) - GUILD_CYCLE
+  const end = lastStart + GUILD_DURATION
+  return { next: Math.min(first, second), ongoing: now < end }
 }
 
 export function getGameEvents(now: number, gameId: GameId) {
