@@ -9,6 +9,7 @@ import RoleIcon from '../components/RoleIcon'
 import { useDetailData } from '../hooks/useDetailData'
 
 const CharacterGuide = lazy(() => import('../components/CharacterGuide'))
+const UpgradeMaterials = lazy(() => import('../components/UpgradeMaterials'))
 
 const talentOrder = ['ultimate', 'auto', 'passive', 'combo', 'basic']
 
@@ -193,6 +194,9 @@ export default function CharacterDetail() {
               </Link>
             </section>
           )}
+          <Suspense fallback={<section className="detail-section" role="status">{t('upgrade.loading')}</section>}>
+            <UpgradeMaterials key={`${game.id}-${char.id}`} character={char} gameId={game.id} />
+          </Suspense>
           <section className="detail-section">
             <h2>{t('common.lore')}</h2>
             <p className="lore">{char.lore}</p>

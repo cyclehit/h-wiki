@@ -22,6 +22,37 @@ export interface Talent {
   levels: Record<string, string>
   cooldown?: number
   energyCost?: number
+  upgradeCosts?: UpgradeCost[]
+}
+
+export interface MaterialAmount {
+  id: number
+  quantity: number
+}
+
+export interface UpgradeCost {
+  level: number
+  currency: number
+  materials: MaterialAmount[]
+}
+
+export interface UpgradeMaterial {
+  id: number
+  name: string
+  image: string
+  rarity: number
+}
+
+export interface CharacterUpgradeData {
+  experienceItems: Array<{ id: number; experience: number }>
+  levels: Array<{ level: number; experience: number; currency: number }>
+  ascensionGroups: Record<string, Array<{
+    rank: number
+    requiredLevel: number
+    levelCap: number
+    currency: number
+    materials: MaterialAmount[]
+  }>>
 }
 
 export interface CharacterListItem {
@@ -51,6 +82,9 @@ export interface Character extends CharacterListItem {
   remembranceId: string | null
   lore: string
   guide: string
+  upgradeMaterials: { level: number[]; rankUp: number[]; talents: number[] }
+  upgradeCost: { ascensionGroup: number }
+  passiveTree: Array<{ materials: MaterialAmount[]; gold: number }>
 }
 
 export interface CharacterGuide {
