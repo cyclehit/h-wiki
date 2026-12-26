@@ -94,17 +94,29 @@ export default function GameTimers() {
           })}
         </div>
       </section>
-      <section className="team-workspace timers-workspace" aria-label={t('timers.events')}>
-        <span className="eyebrow">{t('timers.events')}</span>
+      {game.id === 'zone-nova' && (
+        <section className="team-workspace timers-workspace" aria-label={t('timers.guildBattle')}>
+          <span className="eyebrow">{t('timers.guildBattle')}</span>
+          <div className="timers-grid">
+            {(['erolabs', 'nutaku', 'steam'] as const).map((platform) => (
+              <TimerCard key={platform} title={t(`timers.${platform}Guild`)} schedule={t('timers.guildSchedule')} icon={Shield}
+                target={platform === 'steam' ? events.steamGuildBattle : events.guildBattle}
+                now={now} nextLabel={t('timers.nextStart')} formatter={localFormatter} />
+            ))}
+          </div>
+        </section>
+      )}
+      <section className="team-workspace timers-workspace" aria-label={t('timers.tournaments')}>
+        <span className="eyebrow">{t('timers.tournaments')}</span>
         <div className="timers-grid">
-          {game.id === 'zone-nova' && (
-            <TimerCard title={t('timers.guildBattle')} schedule={t('timers.guildSchedule')} icon={Shield}
-              target={events.guildBattle} now={now} nextLabel={t('timers.nextStart')} formatter={localFormatter} />
-          )}
           <TimerCard title={t('timers.erolabsTournament')} schedule={t('timers.tournamentSchedule')} icon={Trophy}
             target={events.erolabs.next} ongoing={events.erolabs.ongoing} now={now} nextLabel={t('timers.nextStart')} formatter={localFormatter} />
           <TimerCard title={t('timers.nutakuTournament')} schedule={t('timers.tournamentSchedule')} icon={Trophy}
             target={events.nutaku.next} ongoing={events.nutaku.ongoing} now={now} nextLabel={t('timers.nextStart')} formatter={localFormatter} />
+          {game.id === 'zone-nova' && (
+            <TimerCard title={t('timers.steamTournament')} schedule={t('timers.tournamentSchedule')} icon={Trophy}
+              target={events.steam.next} ongoing={events.steam.ongoing} now={now} nextLabel={t('timers.nextStart')} formatter={localFormatter} />
+          )}
         </div>
       </section>
       <p className="timers-note">{t('timers.timezoneNote')} {t('timers.clockNote')}</p>

@@ -1,3 +1,5 @@
+import type { GameId } from '../data/games'
+
 const SERVER_OFFSET = 8 * 60 * 60 * 1000
 const DAY = 24 * 60 * 60 * 1000
 const TOURNAMENT_CYCLE = 28 * DAY
@@ -6,24 +8,38 @@ const GUILD_CYCLE = 14 * DAY
 // Reference starts are absolute times, independent of the visitor's time zone.
 const TOURNAMENT_START = Date.UTC(2026, 11, 26, 20)
 const ALTERNATE_TOURNAMENT_START = Date.UTC(2027, 0, 2, 20)
+const STEAM_TOURNAMENT_START = Date.UTC(2027, 0, 9, 20)
 const GUILD_START = Date.UTC(2026, 11, 27, 21)
+const STEAM_GUILD_START = Date.UTC(2027, 0, 3, 21)
 
 function nextCycleStart(now: number, reference: number, cycle: number) {
   return reference + (Math.floor((now - reference) / cycle) + 1) * cycle
 }
 
+function tournament(now: number, reference: number) {
+  const next = nextCycleStart(now, reference, TOURNAMENT_CYCLE)
+  return { next, ongoing: next - now >= 26 * DAY }
+}
+
+function guildBattle(now: number, reference: number) {
+  return Math.min(
+    nextCycleStart(now, reference, GUILD_CYCLE),
+    nextCycleStart(now, reference + 4 * DAY, GUILD_CYCLE),
+  )
+}
+
 export function getGameEvents(now: number, gameId: GameId) {
-  const first = nextCycleStart(now, TOURNAMENT_START, TOURNAMENT_CYCLE)
-  const alternate = nextCycleStart(now, ALTERNATE_TOURNAMENT_START, TOURNAMENT_CYCLE)
-  const nextGuildSunday = nextCycleStart(now, GUILD_START, GUILD_CYCLE)
-  const nextGuildThursday = nextCycleStart(now, GUILD_START + 4 * DAY, GUILD_CYCLE)
+  const first = tournament(now, TOURNAMENT_START)
+  const alternate = tournament(now, ALTERNATE_TOURNAMENT_START)
   const nutaku = gameId === 'zone-nova' ? first : alternate
   const erolabs = gameId === 'zone-nova' ? alternate : first
 
   return {
-    nutaku: { next: nutaku, ongoing: nutaku - now >= 26 * DAY },
-    erolabs: { next: erolabs, ongoing: erolabs - now >= 26 * DAY },
-    guildBattle: Math.min(nextGuildSunday, nextGuildThursday),
+    nutaku,
+    erolabs,
+    steam: tournament(now, STEAM_TOURNAMENT_START),
+    guildBattle: guildBattle(now, GUILD_START),
+    steamGuildBattle: guildBattle(now, STEAM_GUILD_START),
   }
 }
 
@@ -56,5 +72,3 @@ export function getCountdown(target: number, now: number) {
   seconds %= 60
   return { days, hours, minutes, seconds }
 }
-import type { GameId } from '../data/games'
-
