@@ -1,25 +1,34 @@
-import type { Character, Remembrance, TierList, UpcomingCharacter } from '../../types'
+import type {
+  Character,
+  CharacterListItem,
+  Remembrance,
+  RemembranceListItem,
+  TierList,
+  UpcomingCharacter,
+} from '../../types'
+import charactersData from './characters.json'
+import remembrancesData from './remembrances.json'
+import upcomingCharactersData from './upcoming-characters.json'
+import tierListData from './tier-list.json'
 
 export type { TierList } from '../../types'
 
-const rootData = import.meta.glob('./*.json', { eager: true, import: 'default' })
-const localData = import.meta.env.DEV
-  ? import.meta.glob('./local/*.json', { eager: true, import: 'default' })
-  : {}
+const characterFiles = import.meta.glob('./characters/*.json', { import: 'default' })
+const remembranceFiles = import.meta.glob('./remembrances/*.json', { import: 'default' })
 
-function loadData<T>(filename: string): T {
-  const rootPath = `./${filename}`
-  const localPath = `./local/${filename}`
-  const data = rootData[rootPath] ?? localData[localPath]
+async function loadDetail<T>(files: Record<string, () => Promise<unknown>>, directory: string, id: string): Promise<T> {
+  const loader = files[`./${directory}/${id}.json`]
 
-  if (data === undefined) {
-    throw new Error(`Zone Nova data file not found: ${filename}`)
+  if (!loader) {
+    throw new Error(`Zone Nova ${directory} data file not found: ${id}`)
   }
 
-  return data as T
+  return await loader() as T
 }
 
-export const characters = loadData<Character[]>('characters.json')
-export const remembrances = loadData<Remembrance[]>('remembrances.json')
-export const upcomingCharacters = loadData<UpcomingCharacter[]>('upcoming-characters.json')
-export const tierList = loadData<TierList>('tier-list.json')
+export const characters = charactersData as CharacterListItem[]
+export const remembrances = remembrancesData as RemembranceListItem[]
+export const upcomingCharacters = upcomingCharactersData as UpcomingCharacter[]
+export const tierList = tierListData as TierList
+export const loadCharacter = (id: string) => loadDetail<Character>(characterFiles, 'characters', id)
+export const loadRemembrance = (id: string) => loadDetail<Remembrance>(remembranceFiles, 'remembrances', id)

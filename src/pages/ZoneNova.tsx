@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, BookOpen, Database, Wrench } from 'lucide-react'
-import type { Character, Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
 import UpcomingCharacterImage from '../components/UpcomingCharacterImage'
@@ -11,8 +10,8 @@ const base = import.meta.env.BASE_URL
 export default function ZoneNova() {
   const { t } = useTranslation()
   const game = useGame()
-  const chars = game.characters as Character[]
-  const remems = game.remembrances as Remembrance[]
+  const chars = game.characters
+  const remems = game.remembrances
   const latestCharacters = [...chars].sort((a, b) => (b.createdAt ?? '').localeCompare(a.createdAt ?? '')).slice(0, 3)
   const latestRemembrances = [...remems].sort((a, b) => (b.createdAt ?? '').localeCompare(a.createdAt ?? '')).slice(0, 3)
 
@@ -82,6 +81,7 @@ export default function ZoneNova() {
         <div className="action-grid">
           <Link className="action-card" to={`/${game.id}/tools/team-building`}><span>{t('game.team')}</span><ArrowRight size={18} /></Link>
           <Link className="action-card" to={`/${game.id}/tools/tier-list-maker`}><span>{t('tierMaker.title')}</span><ArrowRight size={18} /></Link>
+          <Link className="action-card" to={`/${game.id}/tools/timers`}><span>{t('nav.timers')}</span><ArrowRight size={18} /></Link>
         </div>
       </section>
     </div>

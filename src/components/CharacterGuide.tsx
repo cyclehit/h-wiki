@@ -1,11 +1,24 @@
-import { useId, useRef } from 'react'
+import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronDown, ChevronRight, Info, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { formatRecommendedStat, getCharacterGuideDisplayData, getReferenceCalculation } from '../data/zone-nova/guideData'
+import {
+  getCharacterGuideDisplayData,
+  getReferenceCalculation,
+  type CharacterGuideDisplayData,
+} from '../data/zone-nova/guideData'
+import {
+  coreStatLabels,
+  formatRecommendedStat,
+  formatTalentStat,
+  getRecommendedStatLabels,
+  talentAdditionalStatLabels,
+  talentCoreStatLabels,
+} from '../data/zone-nova/guideStats'
 import type { Character } from '../types'
 import DataImage from './DataImage'
 import { useGame } from '../hooks/useGame'
+import type { Remembrance } from '../types'
 
 interface CharacterGuideProps {
   character: Character
@@ -21,30 +34,8 @@ const skillLabels: Record<string, string> = {
   combo: 'Combo',
 }
 
-const talentStatLabels = [
-  ['HP', 'hp'],
-  ['ATK', 'atk'],
-  ['DEF', 'def'],
-] as const
-
-const criticalStatLabels = [
-  ['Crit Rate', 'critRate'],
-  ['Crit Damage', 'critDamage'],
-] as const
-
-const statLabels = [
-  ...talentStatLabels,
-  ['Energy Recovery', 'energyRecovery'],
-  ...criticalStatLabels,
-] as const
-
 function formatInfoNumber(value: number) {
   return value.toLocaleString(undefined, { maximumFractionDigits: 2 })
-}
-
-function formatInfoStat(value: number, key: typeof statLabels[number][1]) {
-  const formatted = formatInfoNumber(key === 'energyRecovery' ? value * 100 : value)
-  return ['energyRecovery', 'critRate', 'critDamage'].includes(key) ? `${formatted}%` : formatted
 }
 
 function formatRuneStat(stat: string, value: number) {
@@ -54,6 +45,91 @@ function formatRuneStat(stat: string, value: number) {
 function isOutsideDialog(dialog: HTMLDialogElement, x: number, y: number) {
   const rect = dialog.getBoundingClientRect()
   return x < rect.left || x > rect.right || y < rect.top || y > rect.bottom
+}
+
+function RemembranceRecommendations({
+  groups,
+}: {
+  groups: CharacterGuideDisplayData['remembrances']
+}) {
+  const game = useGame()
+  const recommendations = useMemo(
+    () => [...groups.highSynergy, ...groups.other],
+    [groups],
+  )
+  const ids = recommendations.map(({ remembrance }) => remembrance.id).join(',')
+  const [result, setResult] = useState<{
+    ids: string
+    details: Map<string, Remembrance>
+    error: Error | null
+  }>({ ids, details: new Map(), error: null })
+
+  useEffect(() => {
+    let active = true
+    Promise.all(recommendations.map(({ remembrance }) => game.loadRemembrance(remembrance.id))).then(
+      (details) => {
+        if (active) {
+          setResult({ ids, details: new Map(details.map((item) => [item.id, item])), error: null })
+        }
+      },
+      (error: unknown) => {
+        if (active) {
+          setResult({
+            ids,
+            details: new Map(),
+            error: error instanceof Error ? error : new Error(String(error)),
+          })
+        }
+      },
+    )
+    return () => {
+      active = false
+    }
+  }, [game, ids, recommendations])
+
+  if (recommendations.length === 0) {
+    return <p>No Remembrance recommendations available yet.</p>
+  }
+
+  const details = result.ids === ids ? result.details : new Map<string, Remembrance>()
+  const error = result.ids === ids ? result.error : null
+
+  return (
+    <>
+      {error && <p role="alert">{error.message}</p>}
+      {[groups.highSynergy, groups.other]
+        .filter((group) => group.length > 0)
+        .map((group) => (
+          <div className="remembrance-recommendation-group" key={group[0].remembrance.id}>
+            <h4>{group === groups.highSynergy
+              ? `High synergy${groups.highSynergyIsFallback ? ' · best available' : ''}`
+              : 'Others'}</h4>
+            <div className="guide-recommendation-grid">
+              {group.map(({ remembrance }) => {
+                const detail = details.get(remembrance.id)
+                return (
+                  <Link
+                    className="recommended-remembrance-card"
+                    key={remembrance.id}
+                    to={`/${game.id}/remembrances/${remembrance.id}`}
+                  >
+                    <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
+                    <div className="recommended-remembrance-content">
+                      <h4>{remembrance.name}</h4>
+                      <span>{remembrance.rarity} · {remembrance.role}</span>
+                      <p>
+                        <strong>Lv. 5 passive</strong>
+                        {detail?.passive['5'] ?? (error ? 'Unavailable' : 'Loading...')}
+                      </p>
+                    </div>
+                  </Link>
+                )
+              })}
+            </div>
+          </div>
+        ))}
+    </>
+  )
 }
 
 export default function CharacterGuide({ character, noGuideText, contributeText }: CharacterGuideProps) {
@@ -74,6 +150,12 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
 
   const { guide } = displayData
   const calc = getReferenceCalculation(guide.recommendedStatsCalc)
+  const additionalTalentStats = calc
+    ? talentAdditionalStatLabels.filter(([, key]) => {
+      const value = calc.talentMultipliers[key]
+      return value !== undefined && value !== 0
+    })
+    : []
   const runeGroups = [
     {
       title: displayData.runeSets.highSynergyIsFallback ? 'High synergy · best available' : 'High synergy',
@@ -153,10 +235,10 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
                 <h4>Starting stats for the calculation</h4>
                 <p>These are the maximum-level character's stats plus the recommended remembrance's base stats. Talents, rune bonuses and passive effects are considered separately.</p>
                 <div className="guide-info-base-stats">
-                  {talentStatLabels.map(([label, key]) => {
+                  {coreStatLabels.map(([label, key]) => {
                     const value = calc.base[key]
                     return value === undefined ? null : (
-                      <div key={key}><span>{label}</span><strong>{formatInfoStat(value, key)}</strong></div>
+                      <div key={key}><span>{label}</span><strong>{formatInfoNumber(value)}</strong></div>
                     )
                   })}
                 </div>
@@ -165,27 +247,28 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             {calc && (
               <section>
                 <h4>Talent multipliers</h4>
-                <p>These are the ratios between the character's stats with and without upgraded talents.</p>
+                <p>These are the stat bonuses from upgraded talents. HP, ATK and DEF bonuses apply to their starting stats; other bonuses are additive.</p>
                 <div className="guide-info-base-stats">
-                  {talentStatLabels.map(([label, key]) => {
+                  {talentCoreStatLabels.map(([label, key]) => {
                     const value = calc.talentMultipliers[key]
                     return (
-                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : `×${formatInfoNumber(value)}`}</strong></div>
+                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : formatTalentStat(value, key)}</strong></div>
                     )
                   })}
                 </div>
-                <p className="guide-info-critical-note">Critical talent bonuses are additive percentage points, not multipliers.</p>
-                <div className="guide-info-base-stats">
-                  {criticalStatLabels.map(([label, key]) => {
-                    const min = character.baseStats?.min?.[key]
-                    const max = character.baseStats?.max?.[key]
-                    const value = typeof min === 'number' && Number.isFinite(min) && typeof max === 'number' && Number.isFinite(max)
-                      ? max - min : undefined
-                    return (
-                      <div key={key}><span>{label}</span><strong>{value === undefined ? 'Not available' : `${value >= 0 ? '+' : ''}${formatInfoNumber(value)} pp`}</strong></div>
-                    )
-                  })}
-                </div>
+                {additionalTalentStats.length > 0 && (
+                  <>
+                    <p className="guide-info-critical-note">Other talent stats</p>
+                    <div className="guide-info-base-stats">
+                      {additionalTalentStats.map(([label, key]) => {
+                        const value = calc.talentMultipliers[key]
+                        return value === undefined ? null : (
+                          <div key={key}><span>{label}</span><strong>{formatTalentStat(value, key)}</strong></div>
+                        )
+                      })}
+                    </div>
+                  </>
+                )}
               </section>
             )}
             <section>
@@ -236,10 +319,10 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
           </div>
         </div>
         <div className="guide-stat-grid">
-          {statLabels.map(([label, key]) => (
+          {getRecommendedStatLabels(guide.recommendedStats).map(([label, key]) => (
             <div className="guide-stat" key={key}>
               <span>{label}</span>
-              <strong>{formatRecommendedStat(guide.recommendedStats[key], key)}</strong>
+              <strong>{guide.recommendedStats[key] === undefined ? 'Not available' : formatRecommendedStat(guide.recommendedStats[key], key)}</strong>
             </div>
           ))}
         </div>
@@ -339,30 +422,11 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             <p>Options compatible with this character's role.</p>
           </div>
         </div>
-        {remembranceGroups.every((group) => group.recommendations.length === 0) && (
-          <p>No Remembrance recommendations available yet.</p>
-        )}
-        {remembranceGroups.filter((group) => group.recommendations.length > 0).map((group) => (
-          <div className="remembrance-recommendation-group" key={group.title}>
-            <h4>{group.title}</h4>
-            <div className="guide-recommendation-grid">
-              {group.recommendations.map(({ remembrance }) => (
-                <Link
-                  className="recommended-remembrance-card"
-                  key={remembrance.id}
-                  to={`/${game.id}/remembrances/${remembrance.id}`}
-                >
-                  <DataImage image={remembrance.image} type="remembrance" alt={remembrance.name} />
-                  <div className="recommended-remembrance-content">
-                    <h4>{remembrance.name}</h4>
-                    <span>{remembrance.rarity} · {remembrance.role}</span>
-                    <p><strong>Lv. 5 passive</strong>{remembrance.passive['5']}</p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        ))}
+        <RemembranceRecommendations groups={{
+          highSynergy: remembranceGroups[0].recommendations,
+          other: remembranceGroups[1].recommendations,
+          highSynergyIsFallback: displayData.remembrances.highSynergyIsFallback,
+        }} />
       </section>
 
       <section className="guide-section">

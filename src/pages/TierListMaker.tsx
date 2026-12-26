@@ -2,7 +2,7 @@ import { useMemo, useRef, useState } from 'react'
 import type { DragEvent } from 'react'
 import { ArrowDown, ArrowUp, BookOpen, ChevronDown, Download, HardDrive, Layers3, Search, Trophy, Trash2, Upload, Users, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import type { Character, Remembrance, Role, TierList } from '../types'
+import type { CharacterListItem, RemembranceListItem, Role, TierList } from '../types'
 import DataImage from '../components/DataImage'
 import { useGame } from '../hooks/useGame'
 import RoleIcon from '../components/RoleIcon'
@@ -214,8 +214,8 @@ function clearFullTierList(list: TierList): TierList {
 export default function TierListMaker() {
   const { t } = useTranslation()
   const game = useGame()
-  const chars = game.characters as Character[]
-  const remems = game.remembrances as Remembrance[]
+  const chars = game.characters
+  const remems = game.remembrances
   const roles = [...new Set([...chars, ...remems].map((item) => item.role))]
   const storageKey = `h-wiki-tier-list-maker-${game.id}-v1`
   const [initialState] = useState(() => loadSavedLists(storageKey, game.tierList, roles))
@@ -299,7 +299,7 @@ export default function TierListMaker() {
     })
   }
 
-  const addItem = (item: Character | Remembrance) => moveItem(item.id, selectedRank, item.role)
+  const addItem = (item: CharacterListItem | RemembranceListItem) => moveItem(item.id, selectedRank, item.role)
 
   const moveRole = (role: Role, direction: -1 | 1) => {
     const current = listsRef.current

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { BookOpen, MoveHorizontal, Search, SlidersHorizontal } from 'lucide-react'
 import SortableHeader from '../components/SortableHeader'
-import type { Remembrance, SortDirection } from '../types'
+import type { SortDirection } from '../types'
 import { useTranslation } from 'react-i18next'
 import { compareReleaseOrders } from '../utils/releaseOrder'
 import { compareIds } from '../utils/sort'
@@ -16,7 +16,7 @@ type RemembranceSortKey = 'name' | 'role' | 'rarity' | 'hp' | 'atk' | 'def' | 'e
 export default function Remembrances() {
   const { t } = useTranslation()
   const game = useGame()
-  const rems = game.remembrances as Remembrance[]
+  const rems = game.remembrances
   const hasReleaseOrder = rems.some((item) => item.releaseOrder !== undefined)
   const hasSteamReleaseDate = game.hasSteamReleaseDate && rems.some((item) =>
     item.expectedSteamReleaseDate !== undefined,

@@ -27,14 +27,20 @@ dist-ssr
 # External Data
 src/data/zone-nova/*.json
 src/data/zone-nova/guides
+src/data/zone-nova/characters
+src/data/zone-nova/remembrances
 public/zone-nova/characters
 public/zone-nova/runes
 public/zone-nova/remembrances
 public/zone-nova/icons
+public/zone-nova/upgrade-materials
 
 src/data/sin-phantom/*.json
 src/data/sin-phantom/guides
+src/data/sin-phantom/characters
+src/data/sin-phantom/remembrances
 public/sin-phantom/characters
 public/sin-phantom/runes
 public/sin-phantom/remembrances
 public/sin-phantom/icons
+public/sin-phantom/upgrade-materials

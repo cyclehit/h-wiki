@@ -1,7 +1,6 @@
 import { Link, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { BookOpen, Compass, Swords, Trophy } from 'lucide-react'
-import type { Character, Remembrance } from '../types'
 import DataImage from '../components/DataImage'
 import { useGame } from '../hooks/useGame'
 import RoleIcon from '../components/RoleIcon'
@@ -13,8 +12,8 @@ const categoryIcons = { pvp: Swords, pve: Compass, remembrances: BookOpen }
 export default function TierList() {
   const { t } = useTranslation()
   const game = useGame()
-  const chars = game.characters as Character[]
-  const remems = game.remembrances as Remembrance[]
+  const chars = game.characters
+  const remems = game.remembrances
   const tierList = game.tierList
   const [searchParams, setSearchParams] = useSearchParams()
   const requestedCategory = (

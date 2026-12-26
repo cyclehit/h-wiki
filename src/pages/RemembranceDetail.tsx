@@ -1,22 +1,27 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
-import type { Remembrance } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
 import TierSummary from '../components/TierSummary'
 import { useGame } from '../hooks/useGame'
 import RoleIcon from '../components/RoleIcon'
+import { useDetailData } from '../hooks/useDetailData'
 
 export default function RemembranceDetail() {
   const { id } = useParams()
   const { t } = useTranslation()
   const game = useGame()
-  const rems = game.remembrances as Remembrance[]
   const [level, setLevel] = useState(5)
-  const remembrance = rems.find((item) => item.id === id)
+  const remembranceExists = game.remembrances.some((item) => item.id === id)
+  const { data: remembrance, error, loading } = useDetailData(id, game.loadRemembrance)
 
-  if (!remembrance) return <Navigate to="/" replace />
+  if (!remembranceExists) return <Navigate to="/" replace />
+  if (loading || !remembrance) {
+    return <div className="page detail-page" role={error ? 'alert' : 'status'}>
+      {error ? error.message : 'Loading remembrance...'}
+    </div>
+  }
 
   return (
     <div className="page detail-page remembrance-detail-page">

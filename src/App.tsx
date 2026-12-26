@@ -13,6 +13,7 @@ import Remembrances from './pages/Remembrances'
 import RemembranceDetail from './pages/RemembranceDetail'
 import TeamBuilding from './pages/TeamBuilding'
 import TierListMaker from './pages/TierListMaker'
+import GameTimers from './pages/GameTimers'
 import PageTitle from './components/PageTitle'
 import { gameIds, type GameId } from './data/games'
 
@@ -62,6 +63,7 @@ export default function App() {
             <Route path="remembrances/:id" element={<RemembranceDetail />} />
             <Route path="tools/team-building" element={<TeamBuilding />} />
             <Route path="tools/tier-list-maker" element={<TierListMaker />} />
+            <Route path="tools/timers" element={<GameTimers />} />
           </Route>
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

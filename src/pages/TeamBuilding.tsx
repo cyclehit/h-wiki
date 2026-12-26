@@ -1,14 +1,14 @@
 import { useMemo, useState } from 'react'
 import { Check, ChevronDown, HardDrive, Plus, Search, Sparkles, Trash2, Users, X } from 'lucide-react'
-import type { Character } from '../types'
+import type { CharacterListItem } from '../types'
 import { useTranslation } from 'react-i18next'
 import DataImage from '../components/DataImage'
 import { useGame } from '../hooks/useGame'
 import RoleIcon from '../components/RoleIcon'
 
-const emptyTeam = () => [null, null, null, null] as (Character | null)[]
+const emptyTeam = () => [null, null, null, null] as (CharacterListItem | null)[]
 
-type Team = { id: number; slots: (Character | null)[] }
+type Team = { id: number; slots: (CharacterListItem | null)[] }
 type SavedTeam = { id: number; slots: (string | null)[] }
 type TeamState = { teams: Team[]; activeTeamId: number }
 
@@ -16,7 +16,7 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
 }
 
-function loadTeams(storageKey: string, characterById: Map<string, Character>): { state: TeamState; notice: string } {
+function loadTeams(storageKey: string, characterById: Map<string, CharacterListItem>): { state: TeamState; notice: string } {
   const defaults = { teams: [{ id: 1, slots: emptyTeam() }], activeTeamId: 1 }
 
   try {
@@ -49,7 +49,7 @@ function loadTeams(storageKey: string, characterById: Map<string, Character>): {
       }
 
       const teamId = savedTeam.id
-      const slots: (Character | null)[] = []
+      const slots: (CharacterListItem | null)[] = []
       const characterIds = new Set<string>()
       for (const id of savedTeam.slots) {
         if (id === null) {
@@ -82,7 +82,7 @@ function loadTeams(storageKey: string, characterById: Map<string, Character>): {
 export default function TeamBuilding() {
   const { t } = useTranslation()
   const game = useGame()
-  const chars = game.characters as Character[]
+  const chars = game.characters
   const storageKey = `h-wiki-team-building-${game.id}-v1`
   const characterById = new Map(chars.map((char) => [char.id, char]))
   const [initialState] = useState(() => loadTeams(storageKey, characterById))
@@ -123,7 +123,7 @@ export default function TeamBuilding() {
     (!role || char.role === role)), [chars, search, element, faction, role])
 
   const activeComboCharacters = useMemo(() => {
-    const selectedCharacters = team.filter((char): char is Character => char !== null)
+    const selectedCharacters = team.filter((char): char is CharacterListItem => char !== null)
     const elementCounts = new Map<string, number>()
     const factionCounts = new Map<string, number>()
 
@@ -141,7 +141,7 @@ export default function TeamBuilding() {
       .filter(({ elementTriggered, factionTriggered }) => elementTriggered || factionTriggered)
   }, [team])
 
-  const addCharacter = (char: Character) => {
+  const addCharacter = (char: CharacterListItem) => {
     const existingSlot = team.findIndex((item) => item?.id === char.id)
     if (existingSlot === selectedSlot) return
     if (existingSlot !== -1 && team[selectedSlot] === null) {
@@ -309,7 +309,7 @@ export default function TeamBuilding() {
                     </small>
                   </div>
                 </div>
-                <p>{char.talents.combo?.levels['1'] ?? t('team.comboUnavailable')}</p>
+                <p>{char.talents?.combo?.levels['1'] ?? t('team.comboUnavailable')}</p>
               </article>
             ))}
           </div>
