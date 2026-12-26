@@ -52,6 +52,7 @@ export default function Layout() {
               <span className="nav-category"><Wrench size={15} />{t('nav.tools')}</span>
               <NavLink to={`/${game.id}/tools/team-building`} onClick={close}><span className="nav-spacer" />{t('nav.teamBuilding')}</NavLink>
               <NavLink to={`/${game.id}/tools/tier-list-maker`} onClick={close}><span className="nav-spacer" />{t('nav.tierListMaker')}</NavLink>
+              <NavLink to={`/${game.id}/tools/timers`} onClick={close}><span className="nav-spacer" />{t('nav.timers')}</NavLink>
             </>
           )}
           {!inGame && (

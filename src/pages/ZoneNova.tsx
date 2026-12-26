@@ -81,6 +81,7 @@ export default function ZoneNova() {
         <div className="action-grid">
           <Link className="action-card" to={`/${game.id}/tools/team-building`}><span>{t('game.team')}</span><ArrowRight size={18} /></Link>
           <Link className="action-card" to={`/${game.id}/tools/tier-list-maker`}><span>{t('tierMaker.title')}</span><ArrowRight size={18} /></Link>
+          <Link className="action-card" to={`/${game.id}/tools/timers`}><span>{t('nav.timers')}</span><ArrowRight size={18} /></Link>
         </div>
       </section>
     </div>

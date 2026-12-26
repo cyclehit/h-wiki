@@ -41,7 +41,7 @@ export default function PageTitle({ ageAccepted }: PageTitleProps) {
           characters: 'nav.characters',
           remembrances: 'nav.remembrances',
           guides: 'nav.beginner',
-          tools: routeMatch[3] === 'tier-list-maker' ? 'nav.tierListMaker' : 'nav.teamBuilding',
+          tools: routeMatch[3] === 'tier-list-maker' ? 'nav.tierListMaker' : routeMatch[3] === 'timers' ? 'nav.timers' : 'nav.teamBuilding',
         }
         pageTitle = t(pageKeys[routeMatch[2]] ?? game.translationKey)
       }
