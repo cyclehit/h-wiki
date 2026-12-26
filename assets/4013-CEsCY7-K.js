@@ -1,0 +1,6 @@
+var e={id:`4013`,name:`Frozen Heart`,role:`Attacker`,rarity:`SR`,image:`RememFull_4013`,baseStats:{hp:5040,atk:780,def:474},upgradeMaterials:{level:[1021,1022,1023],rankUp:[10531,10532,10533]},upgradeCost:{ascensionGroup:423,experienceRarity:4},passive:{1:`Critical Rate increased by 18%
+Pursue Damage dealt by the wearer increases Critical Damage by 36%`,2:`Critical Rate increased by 22%
+Pursue Damage dealt by the wearer increases Critical Damage by 44%`,3:`Critical Rate increased by 26%
+Pursue Damage dealt by the wearer increases Critical Damage by 52%`,4:`Critical Rate increased by 30%
+Pursue Damage dealt by the wearer increases Critical Damage by 60%`,5:`Critical Rate increased by 34%
+Pursue Damage dealt by the wearer increases Critical Damage by 68%`},lore:`On a sunny morning, with few visitors around, Zeus sneaks breakfast into a secret garden to visit some friends. She opens the box, and the aroma of pastries wafts out, soon attracting adorable birds. They perch naturally on her lap and shoulders. Zeus gently picks up a biscuit, feeding them by hand. Watching the birds peck eagerly, their cute antics melt her icy heart.`,releaseOrder:4,isEvent:!1,expectedSteamReleaseDate:`2026-11-10T12:00:00Z`,createdAt:`2026-11-28T12:30:00Z`};export{e as default};

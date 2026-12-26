@@ -1,0 +1,15 @@
+var e={id:`4060`,name:`Drunk General`,role:`Attacker`,rarity:`SR`,image:`RememFull_4060`,baseStats:{hp:5040,atk:780,def:474},upgradeMaterials:{level:[1021,1022,1023],rankUp:[10531,10532,10533]},upgradeCost:{ascensionGroup:423,experienceRarity:4},passive:{1:`Increases ATK by 23%.
+Increases Pursue Damage dealt by the wearer by 27%.
+After casting an ultimate skill, the wearer gains a shield equal to 25% of their Max HP. This effect can trigger at most once every 5 seconds.`,2:`Increases ATK by 27%.
+Increases Pursue Damage dealt by the wearer by 31%.
+After casting an ultimate skill, the wearer gains a shield equal to 29% of their Max HP. This effect can trigger at most once every 5 seconds.`,3:`Increases ATK by 31%.
+Increases Pursue Damage dealt by the wearer by 36%.
+After casting an ultimate skill, the wearer gains a shield equal to 33% of their Max HP. This effect can trigger at most once every 5 seconds.`,4:`Increases ATK by 35%.
+Increases Pursue Damage dealt by the wearer by 40%.
+After casting an ultimate skill, the wearer gains a shield equal to 38% of their Max HP. This effect can trigger at most once every 5 seconds.`,5:`Increases ATK by 39%.
+Increases Pursue Damage dealt by the wearer by 45%.
+After casting an ultimate skill, the wearer gains a shield equal to 42% of their Max HP. This effect can trigger at most once every 5 seconds.`},lore:`As night deepened, only a few dim lanterns flickered gently in the tranquil Japanese-style room. Pale moonlight filtered through the shoji doors, mingling with the subtly intoxicating aroma of sake. Scattered on the tatami mats were several sake cups and a half-empty sake pot. Ootakemaru's clothes were loosely draped, revealing large expanses of her fair skin. Her usual breathtaking sharpness and imposing presence had vanished entirely with the effects of the sake. She casually leaned forward, her fingertips holding a vermilion lacquered sake cup, challenging you to a drinking contest, completely unconcerned about the glimpse of skin beneath her clothes. You'd lost count of how many cups she'd drunk, only remembering that from a certain moment, the great demon before you had let down her guard. Her usually sharp pupils were now misty, her cheeks flushed a striking red, and her gaze was fixed on you directly and unabashedly. Just as you couldn't resist reaching out to snatch the wine cup from her hand, Ootakemaru not only didn't let go, but instead pulled the cup towards her chest, leaning towards you. 
+
+Mortal... you promised to stay with me until dawn tonight, you're not allowed to run away... 
+
+Her voice was lower and hoarser than usual, her breath heavy with intoxication and warmth. Before she finished speaking, she narrowed her eyes slightly, a smile on her lips that was completely different from her usual demeanor, carrying a dangerous allure.`,releaseOrder:40,isEvent:!1,expectedSteamReleaseDate:`2027-07-13T12:00:00Z`,createdAt:`2026-11-28T13:06:00Z`};export{e as default};

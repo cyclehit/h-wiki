@@ -1,0 +1,7 @@
+var e={id:`2006`,name:`Fresh Cookies and Afternoon Tea`,role:`Disruptor`,rarity:`R`,image:`RememFull_2006`,baseStats:{hp:3980,atk:405,def:398},upgradeMaterials:{level:[1021,1022,1023],rankUp:[10561,10562,10563]},upgradeCost:{ascensionGroup:226,experienceRarity:2},passive:{1:`Increases damage dealt to enemies afflicted with a debuff by 15%.`,2:`Increases damage dealt to enemies afflicted with a debuff by 19%.`,3:`Increases damage dealt to enemies afflicted with a debuff by 23%.`,4:`Increases damage dealt to enemies afflicted with a debuff by 27%.`,5:`Increases damage dealt to enemies afflicted with a debuff by 31%.`},lore:`Steam curls from the ceramic teacups as the rich aroma of black tea mingles with sweet buttery cookies in the office air.
+This is the kind of indulgent moment one earns only after surviving a fight to the death and confirming that several more zeroes have appeared in the bank account.
+There is no need to think about the monsters hidden in the dark, or the danger of collapsing space.
+Even if one moment ago everyone was bickering over who ate the last cookie, the next they are smiling at one another through the haze of hot tea.
+The city outside may still be full of mysteries and danger,
+but as long as there is hot tea and sweets on this table, and these noisy companions by your side,
+this small bit of sweetness is enough reason to draw a weapon again next time.`,releaseOrder:0,isEvent:!1,isAnomalist:!1,createdAt:`2026-11-28T11:50:00Z`};export{e as default};

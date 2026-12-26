@@ -1,0 +1,8 @@
+var e={id:`5001`,name:`Fragility Reflected in the Window`,role:`Striker`,rarity:`SR`,image:`RememFull_5001`,baseStats:{hp:4880,atk:735,def:462},upgradeMaterials:{level:[1021,1022,1023],rankUp:[10531,10532,10533]},upgradeCost:{ascensionGroup:423,experienceRarity:4},passive:{1:`ATK +17%
+Damage dealt to enemies with HP at or above 50% +7%`,2:`ATK +21%
+Damage dealt to enemies with HP at or above 50% +9%`,3:`ATK +25%
+Damage dealt to enemies with HP at or above 50% +11%`,4:`ATK +29%
+Damage dealt to enemies with HP at or above 50% +13%`,5:`ATK +33%
+Damage dealt to enemies with HP at or above 50% +15%`},lore:`Late at night, the Jiuhua-kyo Loop Line feels especially empty, the steady rocking of the carriage sounding like a clock for this sleepless city. Ling stands quietly by the door, her hands habitually folded over the briefcase packed with classified documents. The neon lights flashing past outside the window cast a faint, almost imperceptible sorrow into those eyes that are usually so sharp and composed.
+The city remains prosperous and dazzling, yet no one remembers anymore that this peace was once the proud medal of the Huangfu family. Now it has become the heaviest accusation on her shoulders. By day she is Yinglong Heavy Industries' flawless perfect secretary; only on a weary trip home like this does that invulnerable mask begin to loosen.
+Faced with your smile, she returns one touched with loneliness. The road to clearing her family's name is full of thorns and abysses, but as long as the warmth of this man remains beside her, she feels she can keep going.`,releaseOrder:0,isEvent:!1,isAnomalist:!1,createdAt:`2026-11-28T11:53:00Z`};export{e as default};

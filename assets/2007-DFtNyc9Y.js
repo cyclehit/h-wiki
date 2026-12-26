@@ -1,0 +1,7 @@
+var e={id:`2007`,name:`Form of Heaven and Earth`,role:`Healer`,rarity:`R`,image:`RememFull_2007`,baseStats:{hp:4040,atk:390,def:402},upgradeMaterials:{level:[1021,1022,1023],rankUp:[10571,10572,10573]},upgradeCost:{ascensionGroup:227,experienceRarity:2},passive:{1:`Increases healing done by 19%.`,2:`Increases healing done by 24%.`,3:`Increases healing done by 29%.`,4:`Increases healing done by 34%.`,5:`Increases healing done by 39%.`},lore:`Turning invisible laws into a visible ritual core.
+The red cord guides causality, copper coins weigh yin and yang, and the intricate Eight Trigrams pattern reflects the order of the entire universe within a tiny space.
+Against the grotesque things born from human resentment and malice,
+these ritual tools are like anchors, pinning the investigators' sanity firmly to the shore of reality.
+Even if the city outside has already become an upside-down, collapsing illusion,
+as long as the formation on the table still turns and a talisman painted in cinnabar still rests between one's fingers,
+no evil spirit can easily cross the boundary raised by this ancient wisdom.`,releaseOrder:0,isEvent:!1,isAnomalist:!1,createdAt:`2026-11-28T11:51:00Z`};export{e as default};

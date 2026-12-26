@@ -1,0 +1,17 @@
+var e={id:`4063`,name:`Midnight Pact`,role:`Healer`,rarity:`SR`,image:`RememFull_4063`,baseStats:{hp:6e3,atk:600,def:600},upgradeMaterials:{level:[1021,1022,1023],rankUp:[10571,10572,10573]},upgradeCost:{ascensionGroup:427,experienceRarity:4},passive:{1:`Increases the wearer's ATK by 20% and all allies' Max HP and DEF by 20%.
+When the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.
+[Restful Sleep]: Reduces damage taken by 0.8% per stack, up to 15 stacks, with no time limit.`,2:`Increases the wearer's ATK by 23% and all allies' Max HP and DEF by 24%.
+When the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.
+[Restful Sleep]: Reduces damage taken by 1.6% per stack, up to 15 stacks, with no time limit.`,3:`Increases the wearer's ATK by 26.5% and all allies' Max HP and DEF by 28%.
+When the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.
+[Restful Sleep]: Reduces damage taken by 2.4% per stack, up to 15 stacks, with no time limit.`,4:`Increases the wearer's ATK by 30% and all allies' Max HP and DEF by 32%.
+When the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.
+[Restful Sleep]: Reduces damage taken by 3.2% per stack, up to 15 stacks, with no time limit.`,5:`Increases the wearer's ATK by 33.5% and all allies' Max HP and DEF by 40%.
+When the wearer casts a Skill, grants all allies 3 stacks of [Restful Sleep]. Casting an Ultimate grants 2 stacks. Multiple heals or hits from the same cast do not grant additional stacks.
+[Restful Sleep]: Reduces damage taken by 4% per stack, up to 15 stacks, with no time limit.`},lore:`It was late. A single warm bedside lamp cast long shadows across the wooden floor. The whole mansion had fallen silent, save for the faint, steady tick of the pendulum.
+You opened the door to find Paimon completely off guard. She had sunk into the soft bed, curled up slightly with her knees bent and pressed together. She held a round plush toy tightly in both arms, half tucked between her chest and legs, as though someone might steal her treasure in the night.
+You tiptoed to the bedside and reached to pull up the quilt that had slipped to her waist. Just before your fingers brushed the fabric, Paimon’s long lashes fluttered twice in the warm light.
+A soft, sleepy murmur broke the silence. Without opening her eyes, she nestled her cheek against the plush toy, a faint smile at the corner of her mouth.
+“Mmm… Commander, I could hear your footsteps through the door…”
+Her unhurried voice was as drowsy as ever, but the clarity and mischief in her words gave her away. She had never really fallen asleep. She hugged the plush toy a little closer, making no effort to hide how much she wanted you to stay.
+“I saved you a spot under the covers ages ago… If you don’t stay with me a little longer tonight, I’m not letting you leave so easily.”`,releaseOrder:44,isEvent:!1,expectedSteamReleaseDate:`2027-08-03T12:00:00Z`,createdAt:`2026-11-28T13:10:00Z`};export{e as default};
