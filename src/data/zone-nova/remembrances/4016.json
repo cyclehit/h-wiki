@@ -1,0 +1,40 @@
+{
+  "id": "4016",
+  "name": "The World Seems to Stand Still",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "RememFull_4016",
+  "baseStats": {
+    "hp": 5040,
+    "atk": 780,
+    "def": 474
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10521,
+      10522,
+      10523
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 422,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Attack increases by 24%, when HP is below 50%, all damage increases by 24%",
+    "2": "Attack increases by 28%, when HP is below 50%, all damage increases by 28%",
+    "3": "Attack increases by 32%, when HP is below 50%, all damage increases by 32%",
+    "4": "Attack increases by 36%, when HP is below 50%, all damage increases by 36%",
+    "5": "Attack increases by 40%, when HP is below 50%, all damage increases by 40%"
+  },
+  "lore": "After a mission, the naive Artemis arrives at a turquoise lake. Under the scorching sun, sweating profusely, she recalls her childhood training, when she loved plunging into cool lakes with her master to beat the heat. Without a second thought, she strips off her gear and dives in, swimming carefree, oblivious to her surroundings—until some washerwomen arrive. They lock eyes, and Artemis's world freezes in awkward silence…",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:24:00Z"
+}

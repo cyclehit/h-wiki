@@ -1,0 +1,986 @@
+{
+  "id": "4040",
+  "name": "Morgan Le Fey",
+  "element": "Holy",
+  "faction": "Avalon",
+  "role": "Supporter",
+  "rarity": "SR",
+  "image": "CharIcon_4040",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9180,
+      "atk": 1004,
+      "def": 729,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10451,
+      10452,
+      10453
+    ],
+    "talents": [
+      10651,
+      10652,
+      10653,
+      107305,
+      107401,
+      107404
+    ],
+    "training": [
+      10804,
+      10851,
+      10852,
+      10853
+    ],
+    "awakening": [
+      1104040
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 415
+  },
+  "talents": {
+    "basic": {
+      "name": "Dawn Slash",
+      "levels": {
+        "1": "Deals 55% Attack as Holy damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Holy damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Holy damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Holy damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Holy damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Holy damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Holy damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Holy damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Holy damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Holy damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Holy damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Holy damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Holy damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Holy damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Glory Song",
+      "levels": {
+        "1": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 16.5% more damage and takes 5.5% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "2": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 18% more damage and takes 6% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "3": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 19.5% more damage and takes 6.5% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "4": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 21% more damage and takes 7% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "5": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 22.5% more damage and takes 7.5% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "6": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 24% more damage and takes 8% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "7": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 25.5% more damage and takes 8.5% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "8": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 27% more damage and takes 9% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "9": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 28.5% more damage and takes 9.5% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "10": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 30% more damage and takes 10% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "11": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 31.5% more damage and takes 10.5% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "12": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 33% more damage and takes 11% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "13": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 34.5% more damage and takes 11.5% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds.",
+        "14": "All friendly units receive the [Blessing]. During the duration of the [Blessing], this character deals 36% more damage and takes 12% less damage. The [Blessing] will disappear after taking 5 instances of damage or after 10 seconds."
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Holy Sword Summoning",
+      "levels": {
+        "1": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 110% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 27.5% and their damage dealt by 22%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 110% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 27.5% and reducing damage taken by 6%, lasting for 10 seconds.",
+        "2": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 120% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 30% and their damage dealt by 24%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 120% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 30% and reducing damage taken by 7%, lasting for 10 seconds.",
+        "3": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 130% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 32.5% and their damage dealt by 26%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 130% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 32.5% and reducing damage taken by 8%, lasting for 10 seconds.",
+        "4": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 140% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 35% and their damage dealt by 28%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 140% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 35% and reducing damage taken by 9%, lasting for 10 seconds.",
+        "5": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 150% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 37.5% and their damage dealt by 30%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 150% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 37.5% and reducing damage taken by 10%, lasting for 10 seconds.",
+        "6": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 160% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 40% and their damage dealt by 32%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 160% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 40% and reducing damage taken by 11%, lasting for 10 seconds.",
+        "7": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 170% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 42.5% and their damage dealt by 34%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 170% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 42.5% and reducing damage taken by 12%, lasting for 10 seconds.",
+        "8": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 180% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 45% and their damage dealt by 36%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 180% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 45% and reducing damage taken by 13%, lasting for 10 seconds.",
+        "9": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 190% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 47.5% and their damage dealt by 38%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 190% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 47.5% and reducing damage taken by 14%, lasting for 10 seconds.",
+        "10": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 200% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 50% and their damage dealt by 40%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 200% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 50% and reducing damage taken by 15%, lasting for 10 seconds.",
+        "11": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 210% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 52.5% and their damage dealt by 42%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 210% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 52.5% and reducing damage taken by 16%, lasting for 10 seconds.",
+        "12": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 220% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 55% and their damage dealt by 44%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 220% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 55% and reducing damage taken by 17%, lasting for 10 seconds.",
+        "13": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 230% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 57.5% and their damage dealt by 46%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 230% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 57.5% and reducing damage taken by 18%, lasting for 10 seconds.",
+        "14": "The [Destruction Sword] falls at the location of our unit with the highest attack power, dealing 240% attack power holy damage to all enemy units within a 5-meter radius, and increasing the attack power of all friendly units within the radius by 60% and their damage dealt by 48%, lasting for 10 seconds. The [Guardian Sword] falls at the location of our unit with the highest defense power, dealing 240% attack power holy damage to all enemy units within a 5-meter radius, and increasing the defense of all friendly units within the radius by 60% and reducing damage taken by 19%, lasting for 10 seconds."
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "The king changed places.",
+      "levels": {
+        "1": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 16% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "2": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 17% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "3": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 18% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "4": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 19% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "5": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 20% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "6": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 21% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "7": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 22% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "8": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 23% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "9": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 24% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "10": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 25% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "11": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 26% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "12": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 27% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "13": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 28% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use.",
+        "14": "Upon entering combat, immediately gain 3 energy points and have your energy gain efficiency reduced by 30% for 10 seconds. Upon entering combat, Morgan le Fay's 29% attack/defense/health will be converted into the ally with the highest attack/defense/health respectively. Morgan le Fay immediately gains 1 energy point after each skill use."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Avalon] characters or 2 [Holy] characters:\nAt battle start, team damage increases by 10%\nFor every 500 Attack, team damage increases by an additional 5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "The passive effect [Upon entering combat, immediately gain 3 energy points and reduce energy gain efficiency by 30% for 10 seconds] has been changed to Upon entering combat, immediately gain 5 energy points."
+    },
+    {
+      "level": 2,
+      "description": "Upon entering battle, all our units immediately receive the [Blessing]."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "All allied units gain the passive effect of conversion ability."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "[Destruction Holy Sword] Grants all allied units within range an additional 10% all-resistance penetration.\n[Guardian Holy Sword] Grants all allied units within range an additional 10% all-resistance."
+    }
+  ],
+  "remembranceId": "4040",
+  "lore": "Her origins are a secret buried deep within the royal family. Morgan is not truly human; her true form is the legendary magical sword that Queen Guinevere always carried. Over countless days and nights, this sword greedily absorbed the Queen's magic, gradually developing self-awareness. Ultimately, it broke free from its fate as a tool, transforming into flesh and blood and escaping its master's control.",
+  "guide": "4040",
+  "releaseOrder": 16,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-02-02T12:00:00Z",
+  "createdAt": "2026-11-28T12:42:00Z"
+}

@@ -1,0 +1,986 @@
+{
+  "id": "4019",
+  "name": "Hela",
+  "element": "Chaos",
+  "faction": "Asa",
+  "role": "Attacker",
+  "rarity": "SR",
+  "image": "CharIcon_4019",
+  "baseStats": {
+    "min": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 7308,
+      "atk": 1193,
+      "def": 474,
+      "energyRecovery": 0.25,
+      "critRate": 16.8,
+      "critDamage": 71.6,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 2.4
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 2.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 3.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 3.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10431,
+      10432,
+      10433
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107306,
+      107401,
+      107405
+    ],
+    "training": [
+      10804,
+      10831,
+      10832,
+      10833
+    ],
+    "awakening": [
+      1104019
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 413
+  },
+  "talents": {
+    "basic": {
+      "name": "Hell Touch",
+      "levels": {
+        "1": "[End] Mode\nDeal 55% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 55% attack power Chaos damage to it",
+        "2": "[End] Mode\nDeal 60% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 60% attack power Chaos damage to it",
+        "3": "[End] Mode\nDeal 65% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 65% attack power Chaos damage to it",
+        "4": "[End] Mode\nDeal 70% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 70% attack power Chaos damage to it",
+        "5": "[End] Mode\nDeal 75% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 75% attack power Chaos damage to it",
+        "6": "[End] Mode\nDeal 80% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 80% attack power Chaos damage to it",
+        "7": "[End] Mode\nDeal 85% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 85% attack power Chaos damage to it",
+        "8": "[End] Mode\nDeal 90% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 90% attack power Chaos damage to it",
+        "9": "[End] Mode\nDeal 95% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 95% attack power Chaos damage to it",
+        "10": "[End] Mode\nDeal 100% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 100% attack power Chaos damage to it",
+        "11": "[End] Mode\nDeal 105% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 105% attack power Chaos damage to it",
+        "12": "[End] Mode\nDeal 110% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 110% attack power Chaos damage to it",
+        "13": "[End] Mode\nDeal 115% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 115% attack power Chaos damage to it",
+        "14": "[End] Mode\nDeal 120% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMoves to the enemy unit with the highest attack power, dealing 120% attack power Chaos damage to it"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Prelude to Deathly Silence",
+      "levels": {
+        "1": "[End] Mode\nDeal 165% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 165% ​​attack power Chaos damage to it",
+        "2": "[End] Mode\nDeal 180% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 180% ​​attack power Chaos damage to it",
+        "3": "[End] Mode\nDeal 195% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 195% ​​attack power Chaos damage to it",
+        "4": "[End] Mode\nDeal 210% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 210% ​​attack power Chaos damage to it",
+        "5": "[End] Mode\nDeal 225% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 225% ​​attack power Chaos damage to it",
+        "6": "[End] Mode\nDeal 240% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 240% ​​attack power Chaos damage to it",
+        "7": "[End] Mode\nDeal 255% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 255% ​​attack power Chaos damage to it",
+        "8": "[End] Mode\nDeal 270% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 270% ​​attack power Chaos damage to it",
+        "9": "[End] Mode\nDeal 285% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 285% ​​attack power Chaos damage to it",
+        "10": "[End] Mode\nDeal 300% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 300% ​​attack power Chaos damage to it",
+        "11": "[End] Mode\nDeal 315% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 315% ​​attack power Chaos damage to it",
+        "12": "[End] Mode\nDeal 330% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 330% ​​attack power Chaos damage to it",
+        "13": "[End] Mode\nDeal 345% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 345% ​​attack power Chaos damage to it",
+        "14": "[End] Mode\nDeal 360% attack power Chaos damage to the designated enemy unit\n\n[Dead Silence] Mode\nMove 5 meters towards the enemy unit with the highest attack power and deal 360% ​​attack power Chaos damage to it"
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Domination Power: Chaos and Silence",
+      "levels": {
+        "1": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 990% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 990% attack power Chaos damage.",
+        "2": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1080% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1080% attack power Chaos damage.",
+        "3": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1170% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1170% attack power Chaos damage.",
+        "4": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1260% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1260% attack power Chaos damage.",
+        "5": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1350% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1350% attack power Chaos damage.",
+        "6": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1440% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1440% attack power Chaos damage.",
+        "7": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1530% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1530% attack power Chaos damage.",
+        "8": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1620% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1620% attack power Chaos damage.",
+        "9": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1710% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1710% attack power Chaos damage.",
+        "10": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1800% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1800% attack power Chaos damage.",
+        "11": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1890% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1890% attack power Chaos damage.",
+        "12": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 1980% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 1980% attack power Chaos damage.",
+        "13": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 2070% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 2070% attack power Chaos damage.",
+        "14": "Enter [End] mode after the battle begins.\n\nUltimate Skills can be switched between [End] and [Dead Silence] modes.\nSwitching changes all skills.\n\nWhen other allies cast Ultimate Skills, Hela gains an equal number of stacks of [Dominion Power: Chaos and Dead Silence] based on the energy consumed, up to a maximum of 5 stacks at a time.\nWhen Hela gains 10 stacks of [Dominion Power: Chaos and Dead Silence], she can consume all stacks and cast [Enhanced Ultimate Skill]. Stacks accumulate again after switching modes.\n\n[Enhanced Ultimate Skill]:\n[End] mode\nDeals 2160% attack power Chaos damage to the designated enemy unit.\n\n[Dead Silence] mode\nMoves to the enemy unit with the highest attack power and continuously attacks it, dealing a total of 2160% attack power Chaos damage."
+      },
+      "energyCost": 1.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Final Echo",
+      "levels": {
+        "1": "In [End] mode, all damage can penetrate the target's 11% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 16.5%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 27.5%",
+        "2": "In [End] mode, all damage can penetrate the target's 12% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 18%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 30%",
+        "3": "In [End] mode, all damage can penetrate the target's 13% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 19.5%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 32.5%",
+        "4": "In [End] mode, all damage can penetrate the target's 14% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 21%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 35%",
+        "5": "In [End] mode, all damage can penetrate the target's 15% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 22.5%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 37.5%",
+        "6": "In [End] mode, all damage can penetrate the target's 16% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 24%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 40%",
+        "7": "In [End] mode, all damage can penetrate the target's 17% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 25.5%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 42.5%",
+        "8": "In [End] mode, all damage can penetrate the target's 18% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 27%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 45%",
+        "9": "In [End] mode, all damage can penetrate the target's 19% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 28.5%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 47.5%",
+        "10": "In [End] mode, all damage can penetrate the target's 20% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 30%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 50%",
+        "11": "In [End] mode, all damage can penetrate the target's 21% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 31.5%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 52.5%",
+        "12": "In [End] mode, all damage can penetrate the target's 22% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 33%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 55%",
+        "13": "In [End] mode, all damage can penetrate the target's 23% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 34.5%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 57.5%",
+        "14": "In [End] mode, all damage can penetrate the target's 24% resistance.\n\nIn [Dead Silence] mode, all damage can reduce the target's total damage by 36%.\n\nAt the start of combat, if there is at least one Chaos character other than Hela in your team, Hela's critical damage increases by 60%"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "2": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "3": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "4": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "5": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "6": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "7": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "8": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "9": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "10": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "11": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "12": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "13": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times.",
+        "14": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nIncreases attack power by 10%. When starting a battle, every 500 attack power increases your own chaos damage by 5%, up to 6 times."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "After starting a battle, attack power increases by 30%. When switching modes, damage received is reduced by 50%."
+    },
+    {
+      "level": 2,
+      "description": "In [End] mode, critical damage increases by 30%\n\nIn [Dead Silence] mode, damage received decreases by 20%"
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Chaos damage increased by 30%"
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "All damage dealt by Hela penetrates 20% of all resistances"
+    }
+  ],
+  "remembranceId": "4019",
+  "lore": "I am Idhela, the Lord of the Underworld! I am the queen who brings darkness, destruction, chaos, and devastation! I enjoy the feeling that men give me! Only men can make me feel the sense of existence! I know this, but why... I can never be satisfied... Who am I...",
+  "guide": "4019",
+  "releaseOrder": 12,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-01-05T12:00:00Z",
+  "createdAt": "2026-11-28T12:38:00Z"
+}

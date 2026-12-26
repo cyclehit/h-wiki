@@ -3,7 +3,7 @@
   "name": "Jenny",
   "generatedAt": "2026-12-22T11:41:40Z",
   "version": 1,
-  "playstyle": "Storm-damage Warrior and hybrid DPS/support. Her Basic, Auto and two-strike Ultimate all deal ATK-scaled damage; Gale Hook also marks the farthest enemy for 7 seconds, increasing Storm damage taken, and Jenny's marked-target hits gain Storm RES Penetration. The Ultimate's second strike can interrupt an interruptible cast. Max HP supports her Basic healing and shields, but HP should not displace ATK and Crit in a personal-DPS reference. The combo requires 2 Monochrome Realm or 2 Storm characters; it adds 25% Max HP and 20% Storm damage to Jenny. At battle start, it grants all allies 7.5% DEF and Max HP per 500 ATK Jenny has, up to 8 times. This reference build's 2,807 ATK reaches five increments, granting 37.5% to both team stats; combo bonuses are excluded from the reference stats. The reference uses Halloween candy for its unconditional Crit Damage and conditional all-damage bonus above 30% HP; 4016's extra damage requires below 50% HP, while 4029's Normal Attack bonuses do not cover her Auto or Ultimate.",
+  "playstyle": "Storm-damage Warrior and hybrid DPS/support. Her Basic, Auto and two-strike Ultimate all deal ATK-scaled damage; Gale Hook also marks the farthest enemy for 7 seconds, increasing Storm damage taken, and Jenny's marked-target hits gain Storm RES Penetration. The Ultimate's second strike can interrupt an interruptible cast. Max HP supports her Basic healing and shields, but HP should not displace ATK and Crit in a personal-DPS reference. The combo requires 2 Monochrome Realm or 2 Storm characters; it adds 25% Max HP and 20% Storm damage to Jenny. At battle start, it grants all allies 7.5% DEF and Max HP per 500 ATK Jenny has, up to 8 times. This reference build's 2,808 ATK reaches five increments, granting 37.5% to both team stats; combo bonuses are excluded from the reference stats. The reference uses Halloween candy for its unconditional Crit Damage and conditional all-damage bonus above 30% HP; 4016's extra damage requires below 50% HP, while 4029's Normal Attack bonuses do not cover her Auto or Ultimate.",
   "skillPriority": [
     {
       "skill": "auto",
@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 22454,
-    "atk": 2807,
+    "atk": 2808,
     "def": 1300,
     "energyRecovery": 0.25,
-    "critRate": 66,
-    "critDamage": 172.4
+    "critRate": 66.0,
+    "critDamage": 172.4,
+    "penetrationRate": 0.0,
+    "stormDamage": 42.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.543939393939394,
-      "atk": 1.803225806451613,
-      "def": 1
+      "hpPercent": 54.4,
+      "atkPercent": 80.4,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -174,9 +198,10 @@
         "twoPieceEffect": "Critical Rate increases by 6%"
       }
     ],
-    "notes": "A0 personal-DPS reference using Halloween candy at level 1, 4 Anemos and 2 Beth. Calculate HP/ATK/DEF as (character minimum + remembrance base) × (maximum/minimum + equipment percentage points/100) + flat rune stats; only the final result is rounded. The remembrance's unconditional +36% Crit Damage is included; its +24% all damage and 1% Max-HP recovery after attacking require HP above 30% and are excluded from the reference stats, with no uptime assumed. Beth's 2-piece +6% Crit Rate is included; its 4-piece Crit Damage requires HP above 80% and is not equipped. Anemos's 2-piece Storm damage bonus is not a supported base-stat field; its 4-piece Storm-damage stacks and target DEF reduction are conditional and excluded. The build prioritizes ATK and Crit while retaining only the flat HP main. Max HP supports her Basic healing and shields, but the project documentation describes a usual shield ceiling of about 30% of the recipient's Max HP; Jenny's individual skill text does not specify that cap, so do not invest HP to increase a shield already at its target's ceiling. All character skill and combo bonuses are excluded.",
+    "notes": "A0 personal-DPS reference using Halloween candy at level 1, 4 Anemos and 2 Beth. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The remembrance's unconditional +36% Crit Damage is included; its +24% all damage and 1% Max-HP recovery after attacking require HP above 30% and are excluded from the reference stats, with no uptime assumed. Beth's 2-piece +6% Crit Rate is included; its 4-piece Crit Damage requires HP above 80% and is not equipped. Anemos's 2-piece Storm damage bonus is included; its 4-piece Storm-damage stacks and target DEF reduction are conditional and excluded. The build prioritizes ATK and Crit while retaining only the flat HP main. Max HP supports her Basic healing and shields, but the project documentation describes a usual shield ceiling of about 30% of the recipient's Max HP; Jenny's individual skill text does not specify that cap, so do not invest HP to increase a shield already at its target's ceiling. All character skill and combo bonuses are excluded.",
     "runeSetBonuses": {
-      "critRate": 6
+      "critRate": 6,
+      "stormDamage": 10.0
     }
   },
   "runeMainStats": {

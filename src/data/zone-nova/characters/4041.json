@@ -1,0 +1,986 @@
+{
+  "id": "4041",
+  "name": "Apep",
+  "element": "Storm",
+  "faction": "Kemich",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "CharIcon_4041",
+  "baseStats": {
+    "min": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 10520,
+      "atk": 696,
+      "def": 1004,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10421,
+      10422,
+      10423
+    ],
+    "talents": [
+      10611,
+      10612,
+      10613,
+      107305,
+      107401,
+      107404
+    ],
+    "training": [
+      10804,
+      10821,
+      10822,
+      10823
+    ],
+    "awakening": [
+      1104041
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 412
+  },
+  "talents": {
+    "basic": {
+      "name": "Gale Strike",
+      "levels": {
+        "1": "Deals storm damage equal to 55% of the user's own defense to the designated enemy unit.",
+        "2": "Deals storm damage equal to 60% of the user's own defense to the designated enemy unit.",
+        "3": "Deals storm damage equal to 65% of the user's own defense to the designated enemy unit.",
+        "4": "Deals storm damage equal to 70% of the user's own defense to the designated enemy unit.",
+        "5": "Deals storm damage equal to 75% of the user's own defense to the designated enemy unit.",
+        "6": "Deals storm damage equal to 80% of the user's own defense to the designated enemy unit.",
+        "7": "Deals storm damage equal to 85% of the user's own defense to the designated enemy unit.",
+        "8": "Deals storm damage equal to 90% of the user's own defense to the designated enemy unit.",
+        "9": "Deals storm damage equal to 95% of the user's own defense to the designated enemy unit.",
+        "10": "Deals storm damage equal to 100% of the user's own defense to the designated enemy unit.",
+        "11": "Deals storm damage equal to 105% of the user's own defense to the designated enemy unit.",
+        "12": "Deals storm damage equal to 110% of the user's own defense to the designated enemy unit.",
+        "13": "Deals storm damage equal to 115% of the user's own defense to the designated enemy unit.",
+        "14": "Deals storm damage equal to 120% of the user's own defense to the designated enemy unit."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Wind-covered wall",
+      "levels": {
+        "1": "Increases self-protection by a shield equal to 55% defense.",
+        "2": "Increases self-protection by a shield equal to 60% defense.",
+        "3": "Increases self-protection by a shield equal to 65% defense.",
+        "4": "Increases self-protection by a shield equal to 70% defense.",
+        "5": "Increases self-protection by a shield equal to 75% defense.",
+        "6": "Increases self-protection by a shield equal to 80% defense.",
+        "7": "Increases self-protection by a shield equal to 85% defense.",
+        "8": "Increases self-protection by a shield equal to 90% defense.",
+        "9": "Increases self-protection by a shield equal to 95% defense.",
+        "10": "Increases self-protection by a shield equal to 100% defense.",
+        "11": "Increases self-protection by a shield equal to 105% defense.",
+        "12": "Increases self-protection by a shield equal to 110% defense.",
+        "13": "Increases self-protection by a shield equal to 115% defense.",
+        "14": "Increases self-protection by a shield equal to 120% defense."
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Kazeyu",
+      "levels": {
+        "1": "When HP is below 50%, deals storm damage equal to 55% of the user's defense to targets in front and recovers HP equal to 55% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 110% of the user's defense to all targets within a 4-meter radius.",
+        "2": "When HP is below 50%, deals storm damage equal to 60% of the user's defense to targets in front and recovers HP equal to 60% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 120% of the user's defense to all targets within a 4-meter radius.",
+        "3": "When HP is below 50%, deals storm damage equal to 65% of the user's defense to targets in front and recovers HP equal to 65% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 130% of the user's defense to all targets within a 4-meter radius.",
+        "4": "When HP is below 50%, deals storm damage equal to 70% of the user's defense to targets in front and recovers HP equal to 70% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 140% of the user's defense to all targets within a 4-meter radius.",
+        "5": "When HP is below 50%, deals storm damage equal to 75% of the user's defense to targets in front and recovers HP equal to 75% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 150% of the user's defense to all targets within a 4-meter radius.",
+        "6": "When HP is below 50%, deals storm damage equal to 80% of the user's defense to targets in front and recovers HP equal to 80% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 160% of the user's defense to all targets within a 4-meter radius.",
+        "7": "When HP is below 50%, deals storm damage equal to 85% of the user's defense to targets in front and recovers HP equal to 85% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 170% of the user's defense to all targets within a 4-meter radius.",
+        "8": "When HP is below 50%, deals storm damage equal to 90% of the user's defense to targets in front and recovers HP equal to 90% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 180% of the user's defense to all targets within a 4-meter radius.",
+        "9": "When HP is below 50%, deals storm damage equal to 95% of the user's defense to targets in front and recovers HP equal to 95% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 190% of the user's defense to all targets within a 4-meter radius.",
+        "10": "When HP is below 50%, deals storm damage equal to 100% of the user's defense to targets in front and recovers HP equal to 100% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 200% of the user's defense to all targets within a 4-meter radius.",
+        "11": "When HP is below 50%, deals storm damage equal to 105% of the user's defense to targets in front and recovers HP equal to 105% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 210% of the user's defense to all targets within a 4-meter radius.",
+        "12": "When HP is below 50%, deals storm damage equal to 110% of the user's defense to targets in front and recovers HP equal to 110% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 220% of the user's defense to all targets within a 4-meter radius.",
+        "13": "When HP is below 50%, deals storm damage equal to 115% of the user's defense to targets in front and recovers HP equal to 115% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 230% of the user's defense to all targets within a 4-meter radius.",
+        "14": "When HP is below 50%, deals storm damage equal to 120% of the user's defense to targets in front and recovers HP equal to 120% of the user's defense. When HP is above 50%, an enhanced ultimate skill can be used, dealing storm damage equal to 240% of the user's defense to all targets within a 4-meter radius."
+      },
+      "energyCost": 2.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Feng Hui",
+      "levels": {
+        "1": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 11%, and damage dealt is increased by 22%.",
+        "2": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 12%, and damage dealt is increased by 24%.",
+        "3": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 13%, and damage dealt is increased by 26%.",
+        "4": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 14%, and damage dealt is increased by 28%.",
+        "5": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 15%, and damage dealt is increased by 30%.",
+        "6": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 16%, and damage dealt is increased by 32%.",
+        "7": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 17%, and damage dealt is increased by 34%.",
+        "8": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 18%, and damage dealt is increased by 36%.",
+        "9": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 19%, and damage dealt is increased by 38%.",
+        "10": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 20%, and damage dealt is increased by 40%.",
+        "11": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 21%, and damage dealt is increased by 42%.",
+        "12": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 22%, and damage dealt is increased by 44%.",
+        "13": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 23%, and damage dealt is increased by 46%.",
+        "14": "Before entering combat, every 1000 defense increases maximum HP by 4000, up to a maximum of 20000. While holding a shield, damage taken is reduced by 24%, and damage dealt is increased by 48%."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Kemich] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Each time you deal normal attack damage, your defense increases by 5% for 10 seconds, stacking up to a maximum of 30%."
+    },
+    {
+      "level": 2,
+      "description": "Using enhanced Ultimate Skills also has a healing effect, with the healing amount being equal to that of the Ultimate Skill itself."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Defense increased by 45%"
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "All resistances increased by 10%, storm resistance increased by an additional 10%\nAll damage dealt penetrates 10% of storm resistance"
+    }
+  ],
+  "remembranceId": "4041",
+  "lore": "File No. 4041: [Chaotic Lone Shadow] Apep\nApep - An ancient evil god who has existed since the beginning of the world, and a witness to creation along with his twin sister [Ra].",
+  "guide": "4041",
+  "releaseOrder": 15,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-01-26T12:00:00Z",
+  "createdAt": "2026-11-28T12:41:00Z"
+}

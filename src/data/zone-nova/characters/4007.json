@@ -1,0 +1,986 @@
+{
+  "id": "4007",
+  "name": "Anubis",
+  "element": "Chaos",
+  "faction": "Kemich",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "CharIcon_4007",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9180,
+      "atk": 1004,
+      "def": 729,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10471,
+      10472,
+      10473
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107303,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10871,
+      10872,
+      10873
+    ],
+    "awakening": [
+      1104007
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 417
+  },
+  "talents": {
+    "basic": {
+      "name": "Touch of the Underworld",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Chaos damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Chaos damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Chaos damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Chaos damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Chaos damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Chaos damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Chaos damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Chaos damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Chaos damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Chaos damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Chaos damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Chaos damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Chaos damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Rain of Divine Punishment",
+      "levels": {
+        "1": "Summons a meteor to attack the targeted enemy unit, dealing 44% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 3% Chaos damage every 3 seconds, up to 10 stacks",
+        "2": "Summons a meteor to attack the targeted enemy unit, dealing 48% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 3.2% Chaos damage every 3 seconds, up to 10 stacks",
+        "3": "Summons a meteor to attack the targeted enemy unit, dealing 52% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 3.4% Chaos damage every 3 seconds, up to 10 stacks",
+        "4": "Summons a meteor to attack the targeted enemy unit, dealing 56% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 3.7% Chaos damage every 3 seconds, up to 10 stacks",
+        "5": "Summons a meteor to attack the targeted enemy unit, dealing 60% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 3.9% Chaos damage every 3 seconds, up to 10 stacks",
+        "6": "Summons a meteor to attack the targeted enemy unit, dealing 64% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 4.1% Chaos damage every 3 seconds, up to 10 stacks",
+        "7": "Summons a meteor to attack the targeted enemy unit, dealing 68% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 4.3% Chaos damage every 3 seconds, up to 10 stacks",
+        "8": "Summons a meteor to attack the targeted enemy unit, dealing 72% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 4.6% Chaos damage every 3 seconds, up to 10 stacks",
+        "9": "Summons a meteor to attack the targeted enemy unit, dealing 76% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 4.8% Chaos damage every 3 seconds, up to 10 stacks",
+        "10": "Summons a meteor to attack the targeted enemy unit, dealing 80% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 5% Chaos damage every 3 seconds, up to 10 stacks",
+        "11": "Summons a meteor to attack the targeted enemy unit, dealing 84% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 5.2% Chaos damage every 3 seconds, up to 10 stacks",
+        "12": "Summons a meteor to attack the targeted enemy unit, dealing 88% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 5.4% Chaos damage every 3 seconds, up to 10 stacks",
+        "13": "Summons a meteor to attack the targeted enemy unit, dealing 92% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 5.7% Chaos damage every 3 seconds, up to 10 stacks",
+        "14": "Summons a meteor to attack the targeted enemy unit, dealing 96% Attack as Chaos damage to it and enemies within a 2-meter radius And applying 1 stack of [Underworld Burn]\n[Underworld Burn]: Deals 5.9% Chaos damage every 3 seconds, up to 10 stacks"
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Fated Reversal",
+      "levels": {
+        "1": "Restores 85.5% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 85.5% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "2": "Restores 87.7% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 87.7% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "3": "Restores 89.8% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 89.8% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "4": "Restores 92% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 92% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "5": "Restores 94.2% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 94.2% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "6": "Restores 96.3% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 96.3% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "7": "Restores 98.5% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 98.5% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "8": "Restores 100.7% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 100.7% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "9": "Restores 102.8% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 102.8% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "10": "Restores 105% Attack + 555 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 105% Attack + 555 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "11": "Restores 107.2% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 107.2% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "12": "Restores 109.3% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 109.3% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "13": "Restores 111.5% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 111.5% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds",
+        "14": "Restores 113.7% Attack + 278 HP to the allied unit with the lowest HP percentage\n[Enhanced ULT]: Restores 113.7% Attack + 278 HP to all allied units And reduces their damage taken by 10% for 10 seconds"
+      },
+      "energyCost": 4.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Soul Siphon",
+      "levels": {
+        "1": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 72.5% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "2": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 74.4% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "3": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 76.4% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "4": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 78.3% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "5": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 80.3% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "6": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 82.2% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "7": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 84.2% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "8": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 86.1% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "9": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 88.1% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "10": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 90% Attack + 370 HP And enables one [Enhanced ULT] within 8 seconds",
+        "11": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 91.9% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "12": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 93.9% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "13": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 95.8% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds",
+        "14": "When a skill attacks a target with 20 or more stacks of damage over time, heals all allied units, restoring 97.8% Attack + 185 HP And enables one [Enhanced ULT] within 8 seconds"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Kemich] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Healing by 5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Passive skill's condition changes from 20 stacks to 15 stacks"
+    },
+    {
+      "level": 2,
+      "description": "All healing effects from Anubis reduce the target's damage taken by 10% for 5 seconds"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "Healing increases by 37.5%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "Skills additionally summon a meteor for continuous attacks"
+    }
+  ],
+  "remembranceId": "4007",
+  "lore": "One of the [Empress]'s dependents, the Kemich orc, with a mysterious background, serves as the judge and puppet priest of the [Ancient Royal Capital]. She was indifferent and unsociable, and she liked to lead an independent life. She never liked to show up, and she usually only informed others of matters in the form of direct orders. Even Cleopatra had difficulty controlling her whereabouts. She was a very mysterious and aloof being. Anubis, who has never been restricted, still has a weakness, that is, she often stays up late and becomes tired. This may be because she spends a lot of time alone. If there are suddenly too many things for her to handle, Anubis will work nonstop until all the work on the table is cleared. Perhaps the reason for her disappearance is hiding in a coffin to catch up on her sleep~\n\n[Everything in the world is guided by [laws]~ but she is following the guidance of [laws]. Is this wrong? 】",
+  "guide": "4007",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:18:00Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "4015",
+  "name": "The Loneliest Moment",
+  "role": "Supporter",
+  "rarity": "SR",
+  "image": "RememFull_4015",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10551,
+      10552,
+      10553
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 425,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "After entering battle, all team members' damage increases by 24%, Pursue Damage increases by an additional 24%, when the wearer's ULT consumes 8 or more energy, all team members' Energy Gain Efficiency increases by 50% for 10 seconds",
+    "2": "After entering battle, all team members' damage increases by 28%, Pursue Damage increases by an additional 28%, when the wearer's ULT consumes 8 or more energy, all team members' Energy Gain Efficiency increases by 62.5% for 10 seconds",
+    "3": "After entering battle, all team members' damage increases by 32%, Pursue Damage increases by an additional 32%, when the wearer's ULT consumes 8 or more energy, all team members' Energy Gain Efficiency increases by 75% for 10 seconds",
+    "4": "After entering battle, all team members' damage increases by 36%, Pursue Damage increases by an additional 36%, when the wearer's ULT consumes 8 or more energy, all team members' Energy Gain Efficiency increases by 87.5% for 10 seconds",
+    "5": "After entering battle, all team members' damage increases by 40%, Pursue Damage increases by an additional 40%, when the wearer's ULT consumes 8 or more energy, all team members' Energy Gain Efficiency increases by 100% for 10 seconds"
+  },
+  "lore": "The banquet party nears its end, and the last guests quietly depart. Yet Apollo lingers in the pool's depths, unwilling to leave, lying at the bottom. Gazing at the shimmering reflections on the water's surface and her slowly rising bubbles, she feels her loneliest. Guests and friends are mere passersby; she's never had true friends or family.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:23:00Z"
+}

@@ -1,0 +1,986 @@
+{
+  "id": "4008",
+  "name": "Guinevere",
+  "element": "Blaze",
+  "faction": "Avalon",
+  "role": "Tank",
+  "rarity": "SR",
+  "image": "CharIcon_4008",
+  "baseStats": {
+    "min": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 10520,
+      "atk": 734,
+      "def": 921,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10411,
+      10412,
+      10413
+    ],
+    "talents": [
+      10621,
+      10622,
+      10623,
+      107305,
+      107401,
+      107404
+    ],
+    "training": [
+      10804,
+      10811,
+      10812,
+      10813
+    ],
+    "awakening": [
+      1104008
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 411
+  },
+  "talents": {
+    "basic": {
+      "name": "Entropy Flame",
+      "levels": {
+        "1": "Deals 55% Defense as Blaze damage to the targeted enemy unit",
+        "2": "Deals 60% Defense as Blaze damage to the targeted enemy unit",
+        "3": "Deals 65% Defense as Blaze damage to the targeted enemy unit",
+        "4": "Deals 70% Defense as Blaze damage to the targeted enemy unit",
+        "5": "Deals 75% Defense as Blaze damage to the targeted enemy unit",
+        "6": "Deals 80% Defense as Blaze damage to the targeted enemy unit",
+        "7": "Deals 85% Defense as Blaze damage to the targeted enemy unit",
+        "8": "Deals 90% Defense as Blaze damage to the targeted enemy unit",
+        "9": "Deals 95% Defense as Blaze damage to the targeted enemy unit",
+        "10": "Deals 100% Defense as Blaze damage to the targeted enemy unit",
+        "11": "Deals 105% Defense as Blaze damage to the targeted enemy unit",
+        "12": "Deals 110% Defense as Blaze damage to the targeted enemy unit",
+        "13": "Deals 115% Defense as Blaze damage to the targeted enemy unit",
+        "14": "Deals 120% Defense as Blaze damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Supreme Might",
+      "levels": {
+        "1": "Grants self 32% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "2": "Grants self 34% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "3": "Grants self 36% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "4": "Grants self 38% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "5": "Grants self 40% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "6": "Grants self 42% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "7": "Grants self 44% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "8": "Grants self 46% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "9": "Grants self 48% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "10": "Grants self 50% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "11": "Grants self 52% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "12": "Grants self 54% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "13": "Grants self 56% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block",
+        "14": "Grants self 58% Block Rate for 10 seconds\n[Block]: Has a chance to reduce damage taken by 30%, damage over time ignores Block"
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Dominion Authority: Apocalyptic Blaze",
+      "levels": {
+        "1": "Deals 110% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 11% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 110% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 11% for 10 seconds",
+        "2": "Deals 120% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 12% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 120% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 12% for 10 seconds",
+        "3": "Deals 130% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 13% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 130% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 13% for 10 seconds",
+        "4": "Deals 140% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 14% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 140% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 14% for 10 seconds",
+        "5": "Deals 150% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 15% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 150% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 15% for 10 seconds",
+        "6": "Deals 160% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 16% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 160% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 16% for 10 seconds",
+        "7": "Deals 170% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 17% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 170% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 17% for 10 seconds",
+        "8": "Deals 180% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 18% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 180% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 18% for 10 seconds",
+        "9": "Deals 190% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 19% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 190% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 19% for 10 seconds",
+        "10": "Deals 200% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 20% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 200% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 20% for 10 seconds",
+        "11": "Deals 210% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 21% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 210% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 21% for 10 seconds",
+        "12": "Deals 220% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 22% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 220% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 22% for 10 seconds",
+        "13": "Deals 230% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 23% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 230% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 23% for 10 seconds",
+        "14": "Deals 240% Defense as Blaze damage to the targeted enemy unit, considered [Pursue] damage, adding 1 stack of [Domination Authority] And reducing self damage taken by 24% for 10 seconds\n[Enhanced ULT]: Clears all [Domination Authority], gains one passive HP recovery instance, deals 240% Defense as Blaze damage to enemies in front, considered [Pursue] damage, And reduces self damage taken by 24% for 10 seconds"
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Malefic Starburst",
+      "levels": {
+        "1": "After a successful [Block], increases self Defense by 27.5% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 32% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "2": "After a successful [Block], increases self Defense by 30% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 34% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "3": "After a successful [Block], increases self Defense by 32.5% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 36% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "4": "After a successful [Block], increases self Defense by 35% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 38% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "5": "After a successful [Block], increases self Defense by 37.5% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 40% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "6": "After a successful [Block], increases self Defense by 40% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 42% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "7": "After a successful [Block], increases self Defense by 42.5% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 44% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "8": "After a successful [Block], increases self Defense by 45% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 46% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "9": "After a successful [Block], increases self Defense by 47.5% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 48% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "10": "After a successful [Block], increases self Defense by 50% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 50% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "11": "After a successful [Block], increases self Defense by 52.5% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 52% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "12": "After a successful [Block], increases self Defense by 55% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 54% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "13": "After a successful [Block], increases self Defense by 57.5% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 56% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time",
+        "14": "After a successful [Block], increases self Defense by 60% for 10 seconds\nAfter a successful [Block], adds 1 stack of [Domination Authority], up to 1 stack per second\nWhen [Domination Authority] reaches 10 stacks, can cast [Enhanced ULT]\nWhen self HP falls to 40% or below, triggers HP recovery, restoring 58% max HP within 0.5 seconds, And increases Block Rate to 100%, increases 100% Critical Resistance for 10 seconds, this effect starts with 1 trigger and can accumulate up to 1 time"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Avalon] characters or 2 [Blaze] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "After a successful [Block], gain an additional 30% self Defense for 5 seconds And passive HP recovery can accumulate up to 2 times"
+    },
+    {
+      "level": 2,
+      "description": "Using a normal ULT grants one stack of [Domination Authority] And using an [Enhanced ULT] instantly grants two stacks of [Domination Authority]"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "Defense increases by 45%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "All resistances increase by 15% And Blaze resistance increases by an additional 15%\nPassive HP recovery starts with 2 triggers"
+    }
+  ],
+  "remembranceId": "4008",
+  "lore": "One of the seven rulers of the Forbidden Realm, the leader of the Knights of the Round Table of Avalon, the Supreme Queen in the [Illusion], calling herself the [Seat of the King]. She is taciturn, aloof, seemingly emotionless, and regards everything except herself as ants, including the Knights under her banner and the [Illusion]. Therefore, as the creator, she can rewrite and erase current facts at will without mercy. The only thing that can arouse her excitement and emotions is when her body is hurt. In orgasm mode, she will regard the opponent as her opponent and completely destroy the opponent in a death battle\n\n【Everything——will be burned because of me——】",
+  "guide": "4008",
+  "releaseOrder": 3,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-11-03T12:00:00Z",
+  "createdAt": "2026-11-28T12:29:00Z"
+}

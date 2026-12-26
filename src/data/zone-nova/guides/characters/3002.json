@@ -36,8 +36,15 @@
     "atk": 3156,
     "def": 2045,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 30.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1100,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.53,
-      "atk": 1.674,
-      "def": 1.216
+      "hpPercent": 53.0,
+      "atkPercent": 67.4,
+      "defPercent": 21.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -167,7 +191,7 @@
       "atkPercent": 8,
       "defPercent": 12
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Kappa [Energy]. Healing Bonus remains a situational main, not the default; ATK supports Clara's healing and combo, with HP/DEF for survival.",
+    "notes": "A0 reference. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Kappa [Energy]. Healing Bonus remains a situational main, not the default; ATK supports Clara's healing and combo, with HP/DEF for survival.",
     "runeSetsUsed": [
       {
         "set": "Epsilon [Attack]",

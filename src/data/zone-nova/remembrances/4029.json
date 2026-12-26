@@ -1,0 +1,40 @@
+{
+  "id": "4029",
+  "name": "Afternoon tantrums",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "RememFull_4029",
+  "baseStats": {
+    "hp": 6600,
+    "atk": 480,
+    "def": 690
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10521,
+      10522,
+      10523
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 422,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Increases own attack power by 32%, critical hit damage by 50%, and normal attack damage by 40%. Every 3rd normal attack will deal an additional 25% of attack power as normal attack damage.",
+    "2": "Increases own attack power by 40%, critical hit damage by 60%, and normal attack damage by 50%. Every 3rd normal attack will deal an additional 35% of attack power as normal attack damage.",
+    "3": "Increases own attack power by 48%, critical hit damage by 70%, and normal attack damage by 60%. Every 3rd normal attack will deal an additional 45% of attack power as normal attack damage.",
+    "4": "Increases own attack power by 56%, critical hit damage by 80%, and normal attack damage by 80%. Every 3rd normal attack will deal an additional 55% of attack power as normal attack damage.",
+    "5": "Increases own attack power by 70%, critical hit damage by 90%, and normal attack damage by 100%. Every 3rd normal attack will deal an additional 75% of attack power as normal attack damage."
+  },
+  "lore": "Warm sunlight streamed into the room. As soon as you entered, you saw Keller sprawled out, lazily occupying the most comfortable spot, like a little animal with no intention of getting up. Normally, she could turn the room upside down with a tantrum, but now she seemed completely devoid of energy, simply lying there reaching out to you. Her self-righteous demeanor practically screamed Come play with me, without a trace of the authority one would expect from a leader. You're here! she exclaimed cheerfully, waving her hand at you. Come on over, I'm too lazy to move right now, but you have to play with me! Watching her shamelessly act spoiled and pouting in the afternoon sun, you suddenly realized that compared to some kind of Grand Marshal of the Black Empire!!!, this girl was just a particularly mischievous and clingy little brat.",
+  "releaseOrder": 29,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-04-27T12:00:00Z",
+  "createdAt": "2026-11-28T12:55:00Z"
+}

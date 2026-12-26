@@ -1,0 +1,986 @@
+{
+  "id": "4023",
+  "name": "Frigga",
+  "element": "Chaos",
+  "faction": "Asa",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "CharIcon_4023",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9180,
+      "atk": 1004,
+      "def": 729,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10461,
+      10462,
+      10463
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107303,
+      107401,
+      107405
+    ],
+    "training": [
+      10804,
+      10861,
+      10862,
+      10863
+    ],
+    "awakening": [
+      1104023
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 416
+  },
+  "talents": {
+    "basic": {
+      "name": "Spindle Thrust",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Chaos damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Chaos damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Chaos damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Chaos damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Chaos damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Chaos damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Chaos damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Chaos damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Chaos damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Chaos damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Chaos damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Chaos damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Chaos damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Causality Reversal",
+      "levels": {
+        "1": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 165% Attack Power as corresponding attribute damage to the target.",
+        "2": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 180% Attack Power as corresponding attribute damage to the target.",
+        "3": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 195% Attack Power as corresponding attribute damage to the target.",
+        "4": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 210% Attack Power as corresponding attribute damage to the target.",
+        "5": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 225% Attack Power as corresponding attribute damage to the target.",
+        "6": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 240% Attack Power as corresponding attribute damage to the target.",
+        "7": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 255% Attack Power as corresponding attribute damage to the target.",
+        "8": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 270% Attack Power as corresponding attribute damage to the target.",
+        "9": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 285% Attack Power as corresponding attribute damage to the target.",
+        "10": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 300% Attack Power as corresponding attribute damage to the target.",
+        "11": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 315% Attack Power as corresponding attribute damage to the target.",
+        "12": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 330% Attack Power as corresponding attribute damage to the target.",
+        "13": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 345% Attack Power as corresponding attribute damage to the target.",
+        "14": "Applies a weakness attribute to a designated enemy unit, prioritizing the attribute of the 4th character in our formation, reducing the corresponding attribute resistance by 15% for 10 seconds.\n\nDeals 360% Attack Power as corresponding attribute damage to the target."
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Spindle of Fate",
+      "levels": {
+        "1": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 27.5% Chaos damage, increasing damage taken by 16.5% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 82.5% Chaos damage, increasing damage taken by 27.5% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "2": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 30% Chaos damage, increasing damage taken by 18% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 90% Chaos damage, increasing damage taken by 30% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "3": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 32.5% Chaos damage, increasing damage taken by 19.5% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 97.5% Chaos damage, increasing damage taken by 32.5% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "4": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 35% Chaos damage, increasing damage taken by 21% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 105% Chaos damage, increasing damage taken by 35% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "5": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 37.5% Chaos damage, increasing damage taken by 22.5% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 112.5% Chaos damage, increasing damage taken by 37.5% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "6": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 40% Chaos damage, increasing damage taken by 24% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 120% Chaos damage, increasing damage taken by 40% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "7": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 42.5% Chaos damage, increasing damage taken by 25.5% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 127.5% Chaos damage, increasing damage taken by 42.5% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "8": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 45% Chaos damage, increasing damage taken by 27% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 135% Chaos damage, increasing damage taken by 45% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "9": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 47.5% Chaos damage, increasing damage taken by 28.5% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 142.5% Chaos damage, increasing damage taken by 47.5% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "10": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 50% Chaos damage, increasing damage taken by 30% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 150% Chaos damage, increasing damage taken by 50% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "11": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 52.5% Chaos damage, increasing damage taken by 31.5% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 157.5% Chaos damage, increasing damage taken by 52.5% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "12": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 55% Chaos damage, increasing damage taken by 33% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 165% Chaos damage, increasing damage taken by 55% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "13": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 57.5% Chaos damage, increasing damage taken by 34.5% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 172.5% Chaos damage, increasing damage taken by 57.5% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%.",
+        "14": "Summons a miniature black hole, dealing 12 hits to a designated enemy unit and its 3-meter radius, with total damage of 60% Chaos damage, increasing damage taken by 36% for 10 seconds. The next Ultimate Skill becomes an 【Enhanced Ultimate Skill】.\n\n【Enhanced Ultimate Skill】: \nSummons a large black hole, dealing 12 hits to a designated enemy unit and its 5-meter radius, with total damage of 180% Chaos damage, increasing damage taken by 60% for 10 seconds. This effect cannot stack with the regular Ultimate Skill effect.\n\nWhen a large black hole exists, all enemy units’ Energy gain efficiency decreases by 50% and total defense decreases by 10%."
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Loom of Twilight",
+      "levels": {
+        "1": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 8.8% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "2": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 9.6% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "3": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 10.4% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "4": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 11.2% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "5": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 12% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "6": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 12.8% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "7": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 13.6% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "8": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 14.4% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "9": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 15.2% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "10": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 16% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "11": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 16.8% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "12": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 17.6% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "13": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 18.4% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "14": "After dealing damage with normal attacks or skills, applies one stack of 【Godfall】.\n\nAfter dealing damage to the same target 4 times with an Ultimate Skill, applies one stack of 【Godfall】.\n\n【Godfall】: Deals 19.2% Attack Power as Chaos damage every 3 seconds, up to 10 stacks, lasting 10 seconds."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "2": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "3": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "4": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "5": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "6": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "7": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "8": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "9": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "10": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "11": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "12": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "13": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%.",
+        "14": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nAfter battle starts, reduces total damage dealt by all enemy units by 2.5%.\nFor every 1000 Attack Power Frigga has, the effect increases by 100%, up to a maximum of 300%."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "After battle starts,you can immediately cast 【Enhanced Ultimate Skill】.\n\nThe first target damaged by an Ultimate Skill takes an additional 100% Chaos damage,which cannot crit."
+    },
+    {
+      "level": 2,
+      "description": "Ultimate Skill damage increased by 20%.\n\n【Enhanced Ultimate Skill】 cost reduced to 1.\n\nWhen a large black hole exists, it changes to reduce all enemy units’ Energy gain efficiency by 100% and total defense by 20%."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Attack Power increased by 30%"
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "Targets affected by Ultimate Skills have all resistances reduced by an additional 20%."
+    }
+  ],
+  "remembranceId": "4023",
+  "lore": "According to ancient texts from the Rodis region, the goddess Frigga was one of the lost Asgardian deities, perishing in the devastation of 【Ragnarök】. Although the ruler’s feminine image closely resembles that of the goddess Frigga, her attire and appearance differ from legendary descriptions, leading to the conclusion that this ruler is an impostor.",
+  "guide": "4023",
+  "releaseOrder": 9,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-12-15T12:00:00Z",
+  "createdAt": "2026-11-28T12:35:00Z"
+}

@@ -36,8 +36,15 @@
     "atk": 4080,
     "def": 1790,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 10.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.594,
-      "atk": 1.6733333333333333,
-      "def": 1.12
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -174,9 +198,10 @@
         "twoPieceEffect": "Frost damage increased by 10%."
       }
     ],
-    "notes": "Reference build: 4pc Iota [Vulnerability] + 2pc Kryos [Frost Damage]. For HP/ATK/DEF, calculate (character minimum + remembrance base) × (character max/min + equipment percentages) + flat rune mains/substats. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks, skill/combo effects, and elemental damage are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited.",
+    "notes": "Reference build: 4pc Iota [Vulnerability] + 2pc Kryos [Frost Damage]. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Include only unconditional level-1 remembrance passives and unconditional set stats; conditional stacks and skill/combo effects are excluded. ATK is invested for personal damage and any explicitly attributed initial-ATK combo threshold; effects with unclear ownership/caps are not credited.",
     "runeSetBonuses": {
-      "atkPercent": 8
+      "atkPercent": 8,
+      "frostDamage": 10.0
     }
   },
   "runeMainStats": {

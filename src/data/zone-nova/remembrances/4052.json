@@ -1,0 +1,40 @@
+{
+  "id": "4052",
+  "name": "Sunlit sweetness awaits ",
+  "role": "Attacker",
+  "rarity": "SR",
+  "image": "RememFull_4052",
+  "baseStats": {
+    "hp": 5040,
+    "atk": 780,
+    "def": 474
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10531,
+      10532,
+      10533
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 423,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Critical Damage increased by 39%.\nWhen the wearer lands a hit with any skill/ULT, Critical Rate increases by 2.6% for 6 seconds (up to 20 stacks).",
+    "2": "Critical Damage increased by 45%.\nWhen the wearer lands a hit with any skill/ULT, Critical Rate increases by 3% for 6 seconds (up to 20 stacks).",
+    "3": "Critical Damage increased by 52%.\nWhen the wearer lands a hit with any skill/ULT, Critical Rate increases by 3.5% for 6 seconds (up to 20 stacks).",
+    "4": "Critical Damage increased by 58%.\nWhen the wearer lands a hit with any skill/ULT, Critical Rate increases by 3.9% for 6 seconds (up to 20 stacks).",
+    "5": "Critical Damage increased by 65%.\nWhen the wearer lands a hit with any skill/ULT, Critical Rate increases by 4.3% for 6 seconds (up to 20 stacks)."
+  },
+  "lore": "The brilliant sunlight poured down, making the stone pool shimmer. Even though it was a dry desert outside, the water in this oasis-like pool still exuded a luxurious coolness. You approached along the waterside promenade and saw Set sitting comfortably on the stone steps by the pool, letting the gentle waves lap at her skin. She had shed her usual attire, and in her swimsuit, Set looked exceptionally relaxed. A plate of delicate fresh fruit floated on the clear water, and Set held a fork, casually picking up a bright, juicy strawberry. Hearing your footsteps, her gaze crossed the water and landed directly on you. The sunlight shone on the golden sandstone, but it couldn't compare to the confident gleam in her eyes. A half-smile played on Set's lips as she gently shook the strawberry in her hand, her tone carrying an undeniable, languid air. What are you standing there for? The weather is so nice, why don't you come over? Or... do you want me to feed you myself? That self-righteous arrogance, in this bright and pleasant afternoon, strangely transformed into an attraction that made it impossible to look away.",
+  "releaseOrder": 32,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-05-18T12:00:00Z",
+  "createdAt": "2026-11-28T12:58:00Z"
+}

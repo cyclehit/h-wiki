@@ -1,0 +1,40 @@
+{
+  "id": "4001",
+  "name": "And Also Chocolate",
+  "role": "Supporter",
+  "rarity": "SR",
+  "image": "RememFull_4001",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10551,
+      10552,
+      10553
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 425,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Attack increases by 24%, after the wearer casts an ULT, team ULT damage increases by 24% for 5 seconds",
+    "2": "Attack increases by 28%, after the wearer casts an ULT, team ULT damage increases by 28% for 5 seconds",
+    "3": "Attack increases by 32%, after the wearer casts an ULT, team ULT damage increases by 32% for 5 seconds",
+    "4": "Attack increases by 36%, after the wearer casts an ULT, team ULT damage increases by 36% for 5 seconds",
+    "5": "Attack increases by 40%, after the wearer casts an ULT, team ULT damage increases by 40% for 5 seconds"
+  },
+  "lore": "“Mmm~ Sugar, flour, butter, yeast... and chocolate! Yes! Everything's ready! Let's start!” Wearing only an apron, Naya grabs her tools and begins tinkering in the kitchen. Though she turns the place into a chaotic battlefield every time, Naya loves experimenting with old-world desserts. Ever since spotting gorgeous sweets in an antique magazine, her curious and gluttonous heart was fully awakened. On days off from training, she scours antique shops or storage vaults for vintage recipes. When she picks a day to bake, she holes up in the kitchen, with occasional explosive sounds echoing out. Her dedication stems from the “special someone” in her heart.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:14:00Z"
+}

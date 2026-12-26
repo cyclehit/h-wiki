@@ -34,10 +34,17 @@
   "recommendedStats": {
     "hp": 32880,
     "atk": 3872,
-    "def": 2290,
+    "def": 2291,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.754,
-      "atk": 1,
-      "def": 1.665
+      "hpPercent": 75.4,
+      "atkPercent": 0.0,
+      "defPercent": 66.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -176,7 +200,7 @@
         "twoPieceEffect": "Attack increases by 8%"
       }
     ],
-    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 3,872 pre-battle ATK versus 3,272 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Bors's stats. If the combo counts Bors's ATK, the reference reaches five 750-ATK increments, not the 4,500 cap; the source does not specify the ATK owner.",
+    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 3,872 pre-battle ATK versus 3,272 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Bors's stats. If the combo counts Bors's ATK, the reference reaches five 750-ATK increments, not the 4,500 cap; the source does not specify the ATK owner.",
     "runeSetBonuses": {
       "atkPercent": 66
     }

@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 17727,
+    "hp": 17729,
     "atk": 3958,
-    "def": 1072,
+    "def": 1073,
     "energyRecovery": 0.25,
     "critRate": 64.4,
-    "critDamage": 136.4
+    "critDamage": 136.4,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 32.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 869,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.5938095238095238,
-      "atk": 1.6738461538461538,
-      "def": 1.1189873417721519
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -175,7 +199,7 @@
         "twoPieceEffect": "Critical Rate increases by 6%"
       }
     ],
-    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat. At level 10, ten Focus stacks add 30% Crit Rate to the 64.4% pre-skill reference; they require repeated normal attacks on the same target.",
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. At level 10, ten Focus stacks add 30% Crit Rate to the 64.4% pre-skill reference; they require repeated normal attacks on the same target.",
     "runeSetBonuses": {
       "atkPercent": 8,
       "critRate": 6

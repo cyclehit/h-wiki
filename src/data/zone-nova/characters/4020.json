@@ -1,0 +1,986 @@
+{
+  "id": "4020",
+  "name": "Odin",
+  "element": "Blaze",
+  "faction": "Asa",
+  "role": "Attacker",
+  "rarity": "SR",
+  "image": "CharIcon_4020",
+  "baseStats": {
+    "min": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 7308,
+      "atk": 1305,
+      "def": 530,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "blazeDamage": 14.4,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 23,
+          "name": "Blaze Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 23,
+          "name": "Blaze Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 23,
+          "name": "Blaze Damage",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10431,
+      10432,
+      10433
+    ],
+    "talents": [
+      10621,
+      10622,
+      10623,
+      107306,
+      107401,
+      107405
+    ],
+    "training": [
+      10804,
+      10831,
+      10832,
+      10833
+    ],
+    "awakening": [
+      1104020
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 413
+  },
+  "talents": {
+    "basic": {
+      "name": "Soul Harvest",
+      "levels": {
+        "1": "Deals 55% Attack as Blaze damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Blaze damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Blaze damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Blaze damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Blaze damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Blaze damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Blaze damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Blaze damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Blaze damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Blaze damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Blaze damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Blaze damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Blaze damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Blaze damage to the targeted enemy unit"
+      },
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Fallen Divine Flame",
+      "levels": {
+        "1": "Deals 3 instances of 55% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "2": "Deals 3 instances of 60% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "3": "Deals 3 instances of 65% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "4": "Deals 3 instances of 70% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "5": "Deals 3 instances of 75% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "6": "Deals 3 instances of 80% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "7": "Deals 3 instances of 85% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "8": "Deals 3 instances of 90% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "9": "Deals 3 instances of 95% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "10": "Deals 3 instances of 100% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "11": "Deals 3 instances of 105% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "12": "Deals 3 instances of 110% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "13": "Deals 3 instances of 115% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame].",
+        "14": "Deals 3 instances of 120% attack power as Blaze damage to the targeted enemy unit and applies 1 stack of [Divine Flame]."
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Judgment Strike",
+      "levels": {
+        "1": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 220% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 220% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 220% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 22% attack power as Blaze damage, up to 20 times.",
+        "2": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 240% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 240% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 240% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 24% attack power as Blaze damage, up to 20 times.",
+        "3": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 260% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 260% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 260% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 26% attack power as Blaze damage, up to 20 times.",
+        "4": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 280% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 280% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 280% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 28% attack power as Blaze damage, up to 20 times.",
+        "5": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 300% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 300% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 300% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 30% attack power as Blaze damage, up to 20 times.",
+        "6": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 320% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 320% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 320% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 32% attack power as Blaze damage, up to 20 times.",
+        "7": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 340% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 340% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 340% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 34% attack power as Blaze damage, up to 20 times.",
+        "8": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 360% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 360% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 360% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 36% attack power as Blaze damage, up to 20 times.",
+        "9": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 380% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 380% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 380% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 38% attack power as Blaze damage, up to 20 times.",
+        "10": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 400% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 400% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 400% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 40% attack power as Blaze damage, up to 20 times.",
+        "11": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 420% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 420% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 420% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 42% attack power as Blaze damage, up to 20 times.",
+        "12": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 440% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 440% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 440% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 44% attack power as Blaze damage, up to 20 times.",
+        "13": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 460% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 460% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 460% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 46% attack power as Blaze damage, up to 20 times.",
+        "14": "After casting an ultimate skill, the next stage skill can be cast within 4 seconds.\nFirst Stage: Move to the target location, dealing 480% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nSecond Stage: Leap backward, dealing 480% attack power as Blaze damage to the targeted enemy unit and applying [Divine Flame].\nThird Stage: Leap in place to charge, dealing 480% attack power as Blaze damage to the targeted enemy unit. For each stack of damage over time on the target, damage is increased by an additional 48% attack power as Blaze damage, up to 20 times."
+      },
+      "energyCost": 2.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Raven’s Insight",
+      "levels": {
+        "1": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 16.5% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "2": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 18% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "3": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 19.5% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "4": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 21% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "5": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 22.5% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "6": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 24% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "7": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 25.5% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "8": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 27% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "9": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 28.5% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "10": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 30% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "11": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 31.5% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "12": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 33% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "13": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 34.5% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds.",
+        "14": "All of Odin's damage is considered damage over time, which cannot crit.\nBefore entering battle, every 1% critical rate converts to 1% increased Blaze damage, and every 2% critical damage converts to 1% increased attack power.\nSkills and ultimate skills can apply [Divine Flame].\n[Divine Flame]: Deals 36% attack power as Blaze damage every 3 seconds, up to 10 stacks, lasting 10 seconds."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10621,
+              "name": "Blaze Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10622,
+              "name": "Blaze Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10623,
+              "name": "Blaze Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Asa] characters or 2 [Blaze] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Penetration by 3%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "When attacking a target without [Divine Flame], immediately apply 5 stacks of [Divine Flame].\nDamage over time increases by 20% for 5 seconds after casting an ultimate skill.\nDamage taken is reduced by 50% during ultimate skill casting."
+    },
+    {
+      "level": 2,
+      "description": "The extra damage from the third stage of the ultimate skill now increases up to 30 times.\nTargets with [Divine Flame] take 20% increased damage over time from Odin."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Blaze damage increases by 30%."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "After Odin casts an ultimate skill 3 times, the next normal attack becomes a skill.\nOdin's damage over time penetrates 20% Blaze resistance."
+    }
+  ],
+  "remembranceId": "4020",
+  "lore": "According to ancient texts from the Rhodis Region, Odin, the Allfather of Asgardian mythology, led the Asgardian gods against [Ragnarok], but his true form perished in the final battle against Loki and other malevolent deities. The current entity claiming the name [Odin] differs in appearance, abilities, and weaponry from the documented accounts, leading to suspicions that this Dominator merely adopts the Asgardian god's title without any true connection. Related reports are still under investigation...",
+  "guide": "4020",
+  "releaseOrder": 7,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-12-01T12:00:00Z",
+  "createdAt": "2026-11-28T12:33:00Z"
+}

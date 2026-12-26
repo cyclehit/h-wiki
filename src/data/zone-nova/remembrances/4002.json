@@ -1,0 +1,40 @@
+{
+  "id": "4002",
+  "name": "Self-Indulgence",
+  "role": "Destroyer",
+  "rarity": "SR",
+  "image": "RememFull_4002",
+  "baseStats": {
+    "hp": 5040,
+    "atk": 780,
+    "def": 474
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10541,
+      10542,
+      10543
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 424,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "ULT damage increases by 24%, for each enemy on the field, ULT damage increases by an additional 6%, up to 4 times",
+    "2": "ULT damage increases by 28%, for each enemy on the field, ULT damage increases by an additional 7%, up to 4 times",
+    "3": "ULT damage increases by 32%, for each enemy on the field, ULT damage increases by an additional 8%, up to 4 times",
+    "4": "ULT damage increases by 36%, for each enemy on the field, ULT damage increases by an additional 9%, up to 4 times",
+    "5": "ULT damage increases by 40%, for each enemy on the field, ULT damage increases by an additional 10%, up to 4 times"
+  },
+  "lore": "Old glass bottles and soda caps are Leila's favorite collectibles, but finding an intact soda bottle is incredibly difficult. In that era, few still made old-style sodas, and with their links to diseases and chronic illnesses, they were long banned as contraband. But a mere ban can't stop Leila's quest for joy. For those few bottles of “happy water,” she spares no expense, sending agents to scour the black market, with countless tycoons supplying this Shagai heiress. After training, Leila returns home, plays an old phonograph, and slips into a cold bathtub, secretly popping open a “prohibited” soda to indulge. Listening to elegant music and the fizz of bubbles, savoring the unique chemical sweetness, the chilling sensation and icy numbness transport her thoughts back to a bygone era.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:15:00Z"
+}

@@ -1,0 +1,986 @@
+{
+  "id": "4063",
+  "name": "Paimon",
+  "element": "Frost",
+  "faction": "Bikta",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "CharIcon_4063",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9564,
+      "atk": 1052,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10471,
+      10472,
+      10473
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107303,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10871,
+      10872,
+      10873
+    ],
+    "awakening": [
+      1104063
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 417
+  },
+  "talents": {
+    "basic": {
+      "name": "Yawning Bubbles",
+      "levels": {
+        "1": "Deals Frost damage equal to 55% ATK to the targeted enemy.",
+        "2": "Deals Frost damage equal to 60% ATK to the targeted enemy.",
+        "3": "Deals Frost damage equal to 65% ATK to the targeted enemy.",
+        "4": "Deals Frost damage equal to 70% ATK to the targeted enemy.",
+        "5": "Deals Frost damage equal to 75% ATK to the targeted enemy.",
+        "6": "Deals Frost damage equal to 80% ATK to the targeted enemy.",
+        "7": "Deals Frost damage equal to 85% ATK to the targeted enemy.",
+        "8": "Deals Frost damage equal to 90% ATK to the targeted enemy.",
+        "9": "Deals Frost damage equal to 95% ATK to the targeted enemy.",
+        "10": "Deals Frost damage equal to 100% ATK to the targeted enemy.",
+        "11": "Deals Frost damage equal to 105% ATK to the targeted enemy.",
+        "12": "Deals Frost damage equal to 110% ATK to the targeted enemy.",
+        "13": "Deals Frost damage equal to 115% ATK to the targeted enemy.",
+        "14": "Deals Frost damage equal to 120% ATK to the targeted enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Tuck Everyone In",
+      "levels": {
+        "1": "Immediately restores HP equal to 180% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "2": "Immediately restores HP equal to 195.6% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "3": "Immediately restores HP equal to 211.1% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "4": "Immediately restores HP equal to 226.7% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "5": "Immediately restores HP equal to 242.2% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "6": "Immediately restores HP equal to 257.8% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "7": "Immediately restores HP equal to 273.3% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "8": "Immediately restores HP equal to 288.9% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "9": "Immediately restores HP equal to 304.4% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "10": "Immediately restores HP equal to 320% of Paimon's ATK + 1400 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "11": "Immediately restores HP equal to 335.6% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "12": "Immediately restores HP equal to 351.1% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "13": "Immediately restores HP equal to 366.7% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form.",
+        "14": "Immediately restores HP equal to 382.2% of Paimon's ATK + 800 to all allies and grants [Dream Quilt] for 8 seconds.\n[Dream Quilt]: Increases DEF by 35% and reduces damage taken by 15%. Its normal and enhanced forms cannot stack. The normal form cannot replace or extend an active enhanced form."
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "All Aboard the Nap Express",
+      "levels": {
+        "1": "All allies gain a shield equal to 20% of Paimon's Max HP and recover 3% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "2": "All allies gain a shield equal to 21.1% of Paimon's Max HP and recover 3.2% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "3": "All allies gain a shield equal to 22.2% of Paimon's Max HP and recover 3.4% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "4": "All allies gain a shield equal to 23.3% of Paimon's Max HP and recover 3.7% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "5": "All allies gain a shield equal to 24.4% of Paimon's Max HP and recover 3.9% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "6": "All allies gain a shield equal to 25.6% of Paimon's Max HP and recover 4.1% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "7": "All allies gain a shield equal to 26.7% of Paimon's Max HP and recover 4.3% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "8": "All allies gain a shield equal to 27.8% of Paimon's Max HP and recover 4.6% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "9": "All allies gain a shield equal to 28.9% of Paimon's Max HP and recover 4.8% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "10": "All allies gain a shield equal to 30% of Paimon's Max HP and recover 5% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "11": "All allies gain a shield equal to 31.1% of Paimon's Max HP and recover 5.2% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "12": "All allies gain a shield equal to 32.2% of Paimon's Max HP and recover 5.4% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "13": "All allies gain a shield equal to 33.3% of Paimon's Max HP and recover 5.7% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack.",
+        "14": "All allies gain a shield equal to 34.4% of Paimon's Max HP and recover 5.9% of her Max HP once per second for 5 seconds, for a total of 5 heals.\nAlso grants enhanced [Dream Quilt] for 8 seconds: increases DEF by 35% and reduces damage taken by 30%, replacing the normal form.\nApplies [Snoring] to all enemies for 6 seconds, increasing all skill cooldowns by 15%. This effect does not stack."
+      },
+      "energyCost": 3.0,
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Dream Shift",
+      "levels": {
+        "1": "At the start of battle, all allies gain 15% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 200% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 300% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 15% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "2": "At the start of battle, all allies gain 16.7% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 217.8% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 333.3% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 16.7% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "3": "At the start of battle, all allies gain 18.3% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 235.6% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 366.7% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 18.3% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "4": "At the start of battle, all allies gain 20% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 253.3% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 400% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 20% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "5": "At the start of battle, all allies gain 21.7% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 271.1% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 433.3% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 21.7% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "6": "At the start of battle, all allies gain 23.3% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 288.9% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 466.7% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 23.3% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "7": "At the start of battle, all allies gain 25% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 306.7% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 500% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 25% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "8": "At the start of battle, all allies gain 26.7% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 324.4% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 533.3% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 26.7% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "9": "At the start of battle, all allies gain 28.3% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 342.2% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 566.7% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 28.3% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "10": "At the start of battle, all allies gain 30% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 360% of Paimon's ATK + 1600. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 600% of Paimon's ATK + 3600, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 30% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "11": "At the start of battle, all allies gain 31.7% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 377.8% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 633.3% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 31.7% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "12": "At the start of battle, all allies gain 33.3% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 395.6% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 666.7% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 33.3% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "13": "At the start of battle, all allies gain 35% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 413.3% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 700% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 35% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1.",
+        "14": "At the start of battle, all allies gain 36.7% Max HP. Each ally gains a shield equal to 30% of their own Max HP, 2 stacks of [Dream Sand], and 1 [Dream Double] rescue charge.\nWhile Paimon is alive, each ally without [Awake] gains 1 stack of [Dream Sand] at most once every 3 seconds.\nWhen another ally casts an Ultimate while holding at least 2 stacks of [Dream Sand], they spend 2 stacks to heal the living ally with the lowest current HP percentage for 431.1% of Paimon's ATK + 900. The caster gains a shield equal to 15% of Paimon's Max HP and [Awake]. Paimon's own Ultimate does not trigger this support.\nAfter an ally takes an attack, if their HP is 50% or lower and they hold at least 2 stacks of [Dream Sand], they spend 2 stacks to trigger emergency recovery. Emergency recovery removes 1 stack of each debuff, damage-over-time status, and control effect from that ally, heals them for 733.3% of Paimon's ATK + 1800, and grants them a shield equal to 10% of Paimon's Max HP and [Awake]. Both emergency recovery and Ultimate support require Paimon to be alive. Emergency recovery can trigger at most once every 0.05 seconds per ally.\n[Dream Sand]: Each stack grants 20% DEF, 10% damage reduction, and 36.7% healing received. Up to 2 stacks, with no time limit.\n[Awake]: Increases damage dealt by 20% for 6 seconds. Dream Sand cannot be gained during this state, but existing stacks can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Ultimate support and emergency recovery spend the same Dream Sand.\n[Dream Double]: On taking lethal damage or when an attack leaves the holder at 1 HP, consumes 1 rescue charge to keep the holder at 1 HP, restore HP equal to 150% of their own Max HP, and grant [Tenacity] for 5 seconds. Each ally can be rescued up to once per battle, even after Paimon falls. This rescue can trigger together with Dream Sand emergency recovery on the same hit.\n[Tenacity]: HP cannot fall below 1."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "2": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "3": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "4": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "5": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "6": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "7": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "8": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "9": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "10": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "11": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "12": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "13": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times.",
+        "14": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, all allies gain 25% ATK, 25% Max HP, and 25% healing received. Paimon's healing dealt increases by 30%.\nAt the start of battle, for every 500 ATK Paimon has, her healing dealt increases by 10%, up to 7 times.\nAt the start of battle, for every 500 ATK Paimon has, all allies' damage taken decreases by 5%, up to 7 times."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "The first Ultimate costs no Energy. At the start of battle, all allies gain [Absolute Defense] for 2 seconds.\n[Absolute Defense]: All damage taken is reduced to 0 while this effect lasts."
+    },
+    {
+      "level": 2,
+      "description": "All allies gain 20% Max HP. The maximum and starting stacks of [Dream Sand] increase from 2 to 4. Each Ultimate support or emergency recovery still consumes only 2 stacks.\nRemaining Dream Sand continues to grant its bonuses during [Awake] and can still be consumed to trigger Ultimate support or emergency recovery when their conditions are met. Dream Sand cannot be gained during [Awake]."
+    },
+    {
+      "level": 3,
+      "description": "Normal Attack, Skill, Ultimate, and Passive levels increase by 2."
+    },
+    {
+      "level": 4,
+      "description": "Increases Paimon's ATK by 35%. Allies with [Awake] gain 10% to all Resistances while it lasts.\nExtends the duration of [Absolute Defense] granted to all allies at the start of battle from 2 to 3 seconds."
+    },
+    {
+      "level": 5,
+      "description": "Normal Attack, Skill, Ultimate, and Passive levels increase by 2."
+    },
+    {
+      "level": 6,
+      "description": "All allies gain 15% to all Resistances. Each ally can be rescued by [Dream Double] up to twice per battle, and its [Tenacity] lasts 8 seconds."
+    }
+  ],
+  "remembranceId": "4063",
+  "lore": "Paimon is an expert in barrier magic. What is a complex and difficult barrier to understand for other demons is often just something that doesn't look right in her eyes. She doesn't like to spend time explaining the principles, and prefers to point out the problems directly. Over time, not many people can really keep up with her way of thinking.",
+  "guide": "4063",
+  "releaseOrder": 44,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-08-03T12:00:00Z",
+  "createdAt": "2026-11-28T13:10:00Z"
+}

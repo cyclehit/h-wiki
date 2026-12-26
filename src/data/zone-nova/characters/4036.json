@@ -1,0 +1,986 @@
+{
+  "id": "4036",
+  "name": "Gluttony - Beelzebub",
+  "element": "Frost",
+  "faction": "Bikta",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "CharIcon_4036",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 10044,
+      "atk": 870,
+      "def": 672,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "frostDamage": 14.4,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Frost Damage",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Frost Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 24,
+          "name": "Frost Damage",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10461,
+      10462,
+      10463
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107303,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10861,
+      10862,
+      10863
+    ],
+    "awakening": [
+      1104036
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 416
+  },
+  "talents": {
+    "basic": {
+      "name": "Cold Devour",
+      "levels": {
+        "1": "Deals 55% Attack as Frost damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Frost damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Frost damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Frost damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Frost damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Frost damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Frost damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Frost damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Frost damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Frost damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Frost damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Frost damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Frost damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Frost damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Cold Deprivation",
+      "levels": {
+        "1": "Deals 200% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "2": "Deals 222.2% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "3": "Deals 244.4% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "4": "Deals 266.7% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "5": "Deals 288.9% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "6": "Deals 311.1% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "7": "Deals 333.3% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "8": "Deals 355.6% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "9": "Deals 377.8% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "10": "Deals 400% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "11": "Deals 422.2% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "12": "Deals 444.4% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "13": "Deals 466.7% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1.",
+        "14": "Deals 488.9% Attack as Frost damage to the targeted enemy unit and reduces the enemy's energy by 1."
+      },
+      "cooldown": 7.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Frozen Feedback",
+      "levels": {
+        "1": "Deals 300% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 25%, defense power 30%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 25%, defense power 30%, and energy recovery efficiency 20% for 5 seconds.",
+        "2": "Deals 333.3% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 27.8%, defense power 33.3%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 27.8%, defense power 33.3%, and energy recovery efficiency 20% for 5 seconds.",
+        "3": "Deals 366.7% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 30.6%, defense power 36.7%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 30.6%, defense power 36.7%, and energy recovery efficiency 20% for 5 seconds.",
+        "4": "Deals 400% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 33.3%, defense power 40%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 33.3%, defense power 40%, and energy recovery efficiency 20% for 5 seconds.",
+        "5": "Deals 433.3% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 36.1%, defense power 43.3%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 36.1%, defense power 43.3%, and energy recovery efficiency 20% for 5 seconds.",
+        "6": "Deals 466.7% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 38.9%, defense power 46.7%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 38.9%, defense power 46.7%, and energy recovery efficiency 20% for 5 seconds.",
+        "7": "Deals 500% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 41.7%, defense power 50%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 41.7%, defense power 50%, and energy recovery efficiency 20% for 5 seconds.",
+        "8": "Deals 533.3% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 44.4%, defense power 53.3%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 44.4%, defense power 53.3%, and energy recovery efficiency 20% for 5 seconds.",
+        "9": "Deals 566.7% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 47.2%, defense power 56.7%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 47.2%, defense power 56.7%, and energy recovery efficiency 20% for 5 seconds.",
+        "10": "Deals 600% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 50%, defense power 60%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 50%, defense power 60%, and energy recovery efficiency 20% for 5 seconds.",
+        "11": "Deals 633.3% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 52.8%, defense power 63.3%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 52.8%, defense power 63.3%, and energy recovery efficiency 20% for 5 seconds.",
+        "12": "Deals 666.7% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 55.6%, defense power 66.7%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 55.6%, defense power 66.7%, and energy recovery efficiency 20% for 5 seconds.",
+        "13": "Deals 700% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 58.3%, defense power 70%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 58.3%, defense power 70%, and energy recovery efficiency 20% for 5 seconds.",
+        "14": "Deals 733.3% Frost damage to all enemies and inflicts [Gluttony], reducing their attack power 61.1%, defense power 73.3%, and energy recovery efficiency 10% for 5 seconds. At the same time, all allies gain [Return], increasing their attack power 61.1%, defense power 73.3%, and energy recovery efficiency 20% for 5 seconds."
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Taotie taxation",
+      "levels": {
+        "1": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 30% for 7 seconds.",
+        "2": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 28.9% for 7 seconds.",
+        "3": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 27.8% for 7 seconds.",
+        "4": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 26.7% for 7 seconds.",
+        "5": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 25.6% for 7 seconds.",
+        "6": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 24.4% for 7 seconds.",
+        "7": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 23.3% for 7 seconds.",
+        "8": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 22.2% for 7 seconds.",
+        "9": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 21.1% for 7 seconds.",
+        "10": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 20% for 7 seconds.",
+        "11": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 18.9% for 7 seconds.",
+        "12": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 17.8% for 7 seconds.",
+        "13": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 16.7% for 7 seconds.",
+        "14": "Upon entering battle, activate [Gluttony Authority] to immediately reduce the enemy's energy by 2 points, while your side gains 2 points of energy, but the energy acquisition efficiency is reduced by 15.6% for 7 seconds."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "2": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "3": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "4": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "5": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "6": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "7": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "8": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "9": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "10": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "11": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "12": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "13": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%.",
+        "14": "Triggers when the team includes 2 [Bikta] characters or 2 [Frost] characters:\nAt the start of battle, reduces the total damage dealt by all enemy units by 3%. For every 800 attack power a character has, this effect increases by 100%, up to a maximum of 500%."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Upon entering battle, the first ultimate skill does not consume energy."
+    },
+    {
+      "level": 2,
+      "description": "Beelzebub's skill effect is enhanced, reducing the enemy's energy by 2 and increasing our energy by 1."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Our entire party's HP is increased by 20%, and the effects of our ultimate skills [Gluttony] and [Repayment] are increased from 5 seconds to 8 seconds."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "Our entire party gains 10% increased all resistances, while the enemy's entire party loses 10% increased all resistances."
+    }
+  ],
+  "remembranceId": "4036",
+  "lore": "Corresponding to the seven deadly sins, Gluttony, Beelzebub, along with Samael and Lucifer, was a fallen angel who abandoned his sovereign. Because he was puzzled and even conflicted about his sovereign turning to mankind, Beelzebub followed Lucifer and organized an army to rebel against the creator in order to get an explanation.",
+  "guide": "4036",
+  "releaseOrder": 24,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-03-23T12:00:00Z",
+  "createdAt": "2026-11-28T12:50:00Z"
+}

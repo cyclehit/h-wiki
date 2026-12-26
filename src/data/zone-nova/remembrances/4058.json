@@ -1,0 +1,40 @@
+{
+  "id": "4058",
+  "name": "Afternoon Waiting",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "RememFull_4058",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10521,
+      10522,
+      10523
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 422,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "DEF increases by 41%.\nThe wearer's Holy damage increases by 20%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 32% of their Max HP. This effect can trigger at most once every 3 seconds.",
+    "2": "DEF increases by 48%.\nThe wearer's Holy damage increases by 23%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 37% of their Max HP. This effect can trigger at most once every 3 seconds.",
+    "3": "DEF increases by 55%.\nThe wearer's Holy damage increases by 26%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 43% of their Max HP. This effect can trigger at most once every 3 seconds.",
+    "4": "DEF increases by 62%.\nThe wearer's Holy damage increases by 29%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 48% of their Max HP. This effect can trigger at most once every 3 seconds.",
+    "5": "DEF increases by 69%.\nThe wearer's Holy damage increases by 33%.\nAfter casting an ultimate skill, the wearer gains a shield equal to 53% of their Max HP. This effect can trigger at most once every 3 seconds."
+  },
+  "lore": "Afternoon sunlight streamed into the room through the window, casting a soft glow on the white walls and bed, making the space exceptionally bright. A gentle breeze stirred the curtains, scattering a few white feathers onto the bed, one of which slowly turned over with the wind. When you entered the room, Brynhild was resting on the bed. She had her elbows propped on the soft mattress, one hand supporting her chin, her usually upright posture unusually relaxed. Her long hair cascaded down her shoulders, a few feathers landing beside her, making the scene resemble a Valkyrie's brief, leisurely afternoon. Brynhild quickly noticed you, a smile playing on her lips. Her gaze naturally met yours, her eyes, usually so resolute and sharp on the battlefield, now less tense. Commander, you've come. She watched you approach the bedside, her fingers gently brushing aside a feather that had fallen in front of her. There are no more missions today, right? Then... stay with me for a while, okay? In the pristine white room, only the sunlight streaming through the window and the occasional fluttering feather remained. Compared to the Valkyrie leading everyone on the battlefield, Brynhild, now so close at hand, seemed to only want to offer you this precious time of rest.",
+  "releaseOrder": 38,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-06-29T12:00:00Z",
+  "createdAt": "2026-11-28T13:04:00Z"
+}

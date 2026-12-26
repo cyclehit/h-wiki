@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 17727,
-    "atk": 3826,
-    "def": 1072,
+    "hp": 17729,
+    "atk": 3827,
+    "def": 1073,
     "energyRecovery": 0.25,
-    "critRate": 66,
-    "critDamage": 122
+    "critRate": 66.0,
+    "critDamage": 122.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 42.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 869,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.5938095238095238,
-      "atk": 1.6738461538461538,
-      "def": 1.1189873417721519
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -182,7 +206,8 @@
       ],
       "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats.",
       "atkPercent": 12,
-      "critRate": 6
+      "critRate": 6,
+      "chaosDamage": 10.0
     },
     "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Skota 4pc supplies ATK and conditional Chaos resistance penetration on Ultimate; Beth 2pc helps Crit Rate. Night of Blood and Storm fits the same Supporter window, but its five-second buff must be timed."
   },

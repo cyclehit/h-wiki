@@ -36,8 +36,15 @@
     "atk": 4030,
     "def": 1666,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1100,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.594,
-      "atk": 1.674,
-      "def": 1.12
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -176,7 +200,7 @@
         "twoPieceEffect": "Attack increases by 8%"
       }
     ],
-    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 4,030 pre-battle ATK versus 3,480 without the latter. The 50% decays by 5% every 5 seconds in combat; the Supporter transfer is to another ally and is excluded from her own stats. Her Auto cap uses her initial ATK; its benefit depends on the allies' ATK.",
+    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 4,030 pre-battle ATK versus 3,480 without the latter. The 50% decays by 5% every 5 seconds in combat; the Supporter transfer is to another ally and is excluded from her own stats. Her Auto cap uses her initial ATK; its benefit depends on the allies' ATK.",
     "runeSetBonuses": {
       "atkPercent": 66
     }

@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 17616,
-    "atk": 3733,
+    "atk": 3735,
     "def": 1048,
     "energyRecovery": 0.25,
     "critRate": 96.8,
-    "critDamage": 148.4
+    "critDamage": 148.4,
+    "penetrationRate": 0.0,
+    "stormDamage": 42.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -45,13 +52,30 @@
       "atk": 1560,
       "def": 948,
       "energyRecovery": 0.25,
-      "critRate": 10.8,
-      "critDamage": 62
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.45,
-      "atk": 1.6730769230769231,
-      "def": 1.0
+      "hpPercent": 45.0,
+      "atkPercent": 67.4,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 10.8,
+      "critDamage": 12.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -175,9 +199,10 @@
         "twoPieceEffect": "Critical Rate increases by 6%"
       }
     ],
-    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF use (character minimum + remembrance base) × (character max/min + equipment percentages) + rune flats. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. Elemental damage is not a base stat. With the combo active, 96.8% pre-skill Crit Rate reaches all six thresholds. At A1, replacing one +2 Crit Rate substat with ATK Rate gives 89.6% before skills and 99.6% after A1; the order of A1 and combo is unconfirmed.",
+    "notes": "A0 reference: two distinct +2 substats per rune is an optimistic example, not a minimum; neither repeats its main. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Only unconditional level-1 remembrance stats and permanent rune-set stats are included. All character skill, combo, temporary and conditional equipment effects are excluded. With the combo active, 96.8% pre-skill Crit Rate reaches all six thresholds. At A1, replacing one +2 Crit Rate substat with ATK Rate gives 89.6% before skills and 99.6% after A1; the order of A1 and combo is unconfirmed.",
     "runeSetBonuses": {
-      "critRate": 6
+      "critRate": 6,
+      "stormDamage": 10.0
     }
   },
   "runeMainStats": {

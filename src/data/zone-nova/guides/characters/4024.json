@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 17616,
-    "atk": 3709,
+    "atk": 3710,
     "def": 1048,
     "energyRecovery": 0.25,
-    "critRate": 66,
-    "critDamage": 162.8
+    "critRate": 66.0,
+    "critDamage": 162.8,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 46.4,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -45,13 +52,30 @@
       "atk": 1560,
       "def": 948,
       "energyRecovery": 0.25,
-      "critRate": 16.8,
-      "critDamage": 50
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.45,
-      "atk": 1.5294871794871794,
-      "def": 1
+      "hpPercent": 45.0,
+      "atkPercent": 53.0,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 16.8,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 14.4,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {

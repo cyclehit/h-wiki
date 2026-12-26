@@ -1,0 +1,1987 @@
+[
+  {
+    "id": 111,
+    "name": "Rare Earth Ore",
+    "category": "universalRankUp",
+    "typeId": 11,
+    "rarity": 3,
+    "image": "Icon_Common_Rankup_Item",
+    "description": "Description: A faintly glowing ore with natural patterns across its surface, rich in rare elements. It can be used to craft powerful technological devices or magical artifacts."
+  },
+  {
+    "id": 112,
+    "name": "Laser Engraver",
+    "category": "equipmentCrafting",
+    "typeId": 12,
+    "rarity": 4,
+    "image": "Icon_Equipment_Specific_Item",
+    "description": "A precise instrument that emits a fine laser beam, capable of etching intricate patterns or runes onto any material, enhancing the object's capabilities."
+  },
+  {
+    "id": 1011,
+    "name": "Mysterious Frag.",
+    "category": "characterLevel",
+    "typeId": 1,
+    "rarity": 1,
+    "image": "Icon_Character_Levelup_1",
+    "description": "Provides 1000 experience points to the character. \n\nA tattered ancient piece of paper with charred edges and cracks. The runes on it are looming, seemingly hiding secrets forgotten by time."
+  },
+  {
+    "id": 1012,
+    "name": "Mysterious Scroll",
+    "category": "characterLevel",
+    "typeId": 1,
+    "rarity": 2,
+    "image": "Icon_Character_Levelup_2",
+    "description": "Provides 5000 experience points to the character. \n\nA roll of parchment that emits a faint light seals unknown power. Those who open it will gain a glimpse of forbidden knowledge, but it may also attract a curse."
+  },
+  {
+    "id": 1013,
+    "name": "Mysterious Books",
+    "category": "characterLevel",
+    "typeId": 1,
+    "rarity": 3,
+    "image": "Icon_Character_Levelup_3",
+    "description": "Provides 20,000 experience points to the character. \n\nA heavy book with unidentifiable symbols engraved on the cover. When opened, the pages will turn by themselves, as if they have a will of their own."
+  },
+  {
+    "id": 1021,
+    "name": "Time Gear",
+    "category": "remembranceLevel",
+    "typeId": 7,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Levelup_1",
+    "description": "Provides 500 experience points for remembrance. \n\nA metal gear has countless small scales engraved on its surface. When it rotates, you can hear the low hum of time passing by. It is said that it can briefly control the flow of time."
+  },
+  {
+    "id": 1022,
+    "name": "Time Machine",
+    "category": "remembranceLevel",
+    "typeId": 7,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Levelup_2",
+    "description": "Provides 2000 experience points for remembrance. \n\nA delicate mechanical device with internal gears and springs that are constantly running. Starting it may allow the holder to jump to the past or future."
+  },
+  {
+    "id": 1023,
+    "name": "Time Marker",
+    "category": "remembranceLevel",
+    "typeId": 7,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Levelup_3",
+    "description": "Provides 6000 experience points for remembrance. \n\nA small handheld instrument with a luminous gear embedded in the center. When pressed, the surrounding time seems to stop for a few seconds."
+  },
+  {
+    "id": 1031,
+    "name": "Energy Block",
+    "category": "equipmentLevel",
+    "typeId": 8,
+    "rarity": 1,
+    "image": "Icon_Equipment_Levelup_1",
+    "description": "Provide 100 experience points for Runes. \n\nA cube that emits soft light and can feel warm pulses when touched. It is said to contain enough energy to drive ancient machinery."
+  },
+  {
+    "id": 1032,
+    "name": "Energy Bomplex",
+    "category": "equipmentLevel",
+    "typeId": 8,
+    "rarity": 2,
+    "image": "Icon_Equipment_Levelup_2",
+    "description": "Provide 500 experience points for Runes. \n\nA complex structure formed by the fusion of energy blocks. The light flashes alternately and can produce a powerful shock wave when released."
+  },
+  {
+    "id": 1033,
+    "name": "Energy Box",
+    "category": "equipmentLevel",
+    "typeId": 8,
+    "rarity": 3,
+    "image": "Icon_Equipment_Levelup_3",
+    "description": "Provide 1000 experience points for Runes. \n\nA delicate box contains several energy blocks stored inside. When opened, it will release a dazzling light, providing the holder with endless power."
+  },
+  {
+    "id": 1041,
+    "name": "Advanced Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Pickbox_1"
+  },
+  {
+    "id": 1042,
+    "name": "Rare Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Pickbox_2"
+  },
+  {
+    "id": 1043,
+    "name": "Epic Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Pickbox_3"
+  },
+  {
+    "id": 1051,
+    "name": "Advanced Remembrance Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Pickbox_1"
+  },
+  {
+    "id": 1052,
+    "name": "Rare Character Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Pickbox_2"
+  },
+  {
+    "id": 1053,
+    "name": "Epic Remembrance Ascension Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Pickbox_3"
+  },
+  {
+    "id": 1061,
+    "name": "Advanced Attribute Talent Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Pickbox_1"
+  },
+  {
+    "id": 1062,
+    "name": "Rare Attribute Talent Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Pickbox_2"
+  },
+  {
+    "id": 1063,
+    "name": "Epic Attribute Talent Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Pickbox_3"
+  },
+  {
+    "id": 1081,
+    "name": "Advanced Class Training Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 1,
+    "image": "Icon_Train_Pickbox_1"
+  },
+  {
+    "id": 1082,
+    "name": "Rare Class Training Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 2,
+    "image": "Icon_Train_Pickbox_2"
+  },
+  {
+    "id": 1083,
+    "name": "Epic Class Training Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 3,
+    "image": "Icon_Train_Pickbox_3"
+  },
+  {
+    "id": 1091,
+    "name": "Rare Runes Frag.",
+    "category": "equipmentShard",
+    "typeId": 9,
+    "rarity": 2,
+    "image": "Icon_Equipment_Shard_Rare",
+    "description": "A shimmering fragment, vaguely exuding ancient magic. It is said that when collected together, it can unlock rare magical powers."
+  },
+  {
+    "id": 1092,
+    "name": "Epic Runes Frag.",
+    "category": "equipmentShard",
+    "typeId": 9,
+    "rarity": 3,
+    "image": "Icon_Equipment_Shard_Epic",
+    "description": "A fragment that exudes strong energy, with epic war patterns engraved on its surface. Those who hold it will feel the legendary power."
+  },
+  {
+    "id": 1093,
+    "name": "Legendary Runes Frag.",
+    "category": "equipmentShard",
+    "typeId": 9,
+    "rarity": 4,
+    "image": "Icon_Equipment_Shard_Legendary",
+    "description": "A fragment that exudes dazzling light. Legend has it that it was left behind by the gods. When collected together, it can summon the supreme magic that changes destiny."
+  },
+  {
+    "id": 9000,
+    "name": "Selectable Permanent Character",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "Can select one Permanent Character"
+  },
+  {
+    "id": 9001,
+    "name": "Remembrance Selection Chest",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Battle_Pass_Remem_Pickbox"
+  },
+  {
+    "id": 9002,
+    "name": "Selectable Permanent Memory",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Battle_Pass_Remem_Pickbox",
+    "description": "Can select one Permanent Memory"
+  },
+  {
+    "id": 9003,
+    "name": "Selectable Limited Character I",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9004,
+    "name": "Selectable Limited Remembrance I",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9005,
+    "name": "Selectable Limited Remembrance II",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9006,
+    "name": "Selectable Limited Character II",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9007,
+    "name": "Selectable Limited Character III",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9008,
+    "name": "Selectable Limited Remembrance III",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9009,
+    "name": "Selectable Limited Character IV",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9010,
+    "name": "Selectable Limited Remembrance IV",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9011,
+    "name": "Selectable Limited Character I",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9012,
+    "name": "Selectable Limited Remembrance I",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9013,
+    "name": "Selectable Limited Character V",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9014,
+    "name": "Selectable Limited Remembrance V",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9015,
+    "name": "Selectable Limited Character II",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9016,
+    "name": "Selectable Limited Remembrance II",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9017,
+    "name": "DMM 15th Anniversary Selectable Limited Character",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9018,
+    "name": "Exclusive Selectable Limited Remembrance",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9019,
+    "name": "Selectable Limited Character VI",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9020,
+    "name": "Selectable Limited Remembrance VI",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9025,
+    "name": "Selectable Limited Character III",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9026,
+    "name": "Selectable Limited Remembrance III",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9027,
+    "name": "Selectable Limited Character VII",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 9028,
+    "name": "Selectable Limited Remembrance VII",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 9101,
+    "name": "Selectable Limited Character Avatar I",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Player_Icon_Q_Pickbox",
+    "description": "You can choose one of the specified limited-edition character avatars."
+  },
+  {
+    "id": 9102,
+    "name": "Selectable Limited Character Avatar II",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Player_Icon_Q_Pickbox",
+    "description": "You can choose one of the specified limited-edition character avatars."
+  },
+  {
+    "id": 9103,
+    "name": "Selectable Limited Character Avatar I",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Player_Icon_Q_Pickbox",
+    "description": "You can choose one of the specified limited-edition character avatars."
+  },
+  {
+    "id": 9250,
+    "name": "Prayer Codex Character Selector",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "Consume one selector to choose one reward from 41 options."
+  },
+  {
+    "id": 9251,
+    "name": "Prayer Codex Remembrance Selector",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "Consume one selector to choose one reward from 41 options."
+  },
+  {
+    "id": 10411,
+    "name": "Tank Anc. Clay",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Tank_1",
+    "description": "A clay tablet engraved with protective runes exudes a calm atmosphere, and the person who holds it will gain indestructible defense power."
+  },
+  {
+    "id": 10412,
+    "name": "Tank Anc. Stone",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Tank_2",
+    "description": "A heavy stone tablet, the inscription on it records the oath of the Tank, which can summon a barrier to protect the soul."
+  },
+  {
+    "id": 10413,
+    "name": "Tank Anc. Jade",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Tank_3",
+    "description": "A crystal clear jade plate with green light flowing inside, which is said to allow the power of protection to stay with the holder forever."
+  },
+  {
+    "id": 10421,
+    "name": "Warrior Anc. Clay",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Warrior_1",
+    "description": "A clay tablet covered with traces of war hides the Morale of the Warrior, and anyone who touches it will feel their blood boil."
+  },
+  {
+    "id": 10422,
+    "name": "Warrior Anc. Stone",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Warrior_2",
+    "description": "A stone tablet full of coercion, engraved with the combat skills of the Warrior, which can give the holder thunderous attack power."
+  },
+  {
+    "id": 10423,
+    "name": "Warrior Anc. Jade",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Warrior_3",
+    "description": "An emerald plate that exudes an aura of aggression, with the soul of the Warrior sealed inside, can make attacks as ruthless as the violent wind."
+  },
+  {
+    "id": 10431,
+    "name": "Attacker Anc. Clay",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Attacker_1",
+    "description": "A lightweight clay tablet engraved with symbols of attacker’s tactics, giving the holder the agility of the wind."
+  },
+  {
+    "id": 10432,
+    "name": "Attacker Anc. Stone",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Attacker_2",
+    "description": "A secret stone tablet records the stealth technique of the attacker, which allows the holder to come and go without leaving a trace on the battlefield."
+  },
+  {
+    "id": 10433,
+    "name": "Attacker Anc. Jade",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Attacker_3",
+    "description": "An emerald plate that sparkles with cunning light. It contains the agility of an attacker, making it difficult for the enemy to guard against it."
+  },
+  {
+    "id": 10441,
+    "name": "Destroyer Anc. Clay",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Destroyer_1",
+    "description": "A heavy and cracked clay tablet with runes of destruction engraved on its surface, exuding an unsettling sense of oppression. It is said to be able to awaken the power of annihilation and crush all enemies."
+  },
+  {
+    "id": 10442,
+    "name": "Destroyer Anc. Stone",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Destroyer_2",
+    "description": "A dark stone tablet with an inscription emitting scarlet light, recording the Declaration of Destruction of the Destroyer. Anyone who touches it will gain the power to destroy all things."
+  },
+  {
+    "id": 10443,
+    "name": "Destroyer Anc. Jade",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Destroyer_3",
+    "description": "An emerald plate as deep as night, with faint blood veins inside, containing the will of the Destroyer, capable of turning enemies into ashes."
+  },
+  {
+    "id": 10451,
+    "name": "Supporter Anc. Clay",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Supporter_1",
+    "description": "A warm clay tablet engraved with support runes can provide a steady stream of help and encouragement to allies."
+  },
+  {
+    "id": 10452,
+    "name": "Supporter Anc. Stone",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Supporter_2",
+    "description": "A stone tablet that emits soft light records the secret method of the supporter, which can enhance the strength of the team."
+  },
+  {
+    "id": 10453,
+    "name": "Supporter Anc. Jade",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Supporter_3",
+    "description": "An emerald plate full of vitality can turn the power of support into light, heal and strengthen companions."
+  },
+  {
+    "id": 10461,
+    "name": "Disruptor Anc. Clay",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Disruptor_1",
+    "description": "A chaotic clay tablet, the runes emit unstable fluctuations that can disrupt the enemy's mind and actions."
+  },
+  {
+    "id": 10462,
+    "name": "Disruptor Anc. Stone",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Disruptor_2",
+    "description": "A mysterious stone tablet is engraved with the spell of the Disruptor, which can create illusions to confuse the enemy."
+  },
+  {
+    "id": 10463,
+    "name": "Disruptor Anc. Jade",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Disruptor_3",
+    "description": "An emerald plate with flickering light, containing the cunning of the Disruptor, allowing enemies to kill each other."
+  },
+  {
+    "id": 10471,
+    "name": "Healer Anc. Clay",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 1,
+    "image": "Icon_Character_Rankup_Healer_1",
+    "description": "A warm clay tablet engraved with healing runes, you can feel the pulse of life when you touch it."
+  },
+  {
+    "id": 10472,
+    "name": "Healer Anc. Stone",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 2,
+    "image": "Icon_Character_Rankup_Healer_2",
+    "description": "A stone tablet exuding the breath of life records the secret recipe of the healer, which can instantly repair serious injuries."
+  },
+  {
+    "id": 10473,
+    "name": "Healer Anc. Jade",
+    "category": "characterRankUp",
+    "typeId": 2,
+    "rarity": 3,
+    "image": "Icon_Character_Rankup_Healer_3",
+    "description": "A crystal clear emerald plate contains the blessing of the healer, allowing wounds to heal in the light."
+  },
+  {
+    "id": 10511,
+    "name": "Tank Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Tank_1",
+    "description": "A chip that emits soft light seals the memory fragments of the Tank and can awaken the sleeping power of the Tank."
+  },
+  {
+    "id": 10512,
+    "name": "Tank Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Tank_2",
+    "description": "A round crystal disk, with the image of the Tank appearing inside, which can summon the Tank soul when activated."
+  },
+  {
+    "id": 10513,
+    "name": "Tank Disk Crys.",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Tank_3",
+    "description": "A pure crystal contains the Tank's will and can withstand fatal blows to the holder."
+  },
+  {
+    "id": 10521,
+    "name": "Warrior Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Warrior_1",
+    "description": "A burning-hot chip seals the battle memory of the Warrior and can ignite the holder's fighting spirit."
+  },
+  {
+    "id": 10522,
+    "name": "Warrior Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Warrior_2",
+    "description": "A crystal disk that flashes red light contains the heroic deeds of the Warrior, giving it destructive power."
+  },
+  {
+    "id": 10523,
+    "name": "Warrior Disk Crys.",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Warrior_3",
+    "description": "A crystal that emits the light of aggression, carrying the soul of the Warrior, can make attacks unstoppable."
+  },
+  {
+    "id": 10531,
+    "name": "Attacker Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Attacker_1",
+    "description": "A light chip hides the sneak memory of the attacker, allowing the holder to follow him wherever he goes."
+  },
+  {
+    "id": 10532,
+    "name": "Attacker Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Attacker_2",
+    "description": "A crystal disk with flashing dark light seals the attacker's agility and gives him the ability to kill enemies silently."
+  },
+  {
+    "id": 10533,
+    "name": "Attacker Disk Crys.",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Attacker_3",
+    "description": "A smart crystal contains the cunning of an attacker, leaving the enemy defenseless."
+  },
+  {
+    "id": 10541,
+    "name": "Destroyer Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Destroyer_1",
+    "description": "A chip that emits dark red light seals the cruel memories of the Destroyer. When activated, it can release a devastating impact, making the holder a disaster on the battlefield."
+  },
+  {
+    "id": 10542,
+    "name": "Destroyer Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Destroyer_2",
+    "description": "A crystal disk with a surface full of cracks, and the phantom of the Destroyer appears inside. When activated, it can summon the power to destroy the world and devour all life."
+  },
+  {
+    "id": 10543,
+    "name": "Destroyer Disk Crys.",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Destroyer_3",
+    "description": "A crystal as deep as a black hole, carrying the soul fragment of the Destroyer, can suck everything around it into the void, leaving absolute silence."
+  },
+  {
+    "id": 10551,
+    "name": "Supporter Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Supporter_1",
+    "description": "A warm chip seals the support envoy's care and can bring hope to allies."
+  },
+  {
+    "id": 10552,
+    "name": "Supporter Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Supporter_2",
+    "description": "A crystal disc that emits soft light and contains the supporter's blessing, which can boost the morale of the team."
+  },
+  {
+    "id": 10553,
+    "name": "Supporter Disk Crys.",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Supporter_3",
+    "description": "A crystal that shines with the light of life, carries the supporter's will, and can enhance the strength of his companions."
+  },
+  {
+    "id": 10561,
+    "name": "Disruptor Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Disruptor_1",
+    "description": "A chaotic chip seals the tricks of the disruptor and can confuse the enemy."
+  },
+  {
+    "id": 10562,
+    "name": "Disruptor Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Disruptor_2",
+    "description": "A crystal disk with flickering light contains the illusion of the Disruptor, which can create chaos on the battlefield."
+  },
+  {
+    "id": 10563,
+    "name": "Disruptor Disk Crys.",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Disruptor_3",
+    "description": "A strange crystal that contains the cunning of the Disruptor and can distort the enemy's perception."
+  },
+  {
+    "id": 10571,
+    "name": "Healer Chip",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 1,
+    "image": "Icon_Remembrance_Rankup_Healer_1",
+    "description": "A warm chip seals the memory of the healer and can relieve pain."
+  },
+  {
+    "id": 10572,
+    "name": "Healer Disk",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 2,
+    "image": "Icon_Remembrance_Rankup_Healer_2",
+    "description": "A crystal disc that exudes the breath of life contains the secret method of the healer, which can repair wounds."
+  },
+  {
+    "id": 10573,
+    "name": "Healer Disk Crys.",
+    "category": "remembranceRankUp",
+    "typeId": 6,
+    "rarity": 3,
+    "image": "Icon_Remembrance_Rankup_Healer_3",
+    "description": "A crystal clear crystal carries the blessing of a healer and can rekindle life."
+  },
+  {
+    "id": 10611,
+    "name": "Storm Aether",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Wind_1",
+    "description": "A ball of violent energy that roars like a storm and can summon devastating hurricanes."
+  },
+  {
+    "id": 10612,
+    "name": "Storm Aetherstone",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Wind_2",
+    "description": "A gem embedded with wind patterns, you can feel the power of the wind when you touch it, and can release a whirlwind attack."
+  },
+  {
+    "id": 10613,
+    "name": "Storm Aether Lany.",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Wind_3",
+    "description": "A rope suspended from the Storm Aetherstone, which makes the wielder as swift as the wind when worn."
+  },
+  {
+    "id": 10621,
+    "name": "Blaze Aether",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Fire_1",
+    "description": "A ball of burning energy exudes a hot breath that can burn all obstacles."
+  },
+  {
+    "id": 10622,
+    "name": "Blaze Aetherstone",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Fire_2",
+    "description": "A burning ruby ​​with flames beating inside, capable of releasing a flaming blast."
+  },
+  {
+    "id": 10623,
+    "name": "Blaze Aether Lany.",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Fire_3",
+    "description": "A rope suspended from a flaming aetherstone, granting the bearer the power of fire when worn."
+  },
+  {
+    "id": 10631,
+    "name": "Frost Aether",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Ice_1",
+    "description": "A ball of icy energy exudes a chill and can freeze everything around it."
+  },
+  {
+    "id": 10632,
+    "name": "Frost Aetherstone",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Ice_2",
+    "description": "A crystal clear sapphire, with cold air flowing inside, can release the realm of frost."
+  },
+  {
+    "id": 10633,
+    "name": "Frost Aether Lany.",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Ice_3",
+    "description": "A rope suspended from a frosty aetherstone that, when worn, makes the bearer immune to cold."
+  },
+  {
+    "id": 10641,
+    "name": "Chaos Aether",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Dark_1",
+    "description": "A ball of disordered energy, exuding distorted fluctuations, can cause the order to collapse."
+  },
+  {
+    "id": 10642,
+    "name": "Chaos Aetherstone",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Dark_2",
+    "description": "A gem with flickering light, internal chaos surges, and can release chaotic shocks."
+  },
+  {
+    "id": 10643,
+    "name": "Chaos Aether Lany.",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Dark_3",
+    "description": "A rope suspended from the Chaos Aetherstone, which when worn allows the wielder to control chaos."
+  },
+  {
+    "id": 10651,
+    "name": "Holy Aether",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 1,
+    "image": "Icon_Talent_Rankup_Light_1",
+    "description": "A ball of pure energy exudes divine radiance and can purify all evil."
+  },
+  {
+    "id": 10652,
+    "name": "Holy Aetherstone",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Light_2",
+    "description": "A gem that emits golden light, with a holy flow within it, can release the divine realm."
+  },
+  {
+    "id": 10653,
+    "name": "Holy Aether Lany.",
+    "category": "elementalTalent",
+    "typeId": 3,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Light_3",
+    "description": "A rope suspended from a sacred aetherstone, granting the bearer divine protection when worn."
+  },
+  {
+    "id": 10804,
+    "name": "Sex Machine",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 4,
+    "image": "Icon_Train_Common_Legendary",
+    "description": "A precision-designed mechanical device, equipped with soft materials and multiple speeds, can operate automatically, allowing users to immerse themselves in endless pleasure."
+  },
+  {
+    "id": 10811,
+    "name": "Ball Gag",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Tank_1",
+    "description": "Advanced Tank character training props\n\nA smooth sphere, with a comfortable leather strap, gently inserted into the mouth, bringing a sense of stimulation and control in silence."
+  },
+  {
+    "id": 10812,
+    "name": "M shaped chair",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Tank_2",
+    "description": "Rare Tank character training props\n\nA uniquely shaped seat, designed with M-shaped support, can perfectly show the body curves, making every experience more in-depth."
+  },
+  {
+    "id": 10813,
+    "name": "Limb Buckle",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Tank_3",
+    "description": "Epic Tank Character Training Props\n\nA set of tough leather buckles, specially designed for limbs, bring the pleasure of restraint while ensuring comfort and safety."
+  },
+  {
+    "id": 10821,
+    "name": "Dildo",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Warrior_1",
+    "description": "Advanced attack character training props\n\nA highly realistic prop with a soft and real texture that satisfies deep desires and explorations."
+  },
+  {
+    "id": 10822,
+    "name": "G-spot Vibrator",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Warrior_2",
+    "description": "Rare Striker character training prop\n\nA perfectly curved rod with a built-in powerful vibration device, which can accurately stimulate the G-spot and trigger bursts of pleasure."
+  },
+  {
+    "id": 10823,
+    "name": "Suction Device",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Warrior_3",
+    "description": "Epic Strike Character Training Props\n\nA small suction device that simulates gentle sucking, awakening sensitive parts and bringing trembling pleasure."
+  },
+  {
+    "id": 10831,
+    "name": "Flirting Candle",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Attacker_1",
+    "description": "Advanced guerrilla character training props\n\nA candle that emits a light fragrance, and the warm wax oil that drips when burning can add a touch of teasing warmth to the skin."
+  },
+  {
+    "id": 10832,
+    "name": "Nipple Clip",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Attacker_2",
+    "description": "Rare guerrilla character training props\n\nA pair of delicate small clamps gently clamp sensitive areas, bringing a subtle intertwining of pain and pleasure."
+  },
+  {
+    "id": 10833,
+    "name": "Labia clamp",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Attacker_3",
+    "description": "Epic Guerrilla Character Training Props\n\nA pair of soft but firm clamps, specially designed for private parts, bringing a dual experience of shame and stimulation."
+  },
+  {
+    "id": 10841,
+    "name": "Whip",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Destroyer_1",
+    "description": "Advanced Destroyer character training props\n\nA flexible leather whip that makes a crisp sound when waved, bringing the joy of control and surrender between light and heavy."
+  },
+  {
+    "id": 10842,
+    "name": "Handcuffs",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Destroyer_2",
+    "description": "Rare Destroyer character training props\n\nA pair of shackles made of cold metal lock your hands, giving you a sense of security and excitement in restraint."
+  },
+  {
+    "id": 10843,
+    "name": "Sex Trojan",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Destroyer_3",
+    "description": "Epic Annihilation Character Training Props\n\nAn antique wooden horse-shaped prop with a smooth surface, which brings shaking and deep pleasure when riding."
+  },
+  {
+    "id": 10851,
+    "name": "Bullet vibrator",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Supporter_1",
+    "description": "Advanced support enables character training props\n\nA vibrating device as small as a bullet, light but powerful, can accurately awaken every inch of the body's sensitivity."
+  },
+  {
+    "id": 10852,
+    "name": "Nipple Sucker",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Supporter_2",
+    "description": "Rare support for character training props\n\nA pair of soft suction devices fit the breasts, simulating gentle sucking, bringing bursts of tingling."
+  },
+  {
+    "id": 10853,
+    "name": "Aphrodisiac Spray",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Supporter_3",
+    "description": "Epic support enables character training props\n\nA bottle of liquid with an alluring aroma can ignite lust and heat up the atmosphere instantly with a gentle spray."
+  },
+  {
+    "id": 10861,
+    "name": "Back Patio Plug",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Disruptor_1",
+    "description": "Advanced interference enables character training props\n\nA soft-curved stopper made of smooth and comfortable material, specially designed for the backyard, bringing a gentle filling feeling."
+  },
+  {
+    "id": 10862,
+    "name": "Restraint rope",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Disruptor_2",
+    "description": "Rare interference character training props\n\nA bundle of soft but strong ropes, suitable for a variety of binding methods, giving the body unlimited possibilities in the art of bondage."
+  },
+  {
+    "id": 10863,
+    "name": "Backyard Pump",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Disruptor_3",
+    "description": "Epic Disruption Character Training Props\n\nA delicate hand pump with soft hoses can gently pour liquid into it, bringing a unique comfort experience."
+  },
+  {
+    "id": 10871,
+    "name": "Masturbation Stick",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 1,
+    "image": "Icon_Train_Healer_1",
+    "description": "Advanced Healing Character Training Prop\n\nA stick-shaped prop with a comfortable grip and built-in multiple vibration modes to meet your privacy needs when you are alone."
+  },
+  {
+    "id": 10872,
+    "name": "Feather Stick",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 2,
+    "image": "Icon_Train_Healer_2",
+    "description": "Rare healing props for character training\n\nA light feather stick tickles and teases the skin when it is swiped, gradually awakening the senses."
+  },
+  {
+    "id": 10873,
+    "name": "Nipple Clamps",
+    "category": "training",
+    "typeId": 5,
+    "rarity": 3,
+    "image": "Icon_Train_Healer_3",
+    "description": "Epic Healing Character Training Props\n\nA pair of clamps with micro-vibrating devices. When clamping sensitive areas, the vibration and stimulation are intertwined, making it irresistible."
+  },
+  {
+    "id": 19003,
+    "name": "Selectable Limited Character",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Char_Pickbox",
+    "description": "You can choose one of the specified limited-time characters or permanent characters."
+  },
+  {
+    "id": 19004,
+    "name": "Selectable Limited Remembrance",
+    "category": "selectionChest",
+    "typeId": 17,
+    "rarity": 4,
+    "image": "Icon_Remem_Pickbox",
+    "description": "You can choose to obtain one of the specified limited memories or permanent Remembrance."
+  },
+  {
+    "id": 107301,
+    "name": "Energy Vial",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_1",
+    "description": "A slender glass vial filled with a glowing, pulsating liquid that radiates warmth. It is said to contain pure energy harvested from ancient sources, capable of restoring vitality or powering forgotten machines."
+  },
+  {
+    "id": 107302,
+    "name": "High-Precision Chip",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_2",
+    "description": "A tiny, intricately crafted microchip with circuits so fine they shimmer like spider silk under light. This cutting-edge technology enhances devices with unparalleled accuracy and speed."
+  },
+  {
+    "id": 107303,
+    "name": "Canopic Jar",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_3",
+    "description": "An ornate clay jar adorned with hieroglyphs, once used to preserve the essence of the departed. Its lid, shaped like an animal deity, whispers secrets of the afterlife to those who dare to listen."
+  },
+  {
+    "id": 107304,
+    "name": "Scarab Stone",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_4",
+    "description": "A polished stone carved in the likeness of a sacred scarab, glowing faintly with a golden hue. Legends say it grants protection and resilience, guiding its bearer through trials unscathed."
+  },
+  {
+    "id": 107305,
+    "name": "Holy Grail Teardrop",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_5",
+    "description": "A single, crystalline drop said to have fallen from the Holy Grail, shimmering with divine light. It holds the power to heal wounds or purify corrupted souls with a single touch."
+  },
+  {
+    "id": 107306,
+    "name": "Dragon Scale",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 2,
+    "image": "Icon_Talent_Rankup_Rare_6",
+    "description": "A jagged, iridescent scale shed by an ancient dragon, its surface shifting colors with every angle. It is nearly indestructible and rumored to imbue its holder with draconic strength."
+  },
+  {
+    "id": 107401,
+    "name": "The Original Aether",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 4,
+    "image": "Icon_Talent_Rankup_Special",
+    "description": "A swirling mass of raw, untamed energy, older than the stars themselves. Contained within a fragile orb, it pulses with the essence of creation, capable of bending reality in skilled hands."
+  },
+  {
+    "id": 107402,
+    "name": "Tech Core",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_1",
+    "description": "A sleek, metallic sphere with a faintly glowing center, humming with latent power. This advanced technological marvel serves as the heart of futuristic machinery, driving innovation beyond imagination."
+  },
+  {
+    "id": 107403,
+    "name": "Empress Mask",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_2",
+    "description": "A regal mask adorned with delicate filigree, exuding an aura of authority and grace. Wearing it enhances the wearer's charisma and wisdom, as if channeling the spirit of a long-lost ruler."
+  },
+  {
+    "id": 107404,
+    "name": "Queen's Amethyst",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_3",
+    "description": "A deep purple gemstone cut into a perfect teardrop, pulsing with a royal energy. It is said to have been worn by a queen of old, granting insight into the hearts of others and amplifying inner strength."
+  },
+  {
+    "id": 107405,
+    "name": "Mother's Hovercharm",
+    "category": "characterTalent",
+    "typeId": 4,
+    "rarity": 3,
+    "image": "Icon_Talent_Rankup_Epic_4",
+    "description": "The Azure Hovercharm is a delicate, tear-shaped ornament radiating a deep, ethereal blue glow, as if woven from the essence of a starlit sky. Crafted from an enigmatic meteorite crystal, its surface is etched with intricate cloud-like patterns, with a faint, misty halo swirling within, reminiscent of ocean waves under a blue moon."
+  },
+  {
+    "id": 1103001,
+    "name": "Saya's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3001",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103002,
+    "name": "Clara's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3002",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103003,
+    "name": "Bastet's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3003",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103004,
+    "name": "Shu's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3004",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103005,
+    "name": "Tefnut's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3005",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103006,
+    "name": "Lancelot's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3006",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103007,
+    "name": "Mordred's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3007",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103008,
+    "name": "Yuki-onna's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3008",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103009,
+    "name": "Zashiki-warashi's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3009",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103010,
+    "name": "Nini's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3010",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103011,
+    "name": "Rose's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3011",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103012,
+    "name": "Behemoth's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3012",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103013,
+    "name": "Mammon's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3013",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1103014,
+    "name": "Belphegor's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_3014",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104001,
+    "name": "Naya's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4001",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104002,
+    "name": "Lyla's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4002",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104003,
+    "name": "Pennie's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4003",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104004,
+    "name": "Cynia's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4004",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104005,
+    "name": "Cleopatra's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4005",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104006,
+    "name": "Horus's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4006",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104007,
+    "name": "Anubis's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4007",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104008,
+    "name": "Guinevere's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4008",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104009,
+    "name": "Arthur's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4009",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104010,
+    "name": "Merlin's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4010",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104011,
+    "name": "Joan of Arc's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4011",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104012,
+    "name": "Gaia's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4012",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104013,
+    "name": "Zeus's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4013",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104014,
+    "name": "Hera's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4014",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104015,
+    "name": "Apollo's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4015",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104016,
+    "name": "Artemis's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4016",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104017,
+    "name": "Athena's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4017",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104018,
+    "name": "Aphrodite's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4018",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104019,
+    "name": "[Underworld Lord] Hela Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4019",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1104020,
+    "name": "Odin's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4020",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104021,
+    "name": "Thor's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4021",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104022,
+    "name": "Loki's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4022",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104023,
+    "name": "Frigga's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4023",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104024,
+    "name": "Freyas Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4024",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104025,
+    "name": "[Lord] Tamamo-no-Mae's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4025",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104026,
+    "name": "Shuten Doji's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4026",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104027,
+    "name": "Ibaraki-doji Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4027",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104028,
+    "name": "Jorogumo's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4028",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104029,
+    "name": "Keller's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4029",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104030,
+    "name": "Hiyori Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4030",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104031,
+    "name": "Sharin Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4031",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104032,
+    "name": "Jill’s Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4032",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104033,
+    "name": "Lust - Asmodeus Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4033",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104034,
+    "name": "Pride - Lucifer's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4034",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104035,
+    "name": "Wrath - Samael's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4035",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104036,
+    "name": "Gluttony - Beelzebub's Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4036",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104037,
+    "name": "Lavinia Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4037",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1104038,
+    "name": "Lily Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4038",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1104039,
+    "name": "Nini Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4039",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1104040,
+    "name": "Morgan Le Fey Soulstone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4040",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104041,
+    "name": "Apep Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4041",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104050,
+    "name": "Erica's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4050",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104051,
+    "name": "Veronica's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4051",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104052,
+    "name": "Set's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4052",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104053,
+    "name": "Nephthys's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4053",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104054,
+    "name": "Bedivere's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4054",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104055,
+    "name": "Bors's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4055",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104056,
+    "name": "Poseidon's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4056",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104057,
+    "name": "Medusa's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4057",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104058,
+    "name": "Brynhild's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4058",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104059,
+    "name": "Fenrir's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4059",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104060,
+    "name": "Ootakemaru's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4060",
+    "description": "Inside, a tiny, ever-burning flame seems to slowly rotate, occasionally flashing with starlight-like highlights. Its surface is etched with fine cracks, yet it exudes an aura of indestructibility, as if it has withstood the test of countless years. When you hold it in your hand, a warm and weighty feeling spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104061,
+    "name": "Suzuka Gozen's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4061",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1104062,
+    "name": "Nahema's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4062",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1104063,
+    "name": "Paimon's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4063",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104064,
+    "name": "Yua's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4064",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1104065,
+    "name": "Jenny's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_4065",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  },
+  {
+    "id": 1108001,
+    "name": "Sigurd Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_8001",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1108002,
+    "name": "Mila's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_8002",
+    "description": "Inside, there seems to be a ball of everlasting flame slowly rotating, occasionally flashing bright spots like stars. Its surface is engraved with tiny cracks, but it exudes an indestructible aura, as if it has experienced the baptism of countless years. When you hold it in your hand, a warm and heavy feeling will spread along the palm of your hand and reach the bottom of your heart."
+  },
+  {
+    "id": 1108003,
+    "name": "Reina's Soul Stone",
+    "category": "characterAwakening",
+    "typeId": 10,
+    "rarity": 4,
+    "image": "Icon_Character_Awaken_8003",
+    "description": "Its interior seems to contain a faint, eternal flame that rotates slowly, occasionally flickering with star-like specks of light. Its surface is etched with delicate cracks, yet it exudes an indestructible aura, as if it has withstood the trials of countless ages. When you hold it in your hand, a warm yet heavy sensation spreads from your palm, reaching deep into your heart."
+  }
+]

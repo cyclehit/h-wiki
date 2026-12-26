@@ -1,0 +1,986 @@
+{
+  "id": "4028",
+  "name": "Jorogumo",
+  "element": "Chaos",
+  "faction": "Heikyo Castle",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "CharIcon_4028",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9180,
+      "atk": 1004,
+      "def": 729,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10471,
+      10472,
+      10473
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107303,
+      107401,
+      107405
+    ],
+    "training": [
+      10804,
+      10871,
+      10872,
+      10873
+    ],
+    "awakening": [
+      1104028
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 417
+  },
+  "talents": {
+    "basic": {
+      "name": "Eclipse Silk",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Chaos damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Chaos damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Chaos damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Chaos damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Chaos damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Chaos damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Chaos damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Chaos damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Chaos damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Chaos damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Chaos damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Chaos damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Chaos damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Blooming Sweet Rain",
+      "levels": {
+        "1": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 10% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "2": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 10.9% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "3": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 11.8% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "4": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 12.7% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "5": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 13.6% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "6": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 14.4% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "7": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 15.3% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "8": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 16.2% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "9": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 17.1% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "10": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 18% + 360 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "11": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 18.9% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "12": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 19.8% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "13": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 20.7% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance.",
+        "14": "The friendly unit with the lowest current health percentage gains a continuous health regeneration of 21.6% + 180 of its own attack power for 3 seconds; during the continuous regeneration, gain 10% all resistance."
+      },
+      "cooldown": 3.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Umbrella Blossom",
+      "levels": {
+        "1": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 20% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "2": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 22% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "3": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 24% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "4": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 26% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "5": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 28% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "6": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 30% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "7": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 32% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "8": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 34% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "9": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 36% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "10": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 38% + 200 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "11": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 40% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "12": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 42% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "13": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 44% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks.",
+        "14": "After a shot casting time, a healing area with a range of 5 is created, restoring the caster's attack power by 46% + 100 HP per second for 5 seconds. Allied characters within the area gain 1 stack of [Umbrella Blossom], up to a maximum of 5 stacks."
+      },
+      "energyCost": 2.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Umbrella Heal",
+      "levels": {
+        "1": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 6% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "2": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 6.8% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "3": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 7.6% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "4": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 8.3% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "5": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 9.1% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "6": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 9.9% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "7": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 10.7% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "8": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 11.4% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "9": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 12.2% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "10": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 13% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "11": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 13.8% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "12": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 14.6% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "13": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 15.3% Max HP within 1 second. The first 2 times  gain 6 rapid heals.",
+        "14": "After an ally is attacked, if HP is below 30%, consume 1 stack of [Umbrella Flower] to gain 3 rapid heals of 16.1% Max HP within 1 second. The first 2 times  gain 6 rapid heals."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "2": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "3": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "4": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "5": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "6": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "7": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "8": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "9": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "10": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "11": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "12": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "13": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%.",
+        "14": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Chaos] characters:\nAt the start of combat, healing is increased by 5% for every 500 attack power, up to 6 times. Self-generated energy gain efficiency is increased by 10%."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Ultimate range increased to 7."
+    },
+    {
+      "level": 2,
+      "description": "Immediately activates Ultimate without cost upon entering battle. After using Ultimate, gain [Umbrella Protection]: Allied units gain 40% increased resistance to all attributes except Chaos, and take 12.5% ​​less damage (lasts 5 seconds)."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Healing increased by 45%."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "【Umbrella Healing+】The passive effect is added once for the first two activations, and also grants a shield equal to 50% of Jorogumo's maximum HP."
+    }
+  ],
+  "remembranceId": "4028",
+  "lore": "File No. 4028: [Wandering Courtesan] Jorogumo\nThe record describes an ancient monster, half-human and half-spider, residing in [Pure Lotus Waterfall], who feeds exclusively on young men. However, this ruler does not currently exhibit these characteristics.",
+  "guide": "4028",
+  "releaseOrder": 18,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-02-16T12:00:00Z",
+  "createdAt": "2026-11-28T12:44:00Z"
+}

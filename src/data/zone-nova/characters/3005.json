@@ -1,0 +1,986 @@
+{
+  "id": "3005",
+  "name": "Tefnut",
+  "element": "Holy",
+  "faction": "Kemich",
+  "role": "Attacker",
+  "rarity": "R",
+  "image": "CharIcon_3005",
+  "baseStats": {
+    "min": {
+      "hp": 4200,
+      "atk": 650,
+      "def": 395,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 6694,
+      "atk": 1088,
+      "def": 442,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 2
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 2
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10431,
+      10432,
+      10433
+    ],
+    "talents": [
+      10651,
+      10652,
+      10653,
+      107303,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10831,
+      10832,
+      10833
+    ],
+    "awakening": [
+      1103005
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 313
+  },
+  "talents": {
+    "basic": {
+      "name": "Rending Claw",
+      "levels": {
+        "1": "Deals 55% Attack as Holy damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Holy damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Holy damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Holy damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Holy damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Holy damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Holy damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Holy damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Holy damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Holy damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Holy damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Holy damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Holy damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Holy damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Merciless Hunt",
+      "levels": {
+        "1": "Deals 110% Attack as Holy damage to the targeted enemy unit",
+        "2": "Deals 120% Attack as Holy damage to the targeted enemy unit",
+        "3": "Deals 130% Attack as Holy damage to the targeted enemy unit",
+        "4": "Deals 140% Attack as Holy damage to the targeted enemy unit",
+        "5": "Deals 150% Attack as Holy damage to the targeted enemy unit",
+        "6": "Deals 160% Attack as Holy damage to the targeted enemy unit",
+        "7": "Deals 170% Attack as Holy damage to the targeted enemy unit",
+        "8": "Deals 180% Attack as Holy damage to the targeted enemy unit",
+        "9": "Deals 190% Attack as Holy damage to the targeted enemy unit",
+        "10": "Deals 200% Attack as Holy damage to the targeted enemy unit",
+        "11": "Deals 210% Attack as Holy damage to the targeted enemy unit",
+        "12": "Deals 220% Attack as Holy damage to the targeted enemy unit",
+        "13": "Deals 230% Attack as Holy damage to the targeted enemy unit",
+        "14": "Deals 240% Attack as Holy damage to the targeted enemy unit"
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Bloodthirsty Slaughter",
+      "levels": {
+        "1": "Jumps to the targeted enemy unit And deals 440% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 82.5% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "2": "Jumps to the targeted enemy unit And deals 480% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 90% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "3": "Jumps to the targeted enemy unit And deals 520% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 97.5% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "4": "Jumps to the targeted enemy unit And deals 560% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 105% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "5": "Jumps to the targeted enemy unit And deals 600% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 112.5% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "6": "Jumps to the targeted enemy unit And deals 640% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 120% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "7": "Jumps to the targeted enemy unit And deals 680% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 127.5% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "8": "Jumps to the targeted enemy unit And deals 720% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 135% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "9": "Jumps to the targeted enemy unit And deals 760% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 142.5% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "10": "Jumps to the targeted enemy unit And deals 800% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 150% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "11": "Jumps to the targeted enemy unit And deals 840% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 157.5% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "12": "Jumps to the targeted enemy unit And deals 880% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 165% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "13": "Jumps to the targeted enemy unit And deals 920% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 172.5% Attack as Holy damage every 3 seconds, up to 1 stack",
+        "14": "Jumps to the targeted enemy unit And deals 960% Attack as Holy damage\nWhen the target has max stacks of [Holy Corrosion], additionally applies [Light Scourge]\n[Light Scourge]: Deals 180% Attack as Holy damage every 3 seconds, up to 1 stack"
+      },
+      "energyCost": 8.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Beast's Bloodlust",
+      "levels": {
+        "1": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 11% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "2": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 12% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "3": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 13% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "4": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 14% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "5": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 15% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "6": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 16% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "7": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 17% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "8": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 18% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "9": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 19% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "10": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 20% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "11": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 21% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "12": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 22% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "13": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 23% Attack as Holy damage every 2 seconds, up to 5 stacks",
+        "14": "Skill can apply [Holy Corrosion]\n[Holy Corrosion]: Deals 24% Attack as Holy damage every 2 seconds, up to 5 stacks"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "2": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "3": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "4": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "5": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "6": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "7": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "8": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "9": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "10": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "11": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "12": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "13": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%",
+        "14": "Triggers when the team includes 2 [Kemich] characters or 2 [Holy] characters:\nSelf damage dealt increases by 20%"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "When attacking targets with [Damage Over Time], penetration increases by 10%"
+    },
+    {
+      "level": 2,
+      "description": "When self HP is 100%, Attack increases by 20%"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "[Damage Over Time] damage increases by 25%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "[ULT] additionally increases the target's received [Damage Over Time] damage by 20% for 15 seconds"
+    }
+  ],
+  "remembranceId": "3005",
+  "lore": "Kemich Orc, one of Cleopatra's dependents, serves as the military defense officer of the [Ancient Royal Capital]. Because she is in charge of affairs on the ground, and the ability she uses also uses the earth, wind and sand and other elements, she is respectfully called the [Goddess of the Earth]. Contrary to Shu, the powerful Tefnut is the secret killer beside the Empress. She is a very domineering lioness girl with a sense of majesty that is not inferior to that of Cleopatra. Her methods are even more ruthless than her master, and she is an extremely violent ruthless character. However, at the same time, her beauty is outstanding, and many soldiers died for her. This further amplifies Tefnut's sense of pride, and even kills people wantonly. In the infinite life-and-death struggle, Tefnut also fell in love with this excitement.",
+  "guide": "3005",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:04:00Z"
+}

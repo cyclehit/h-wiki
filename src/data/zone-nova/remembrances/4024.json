@@ -1,0 +1,40 @@
+{
+  "id": "4024",
+  "name": "The Servant's Aspiration",
+  "role": "Destroyer",
+  "rarity": "SR",
+  "image": "RememFull_4024",
+  "baseStats": {
+    "hp": 5040,
+    "atk": 780,
+    "def": 474
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10541,
+      10542,
+      10543
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 424,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Critical Damage increases by 36%.\nFor each enemy unit present on the field, normal attack damage increases by 6%, up to a maximum of 4 times.",
+    "2": "Critical Damage increases by 45%. \nFor each enemy unit present on the field, normal attack damage increases by 7.5%, up to a maximum of 4 times.",
+    "3": "Critical Damage increases by 54%. \nFor each enemy unit present on the field, normal attack damage increases by 9%, up to a maximum of 4 times.",
+    "4": "Critical Damage increases by 63%. \nFor each enemy unit present on the field, normal attack damage increases by 10.5%, up to a maximum of 4 times.",
+    "5": "Critical Damage increases by 72%. \nFor each enemy unit present on the field, normal attack damage increases by 12%, up to a maximum of 4 times."
+  },
+  "lore": "As the steward of the Asgardian Mansion, you have long grown accustomed to navigating the mundane daily tasks and the unpredictable tempers of the goddesses. The most vexing among them is the capricious Goddess of Love—her demands are like sudden April showers, arriving without warning yet requiring immediate fulfillment. Other servants have fled due to her exacting nature, but you alone remain respectfully by her side, ever at her beck and call. When others whisper, speculating whether she holds some leverage over you to endure such servitude, you merely lower your gaze and remain silent. They could never understand that every late-night gesture of care, every dash through the rain for a dessert she casually mentioned, and every endured sharp word during her whims are all for that final moment of reward—a fleeting brush of her fingertips across the back of your hand, or the rare sight of her typically haughty bare feet lifted, revealing a fleeting glimpse of dependence and tenderness, a private reward for your cherished devotion...",
+  "releaseOrder": 10,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-12-22T12:00:00Z",
+  "createdAt": "2026-11-28T12:36:00Z"
+}

@@ -1,0 +1,986 @@
+{
+  "id": "3014",
+  "name": "Belphegor",
+  "element": "Chaos",
+  "faction": "Bikta",
+  "role": "Disruptor",
+  "rarity": "R",
+  "image": "CharIcon_3014",
+  "baseStats": {
+    "min": {
+      "hp": 5000,
+      "atk": 500,
+      "def": 500,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 7970,
+      "atk": 837,
+      "def": 560,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 2
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 8
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 2
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10461,
+      10462,
+      10463
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107304,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10861,
+      10862,
+      10863
+    ],
+    "awakening": [
+      1103014
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 316
+  },
+  "talents": {
+    "basic": {
+      "name": "Fatigue Bombardment",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Chaos damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Chaos damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Chaos damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Chaos damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Chaos damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Chaos damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Chaos damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Chaos damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Chaos damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Chaos damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Chaos damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Chaos damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Chaos damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Power of the Blanket",
+      "levels": {
+        "1": "Attacks the enemy with the highest Attack, dealing 55% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 11% for 10 seconds",
+        "2": "Attacks the enemy with the highest Attack, dealing 60% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 12% for 10 seconds",
+        "3": "Attacks the enemy with the highest Attack, dealing 65% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 13% for 10 seconds",
+        "4": "Attacks the enemy with the highest Attack, dealing 70% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 14% for 10 seconds",
+        "5": "Attacks the enemy with the highest Attack, dealing 75% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 15% for 10 seconds",
+        "6": "Attacks the enemy with the highest Attack, dealing 80% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 16% for 10 seconds",
+        "7": "Attacks the enemy with the highest Attack, dealing 85% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 17% for 10 seconds",
+        "8": "Attacks the enemy with the highest Attack, dealing 90% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 18% for 10 seconds",
+        "9": "Attacks the enemy with the highest Attack, dealing 95% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 19% for 10 seconds",
+        "10": "Attacks the enemy with the highest Attack, dealing 100% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 20% for 10 seconds",
+        "11": "Attacks the enemy with the highest Attack, dealing 105% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 21% for 10 seconds",
+        "12": "Attacks the enemy with the highest Attack, dealing 110% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 22% for 10 seconds",
+        "13": "Attacks the enemy with the highest Attack, dealing 115% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 23% for 10 seconds",
+        "14": "Attacks the enemy with the highest Attack, dealing 120% Attack as Chaos damage And reducing their Critical Rate and Critical Damage by 24% for 10 seconds"
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Seven Sins: Sloth",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to all targets And increases their skill cooldown time by 32% for 10 seconds",
+        "2": "Deals 60% Attack as Chaos damage to all targets And increases their skill cooldown time by 34% for 10 seconds",
+        "3": "Deals 65% Attack as Chaos damage to all targets And increases their skill cooldown time by 36% for 10 seconds",
+        "4": "Deals 70% Attack as Chaos damage to all targets And increases their skill cooldown time by 38% for 10 seconds",
+        "5": "Deals 75% Attack as Chaos damage to all targets And increases their skill cooldown time by 40% for 10 seconds",
+        "6": "Deals 80% Attack as Chaos damage to all targets And increases their skill cooldown time by 42% for 10 seconds",
+        "7": "Deals 85% Attack as Chaos damage to all targets And increases their skill cooldown time by 44% for 10 seconds",
+        "8": "Deals 90% Attack as Chaos damage to all targets And increases their skill cooldown time by 46% for 10 seconds",
+        "9": "Deals 95% Attack as Chaos damage to all targets And increases their skill cooldown time by 48% for 10 seconds",
+        "10": "Deals 100% Attack as Chaos damage to all targets And increases their skill cooldown time by 50% for 10 seconds",
+        "11": "Deals 105% Attack as Chaos damage to all targets And increases their skill cooldown time by 52% for 10 seconds",
+        "12": "Deals 110% Attack as Chaos damage to all targets And increases their skill cooldown time by 54% for 10 seconds",
+        "13": "Deals 115% Attack as Chaos damage to all targets And increases their skill cooldown time by 56% for 10 seconds",
+        "14": "Deals 120% Attack as Chaos damage to all targets And increases their skill cooldown time by 58% for 10 seconds"
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Have a Good Nap~",
+      "levels": {
+        "1": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 32% for 10 seconds",
+        "2": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 34% for 10 seconds",
+        "3": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 36% for 10 seconds",
+        "4": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 38% for 10 seconds",
+        "5": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 40% for 10 seconds",
+        "6": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 42% for 10 seconds",
+        "7": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 44% for 10 seconds",
+        "8": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 46% for 10 seconds",
+        "9": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 48% for 10 seconds",
+        "10": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 50% for 10 seconds",
+        "11": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 52% for 10 seconds",
+        "12": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 54% for 10 seconds",
+        "13": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 56% for 10 seconds",
+        "14": "When dealing damage with a skill or ULT, additionally applies [Sloth], reducing the target's Attack Speed by 58% for 10 seconds"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "2": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "3": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "4": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "5": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "6": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "7": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "8": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "9": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "10": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "11": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "12": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "13": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "14": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "When a skill attacks a target with negative effects, skill multiplier increases by 30%"
+    },
+    {
+      "level": 2,
+      "description": "Normal attacks deal additional Chaos damage equal to 20% of Attack"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "Attack increases by 20%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "ULT additionally reduces the target's ULT damage by 20% for 5 seconds"
+    }
+  ],
+  "remembranceId": "3014",
+  "lore": "The Seven Deadly Sins Demon, [The Demon King of Sloth and Tiredness], one of the [King]'s followers, and the CEO of the [Dream Hotel] in the Steam Paradise. Belphegor always likes to sleep, and she is always lazy if she can, so she must work while being lazy. She never leaves her automatic seat for even half a step. It can even be said that the seat is her true body. She always looks sleepy, and her clothes are only half hanging on her body, but Belpheinger thinks that the design of her convenient clothes is very beautiful and clever. However, for clothes that can be [taken off with one click], she is still willing to push the chair to wash them after a few days, so Belpheinger will appear naked in meetings and work for a period of time. \n\n【Hmm~~~Don't be so anxious first~~~ Uh-huh (stretch) you should recuperate before working~】",
+  "guide": "3014",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:13:00Z"
+}

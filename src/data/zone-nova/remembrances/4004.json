@@ -1,0 +1,40 @@
+{
+  "id": "4004",
+  "name": "Lonely Dark Midnight",
+  "role": "Attacker",
+  "rarity": "SR",
+  "image": "RememFull_4004",
+  "baseStats": {
+    "hp": 5040,
+    "atk": 780,
+    "def": 474
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10531,
+      10532,
+      10533
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 423,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Critical Damage increases by 36%, after the wearer kills an enemy, Attack increases by 6% for the battle, stacks up to 4 times",
+    "2": "Critical Damage increases by 42%, after the wearer kills an enemy, Attack increases by 7% for the battle, stacks up to 4 times",
+    "3": "Critical Damage increases by 48%, after the wearer kills an enemy, Attack increases by 8% for the battle, stacks up to 4 times",
+    "4": "Critical Damage increases by 54%, after the wearer kills an enemy, Attack increases by 9% for the battle, stacks up to 4 times",
+    "5": "Critical Damage increases by 60%, after the wearer kills an enemy, Attack increases by 10% for the battle, stacks up to 4 times"
+  },
+  "lore": "You enter Commander Cynia's private quarters and see a disheveled, tight-clad woman with messy hair, standing on a sofa, singing with a wine bottle in hand. As usual, you tidy up the items strewn across the floor. Drunk, she wraps an arm around you, demanding you join her for a drink. You respectfully take a bottle of red wine and sit down. The inebriated commander launches into her daily rant, tearing into everyone from top brass to grunts. You quietly savor her “bitter complaints,” spending the whole night keeping her company through her loneliest, darkest hours.",
+  "releaseOrder": 1,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:27:00Z"
+}

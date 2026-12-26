@@ -36,8 +36,15 @@
     "atk": 1941,
     "def": 1332,
     "energyRecovery": 0.25,
-    "critRate": 60,
-    "critDamage": 114.8
+    "critRate": 60.0,
+    "critDamage": 114.8,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 42.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1100,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.594,
-      "atk": 1.674,
-      "def": 1.12
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -177,14 +201,15 @@
     "runeSetBonuses": {
       "sources": [
         "Zane 2pc: HP +8%",
-        "Hepha 2pc: Blaze damage +10% (not a base stat)"
+        "Hepha 2pc: Blaze damage +10%"
       ],
       "conditionalEffectsExcluded": [
         "Zane 4pc damage reduction requires an Ultimate; Hepha 4pc ATK/Crit Rate requires Blaze Ultimate damage. This build uses 4 Zane + 2 Hepha."
       ],
-      "hpPercent": 8
+      "hpPercent": 8,
+      "blazeDamage": 10.0
     },
-    "notes": "A0 reference before skills/Combo. Skills’ HP-based damage/healing are excluded. Halloween candy L1 adds unconditional Crit Damage +36%; its damage/healing bonuses require HP above 30% and are excluded. HP is primary; Crit Rate supports crit-eligible damage. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Skills’ HP-based damage/healing are excluded. Halloween candy L1 adds unconditional Crit Damage +36%; its damage/healing bonuses require HP above 30% and are excluded. HP is primary; Crit Rate supports crit-eligible damage. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
   "runeMainStats": {
     "slot0": [

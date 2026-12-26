@@ -3,7 +3,7 @@
   "name": "Sharin",
   "generatedAt": "2026-12-21T19:08:52Z",
   "version": 5,
-  "playstyle": "Blaze support who buffs the highest-ATK and highest-DEF allies and builds team Qi over time. Her Ultimate gives offensive and defensive buffs; A1 expands its targets and makes the first cast free. With 2 Monochrome Realm or 2 Blaze characters, the combo grants team damage and up to eight 500-ATK increments to team ATK and DEF; its text does not specify whose ATK is counted. The 4 Harmonia + 2 Epsilon reference with Unholy Alliance level 1 has 4,381 pre-battle ATK including Harmonia's decaying opening bonus; 4 Epsilon offers team damage instead. Two distinct +2 substats per rune are assumed.",
+  "playstyle": "Blaze support who buffs the highest-ATK and highest-DEF allies and builds team Qi over time. Her Ultimate gives offensive and defensive buffs; A1 expands its targets and makes the first cast free. With 2 Monochrome Realm or 2 Blaze characters, the combo grants team damage and up to eight 500-ATK increments to team ATK and DEF; its text does not specify whose ATK is counted. The 4 Harmonia + 2 Epsilon reference with Unholy Alliance level 1 has 4,382 pre-battle ATK including Harmonia's decaying opening bonus; 4 Epsilon offers team damage instead. Two distinct +2 substats per rune are assumed.",
   "skillPriority": [
     {
       "skill": "ultimate",
@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 32880,
-    "atk": 4381,
-    "def": 1923,
+    "atk": 4382,
+    "def": 1924,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.53,
-      "atk": 1.6733333333333333,
-      "def": 1.215
+      "hpPercent": 53.0,
+      "atkPercent": 67.4,
+      "defPercent": 21.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -176,7 +200,7 @@
         "twoPieceEffect": "Attack increases by 8%"
       }
     ],
-    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 4,381 pre-battle ATK versus 3,781 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Sharin's stats. If the combo counts Sharin's ATK, the reference reaches all eight 500-ATK increments; the source does not specify the ATK owner.",
+    "notes": "A0 reference with Unholy Alliance level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Two distinct +2 substats per rune are an optimistic example. Teamwide unconditional remembrance stats apply to the wearer. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 4,382 pre-battle ATK versus 3,782 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Sharin's stats. If the combo counts Sharin's ATK, the reference reaches all eight 500-ATK increments; the source does not specify the ATK owner.",
     "runeSetBonuses": {
       "atkPercent": 66
     }

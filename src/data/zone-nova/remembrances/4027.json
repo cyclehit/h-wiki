@@ -1,0 +1,40 @@
+{
+  "id": "4027",
+  "name": "A perfect makeup look?",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "RememFull_4027",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10561,
+      10562,
+      10563
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 426,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Attack power increased by 24%. When a Ultimate Skill deals damage, the target takes 20% more damage and receives 24% less healing, lasting 5 seconds.",
+    "2": "Attack power increased by 28%. When a Ultimate Skill deals damage, the target takes 24% more damage and receives 28% less healing, lasting 5 seconds.",
+    "3": "Attack power increased by 32%. When a Ultimate Skill deals damage, the target takes 28% more damage and receives 32% less healing, lasting 5 seconds.",
+    "4": "Attack power increased by 36%. When a Ultimate Skill deals damage, the target takes 32% more damage and receives 36% less healing, lasting 5 seconds.",
+    "5": "Attack power increased by 40%. When a Ultimate Skill deals damage, the target takes 36% more damage and receives 40% less healing for 5 seconds."
+  },
+  "lore": "Ibaraki-dōji looked at you, seemingly seeking your opinion. She examined her makeup in the mirror; the makeup of a peerless dancer was flawless, without a single imperfection. You looked at her from left to right, captivated by her exquisite features. She glanced at you out of the corner of her eye, a slight smile playing on her lips. Although she always saw herself as the third party in tragic love stories, indulging in the saccharine sweetness of romance literature, at this moment, in your eyes, she was the sole heroine. Who told you to move so vigorously just now… Hey, did my makeup smudge? Even after the passion, she still valued her appearance. The peerless dancer of Heikyo Castle must always be perfect.",
+  "releaseOrder": 17,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-02-09T12:00:00Z",
+  "createdAt": "2026-11-28T12:43:00Z"
+}

@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 19066,
-    "atk": 4126,
-    "def": 1160,
+    "hp": 19068,
+    "atk": 4128,
+    "def": 1162,
     "energyRecovery": 0.25,
-    "critRate": 66,
-    "critDamage": 107.6
+    "critRate": 66.0,
+    "critDamage": 107.6,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 42.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 948,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.5938492063492065,
-      "atk": 1.6730769230769231,
-      "def": 1.1181434599156117
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -181,7 +205,8 @@
         "Beth [Crit]: 2pc grants 6% Crit Rate; 4pc grants 24% Crit Damage only above 80% HP."
       ],
       "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats.",
-      "critRate": 6
+      "critRate": 6,
+      "blazeDamage": 10.0
     },
     "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Hepha 4pc triggers when dealing Blaze Ultimate damage; do not assume the first hit benefits before its trigger. Beth 2pc supports starting Crit Rate. A2 shortens Auto cooldown, not the Ultimate cost."
   },

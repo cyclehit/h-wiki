@@ -1,0 +1,986 @@
+{
+  "id": "4022",
+  "name": "Loki",
+  "element": "Chaos",
+  "faction": "Asa",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "CharIcon_4022",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9564,
+      "atk": 1004,
+      "def": 672,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10461,
+      10462,
+      10463
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107302,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10861,
+      10862,
+      10863
+    ],
+    "awakening": [
+      1104022
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 416
+  },
+  "talents": {
+    "basic": {
+      "name": "Flames of the Underworld",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Chaos damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Chaos damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Chaos damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Chaos damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Chaos damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Chaos damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Chaos damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Chaos damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Chaos damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Chaos damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Chaos damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Chaos damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Chaos damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Jörmungandr's Venom",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "2": "Deals 60% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "3": "Deals 65% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "4": "Deals 70% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "5": "Deals 75% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "6": "Deals 80% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "7": "Deals 85% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "8": "Deals 90% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "9": "Deals 95% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "10": "Deals 100% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "11": "Deals 105% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "12": "Deals 110% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "13": "Deals 115% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds",
+        "14": "Deals 120% Attack as Chaos damage to all enemy units And applies [Magic Seal], preventing ULT use for 5 seconds"
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Ymir's Wrath",
+      "levels": {
+        "1": "Dashes behind the enemy unit with the highest base Attack, dealing 110% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 16.5% for 10 seconds\nReturns to original position after the skill ends",
+        "2": "Dashes behind the enemy unit with the highest base Attack, dealing 120% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 18% for 10 seconds\nReturns to original position after the skill ends",
+        "3": "Dashes behind the enemy unit with the highest base Attack, dealing 130% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 19.5% for 10 seconds\nReturns to original position after the skill ends",
+        "4": "Dashes behind the enemy unit with the highest base Attack, dealing 140% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 21% for 10 seconds\nReturns to original position after the skill ends",
+        "5": "Dashes behind the enemy unit with the highest base Attack, dealing 150% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 22.5% for 10 seconds\nReturns to original position after the skill ends",
+        "6": "Dashes behind the enemy unit with the highest base Attack, dealing 160% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 24% for 10 seconds\nReturns to original position after the skill ends",
+        "7": "Dashes behind the enemy unit with the highest base Attack, dealing 170% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 25.5% for 10 seconds\nReturns to original position after the skill ends",
+        "8": "Dashes behind the enemy unit with the highest base Attack, dealing 180% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 27% for 10 seconds\nReturns to original position after the skill ends",
+        "9": "Dashes behind the enemy unit with the highest base Attack, dealing 190% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 28.5% for 10 seconds\nReturns to original position after the skill ends",
+        "10": "Dashes behind the enemy unit with the highest base Attack, dealing 200% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 30% for 10 seconds\nReturns to original position after the skill ends",
+        "11": "Dashes behind the enemy unit with the highest base Attack, dealing 210% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 31.5% for 10 seconds\nReturns to original position after the skill ends",
+        "12": "Dashes behind the enemy unit with the highest base Attack, dealing 220% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 33% for 10 seconds\nReturns to original position after the skill ends",
+        "13": "Dashes behind the enemy unit with the highest base Attack, dealing 230% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 34.5% for 10 seconds\nReturns to original position after the skill ends",
+        "14": "Dashes behind the enemy unit with the highest base Attack, dealing 240% Attack as Chaos damage And applying [Weakness], reducing their damage dealt by 36% for 10 seconds\nReturns to original position after the skill ends"
+      },
+      "energyCost": 5.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Art of Deception",
+      "levels": {
+        "1": "Skill attacks increase the target's damage taken by 16.5% for 5 seconds, refreshing duration on repeat triggers",
+        "2": "Skill attacks increase the target's damage taken by 18% for 5 seconds, refreshing duration on repeat triggers",
+        "3": "Skill attacks increase the target's damage taken by 19.5% for 5 seconds, refreshing duration on repeat triggers",
+        "4": "Skill attacks increase the target's damage taken by 21% for 5 seconds, refreshing duration on repeat triggers",
+        "5": "Skill attacks increase the target's damage taken by 22.5% for 5 seconds, refreshing duration on repeat triggers",
+        "6": "Skill attacks increase the target's damage taken by 24% for 5 seconds, refreshing duration on repeat triggers",
+        "7": "Skill attacks increase the target's damage taken by 25.5% for 5 seconds, refreshing duration on repeat triggers",
+        "8": "Skill attacks increase the target's damage taken by 27% for 5 seconds, refreshing duration on repeat triggers",
+        "9": "Skill attacks increase the target's damage taken by 28.5% for 5 seconds, refreshing duration on repeat triggers",
+        "10": "Skill attacks increase the target's damage taken by 30% for 5 seconds, refreshing duration on repeat triggers",
+        "11": "Skill attacks increase the target's damage taken by 31.5% for 5 seconds, refreshing duration on repeat triggers",
+        "12": "Skill attacks increase the target's damage taken by 33% for 5 seconds, refreshing duration on repeat triggers",
+        "13": "Skill attacks increase the target's damage taken by 34.5% for 5 seconds, refreshing duration on repeat triggers",
+        "14": "Skill attacks increase the target's damage taken by 36% for 5 seconds, refreshing duration on repeat triggers"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Asa] characters or 2 [Chaos] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Chaos damage by 5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Normal attacks and ULTs can also apply the passive's vulnerability effect"
+    },
+    {
+      "level": 2,
+      "description": "When taking damage, the attacker's damage decreases by 10% for 5 seconds, refreshing duration on repeat triggers"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "When attacking enemies with negative status, damage increases by 35%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "Passive's vulnerability effect can stack up to 2 times"
+    }
+  ],
+  "remembranceId": "4022",
+  "lore": "One of the [Lord of the Underworld]'s family members, the manager of the [Asaph] Royal City, the commander and strategist of the Royal City Army, was nicknamed the [Treacherous Clown God] by the tribe because of the major [Twilight of the Gods] events in the past, but for Loki, that decision was her best choice. Loki has been bullied since she was a child because of her family background. She has long been dissatisfied with these preaching elders. If she can have a chance to vent and highlight herself, she will not hesitate to overturn the universe. Now she has returned to the royal city of Asaph again, placed her sister on the fallen throne, and looked at the crumbling ruins in the distance. She can finally smile proudly. Now Loki will represent the fire of the underworld, burning everything that mocks and underestimates them... [I am Loki... the fire of the underworld! The treacherous god of darkness! 】",
+  "guide": "4022",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:26:00Z"
+}

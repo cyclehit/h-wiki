@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 21552,
-    "atk": 3720,
-    "def": 1402,
+    "hp": 21554,
+    "atk": 3721,
+    "def": 1404,
     "energyRecovery": 0.25,
     "critRate": 43.2,
-    "critDamage": 162.4
+    "critDamage": 162.4,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 42.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1164,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.5938492063492065,
-      "atk": 1.6730769230769231,
-      "def": 1.1181434599156117
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -177,15 +201,16 @@
     ],
     "runeSetBonuses": {
       "sources": [
-        "Aether 2pc: Holy damage +10% (not a base stat)",
+        "Aether 2pc: Holy damage +10%",
         "Alpha 2pc: ATK +8%"
       ],
       "conditionalEffectsExcluded": [
         "Aether 4pc Holy-damage/penetration stacks require Holy hits; Alpha 4pc Normal Attack damage is not included."
       ],
-      "atkPercent": 8
+      "atkPercent": 8,
+      "holyDamage": 10.0
     },
-    "notes": "A0 reference before skills/Combo. Afternoon tantrums L1 contributes unconditional ATK +32% and Crit Damage +50%; its Normal Attack damage and every-third-attack effect are not base stats. Her Passive Crit Rate is a skill effect and is not included. Combo cap is 3,000 initial ATK. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Afternoon tantrums L1 contributes unconditional ATK +32% and Crit Damage +50%; its Normal Attack damage and every-third-attack effect are not base stats. Her Passive Crit Rate is a skill effect and is not included. Combo cap is 3,000 initial ATK. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
   "runeMainStats": {
     "slot0": [

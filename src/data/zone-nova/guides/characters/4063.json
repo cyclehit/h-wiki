@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 35088,
-    "atk": 3673,
+    "atk": 3674,
     "def": 2202,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.594,
-      "atk": 1.7533333333333334,
-      "def": 1
+      "hpPercent": 59.4,
+      "atkPercent": 75.4,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -165,11 +189,11 @@
       "remembranceId": "4063"
     },
     "runeSetBonuses": {
-      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects.",
+      "note": "Permanent Healing Bonus from equipped gear and the talent tree is included.",
       "hpPercent": 8,
       "defPercent": 12
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Only rune stats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses are included; all character skill and combo effects are excluded, including Dream Shift's +30% Max HP. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Zane [HP] + 2-piece Poki [Def]. DEF strengthens protection and ATK supports Paimon's healing/combo; HP helps her shields. ATK is 3,673 before combo buffs. Healing Bonus is situational, not the default.",
+    "notes": "A0 reference. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Only rune stats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses are included; all character skill and combo effects are excluded, including Dream Shift's +30% Max HP. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Zane [HP] + 2-piece Poki [Def]. DEF strengthens protection and ATK supports Paimon's healing/combo; HP helps her shields. ATK is 3,674 before combo buffs. Healing Bonus is situational, not the default.",
     "runeSetsUsed": [
       {
         "set": "Zane [HP]",

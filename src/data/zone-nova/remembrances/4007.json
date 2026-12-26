@@ -1,0 +1,40 @@
+{
+  "id": "4007",
+  "name": "Late-Night Work",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "RememFull_4007",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10571,
+      10572,
+      10573
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 427,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Healing increases by 30%, each time a target is healed, their Attack increases by 24% for 3 seconds",
+    "2": "Healing increases by 35%, each time a target is healed, their Attack increases by 28% for 3 seconds",
+    "3": "Healing increases by 40%, each time a target is healed, their Attack increases by 32% for 3 seconds",
+    "4": "Healing increases by 45%, each time a target is healed, their Attack increases by 36% for 3 seconds",
+    "5": "Healing increases by 50%, each time a target is healed, their Attack increases by 40% for 3 seconds"
+  },
+  "lore": "Colleagues working under Anubis notice their boss inexplicably staring at them for long periods while they work. No one dares slack off, burying themselves in tasks. Even after hours, Anubis's terrifying gaze follows them as they leave. Word spreads quickly through the Ancient Royal Capital, adding to her already eccentric reputation. Lower beastmen and slaves fear working with her, terrified a single misstep could cost their heads. In truth, Anubis is just zoning out, daydreaming. Frequent late-night work leaves her unable to nap in front of subordinates during the day, so she resorts to this. Little did she know, her sleep-deprived stare is more fearsome than the Reaper himself.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:18:00Z"
+}

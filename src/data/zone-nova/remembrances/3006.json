@@ -1,0 +1,40 @@
+{
+  "id": "3006",
+  "name": "Drowning Lake Knight",
+  "role": "Tank",
+  "rarity": "R",
+  "image": "RememFull_3006",
+  "baseStats": {
+    "hp": 5500,
+    "atk": 400,
+    "def": 575
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10511,
+      10512,
+      10513
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 321,
+    "experienceRarity": 3
+  },
+  "passive": {
+    "1": "Defense increases by 18%, after entering battle, all team members' damage taken decreases by 4%, identical skills do not stack",
+    "2": "Defense increases by 22.5%, after entering battle, all team members' damage taken decreases by 5%, identical skills do not stack",
+    "3": "Defense increases by 27%, after entering battle, all team members' damage taken decreases by 6%, identical skills do not stack",
+    "4": "Defense increases by 31.5%, after entering battle, all team members' damage taken decreases by 7%, identical skills do not stack",
+    "5": "Defense increases by 36%, after entering battle, all team members' damage taken decreases by 8%, identical skills do not stack"
+  },
+  "lore": "As the Knight of the Lake, Lancelot must regularly absorb the Blessing of the Lake Spirits, so every Sunday, she floats and soaks alone in the Spirit Lake. The process is lengthy, and in her meditative state, she often dozes off. To outsiders, a sleeping Lancelot looks like a humanoid corpse drifting on the lake. Kind-hearted villagers, unwilling to let her float, rush to fish her out. Embarrassed to wake up surrounded by onlookers, Lancelot pretends to have drowned. Over time, villagers jokingly call her the “Drowned Knight.”",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:05:00Z"
+}

@@ -1,0 +1,986 @@
+{
+  "id": "3011",
+  "name": "Rose",
+  "element": "Frost",
+  "faction": "Monochrome Realm",
+  "role": "Destroyer",
+  "rarity": "R",
+  "image": "CharIcon_3011",
+  "baseStats": {
+    "min": {
+      "hp": 4200,
+      "atk": 650,
+      "def": 395,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 6694,
+      "atk": 1088,
+      "def": 442,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 2
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 2
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10441,
+      10442,
+      10443
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107303,
+      107401,
+      107402
+    ],
+    "training": [
+      10804,
+      10841,
+      10842,
+      10843
+    ],
+    "awakening": [
+      1103011
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 314
+  },
+  "talents": {
+    "basic": {
+      "name": "Bang! Bang! Bang!",
+      "levels": {
+        "1": "Deals 44% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 44% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "2": "Deals 48% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 48% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "3": "Deals 52% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 52% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "4": "Deals 56% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 56% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "5": "Deals 60% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 60% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "6": "Deals 64% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 64% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "7": "Deals 68% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 68% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "8": "Deals 72% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 72% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "9": "Deals 76% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 76% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "10": "Deals 80% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 80% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "11": "Deals 84% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 84% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "12": "Deals 88% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 88% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "13": "Deals 92% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 92% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius",
+        "14": "Deals 96% Attack as Frost damage to the targeted enemy unit\nEnhanced Normal Attack: Deals 96% Attack as Frost damage to the targeted enemy unit and enemies within a 2-meter radius"
+      },
+      "cooldown": 4.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Bullet Barrage",
+      "levels": {
+        "1": "Deals 82.5% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 82.5% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "2": "Deals 90% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 90% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "3": "Deals 97.5% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 97.5% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "4": "Deals 105% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 105% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "5": "Deals 112.5% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 112.5% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "6": "Deals 120% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 120% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "7": "Deals 127.5% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 127.5% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "8": "Deals 135% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 135% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "9": "Deals 142.5% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 142.5% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "10": "Deals 150% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 150% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "11": "Deals 157.5% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 157.5% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "12": "Deals 165% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 165% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "13": "Deals 172.5% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 172.5% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius",
+        "14": "Deals 180% Attack as Frost damage to the targeted enemy unit\nEnhanced Skill: Deals 180% Attack as Frost damage to the targeted enemy unit and enemies within a 4-meter radius"
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Elite Among Elites",
+      "levels": {
+        "1": "Enters [Frost Cannon] state, increasing Attack Speed by 32% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "2": "Enters [Frost Cannon] state, increasing Attack Speed by 34% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "3": "Enters [Frost Cannon] state, increasing Attack Speed by 36% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "4": "Enters [Frost Cannon] state, increasing Attack Speed by 38% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "5": "Enters [Frost Cannon] state, increasing Attack Speed by 40% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "6": "Enters [Frost Cannon] state, increasing Attack Speed by 42% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "7": "Enters [Frost Cannon] state, increasing Attack Speed by 44% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "8": "Enters [Frost Cannon] state, increasing Attack Speed by 46% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "9": "Enters [Frost Cannon] state, increasing Attack Speed by 48% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "10": "Enters [Frost Cannon] state, increasing Attack Speed by 50% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "11": "Enters [Frost Cannon] state, increasing Attack Speed by 52% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "12": "Enters [Frost Cannon] state, increasing Attack Speed by 54% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "13": "Enters [Frost Cannon] state, increasing Attack Speed by 56% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds",
+        "14": "Enters [Frost Cannon] state, increasing Attack Speed by 58% And gaining Enhanced Normal Attack and Enhanced Skill for 10 seconds"
+      },
+      "energyCost": 8.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Reckless Prodigy's Potential",
+      "levels": {
+        "1": "Each Normal Attack increases Critical Rate by 1.1%, up to 20 times",
+        "2": "Each Normal Attack increases Critical Rate by 1.2%, up to 20 times",
+        "3": "Each Normal Attack increases Critical Rate by 1.3%, up to 20 times",
+        "4": "Each Normal Attack increases Critical Rate by 1.4%, up to 20 times",
+        "5": "Each Normal Attack increases Critical Rate by 1.5%, up to 20 times",
+        "6": "Each Normal Attack increases Critical Rate by 1.6%, up to 20 times",
+        "7": "Each Normal Attack increases Critical Rate by 1.7%, up to 20 times",
+        "8": "Each Normal Attack increases Critical Rate by 1.8%, up to 20 times",
+        "9": "Each Normal Attack increases Critical Rate by 1.9%, up to 20 times",
+        "10": "Each Normal Attack increases Critical Rate by 2%, up to 20 times",
+        "11": "Each Normal Attack increases Critical Rate by 2.1%, up to 20 times",
+        "12": "Each Normal Attack increases Critical Rate by 2.2%, up to 20 times",
+        "13": "Each Normal Attack increases Critical Rate by 2.3%, up to 20 times",
+        "14": "Each Normal Attack increases Critical Rate by 2.4%, up to 20 times"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "2": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "3": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "4": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "5": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "6": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "7": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "8": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "9": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "10": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "11": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "12": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "13": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%",
+        "14": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nSelf damage dealt increases by 20%"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "In [Frost Cannon] state, critical rate increases by 15%"
+    },
+    {
+      "level": 2,
+      "description": "In [Frost Cannon] state, damage taken decreases by 10%"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "Normal attack damage increases by 20%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "[Frost Cannon] state duration becomes 15 seconds"
+    }
+  ],
+  "remembranceId": "3011",
+  "lore": "White Alliance Army strategist, White Alliance leader Sharin's secretary, and a gifted student in the military academy. In order to catch up with her childhood sweetheart Sharin, she joined the army as a civilian to help Sharin. She is an introverted girl with extremely low self-esteem and low confidence in herself. However, she has extremely high demands on herself and does not dare to neglect her. She hopes to stay close to Sharin. As an orphan, she had to rely on others when she was young. Her stress resistance and resilience were higher than anyone else, and she had a strong mind and understanding. However, her low self-esteem and insecurity made her hesitant, and she always looked worried and worried. However, under the guidance and contact of Sharin, she began to focus on the details. She also has a small hobby of reading and collecting rare books. Sharin often finds some unique ancient books in the National Library for Rose to peruse. \n\n【Yes...Yes! yes! This is Rose! Yes... Yes... How can I help you? 】",
+  "guide": "3011",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:10:00Z"
+}

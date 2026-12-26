@@ -1,0 +1,986 @@
+{
+  "id": "4003",
+  "name": "Pennie",
+  "element": "Storm",
+  "faction": "Safir",
+  "role": "Tank",
+  "rarity": "SR",
+  "image": "CharIcon_4003",
+  "baseStats": {
+    "min": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 10520,
+      "atk": 734,
+      "def": 921,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 3
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10411,
+      10412,
+      10413
+    ],
+    "talents": [
+      10611,
+      10612,
+      10613,
+      107301,
+      107401,
+      107402
+    ],
+    "training": [
+      10804,
+      10811,
+      10812,
+      10813
+    ],
+    "awakening": [
+      1104003
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 411
+  },
+  "talents": {
+    "basic": {
+      "name": "Shield Impact",
+      "levels": {
+        "1": "Deals 55% Defense as Storm damage to the targeted enemy unit",
+        "2": "Deals 60% Defense as Storm damage to the targeted enemy unit",
+        "3": "Deals 65% Defense as Storm damage to the targeted enemy unit",
+        "4": "Deals 70% Defense as Storm damage to the targeted enemy unit",
+        "5": "Deals 75% Defense as Storm damage to the targeted enemy unit",
+        "6": "Deals 80% Defense as Storm damage to the targeted enemy unit",
+        "7": "Deals 85% Defense as Storm damage to the targeted enemy unit",
+        "8": "Deals 90% Defense as Storm damage to the targeted enemy unit",
+        "9": "Deals 95% Defense as Storm damage to the targeted enemy unit",
+        "10": "Deals 100% Defense as Storm damage to the targeted enemy unit",
+        "11": "Deals 105% Defense as Storm damage to the targeted enemy unit",
+        "12": "Deals 110% Defense as Storm damage to the targeted enemy unit",
+        "13": "Deals 115% Defense as Storm damage to the targeted enemy unit",
+        "14": "Deals 120% Defense as Storm damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Aegis Storm",
+      "levels": {
+        "1": "Deals 55% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 11% for 10 seconds",
+        "2": "Deals 60% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 12% for 10 seconds",
+        "3": "Deals 65% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 13% for 10 seconds",
+        "4": "Deals 70% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 14% for 10 seconds",
+        "5": "Deals 75% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 15% for 10 seconds",
+        "6": "Deals 80% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 16% for 10 seconds",
+        "7": "Deals 85% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 17% for 10 seconds",
+        "8": "Deals 90% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 18% for 10 seconds",
+        "9": "Deals 95% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 19% for 10 seconds",
+        "10": "Deals 100% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 20% for 10 seconds",
+        "11": "Deals 105% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 21% for 10 seconds",
+        "12": "Deals 110% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 22% for 10 seconds",
+        "13": "Deals 115% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 23% for 10 seconds",
+        "14": "Deals 120% Defense as Storm damage to the targeted enemy unit And reduces self damage taken by 24% for 10 seconds"
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Aegis Shield",
+      "levels": {
+        "1": "Grants all allied units a shield equal to 27.5% Defense And reduces damage taken by 11% for 10 seconds",
+        "2": "Grants all allied units a shield equal to 30% Defense And reduces damage taken by 12% for 10 seconds",
+        "3": "Grants all allied units a shield equal to 32.5% Defense And reduces damage taken by 13% for 10 seconds",
+        "4": "Grants all allied units a shield equal to 35% Defense And reduces damage taken by 14% for 10 seconds",
+        "5": "Grants all allied units a shield equal to 37.5% Defense And reduces damage taken by 15% for 10 seconds",
+        "6": "Grants all allied units a shield equal to 40% Defense And reduces damage taken by 16% for 10 seconds",
+        "7": "Grants all allied units a shield equal to 42.5% Defense And reduces damage taken by 17% for 10 seconds",
+        "8": "Grants all allied units a shield equal to 45% Defense And reduces damage taken by 18% for 10 seconds",
+        "9": "Grants all allied units a shield equal to 47.5% Defense And reduces damage taken by 19% for 10 seconds",
+        "10": "Grants all allied units a shield equal to 50% Defense And reduces damage taken by 20% for 10 seconds",
+        "11": "Grants all allied units a shield equal to 52.5% Defense And reduces damage taken by 21% for 10 seconds",
+        "12": "Grants all allied units a shield equal to 55% Defense And reduces damage taken by 22% for 10 seconds",
+        "13": "Grants all allied units a shield equal to 57.5% Defense And reduces damage taken by 23% for 10 seconds",
+        "14": "Grants all allied units a shield equal to 60% Defense And reduces damage taken by 24% for 10 seconds"
+      },
+      "energyCost": 5.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Aegis Resolve",
+      "levels": {
+        "1": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 2.2%, up to 30 stacks",
+        "2": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 2.4%, up to 30 stacks",
+        "3": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 2.6%, up to 30 stacks",
+        "4": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 2.8%, up to 30 stacks",
+        "5": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 3%, up to 30 stacks",
+        "6": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 3.2%, up to 30 stacks",
+        "7": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 3.4%, up to 30 stacks",
+        "8": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 3.6%, up to 30 stacks",
+        "9": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 3.8%, up to 30 stacks",
+        "10": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 4%, up to 30 stacks",
+        "11": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 4.2%, up to 30 stacks",
+        "12": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 4.4%, up to 30 stacks",
+        "13": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 4.6%, up to 30 stacks",
+        "14": "After taking damage, gains 1 stack of [Fortitude], increasing self Defense by 4.8%, up to 30 stacks"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10611,
+              "name": "Storm Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10612,
+              "name": "Storm Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10613,
+              "name": "Storm Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Safir] characters or 2 [Storm] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "After taking damage, gain one stack of [Fortitude]"
+    },
+    {
+      "level": 2,
+      "description": "When [Fortitude] reaches 30 stacks, all allies instantly gain an ULT's shield and damage reduction effect And triggers once per battle"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "Defense increases by 45%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "All resistances increase by 15% And Storm resistance increases by an additional 15%"
+    }
+  ],
+  "remembranceId": "4003",
+  "lore": "Sahir has been studying targets and experimental subjects for many years, and is a survivor of the [Forbidden Territory]. During an investigation operation, the military rescued a mysterious girl from the border of the [Forbidden Territory]. You are her first good friend who uses telepathy to communicate. Currently a member of the special detachment of the God-Slayer Force, serving as a defense and reconnaissance officer for the force. Penny has special abilities. In addition to general psychic communication, she can also use telepathy to conduct clairvoyance reconnaissance, and she can also send out powerful telekinesis to control things. Usually Penny is gentle and well-behaved, very careful in her words and dare not be too conspicuous. As a blank slate, she is curious about the outside world. She likes to act with you and will ask you for advice and learning in the process. Penny is like a little cute elf behind you, and the male protagonist also takes care of Penny in a sister way. Because of your special cooperative relationship, the military appointed you as Penny's guardian and placed her in your team. I hope that she will cooperate perfectly with you and help the military deeply explore the secrets of the [Forbidden Zone]\n\n[...Uh...that...brother~is that so? Why does it feel like Penny has done something wrong again? 】",
+  "guide": "4003",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:16:00Z"
+}

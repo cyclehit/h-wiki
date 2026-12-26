@@ -1,0 +1,40 @@
+{
+  "id": "4034",
+  "name": "Pride or Tsundere?",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "RememFull_4034",
+  "baseStats": {
+    "hp": 6600,
+    "atk": 480,
+    "def": 690
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10521,
+      10522,
+      10523
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 422,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Increases HP by 16% and defense by 44%. When an ally is attacked by a normal attack, the damage taken is reduced by 30%.",
+    "2": "Increases HP by 20% and defense by 48%. When an ally is attacked by a normal attack, the damage taken is reduced by 30%.",
+    "3": "Increases HP by 24% and defense by 52%. When an ally is attacked by a normal attack, the damage taken is reduced by 30%.",
+    "4": "Increases HP by 28% and defense by 56%. When an ally is attacked by a normal attack, the damage taken is reduced by 30%.",
+    "5": "Increases HP by 32% and defense by 60%. When an ally is attacked by a normal attack, the damage taken is reduced by 30%."
+  },
+  "lore": "Aren't you going to sit next to me? No... just say you don't want to sit next to me! Humph! \nLucifer, unusually shy, seemed to only appear before you as the tyrant who ruled the City of Lost Paradise, a girl with a touch of possessiveness and a hint of jealousy. She sat quietly on the ground, arms crossed, deliberately leaving a small space beside her, her gaze darting around at the things around you, actually just observing your movements. She was waiting, waiting for you to cross that red line built of pride, to enter the softest, most vulnerable part of this lonely king's heart, the place where she most needed companionship.",
+  "releaseOrder": 22,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-03-09T12:00:00Z",
+  "createdAt": "2026-11-28T12:48:00Z"
+}

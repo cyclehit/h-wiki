@@ -1,0 +1,40 @@
+{
+  "id": "2006",
+  "name": "DISRUPTOR REMEM.",
+  "role": "Disruptor",
+  "rarity": "R",
+  "image": "RememFull_2006",
+  "baseStats": {
+    "hp": 4000,
+    "atk": 400,
+    "def": 400
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10561,
+      10562,
+      10563
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 226,
+    "experienceRarity": 2
+  },
+  "passive": {
+    "1": "When attacking enemies with debuffs, damage increases by 16%",
+    "2": "When attacking enemies with debuffs, damage increases by 20%",
+    "3": "When attacking enemies with debuffs, damage increases by 24%",
+    "4": "When attacking enemies with debuffs, damage increases by 28%",
+    "5": "When attacking enemies with debuffs, damage increases by 32%"
+  },
+  "lore": "No Story",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T11:51:00Z"
+}

@@ -1,0 +1,986 @@
+{
+  "id": "4012",
+  "name": "Gaia",
+  "element": "Holy",
+  "faction": "Otis",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "CharIcon_4012",
+  "baseStats": {
+    "min": {
+      "hp": 6300,
+      "atk": 580,
+      "def": 585,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 10546,
+      "atk": 580,
+      "def": 918,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "healingBonus": 18.0,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 3
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 59,
+          "name": "Healing Bonus",
+          "unit": "%",
+          "value": 4.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 59,
+          "name": "Healing Bonus",
+          "unit": "%",
+          "value": 6.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 59,
+          "name": "Healing Bonus",
+          "unit": "%",
+          "value": 8.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10471,
+      10472,
+      10473
+    ],
+    "talents": [
+      10651,
+      10652,
+      10653,
+      107301,
+      107401,
+      107402
+    ],
+    "training": [
+      10804,
+      10871,
+      10872,
+      10873
+    ],
+    "awakening": [
+      1104012
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 417
+  },
+  "talents": {
+    "basic": {
+      "name": "Factor Split",
+      "levels": {
+        "1": "Deals Holy damage to a designated enemy unit, with damage equal to 5.5% of its own maximum HP",
+        "2": "Deals Holy damage to a designated enemy unit, with damage equal to 6% of its own maximum HP",
+        "3": "Deals Holy damage to a designated enemy unit, with damage equal to 6.5% of its own maximum HP",
+        "4": "Deals Holy damage to a designated enemy unit, with damage equal to 7% of its own maximum HP",
+        "5": "Deals Holy damage to a designated enemy unit, with damage equal to 7.5% of its own maximum HP",
+        "6": "Deals Holy damage to a designated enemy unit, with damage equal to 8% of its own maximum HP",
+        "7": "Deals Holy damage to a designated enemy unit, with damage equal to 8.5% of its own maximum HP",
+        "8": "Deals Holy damage to a designated enemy unit, with damage equal to 9% of its own maximum HP",
+        "9": "Deals Holy damage to a designated enemy unit, with damage equal to 9.5% of its own maximum HP",
+        "10": "Deals Holy damage to a designated enemy unit, with damage equal to 10% of its own maximum HP",
+        "11": "Deals Holy damage to a designated enemy unit, with damage equal to 10.5% of its own maximum HP",
+        "12": "Deals Holy damage to a designated enemy unit, with damage equal to 11% of its own maximum HP",
+        "13": "Deals Holy damage to a designated enemy unit, with damage equal to 11.5% of its own maximum HP",
+        "14": "Deals Holy damage to a designated enemy unit, with damage equal to 12% of its own maximum HP"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Genetic Disintegration",
+      "levels": {
+        "1": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.3% maximum HP + 5.5% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "2": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.4% maximum HP + 6% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "3": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.4% maximum HP + 6.5% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "4": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.5% maximum HP + 7% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "5": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.5% maximum HP + 7.5% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "6": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.6% maximum HP + 8% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "7": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.6% maximum HP + 8.5% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "8": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.7% maximum HP + 9% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "9": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.7% maximum HP + 9.5% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "10": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.8% maximum HP + 10% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "11": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.8% maximum HP + 10.5% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "12": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.9% maximum HP + 11% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "13": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 0.9% maximum HP + 11.5% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units",
+        "14": "Launches a floating device to other allied units\n\nWhen the target takes damage, the floating device restores HP to all allied units every second for 5 seconds, equal to Gaia's 1% maximum HP + 12% HP\n\nWhen Gaia uses her ultimate skill, she can replenish floating devices to other allied units"
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Dominion Authority: Primordial Order",
+      "levels": {
+        "1": "Increases the maximum HP of all allied units by 27.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 5.5% of Gaia's maximum HP",
+        "2": "Increases the maximum HP of all allied units by 30%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 6% of Gaia's maximum HP",
+        "3": "Increases the maximum HP of all allied units by 32.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 6.5% of Gaia's maximum HP",
+        "4": "Increases the maximum HP of all allied units by 35%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 7% of Gaia's maximum HP",
+        "5": "Increases the maximum HP of all allied units by 37.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 7.5% of Gaia's maximum HP",
+        "6": "Increases the maximum HP of all allied units by 40%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 8% of Gaia's maximum HP",
+        "7": "Increases the maximum HP of all allied units by 42.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 8.5% of Gaia's maximum HP",
+        "8": "Increases the maximum HP of all allied units by 45%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 9% of Gaia's maximum HP",
+        "9": "Increases the maximum HP of all allied units by 47.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 9.5% of Gaia's maximum HP",
+        "10": "Increases the maximum HP of all allied units by 50%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 10% of Gaia's maximum HP",
+        "11": "Increases the maximum HP of all allied units by 52.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 10.5% of Gaia's maximum HP",
+        "12": "Increases the maximum HP of all allied units by 55%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 11% of Gaia's maximum HP",
+        "13": "Increases the maximum HP of all allied units by 57.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 11.5% of Gaia's maximum HP",
+        "14": "Increases the maximum HP of all allied units by 60%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle, lasting 20 seconds\n\nDuring the buff duration, Gaia can use [Emergency Healing]\n\n[Emergency Healing]: Heals the allied unit with the lowest current HP percentage once, restoring HP equal to 12% of Gaia's maximum HP"
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Primordial Return",
+      "levels": {
+        "1": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 27.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "2": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 30%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "3": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 32.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "4": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 35%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "5": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 37.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "6": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 40%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "7": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 42.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "8": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 45%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "9": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 47.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "10": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 50%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "11": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 52.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "12": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 55%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "13": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 57.5%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls",
+        "14": "After entering battle, the allied unit with the lowest defense gains [Mother's Love]\n\nWhile under [Mother's Love], the unit's maximum HP increases by 60%, with the increased maximum HP not exceeding 15% of Gaia's maximum HP upon entering battle\n\nWhen a unit with [Mother's Love] takes fatal damage, the [Life Extension] effect triggers, immediately restoring HP to 100% and gradually losing HP afterward, with the rate of HP loss increasing each second. The HP loss stops if the unit successfully kills a target during this period\n\nEach unit can trigger this effect once per battle, and [Mother's Love] disappears if Gaia falls"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Max HP increases by 10%\nAt battle start, every 5000 Max HP increases self Healing by 5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Characters with [Maternal Love] gain 45% increased Defense\n\n[Lifeline] effect's HP loss effect lasts up to 10 seconds"
+    },
+    {
+      "level": 2,
+      "description": "Upon entering battle, immediately cast Ultimate Skill with no cost\nUsing [Emergency Heal] also refreshes the duration of Ultimate Skill buff effects"
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Healing Amount increased by 37.5%"
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "Upon entering battle, the two allied characters with the lowest Defense also gain [Maternal Love]\n\nCharacters with [Maternal Love] gain an additional 50% Max HP"
+    }
+  ],
+  "remembranceId": "4012",
+  "lore": "One of the seven rulers of the Forbidden Territory, the Justice of the Otis [Federal] Court, the Speaker of the [Federal] Parliament of the Gods, the matron of the Otis family, known as [Mother of the Earth] and [Mother of the Gods]. She has slender white hair and a beautiful face full of maternal charm. She looks like a safe mother, an amiable and super mature woman. He often treats everyone with extreme kindness and a soft voice, and even has extraordinary love for an ant. The surging maternal love in Gaia's heart always wants to pour out the love in her heart to all living beings, as if it can tolerate all life. At the same time, Gaia has powerful regeneration and reproduction capabilities. As long as you are willing to rely on her, Gaia can protect you from losing a hair. But behind the smile, there is an extreme Virgin's persistence. As long as the creature does not obey her [love], the price will be included in the slime and feel 100% warmth, and it will become a part of her forever...\n\n[Uh-huh~ What's wrong with the baby? Looking at mom so fascinated~ are you thinking about tasting mom's plump and fragrant breasts? 】",
+  "guide": "4012",
+  "releaseOrder": 6,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-11-24T12:00:00Z",
+  "createdAt": "2026-11-28T12:32:00Z"
+}

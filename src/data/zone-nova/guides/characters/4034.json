@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 38668,
+    "hp": 38669,
     "atk": 1492,
-    "def": 4732,
+    "def": 4734,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 14.4,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1380,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.6739393939393938,
-      "atk": 1.45,
-      "def": 1.1188405797101448
+      "hpPercent": 67.4,
+      "atkPercent": 45.0,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 14.4,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -186,7 +210,7 @@
       ],
       "defPercent": 24
     },
-    "notes": "A0 reference before skills/Combo. Pride or Tsundere? L1 contributes unconditional HP +16% and DEF +44%; ally mitigation only triggers when hit by a Normal Attack. Exclude skill DEF stacks, shields, and Combo bonuses. Keep HP sufficient for the 30%-Max-HP shield cap. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Pride or Tsundere? L1 contributes unconditional HP +16% and DEF +44%; ally mitigation only triggers when hit by a Normal Attack. Exclude skill DEF stacks, shields, and Combo bonuses. Keep HP sufficient for the 30%-Max-HP shield cap. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
   "runeMainStats": {
     "slot0": [

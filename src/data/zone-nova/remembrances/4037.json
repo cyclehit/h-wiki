@@ -1,0 +1,40 @@
+{
+  "id": "4037",
+  "name": "Are the glasses the real thing?",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "RememFull_4037",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10571,
+      10572,
+      10573
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 427,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Increases critical hit rate by 18%. After each critical hit, increases self-healing by 30% for 3 seconds. After each heal, increases the attack power of all allied targets by 18% for 3 seconds.",
+    "2": "Increases critical hit rate by 22%. After each critical hit, self-healing increases by 35%, lasting 3 seconds. After each heal, all allied targets' attack power increases by 21%, lasting 3 seconds.",
+    "3": "Increases critical hit rate by 26%. After each critical hit, self-healing increases by 40%, lasting 3 seconds. After each heal, all allied targets' attack power increases by 24%, lasting 3 seconds.",
+    "4": "Increases critical hit rate by 30%. After each critical hit, self-healing increases by 45%, lasting 3 seconds. After each heal, all allied targets' attack power increases by 27%, lasting 3 seconds.",
+    "5": "Increases critical hit rate by 34%. After each critical hit, increases self-healing by 50% for 3 seconds. After each heal, increases the attack power of all allied targets by 30% for 3 seconds."
+  },
+  "lore": "For Lavinia, coping with major crises or venturing into perilous situations was never a challenge. With a few simple gestures, she easily resolved any challenge. However, losing her glasses was a completely different calamity. Being severely nearsighted, losing them was like instant blindness, making it difficult not only to find them but also to carry out daily tasks. Repeated setbacks and setbacks eroded her former composure and pride, transforming her into a completely different person. Because of this, those around her often joked, Those glasses are the real Lavinia. For her, glasses were more than just a visual aid; they were a symbol of professional excellence. Once she put them on, she was completely absorbed in her work. Despite repeated pleas from family and friends to overcome this single weakness with modern technology, Lavinia persisted in wearing her old glasses, continuing to challenge every task in her own unique way.",
+  "releaseOrder": 11,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-12-29T12:00:00Z",
+  "createdAt": "2026-11-28T12:37:00Z"
+}

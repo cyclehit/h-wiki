@@ -1,0 +1,40 @@
+{
+  "id": "4036",
+  "name": "Nutrition Studies",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "RememFull_4036",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10561,
+      10562,
+      10563
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 426,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Increases HP by 24% and increases the attack power of the entire team by 12%. After the wearer uses the skill, they inflict the Drain debuff on all enemies. Drain reduces their energy regeneration efficiency by 6% and increases the energy regeneration efficiency of all allies by 6% for 4 seconds.",
+    "2": "Increases HP by 28% and increases the attack power of the entire team by 14%. After the wearer uses the skill, they inflict the Drain debuff on all enemies. Drain reduces their energy regeneration efficiency by 7% and increases the energy regeneration efficiency of all allies by 7% for 4 seconds.",
+    "3": "Increases HP by 32% and increases the attack power of the entire team by 16%. After the wearer uses the skill, they inflict the Drain debuff on all enemies. Drain reduces their energy regeneration efficiency by 8% and increases the energy regeneration efficiency of all allies by 8% for 4 seconds.",
+    "4": "Increases HP by 36% and increases the attack power of the entire team by 18%. After the wearer uses the skill, they inflict the Drain debuff on all enemies. Drain reduces their energy regeneration efficiency by 9% and increases the energy regeneration efficiency of all allies by 9% for 4 seconds.",
+    "5": "Increases HP by 40% and increases the attack power of the entire team by 20%. After the wearer uses the skill, they inflict the Drain debuff on all enemies. Drain reduces their energy regeneration efficiency by 10% and increases the energy regeneration efficiency of all allies by 10% for 4 seconds."
+  },
+  "lore": "...Since you're so eager to be turned into fertilizer, then come closer, and I'll grant your wish. \nBeelzebub, her back to you, intently tested her experimental results in the laboratory filled with the eerie glow of emerald light. In the laboratory's light and shadow, the flawless curves of her alabaster back were on full display, presenting a strange beauty intertwined with holiness and cruelty. \nShe noticed your gaze, turned her head, and looked back at you with her cold, world-weary eyes, declaring that she would transform you, this high-quality material, into the nutrients at the very bottom of the plant. However, even though her tone was filled with contempt for an ant, she still considered you her most important research subject and wouldn't easily let you go.",
+  "releaseOrder": 24,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-03-23T12:00:00Z",
+  "createdAt": "2026-11-28T12:50:00Z"
+}

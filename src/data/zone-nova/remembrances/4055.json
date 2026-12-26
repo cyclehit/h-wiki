@@ -1,0 +1,40 @@
+{
+  "id": "4055",
+  "name": "Unholy Alliance",
+  "role": "Supporter",
+  "rarity": "SR",
+  "image": "RememFull_4055",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10551,
+      10552,
+      10553
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 425,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Increases the attack power, defense, and HP of all allies by 16%. Each time the wearer uses a skill, the maximum HP of all allies increases by 4%, and the cooldown time of all skills decreases by 1%, up to a maximum of 5 stacks.",
+    "2": "Increases the attack power, defense, and HP of all allies by 20%. Each time the wearer uses a skill, the maximum HP of all allies increases by 6%, and the cooldown time of all skills decreases by 2%, stacking up to 5 times.",
+    "3": "Our entire party's attack power, defense power, and HP are increased by 24%. Each time the wearer uses a skill, our entire party's maximum HP increases by 8% and all skill cooldowns decrease by 3%, stacking up to 5 times.",
+    "4": "Our entire party's attack power, defense power, and HP are increased by 28%. Each time the wearer uses a skill, our entire party's maximum HP is increased by 10%, and all skill cooldowns are reduced by 4%, up to a maximum of 5 stacks.",
+    "5": "Our entire party's attack power, defense power, and HP are increased by 32%. Each time the wearer uses a skill, our entire party's maximum HP increases by 14% and all skill cooldowns decrease by 5%, stacking up to 5 times."
+  },
+  "lore": "Inside the spacious church, stained glass windows filtered a dappled, profound light. A faint incense scent and a solemn atmosphere filled the air, causing everyone to instinctively soften their footsteps. As you walked through the aisle between the pews, expecting to see a figure praying devoutly, you instead met a gaze that made your heart skip a beat in the shadows by the altar. Bors stood before the icon, her figure outlined in the dim light. However, her face lacked any of the piety or solemnity expected of this place. Upon seeing you, instead of softening her expression, a dangerous glint flashed in her eyes, and a wicked smile, full of pleasure and mischief, curled at the corners of her lips. She didn't speak, but slowly placed a slender finger lightly to her lips, gesturing for silence. Shh— she whispered, her eyes, seemingly piercingly insightful, fixed on you with an irresistible allure. She leaned slightly forward, her eyes carrying a dangerous invitation to drag others into the water, as if silently declaring that in this sacred place, some secrets that absolutely cannot be known to outsiders were about to unfold.",
+  "releaseOrder": 35,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-06-08T12:00:00Z",
+  "createdAt": "2026-11-28T13:01:00Z"
+}

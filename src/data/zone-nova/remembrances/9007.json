@@ -1,0 +1,40 @@
+{
+  "id": "9007",
+  "name": "Ultimate Temptation of Deception",
+  "role": "Disruptor",
+  "rarity": "R",
+  "image": "RememFull_9007",
+  "baseStats": {
+    "hp": 5000,
+    "atk": 500,
+    "def": 500
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10561,
+      10562,
+      10563
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 426,
+    "experienceRarity": 3
+  },
+  "passive": {
+    "1": "Attack increases by 12%, when attacking enemies with debuffs, damage increases by 12%",
+    "2": "Attack increases by 14%, when attacking enemies with debuffs, damage increases by 14%",
+    "3": "Attack increases by 16%, when attacking enemies with debuffs, damage increases by 16%",
+    "4": "Attack increases by 18%, when attacking enemies with debuffs, damage increases by 18%",
+    "5": "Attack increases by 20%, when attacking enemies with debuffs, damage increases by 20%"
+  },
+  "lore": "Since her last failed prank during a house move, Loki has held a grudge, plotting a grand trap to get back at you. For you, she dons provocative black lace lingerie, spritzing her room with perfumes and incense until it's shrouded in fragrant mist. Dim lights create an alluring snare. Reclining on a plush sofa, legs subtly crossed, a sly smile plays on her lips as she awaits her “prey.”",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T11:59:00Z"
+}

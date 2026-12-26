@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 35500,
+    "hp": 35501,
     "atk": 1492,
-    "def": 5086,
+    "def": 5087,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 10.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1380,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.593939393939394,
-      "atk": 1.45,
-      "def": 1.4550724637681158
+      "hpPercent": 59.4,
+      "atkPercent": 45.0,
+      "defPercent": 45.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -176,15 +200,16 @@
     ],
     "runeSetBonuses": {
       "sources": [
-        "Anemos 2pc: Storm damage +10% (not a base stat)",
+        "Anemos 2pc: Storm damage +10%",
         "Poki 2pc: DEF +12%"
       ],
       "conditionalEffectsExcluded": [
         "Anemos 4pc Storm damage and target DEF reduction require Storm skill damage."
       ],
-      "defPercent": 12
+      "defPercent": 12,
+      "stormDamage": 10.0
     },
-    "notes": "A0 reference before skills/Combo. Wrong time of appearance L1 contributes unconditional DEF +48%; HP-triggered healing, damage reduction, and damage bonus are conditional. Exclude Passive DEF-to-HP conversion and shield-state bonuses. DEF also advances the 3,000-DEF Combo threshold. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. The reference uses 4 Anemos and 2 Poki; Poki's 4-piece shield effect is not equipped."
+    "notes": "A0 reference before skills/Combo. Wrong time of appearance L1 contributes unconditional DEF +48%; HP-triggered healing, damage reduction, and damage bonus are conditional. Exclude Passive DEF-to-HP conversion and shield-state bonuses. DEF also advances the 3,000-DEF Combo threshold. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. The reference uses 4 Anemos and 2 Poki; Poki's 4-piece shield effect is not equipped."
   },
   "runeMainStats": {
     "slot0": [

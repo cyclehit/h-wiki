@@ -1,0 +1,40 @@
+{
+  "id": "4028",
+  "name": "Beautiful Moon",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "RememFull_4028",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10571,
+      10572,
+      10573
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 427,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Healing increased by 15%. When healing a target with 'Damage Over Time' status, healing is increased by an additional 5%. If target HP is below 50%, grant continuous healing effect, restoring 5% of caster's ATK as HP per second for 3 seconds, max 1 stack.",
+    "2": "Healing increased by 20%. When healing a target with 'Damage Over Time' status, healing is increased by an additional 10%. If target HP is below 50%, grant continuous healing effect, restoring 6% of caster's ATK as HP per second for 3 seconds, max 1 stack.",
+    "3": "Healing increased by 25%. When healing a target with 'Damage Over Time' status, healing is increased by an additional 15%. If target HP is below 50%, grant continuous healing effect, restoring 7% of caster's ATK as HP per second for 3 seconds, max 1 stack.",
+    "4": "Healing increased by 30%. When healing a target with 'Damage Over Time' status, healing is increased by an additional 20%. If target HP is below 50%, grant continuous healing effect, restoring 8% of caster's ATK as HP per second for 3 seconds, max 1 stack.",
+    "5": "Healing increased by 35%. When healing a target with 'Damage Over Time' status, healing is increased by an additional 25%. If target HP is below 50%, grant continuous healing effect, restoring 9% of caster's ATK as HP per second for 3 seconds, max 1 stack."
+  },
+  "lore": "The lingering afterglow of their lovemaking hadn't yet faded; the air still held a sweet, cloying fragrance and an air of ambiguity. She, who held the power of life and death over the entire red-light district, lazily draped her outer robe over herself, and opened the paper door.\nDon't you think the moonlight is beautiful tonight? she asked softly, her voice husky and magnetic, her back to you. Yet, your gaze was already fixed on her. Moonlight poured down like quicksilver, perfectly outlining her full, rounded curves, especially her fair, smooth back, shimmering with a jade-like luster.\nWhen she turned her face, her eyes, shimmering with light, held a world-weary vicissitude and a detached acceptance of life's harsh realities. She was a beautiful yet deadly spider, weaving a web of sweetness and venom with gentleness, and you were already the willingly bound prey, unable to move.\nWhen you compliment her, saying she's more enchanting than the moonlight, a shy smile plays on her lips, instantly captivating you.",
+  "releaseOrder": 18,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-02-16T12:00:00Z",
+  "createdAt": "2026-11-28T12:44:00Z"
+}

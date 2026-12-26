@@ -34,10 +34,17 @@
   "recommendedStats": {
     "hp": 31152,
     "atk": 3948,
-    "def": 2098,
+    "def": 2099,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.53,
-      "atk": 1.2233333333333334,
-      "def": 1.665
+      "hpPercent": 53.0,
+      "atkPercent": 22.4,
+      "defPercent": 66.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -174,7 +198,7 @@
         "twoPieceEffect": "Attack increases by 8%"
       }
     ],
-    "notes": "A0 reference with Spooky Soup level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Spooky Soup's unconditional 24% HP is included; its debuffed-target team buff and shield are conditional. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 3,948 pre-battle ATK versus 3,348 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Mila's stats. The reference reaches all three 1,300-ATK combo increments. Slot 4 HP Rate gives more shield strength but would miss the 3,900 threshold with the previous substats.",
+    "notes": "A0 reference with Spooky Soup level 1, 4 Harmonia and 2 Epsilon. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Two distinct +2 substats per rune are an optimistic example. Spooky Soup's unconditional 24% HP is included; its debuffed-target team buff and shield are conditional. In addition to its 8% two-piece bonus, Harmonia's equipped four-piece bonus adds 50% ATK exactly once: 3,948 pre-battle ATK versus 3,348 without the latter. The 50% decays by 5% every 5 seconds in combat; the transfer to another ally is not added to Mila's stats. The reference reaches all three 1,300-ATK combo increments. Slot 4 HP Rate gives more shield strength but would miss the 3,900 threshold with the previous substats.",
     "runeSetBonuses": {
       "atkPercent": 66
     }

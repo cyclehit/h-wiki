@@ -1,0 +1,986 @@
+{
+  "id": "4038",
+  "name": "Lily",
+  "element": "Frost",
+  "faction": "Safir",
+  "role": "Tank",
+  "rarity": "SR",
+  "image": "CharIcon_4038",
+  "baseStats": {
+    "min": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 10520,
+      "atk": 480,
+      "def": 1315,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        },
+        {
+          "id": 107404,
+          "name": "Queen's Amethyst",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10411,
+      10412,
+      10413
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107306,
+      107401,
+      107404
+    ],
+    "training": [
+      10804,
+      10811,
+      10812,
+      10813
+    ],
+    "awakening": [
+      1104038
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 411
+  },
+  "talents": {
+    "basic": {
+      "name": "Frost Armor Thorns",
+      "levels": {
+        "1": "Deals frost damage equal to its own defense 55% to the designated enemy unit.",
+        "2": "Deals frost damage equal to its own defense 60% to the designated enemy unit.",
+        "3": "Deals frost damage equal to its own defense 65% to the designated enemy unit.",
+        "4": "Deals frost damage equal to its own defense 70% to the designated enemy unit.",
+        "5": "Deals frost damage equal to its own defense 75% to the designated enemy unit.",
+        "6": "Deals frost damage equal to its own defense 80% to the designated enemy unit.",
+        "7": "Deals frost damage equal to its own defense 85% to the designated enemy unit.",
+        "8": "Deals frost damage equal to its own defense 90% to the designated enemy unit.",
+        "9": "Deals frost damage equal to its own defense 95% to the designated enemy unit.",
+        "10": "Deals frost damage equal to its own defense 100% to the designated enemy unit.",
+        "11": "Deals frost damage equal to its own defense 105% to the designated enemy unit.",
+        "12": "Deals frost damage equal to its own defense 110% to the designated enemy unit.",
+        "13": "Deals frost damage equal to its own defense 115% to the designated enemy unit.",
+        "14": "Deals frost damage equal to its own defense 120% to the designated enemy unit."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Flowing Frost Defense",
+      "levels": {
+        "1": "Grants you a 32% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "2": "Grants you a 34% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "3": "Grants you a 36% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "4": "Grants you a 38% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "5": "Grants you a 40% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "6": "Grants you a 42% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "7": "Grants you a 44% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "8": "Grants you a 46% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "9": "Grants you a 48% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "10": "Grants you a 50% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "11": "Grants you a 52% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "12": "Grants you a 54% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "13": "Grants you a 56% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks.",
+        "14": "Grants you a 58% chance to neutralize damage, lasting 5 seconds.\n\n[Neutralize]: Has a chance to reduce the damage by 30%. Critical damage ignores dispel checks."
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Breaking the Formation: Final Scene",
+      "levels": {
+        "1": "Deals frost damage equal to 110% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 11% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 11% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 220% of your own defense to the designated enemy unit, and reduces your damage taken by 11% for 10 seconds.",
+        "2": "Deals frost damage equal to 120% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 12% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 12% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 240% of your own defense to the designated enemy unit, and reduces your damage taken by 12% for 10 seconds.",
+        "3": "Deals frost damage equal to 130% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 13% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 13% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 260% of your own defense to the designated enemy unit, and reduces your damage taken by 13% for 10 seconds.",
+        "4": "Deals frost damage equal to 140% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 14% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 14% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 280% of your own defense to the designated enemy unit, and reduces your damage taken by 14% for 10 seconds.",
+        "5": "Deals frost damage equal to 150% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 15% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 15% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 300% of your own defense to the designated enemy unit, and reduces your damage taken by 15% for 10 seconds.",
+        "6": "Deals frost damage equal to 160% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 16% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 16% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 320% of your own defense to the designated enemy unit, and reduces your damage taken by 16% for 10 seconds.",
+        "7": "Deals frost damage equal to 170% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 17% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 17% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 340% of your own defense to the designated enemy unit, and reduces your damage taken by 17% for 10 seconds.",
+        "8": "Deals frost damage equal to 180% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 18% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 18% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 360% of your own defense to the designated enemy unit, and reduces your damage taken by 18% for 10 seconds.",
+        "9": "Deals frost damage equal to 190% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 19% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 19% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 380% of your own defense to the designated enemy unit, and reduces your damage taken by 19% for 10 seconds.",
+        "10": "Deals frost damage equal to 200% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 20% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 20% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 400% of your own defense to the designated enemy unit, and reduces your damage taken by 20% for 10 seconds.",
+        "11": "Deals frost damage equal to 210% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 21% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 21% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 420% of your own defense to the designated enemy unit, and reduces your damage taken by 21% for 10 seconds.",
+        "12": "Deals frost damage equal to 220% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 22% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 22% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 440% of your own defense to the designated enemy unit, and reduces your damage taken by 22% for 10 seconds.",
+        "13": "Deals frost damage equal to 230% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 23% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 23% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 460% of your own defense to the designated enemy unit, and reduces your damage taken by 23% for 10 seconds.",
+        "14": "Deals frost damage equal to 240% of your own defense to the designated enemy unit, increases your [Resolve] by 1, and reduces your damage taken by 24% for 10 seconds.\n\n[Enhanced Ultimate Skill]: Clears all [Resolve], gains a shield equal to 24% of your maximum health, and increases your chance of neutralizing damage to 100% within 10 seconds. Removes all damage over time effects, deals frost damage equal to 480% of your own defense to the designated enemy unit, and reduces your damage taken by 24% for 10 seconds."
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Hundred Battles Ice Bones",
+      "levels": {
+        "1": "After successfully [Neutralize], increase your defense by 27.5% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 11% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "2": "After successfully [Neutralize], increase your defense by 30% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 12% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "3": "After successfully [Neutralize], increase your defense by 32.5% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 13% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "4": "After successfully [Neutralize], increase your defense by 35% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 14% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "5": "After successfully [Neutralize], increase your defense by 37.5% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 15% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "6": "After successfully [Neutralize], increase your defense by 40% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 16% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "7": "After successfully [Neutralize], increase your defense by 42.5% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 17% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "8": "After successfully [Neutralize], increase your defense by 45% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 18% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "9": "After successfully [Neutralize], increase your defense by 47.5% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 19% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "10": "After successfully [Neutralize], increase your defense by 50% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 20% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "11": "After successfully [Neutralize], increase your defense by 52.5% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 21% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "12": "After successfully [Neutralize], increase your defense by 55% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 22% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "13": "After successfully [Neutralize], increase your defense by 57.5% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 23% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health.",
+        "14": "After successfully [Neutralize], increase your defense by 60% within 5 seconds. Repeated activation can extend the duration.\n\nAfter successfully [Neutralize], increase [Resolve] by 1, gaining a maximum of 1 [Resolve] per second.\nWhen [Resolve] reaches 10 levels, you can cast [Enhanced Ultimate Skill].\n\nGain a shield upon entering combat or when your health drops to 70%/40%/10% or below. Each shield can be triggered once, with a shield value equal to 24% of your maximum health. The Neutralization chance increases to 100% within 10 seconds, removing all damage-over-time effects.\n\nEach time you gain a shield, you immediately recover 10% of your maximum health."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107404,
+              "name": "Queen's Amethyst",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "After successfully [Neutralize], you gain an additional 30% of your own defense for 5 seconds. Activating a normal Ultimate Skill grants you an additional layer of [Fighting Will]. Activating an enhanced Ultimate Skill grants you 2 layers of [Fighting Will]."
+    },
+    {
+      "level": 2,
+      "description": "After entering battle, all allied units gain 20 layers of Frost Armor. Each time they take damage, they can remove a layer of Frost Armor, reducing the damage by 50%. Frost Armor expires after 20 seconds."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Defense increased by 45%"
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "Increases all resistances by 15%, and frost resistance by an additional 15%."
+    }
+  ],
+  "remembranceId": "4038",
+  "lore": "One day, Lily and her brother (the protagonist) used a high-tech communication system to talk, communicating purely in text. Lily: You owe me ten tons of food. When are you going to pay it back? Do you want to die? Do you know who I am? Don't make Lily angry!!! Brother: Lily, I've actually liked you for a long time. Are you willing to... Lily: What are you talking about? Lily: You think you don't have to pay me back just because you confess your feelings? Lily: I think you're tired of living! (One hour later) Lily: No reply? Lily: Take care of yourself first and do your mission. Be careful! (Two hours later) Lily: No... What do you like about me? Lily: Don't worry. Lily: We can start as friends. What do you think? (Three hours later) Lily: Where have you been? Lily: Why aren't you replying? Lily: If you ignore me, I'll ignore you too!!! (Angry)",
+  "guide": "4038",
+  "releaseOrder": 13,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-01-12T12:00:00Z",
+  "createdAt": "2026-11-28T12:39:00Z"
+}

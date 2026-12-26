@@ -1,0 +1,75 @@
+[
+  {
+    "key": "MOD_HP_RATE",
+    "name": "HP Rate",
+    "id": 6,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_ATK_RATE",
+    "name": "ATK Rate",
+    "id": 8,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_DEF_RATE",
+    "name": "DEF Rate",
+    "id": 9,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_CRITICAL_CHANCE_ADD",
+    "name": "Crit Rate",
+    "id": 14,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_CRITICAL_DAMAGE_ADD",
+    "name": "Crit Damage",
+    "id": 15,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_DEF_PENERATE_RATE",
+    "name": "Penetration Rate",
+    "id": 20,
+    "unit": "%",
+    "description": "Percentage of enemy defense ignored by this character"
+  },
+  {
+    "key": "MOD_WIND_DAMAGE_GAIN",
+    "name": "Storm Damage",
+    "id": 22,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_FIRE_DAMAGE_GAIN",
+    "name": "Blaze Damage",
+    "id": 23,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_ICE_DAMAGE_GAIN",
+    "name": "Frost Damage",
+    "id": 24,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_LIGHT_DAMAGE_GAIN",
+    "name": "Holy Damage",
+    "id": 25,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_DARK_DAMAGE_GAIN",
+    "name": "Chaos Damage",
+    "id": 26,
+    "unit": "%"
+  },
+  {
+    "key": "MOD_HP_HEAL_GAIN",
+    "name": "Healing Bonus",
+    "id": 59,
+    "unit": "%"
+  }
+]

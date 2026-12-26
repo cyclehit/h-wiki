@@ -1,0 +1,40 @@
+{
+  "id": "3012",
+  "name": "Perverted Little Nurse",
+  "role": "Attacker",
+  "rarity": "R",
+  "image": "RememFull_3012",
+  "baseStats": {
+    "hp": 4200,
+    "atk": 650,
+    "def": 395
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10531,
+      10532,
+      10533
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 323,
+    "experienceRarity": 3
+  },
+  "passive": {
+    "1": "After dealing Pursue Damage, Critical Rate increases by 18% for 10 seconds",
+    "2": "After dealing Pursue Damage, Critical Rate increases by 22.5% for 10 seconds",
+    "3": "After dealing Pursue Damage, Critical Rate increases by 27% for 10 seconds",
+    "4": "After dealing Pursue Damage, Critical Rate increases by 31.5% for 10 seconds",
+    "5": "After dealing Pursue Damage, Critical Rate increases by 36% for 10 seconds"
+  },
+  "lore": "As the master of Envy's Paradise, Leviathan's favorite attraction is undoubtedly the haunted house. The playful demon dresses as a perverse nurse, prowling the hospital zone. Spotting lovey-dovey couples clinging together, she's determined to “break the lovebirds apart.” Leviathan pounces on the men, unleashing a barrage of twisted banter and wielding various props to teach them a lesson, letting them feel the wrath of the Jealous Demon King.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:11:00Z"
+}

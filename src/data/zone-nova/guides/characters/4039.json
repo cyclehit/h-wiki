@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 21552,
-    "atk": 3164,
-    "def": 1558,
+    "atk": 3165,
+    "def": 1559,
     "energyRecovery": 0.25,
-    "critRate": 48,
-    "critDamage": 148.4
+    "critRate": 48.0,
+    "critDamage": 148.4,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 32.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -45,13 +52,30 @@
       "atk": 1200,
       "def": 1200,
       "energyRecovery": 0.25,
-      "critRate": 6,
-      "critDamage": 50
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.45,
-      "atk": 1.6733333333333333,
-      "def": 1.215
+      "hpPercent": 45.0,
+      "atkPercent": 67.4,
+      "defPercent": 21.6,
+      "energyRecovery": 0.0,
+      "critRate": 6.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -185,7 +209,7 @@
       "critRate": 6,
       "atkPercent": 8
     },
-    "notes": "A0 reference before skills/Combo. Halloween candy L1 adds unconditional Crit Damage +36%; its all-damage/healing bonuses require HP above 30% and are excluded. Beth 2pc adds Crit Rate +6%; Beth 4pc's Crit Damage +24% requires HP above 80% and is excluded from this unconditional reference. With reliable healer sustain, Beth 4pc + Epsilon 2pc is a strong personal-damage build; without it, Epsilon 4pc + Kryos 2pc offers more consistent damage/team utility. The substat example keeps ATK above the 3,000 Combo threshold and adds Crit Rate; reassess it against the Ultimate's +50% Crit Rate in combat. Do not include Ultimate or Combo effects in the stat reference. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Halloween candy L1 adds unconditional Crit Damage +36%; its all-damage/healing bonuses require HP above 30% and are excluded. Beth 2pc adds Crit Rate +6%; Beth 4pc's Crit Damage +24% requires HP above 80% and is excluded from this unconditional reference. With reliable healer sustain, Beth 4pc + Epsilon 2pc is a strong personal-damage build; without it, Epsilon 4pc + Kryos 2pc offers more consistent damage/team utility. The substat example keeps ATK above the 3,000 Combo threshold and adds Crit Rate; reassess it against the Ultimate's +50% Crit Rate in combat. Do not include Ultimate or Combo effects in the stat reference. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
   "runeMainStats": {
     "slot0": [

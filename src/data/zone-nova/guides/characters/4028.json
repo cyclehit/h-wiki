@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 31920,
-    "atk": 3433,
-    "def": 2076,
+    "atk": 3434,
+    "def": 2078,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 30.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.53,
-      "atk": 1.6733333333333333,
-      "def": 1.215
+      "hpPercent": 53.0,
+      "atkPercent": 67.4,
+      "defPercent": 21.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -163,11 +187,11 @@
       "remembranceId": "4007"
     },
     "runeSetBonuses": {
-      "note": "Healing Bonus is not included in baseStats; choose this setup for its listed stat, team or defensive effects.",
+      "note": "Permanent Healing Bonus from equipped gear and the talent tree is included.",
       "atkPercent": 8,
       "hpPercent": 8
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Zane [HP]. ATK supports Jorogumo's Ultimate healing and combo; HP/DEF support survival. Healing Bonus is situational, not the default.",
+    "notes": "A0 reference. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Epsilon [Attack] + 2-piece Zane [HP]. ATK supports Jorogumo's Ultimate healing and combo; HP/DEF support survival. Healing Bonus is situational, not the default.",
     "runeSetsUsed": [
       {
         "set": "Epsilon [Attack]",

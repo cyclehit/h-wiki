@@ -34,10 +34,17 @@
   "recommendedStats": {
     "hp": 48494,
     "atk": 1060,
-    "def": 3756,
+    "def": 3757,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 10.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1380,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.6739393939393938,
-      "atk": 1,
-      "def": 1.6652173913043478
+      "hpPercent": 67.4,
+      "atkPercent": 0.0,
+      "defPercent": 66.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 10.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -185,7 +209,7 @@
       "hpPercent": 8,
       "defPercent": 12
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. HP is primary because her damage and permanent growth scale with max HP; DEF remains a survival secondary. The combo's healing-received increments cap at 25,000 HP before additional bonuses. Opening High Tide adds 105% max HP for 8 seconds and is excluded from permanent stats; do not assume its timing relative to the combo check."
+    "notes": "A0 reference. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. HP is primary because her damage and permanent growth scale with max HP; DEF remains a survival secondary. The combo's healing-received increments cap at 25,000 HP before additional bonuses. Opening High Tide adds 105% max HP for 8 seconds and is excluded from permanent stats; do not assume its timing relative to the combo check."
   },
   "runeMainStats": {
     "slot0": [

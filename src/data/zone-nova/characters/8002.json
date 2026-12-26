@@ -1,0 +1,986 @@
+{
+  "id": "8002",
+  "name": "Mila",
+  "element": "Chaos",
+  "faction": "Safir",
+  "role": "Supporter",
+  "rarity": "SR",
+  "image": "CharIcon_8002",
+  "baseStats": {
+    "min": {
+      "hp": 6000,
+      "atk": 600,
+      "def": 600,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9180,
+      "atk": 734,
+      "def": 999,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10451,
+      10452,
+      10453
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107303,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10851,
+      10852,
+      10853
+    ],
+    "awakening": [
+      1108002
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 415
+  },
+  "talents": {
+    "basic": {
+      "name": "Pumpkin knocks on the door",
+      "levels": {
+        "1": "Deals Chaos damage equal to 55% ATK to the nearest enemy.",
+        "2": "Deals Chaos damage equal to 60% ATK to the nearest enemy.",
+        "3": "Deals Chaos damage equal to 65% ATK to the nearest enemy.",
+        "4": "Deals Chaos damage equal to 70% ATK to the nearest enemy.",
+        "5": "Deals Chaos damage equal to 75% ATK to the nearest enemy.",
+        "6": "Deals Chaos damage equal to 80% ATK to the nearest enemy.",
+        "7": "Deals Chaos damage equal to 85% ATK to the nearest enemy.",
+        "8": "Deals Chaos damage equal to 90% ATK to the nearest enemy.",
+        "9": "Deals Chaos damage equal to 95% ATK to the nearest enemy.",
+        "10": "Deals Chaos damage equal to 100% ATK to the nearest enemy.",
+        "11": "Deals Chaos damage equal to 105% ATK to the nearest enemy.",
+        "12": "Deals Chaos damage equal to 110% ATK to the nearest enemy.",
+        "13": "Deals Chaos damage equal to 115% ATK to the nearest enemy.",
+        "14": "Deals Chaos damage equal to 120% ATK to the nearest enemy."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "I'm asking you for candy tonight!",
+      "levels": {
+        "1": "Deals 250% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 12%, damage taken increased by 10%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "2": "Deals 266.7% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 12.9%, damage taken increased by 10.9%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "3": "Deals 283.3% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 13.8%, damage taken increased by 11.8%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "4": "Deals 300% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 14.7%, damage taken increased by 12.7%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "5": "Deals 316.7% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 15.6%, damage taken increased by 13.6%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "6": "Deals 333.3% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 16.4%, damage taken increased by 14.4%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "7": "Deals 350% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 17.3%, damage taken increased by 15.3%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "8": "Deals 366.7% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 18.2%, damage taken increased by 16.2%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "9": "Deals 383.3% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 19.1%, damage taken increased by 17.1%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "10": "Deals 400% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 20%, damage taken increased by 18%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "11": "Deals 416.7% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 20.9%, damage taken increased by 18.9%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "12": "Deals 433.3% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 21.8%, damage taken increased by 19.8%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "13": "Deals 450% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 22.7%, damage taken increased by 20.7%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration.",
+        "14": "Deals 466.7% attack power Chaos damage to the enemy with the highest attack power, and inflicts the [Candy Master] debuff for 10 seconds: Defense reduced by 23.6%, damage taken increased by 21.6%.\nAt the start of battle, automatically inflicts the [Candy Master] debuff on the enemy with the highest attack power for 8 seconds. The debuff cannot be stacked; repeated use refreshes the duration."
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "A hundred ghosts travel together, begging for candy from house to house!",
+      "levels": {
+        "1": "Deals 300% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 35%, all resistance penetration increased by 8%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "2": "Deals 322.2% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 38.3%, all resistance penetration increased by 8.8%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "3": "Deals 344.4% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 41.7%, all resistance penetration increased by 9.6%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "4": "Deals 366.7% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 45%, all resistance penetration increased by 10.3%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "5": "Deals 388.9% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 48.3%, all resistance penetration increased by 11.1%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "6": "Deals 411.1% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 51.7%, all resistance penetration increased by 11.9%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "7": "Deals 433.3% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 55%, all resistance penetration increased by 12.7%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "8": "Deals 455.6% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 58.3%, all resistance penetration increased by 13.4%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "9": "Deals 477.8% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 61.7%, all resistance penetration increased by 14.2%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "10": "Deals 500% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 65%, all resistance penetration increased by 15%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "11": "Deals 522.2% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 68.3%, all resistance penetration increased by 15.8%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "12": "Deals 544.4% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 71.7%, all resistance penetration increased by 16.6%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "13": "Deals 566.7% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 75%, all resistance penetration increased by 17.3%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration.",
+        "14": "Deals 588.9% attack power Chaos damage to all enemies, inflicting the [Candy Master] buff for 8 seconds.\nImmediately gains 4 stacks of [Candy Bag]. The entire team gains [Halloween Night] for 6 seconds: Ultimate skill damage increased by 78.3%, all resistance penetration increased by 18.1%. Buffs of the same name cannot be stacked; repeated acquisition refreshes the duration."
+      },
+      "energyCost": 3.0,
+      "cooldown": 3.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "The candy bag is full!",
+      "levels": {
+        "1": "When an ally attacks an enemy with [Candy Master], the attacker heals for 2% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +4% and mana recovery speed +2%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +40%, Ultimate damage +20% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 6% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "2": "When an ally attacks an enemy with [Candy Master], the attacker heals for 2.2% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +4.3% and mana recovery speed +2.2%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +43.3%, Ultimate damage +21.7% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 6.4% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "3": "When an ally attacks an enemy with [Candy Master], the attacker heals for 2.4% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +4.7% and mana recovery speed +2.4%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +46.7%, Ultimate damage +23.3% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 6.9% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "4": "When an ally attacks an enemy with [Candy Master], the attacker heals for 2.7% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +5% and mana recovery speed +2.7%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +50%, Ultimate damage +25% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 7.3% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "5": "When an ally attacks an enemy with [Candy Master], the attacker heals for 2.9% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +5.3% and mana recovery speed +2.9%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +53.3%, Ultimate damage +26.7% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 7.8% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "6": "When an ally attacks an enemy with [Candy Master], the attacker heals for 3.1% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +5.7% and mana recovery speed +3.1%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +56.7%, Ultimate damage +28.3% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 8.2% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "7": "When an ally attacks an enemy with [Candy Master], the attacker heals for 3.3% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +6% and mana recovery speed +3.3%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +60%, Ultimate damage +30% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 8.7% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "8": "When an ally attacks an enemy with [Candy Master], the attacker heals for 3.6% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +6.3% and mana recovery speed +3.6%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +63.3%, Ultimate damage +31.7% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 9.1% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "9": "When an ally attacks an enemy with [Candy Master], the attacker heals for 3.8% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +6.7% and mana recovery speed +3.8%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +66.7%, Ultimate damage +33.3% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 9.6% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "10": "When an ally attacks an enemy with [Candy Master], the attacker heals for 4% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +7% and mana recovery speed +4%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +70%, Ultimate damage +35% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 10% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "11": "When an ally attacks an enemy with [Candy Master], the attacker heals for 4.2% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +7.3% and mana recovery speed +4.2%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +73.3%, Ultimate damage +36.7% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 10.4% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "12": "When an ally attacks an enemy with [Candy Master], the attacker heals for 4.4% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +7.7% and mana recovery speed +4.4%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +76.7%, Ultimate damage +38.3% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 10.9% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "13": "When an ally attacks an enemy with [Candy Master], the attacker heals for 4.7% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +8% and mana recovery speed +4.7%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +80%, Ultimate damage +40% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 11.3% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage.",
+        "14": "When an ally attacks an enemy with [Candy Master], the attacker heals for 4.9% of their own Max HP, gains 1 [Begged Candy] for 10s, and Mila gains 1 [Candy Bag]. Once every 2s per ally; hitting multiple marked enemies with one attack still triggers once.\nEach [Begged Candy] grants damage dealt +8.3% and mana recovery speed +4.9%, up to 4 stacks.\nAt 8 [Candy Bag] stacks, consumes 8 to trigger [Full Load]: team mana +1, ATK +83.3%, Ultimate damage +41.7% for 5s. Once every 6s. Mana recovery is limited to 3 times per battle; subsequent activations still consume candy and grant the damage buffs.\n[Trick or Treat]: When an enemy with [Candy Master] hits an ally, that ally gains a shield equal to 11.8% of Mila's Max HP after that hit's damage is resolved. Once every 6s per ally. Also triggers when the hit deals 0 damage."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "2": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "3": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "4": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "5": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "6": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "7": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "8": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "9": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "10": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "11": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "12": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "13": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%.",
+        "14": "Triggers when the team includes 2 [Safir] characters or 2 [Chaos] characters:\nAll allies gain Max HP +15%, Ultimate damage +15%, and received shield amount +20%.\nFor every 1,300 ATK Mila has at battle start, these bonuses increase by 50% of their base values, up to an additional 150%."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "At the start of battle, apply the [Candy Master] debuff to all enemies for 8 seconds, and Mira gains 4 stacks of [Candy Bag]. This effect can only be triggered once per battle."
+    },
+    {
+      "level": 2,
+      "description": "The maximum number of [Begged Candy] stacks increases from 4 to 5. The bonus per stack remains unchanged. Passive healing restores an additional 1% of the attacker's Max HP."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [Ultimate] and [Passive] levels and level caps +2."
+    },
+    {
+      "level": 4,
+      "description": "[Trick or treat] Shield multiplier increased from 6%/10% to 10%/16%; trigger interval for each ally reduced from 6 seconds to 5 seconds."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [Ultimate] and [Passive] levels and level caps +2."
+    },
+    {
+      "level": 6,
+      "description": "[Halloween Night] duration extended from 6 seconds to 8 seconds. [Return with a Full Load] attack power boost changed to 55%/90%, ultimate skill damage boost changed to 28%/45%, lasting 6 seconds. Energy recovery limit per battle remains 3 times."
+    }
+  ],
+  "remembranceId": "8002",
+  "lore": "Mila and you grew up together and she's long been used to your impulsive, whimsical nature. Before, no matter if you climbed over walls, ran off on your own, or suddenly came up with some weird idea, she'd always frantically chase after you, only to get scolded along with you. Over time, she's become too lazy to stop you anymore; she'll just ask what you're planning to do now, and then see if she can help.",
+  "guide": "8002",
+  "releaseOrder": 42,
+  "isEvent": true,
+  "expectedSteamReleaseDate": null,
+  "createdAt": "2026-11-28T13:08:00Z"
+}

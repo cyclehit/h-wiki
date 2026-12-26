@@ -1,0 +1,40 @@
+{
+  "id": "3005",
+  "name": "Secret Room Livestream",
+  "role": "Attacker",
+  "rarity": "R",
+  "image": "RememFull_3005",
+  "baseStats": {
+    "hp": 4200,
+    "atk": 650,
+    "def": 395
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10531,
+      10532,
+      10533
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 323,
+    "experienceRarity": 3
+  },
+  "passive": {
+    "1": "Damage Over Time Penetration increases by 18%",
+    "2": "Damage Over Time Penetration increases by 22.5%",
+    "3": "Damage Over Time Penetration increases by 27%",
+    "4": "Damage Over Time Penetration increases by 31.5%",
+    "5": "Damage Over Time Penetration increases by 36%"
+  },
+  "lore": "Rumors swirl that Tefnut keeps handsome, muscular male slaves in her “private chamber.” A servant who cleaned it described it as a battlefield, filled with various torture devices. No one has ever seen a living person crawl out, and eerie sounds echo from the room every night, sending chills down spines.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:04:00Z"
+}

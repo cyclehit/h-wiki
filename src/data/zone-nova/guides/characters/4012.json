@@ -34,10 +34,17 @@
   "recommendedStats": {
     "hp": 46549,
     "atk": 1260,
-    "def": 3087,
+    "def": 3088,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 42.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1170,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.6739682539682539,
-      "atk": 1,
-      "def": 1.5692307692307692
+      "hpPercent": 67.4,
+      "atkPercent": 0.0,
+      "defPercent": 57.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 18.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -168,7 +192,7 @@
       "hpPercent": 8,
       "defPercent": 12
     },
-    "notes": "A0 reference with A Smile to Topple Cities level 1, 4 Zane and 2 Kappa. For HP/ATK/DEF, (character minimum + remembrance base) × (max/min + equipment percentages) + flat equipment stats; character skills and combo are excluded. Two distinct +2 substats per rune are an optimistic example. Zane's HP supports Gaia's healing and HP-buff caps; its four-piece reduces damage taken by Gaia after an Ultimate. Kappa contributes only its two-piece DEF, not its four-piece Energy effect. The remembrance's Healing Bonus is not a base stat; the extra bonus for healing within one second is conditional.",
+    "notes": "A0 reference with A Smile to Topple Cities level 1, 4 Zane and 2 Kappa. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Two distinct +2 substats per rune are an optimistic example. Zane's HP supports Gaia's healing and HP-buff caps; its four-piece reduces damage taken by Gaia after an Ultimate. Kappa contributes only its two-piece DEF, not its four-piece Energy effect. The remembrance's Healing Bonus is included; the extra bonus for healing within one second is conditional.",
     "runeSetsUsed": [
       {
         "set": "Zane [HP]",

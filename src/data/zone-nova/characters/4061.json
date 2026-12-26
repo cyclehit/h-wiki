@@ -1,0 +1,986 @@
+{
+  "id": "4061",
+  "name": "Suzuka Gozen",
+  "element": "Holy",
+  "faction": "Heikyo Castle",
+  "role": "Destroyer",
+  "rarity": "SR",
+  "image": "CharIcon_4061",
+  "baseStats": {
+    "min": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 7308,
+      "atk": 1129,
+      "def": 687,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107303,
+          "name": "Canopic Jar",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10441,
+      10442,
+      10443
+    ],
+    "talents": [
+      10651,
+      10652,
+      10653,
+      107303,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10841,
+      10842,
+      10843
+    ],
+    "awakening": [
+      1104061
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 414
+  },
+  "talents": {
+    "basic": {
+      "name": "Divine Blade Sweep",
+      "levels": {
+        "1": "Deals Holy damage equal to 50% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "2": "Deals Holy damage equal to 53.3% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "3": "Deals Holy damage equal to 56.7% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "4": "Deals Holy damage equal to 60% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "5": "Deals Holy damage equal to 63.3% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "6": "Deals Holy damage equal to 66.7% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "7": "Deals Holy damage equal to 70% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "8": "Deals Holy damage equal to 73.3% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "9": "Deals Holy damage equal to 76.7% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "10": "Deals Holy damage equal to 80% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "11": "Deals Holy damage equal to 83.3% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "12": "Deals Holy damage equal to 86.7% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "13": "Deals Holy damage equal to 90% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled.",
+        "14": "Deals Holy damage equal to 93.3% ATK to all enemies and gains 1 [Bow Draw] stack. Each Normal Attack grants only 1 stack.\n[Bow Draw]: Each stack reduces Normal Attack cooldown by 8% and increases Normal Attack damage dealt by 10%. Up to 5 stacks, with no duration limit. Can be dispelled."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Sevenfold Tide Slash",
+      "levels": {
+        "1": "Deals Holy damage equal to 300% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "2": "Deals Holy damage equal to 317.8% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "3": "Deals Holy damage equal to 335.6% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "4": "Deals Holy damage equal to 353.3% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "5": "Deals Holy damage equal to 371.1% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "6": "Deals Holy damage equal to 388.9% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "7": "Deals Holy damage equal to 406.7% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "8": "Deals Holy damage equal to 424.4% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "9": "Deals Holy damage equal to 442.2% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "10": "Deals Holy damage equal to 460% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "11": "Deals Holy damage equal to 477.8% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "12": "Deals Holy damage equal to 495.6% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "13": "Deals Holy damage equal to 513.3% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit.",
+        "14": "Deals Holy damage equal to 531.1% ATK to all enemies and applies [Tide Mark] to each enemy hit for 8 seconds. [Tide Mark] does not stack. Also gains 1 [Keen Eye] stack, at most 1 stack per cast.\nAfter the skill hits, removes 1 stack from each beneficial buff on every enemy hit.\n[Keen Eye]: Each stack increases Ultimate and Pursue damage dealt by 15%. Up to 3 stacks, with no duration limit."
+      },
+      "cooldown": 6.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Divine Tidebreaker",
+      "levels": {
+        "1": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 390% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 540% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 240% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "2": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 417.8% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 567.8% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 255.6% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "3": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 445.6% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 595.6% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 271.1% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "4": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 473.3% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 623.3% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 286.7% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "5": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 501.1% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 651.1% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 302.2% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "6": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 528.9% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 678.9% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 317.8% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "7": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 556.7% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 706.7% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 333.3% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "8": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 584.4% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 734.4% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 348.9% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "9": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 612.2% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 762.2% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 364.4% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "10": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 640% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 790% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 380% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "11": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 667.8% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 817.8% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 395.6% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "12": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 695.6% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 845.6% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 411.1% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "13": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 723.3% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 873.3% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 426.7% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect.",
+        "14": "If the wearer has 2 [Resonance] stacks, consumes both at Ultimate startup and applies [Mirror Fracture] to all enemies for 6 seconds before damage.\nDeals Holy damage equal to 751.1% ATK to all enemies. If the wearer has 2 [Imperial Bell] stacks when casting the Ultimate, consumes both at startup and enhances this Ultimate's main damage to Holy damage equal to 901.1% ATK, replacing the original main damage.\nFor each enemy hit by the enhanced Ultimate, deals one additional Holy Pursue damage equal to 442.2% ATK to that enemy and enemies within 3 m of it. These areas can overlap, allowing the same enemy to take multiple Pursue hits. Pursue damages do not retrigger this effect."
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Imperial Bell Kagura",
+      "levels": {
+        "1": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 16% for 6 seconds.",
+        "2": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 16.9% for 6 seconds.",
+        "3": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 17.8% for 6 seconds.",
+        "4": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 18.7% for 6 seconds.",
+        "5": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 19.6% for 6 seconds.",
+        "6": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 20.4% for 6 seconds.",
+        "7": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 21.3% for 6 seconds.",
+        "8": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 22.2% for 6 seconds.",
+        "9": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 23.1% for 6 seconds.",
+        "10": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 24% for 6 seconds.",
+        "11": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 24.9% for 6 seconds.",
+        "12": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 25.8% for 6 seconds.",
+        "13": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 26.7% for 6 seconds.",
+        "14": "At the start of battle, gains 1 [Imperial Bell] stack. When Suzuka hits an enemy with [Tide Mark], gains 1 [Imperial Bell] stack, at most once every 3 seconds.\nWhen another ally hits an enemy with [Tide Mark], Suzuka gains 1 [Resonance] stack, at most once every 3 seconds per ally.\n[Imperial Bell]: Up to 2 stacks, lasts 12 seconds. Gaining another stack refreshes the duration.\n[Resonance]: Up to 2 stacks, lasts 8 seconds. Gaining another stack refreshes the duration.\n[Mirror Fracture]: Reduces Holy Resistance by 27.6% for 6 seconds."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "2": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "3": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "4": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "5": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "6": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "7": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "8": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "9": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "10": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "11": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "12": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "13": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes.",
+        "14": "Triggers when the team includes 2 [Heikyo Castle] characters or 2 [Holy] characters:\nAt battle start, increases own ATK by 20%, Critical Rate by 10%, and Holy damage by 15%.\nAfter including these ATK and Critical Rate bonuses, for every full 400 ATK, increases damage taken by all enemies by 3%, up to 10 times. For every full 15% Critical Rate, increases own Critical Damage by 14%, up to 5 times.\nCalculated once at battle start. These effects last for the entire battle, cannot be dispelled or cleansed, and do not recalculate after later stat changes."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "The first Ultimate after entering battle costs no energy. At battle start, gains 2 [Imperial Bell] stacks instead of 1."
+    },
+    {
+      "level": 2,
+      "description": "[Resonance] lasts 12 seconds instead of 8.\nAfter [Sevenfold Tide Slash] hits, removes 2 stacks instead of 1 from each beneficial buff on every enemy hit."
+    },
+    {
+      "level": 3,
+      "description": "Normal Attack, Skill, Ultimate, and Passive levels each increase by 2."
+    },
+    {
+      "level": 4,
+      "description": "Increases own ATK by 30% and Critical Damage by 30%. On entering battle, reduces all enemies' Critical Resistance by 30% for 5 seconds.\nReduces each teammate's cooldown for granting Suzuka [Resonance] from 3 seconds to 2 seconds."
+    },
+    {
+      "level": 5,
+      "description": "Normal Attack, Skill, Ultimate, and Passive levels each increase by 2."
+    },
+    {
+      "level": 6,
+      "description": "When dealing damage, ignores 25% of the target's elemental resistance."
+    }
+  ],
+  "remembranceId": "4061",
+  "lore": "File Number 4061: [Celestial Maiden] Suzuka Gozen\nIn the chaotic and corrupt Heikyo city, Suzuka Gozen's gentleness always gives people the illusion that they are special. Her soft-spoken voice and harmless appearance with a sweet smile are the perfect disguise for her to move among people.",
+  "guide": "4061",
+  "releaseOrder": 41,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-07-20T12:00:00Z",
+  "createdAt": "2026-11-28T13:07:00Z"
+}

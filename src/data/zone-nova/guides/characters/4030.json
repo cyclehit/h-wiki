@@ -37,7 +37,14 @@
     "def": 1048,
     "energyRecovery": 0.25,
     "critRate": 71.4,
-    "critDamage": 170
+    "critDamage": 170.0,
+    "penetrationRate": 6.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 42.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -45,13 +52,30 @@
       "atk": 1560,
       "def": 948,
       "energyRecovery": 0.25,
-      "critRate": 57,
-      "critDamage": 50
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1,
-      "atk": 1.6576923076923078,
-      "def": 1
+      "hpPercent": 0.0,
+      "atkPercent": 65.8,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 57.0,
+      "critDamage": 0.0,
+      "penetrationRate": 6.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -181,7 +205,8 @@
         "Epsilon [Attack]: 2pc grants 8% ATK; 4pc grants team damage for 10 seconds after Ultimate and identical effects do not stack."
       ],
       "conditionalEffectsExcluded": "Temporary, conditional or stacking effects are excluded from recommendedStats.",
-      "atkPercent": 20
+      "atkPercent": 20,
+      "chaosDamage": 10.0
     },
     "notes": "Reference is A0, before all character skills and Combo; two distinct +2 substats per rune, with neither matching the main; other substats and upgrades are omitted. Talent growth is added to equipment percentages before multiplying character plus remembrance base; rune flats are added last. Skota 4pc adds ATK and conditional Chaos resistance penetration during Ultimate; Epsilon 2pc adds ATK. Hiyori already has 57% base Crit Rate at max growth and 114% more during Ultimate, so invest in ATK/Crit Damage rather than overbuilding Crit Rate for that hit."
   },

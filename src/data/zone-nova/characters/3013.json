@@ -1,0 +1,986 @@
+{
+  "id": "3013",
+  "name": "Mammon",
+  "element": "Chaos",
+  "faction": "Bikta",
+  "role": "Destroyer",
+  "rarity": "R",
+  "image": "CharIcon_3013",
+  "baseStats": {
+    "min": {
+      "hp": 4200,
+      "atk": 650,
+      "def": 395,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 6694,
+      "atk": 1088,
+      "def": 442,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 2
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 8
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 4000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2000
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 1
+        }
+      ],
+      "gold": 8000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 2
+        }
+      ],
+      "gold": 16000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 4
+        }
+      ],
+      "gold": 36000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107301,
+          "name": "Energy Vial",
+          "quantity": 8
+        }
+      ],
+      "gold": 128000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10441,
+      10442,
+      10443
+    ],
+    "talents": [
+      10641,
+      10642,
+      10643,
+      107301,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10841,
+      10842,
+      10843
+    ],
+    "awakening": [
+      1103013
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 314
+  },
+  "talents": {
+    "basic": {
+      "name": "The More You Fight, The Richer You Get!",
+      "levels": {
+        "1": "Deals 55% Attack as Chaos damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Chaos damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Chaos damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Chaos damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Chaos damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Chaos damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Chaos damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Chaos damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Chaos damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Chaos damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Chaos damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Chaos damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Chaos damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Chaos damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Golden Curse",
+      "levels": {
+        "1": "Deals 44% Attack as Chaos damage to enemies within a 3-meter radius",
+        "2": "Deals 48% Attack as Chaos damage to enemies within a 3-meter radius",
+        "3": "Deals 52% Attack as Chaos damage to enemies within a 3-meter radius",
+        "4": "Deals 56% Attack as Chaos damage to enemies within a 3-meter radius",
+        "5": "Deals 60% Attack as Chaos damage to enemies within a 3-meter radius",
+        "6": "Deals 64% Attack as Chaos damage to enemies within a 3-meter radius",
+        "7": "Deals 68% Attack as Chaos damage to enemies within a 3-meter radius",
+        "8": "Deals 72% Attack as Chaos damage to enemies within a 3-meter radius",
+        "9": "Deals 76% Attack as Chaos damage to enemies within a 3-meter radius",
+        "10": "Deals 80% Attack as Chaos damage to enemies within a 3-meter radius",
+        "11": "Deals 84% Attack as Chaos damage to enemies within a 3-meter radius",
+        "12": "Deals 88% Attack as Chaos damage to enemies within a 3-meter radius",
+        "13": "Deals 92% Attack as Chaos damage to enemies within a 3-meter radius",
+        "14": "Deals 96% Attack as Chaos damage to enemies within a 3-meter radius"
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Seven Sins: Greed",
+      "levels": {
+        "1": "Deals 82.5% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 110% Attack as Chaos damage to enemies within a 4-meter radius",
+        "2": "Deals 90% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 120% Attack as Chaos damage to enemies within a 4-meter radius",
+        "3": "Deals 97.5% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 130% Attack as Chaos damage to enemies within a 4-meter radius",
+        "4": "Deals 105% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 140% Attack as Chaos damage to enemies within a 4-meter radius",
+        "5": "Deals 112.5% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 150% Attack as Chaos damage to enemies within a 4-meter radius",
+        "6": "Deals 120% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 160% Attack as Chaos damage to enemies within a 4-meter radius",
+        "7": "Deals 127.5% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 170% Attack as Chaos damage to enemies within a 4-meter radius",
+        "8": "Deals 135% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 180% Attack as Chaos damage to enemies within a 4-meter radius",
+        "9": "Deals 142.5% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 190% Attack as Chaos damage to enemies within a 4-meter radius",
+        "10": "Deals 150% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 200% Attack as Chaos damage to enemies within a 4-meter radius",
+        "11": "Deals 157.5% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 210% Attack as Chaos damage to enemies within a 4-meter radius",
+        "12": "Deals 165% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 220% Attack as Chaos damage to enemies within a 4-meter radius",
+        "13": "Deals 172.5% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 230% Attack as Chaos damage to enemies within a 4-meter radius",
+        "14": "Deals 180% Attack as Chaos damage to the targeted enemy unit\nAfter a [Supporter] uses an ULT, can use 1 [Enhanced ULT] within 5 seconds\n[Enhanced ULT]: Deals 240% Attack as Chaos damage to enemies within a 4-meter radius"
+      },
+      "energyCost": 5.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Greed Tax",
+      "levels": {
+        "1": "After casting an [Enhanced ULT], damage increases by 16%",
+        "2": "After casting an [Enhanced ULT], damage increases by 17%",
+        "3": "After casting an [Enhanced ULT], damage increases by 18%",
+        "4": "After casting an [Enhanced ULT], damage increases by 19%",
+        "5": "After casting an [Enhanced ULT], damage increases by 20%",
+        "6": "After casting an [Enhanced ULT], damage increases by 21%",
+        "7": "After casting an [Enhanced ULT], damage increases by 22%",
+        "8": "After casting an [Enhanced ULT], damage increases by 23%",
+        "9": "After casting an [Enhanced ULT], damage increases by 24%",
+        "10": "After casting an [Enhanced ULT], damage increases by 25%",
+        "11": "After casting an [Enhanced ULT], damage increases by 26%",
+        "12": "After casting an [Enhanced ULT], damage increases by 27%",
+        "13": "After casting an [Enhanced ULT], damage increases by 28%",
+        "14": "After casting an [Enhanced ULT], damage increases by 29%"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2000,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 4000,
+          "materials": [
+            {
+              "id": 10641,
+              "name": "Chaos Aether",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 8000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 16000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 24000,
+          "materials": [
+            {
+              "id": 10642,
+              "name": "Chaos Aetherstone",
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 36000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 64000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 4
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 128000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 6
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 240000,
+          "materials": [
+            {
+              "id": 10643,
+              "name": "Chaos Aether Lany.",
+              "quantity": 11
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "2": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "3": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "4": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "5": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "6": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "7": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "8": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "9": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "10": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "11": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "12": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "13": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%",
+        "14": "Triggers when the team includes 2 [Bikta] characters or 2 [Chaos] characters:\nSelf damage dealt increases by 20%"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "When self has a buff, ULT critical damage increases by 20%"
+    },
+    {
+      "level": 2,
+      "description": "After casting an ULT, damage taken decreases by 10% for 10 seconds"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "ULT damage increases by 20%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "After successfully casting an [Enhanced ULT], gain an additional 1 energy"
+    }
+  ],
+  "remembranceId": "3013",
+  "lore": "The Seven Deadly Sins Demon, [Demon of Greed, Money, and Materiality], one of the [King]'s followers, and the CEO of the [Greed Casino] in the Steam Paradise. As an angel who once guarded treasures, Mammon was very fond of money and treasures. She can rely on her own talents to become the largest campus in [Bikta], with the largest manpower and buildings. But as the queen of a gambling kingdom, she is already so rich that she is still used to being a miser. Although she already owns most of the world's wealth, Mammon still doesn't like spending money. Her coat is actually wrapped around herself with her own wings. Her biggest interest is counting money every day and watching people spend money. \n\n【Huh? You said you wanted to talk to me alone? This... let me think about it... ten thousand! Talk about ten thousand at a time! If you need to extend the time, additional charges will apply! 】",
+  "guide": "3013",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:12:00Z"
+}

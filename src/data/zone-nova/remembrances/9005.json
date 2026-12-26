@@ -1,0 +1,40 @@
+{
+  "id": "9005",
+  "name": "Dawn's Sunlight",
+  "role": "Supporter",
+  "rarity": "R",
+  "image": "RememFull_9005",
+  "baseStats": {
+    "hp": 5000,
+    "atk": 500,
+    "def": 500
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10551,
+      10552,
+      10553
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 425,
+    "experienceRarity": 3
+  },
+  "passive": {
+    "1": "Attack increases by 12%, team Skill Damage increases by 12%",
+    "2": "Attack increases by 14%, team Skill Damage increases by 14%",
+    "3": "Attack increases by 16%, team Skill Damage increases by 16%",
+    "4": "Attack increases by 18%, team Skill Damage increases by 18%",
+    "5": "Attack increases by 20%, team Skill Damage increases by 20%"
+  },
+  "lore": "A warm, gentle breath grazes your cheek, stirring you from slumber. As you slowly open your eyes, you're greeted by a pair of soft, pale curves, faintly flushed, rising and falling with each breath, silently captivating your gaze. She leans close, her warmth and tender touch coaxing you awake with the gentlest care.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T11:57:00Z"
+}

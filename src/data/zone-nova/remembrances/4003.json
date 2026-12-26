@@ -1,0 +1,40 @@
+{
+  "id": "4003",
+  "name": "Her Trainer",
+  "role": "Tank",
+  "rarity": "SR",
+  "image": "RememFull_4003",
+  "baseStats": {
+    "hp": 6600,
+    "atk": 480,
+    "def": 690
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10511,
+      10512,
+      10513
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 421,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Defense increases by 36%, after using an ULT, the wearer's damage taken decreases by 6% for 5 seconds, Shield applied by ULT increases by 10%",
+    "2": "Defense increases by 42%, after using an ULT, the wearer's damage taken decreases by 7% for 5 seconds, Shield applied by ULT increases by 12.5%",
+    "3": "Defense increases by 48%, after using an ULT, the wearer's damage taken decreases by 8% for 5 seconds, Shield applied by ULT increases by 15%",
+    "4": "Defense increases by 54%, after using an ULT, the wearer's damage taken decreases by 9% for 5 seconds, Shield applied by ULT increases by 17.5%",
+    "5": "Defense increases by 60%, after using an ULT, the wearer's damage taken decreases by 10% for 5 seconds, Shield applied by ULT increases by 20%"
+  },
+  "lore": "When it comes to Penny's favorite thing—her one true love—it's her trainer, you. During her countless tests and training in the lab, you initiated telepathic conversations, her only window to the outside world. To you, those daily chats might seem trivial, but for Penny, trapped in darkness, they were the highlight she eagerly awaited. You, her friend, saved her. Now, trusted by the military, Penny can walk the streets with you, her horizons broadened. Yet, her devotion to you remains unwavering. You care for her like family and protect her like a brother. To Penny, you are her entire world, and she'd give everything for you.",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:16:00Z"
+}

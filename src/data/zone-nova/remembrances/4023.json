@@ -1,0 +1,40 @@
+{
+  "id": "4023",
+  "name": "Reading by Lamplight",
+  "role": "Disruptor",
+  "rarity": "SR",
+  "image": "RememFull_4023",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10561,
+      10562,
+      10563
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 426,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Attack Power increased by 24%.\nUltimate Skill damage can apply 【Fate Blossom】, with each stack increasing damage taken by 2% for 10 seconds, up to 10 stacks.",
+    "2": "Attack Power increased by 28%.\nUltimate Skill damage can apply 【Fate Blossom】, with each stack increasing damage taken by 2.4% for 10 seconds, up to 10 stacks.",
+    "3": "Attack Power increased by 32%.\nUltimate Skill damage can apply 【Fate Blossom】, with each stack increasing damage taken by 2.8% for 10 seconds, up to 10 stacks.",
+    "4": "Attack Power increased by 36%.\nUltimate Skill damage can apply 【Fate Blossom】, with each stack increasing damage taken by 3.2% for 10 seconds, up to 10 stacks.",
+    "5": "Attack Power increased by 40%.\nUltimate Skill damage can apply 【Fate Blossom】, with each stack increasing damage taken by 3.6% for 10 seconds, up to 10 stacks."
+  },
+  "lore": "Whenever Frigga felt dejected, she loved to retreat alone into the quiet, deserted library, wandering among yellowed pages and the scent of ink, letting the words smooth the creases of her troubled heart. But recently, her secret garden has welcomed an uninvited guest—this new butler, holding her most cherished poetry collection. His slender fingers brushed over the passages she repeatedly savored, and familiar verses flowed from his lips, causing her heart to tremble like startled pages. From then on, in the dew-heavy corridors of the night, two candles stood side by side, their overlapping shadows clinging inseparably to the ancient bookshelves...",
+  "releaseOrder": 9,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-12-15T12:00:00Z",
+  "createdAt": "2026-11-28T12:35:00Z"
+}

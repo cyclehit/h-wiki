@@ -34,10 +34,17 @@
   "recommendedStats": {
     "hp": 18019,
     "atk": 1180,
-    "def": 4635,
+    "def": 4636,
     "energyRecovery": 0.25,
     "critRate": 55.8,
-    "critDamage": 170
+    "critDamage": 170.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 70.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -45,13 +52,30 @@
       "atk": 1080,
       "def": 1290,
       "energyRecovery": 0.25,
-      "critRate": 55.8,
-      "critDamage": 50
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1,
-      "atk": 1,
-      "def": 1.7855072463768116
+      "hpPercent": 0.0,
+      "atkPercent": 0.0,
+      "defPercent": 78.6,
+      "energyRecovery": 0.0,
+      "critRate": 55.8,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 8.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -159,7 +183,8 @@
     "remembrancePassiveNonSituational": {
       "defPercent": 41,
       "source": "Afternoon Waiting passive level 1",
-      "remembranceId": "4058"
+      "remembranceId": "4058",
+      "holyDamage": 20
     },
     "runeSetsUsed": [
       {
@@ -176,15 +201,16 @@
     ],
     "runeSetBonuses": {
       "sources": [
-        "Aether 2pc: Holy damage +10% (not a base stat)",
+        "Aether 2pc: Holy damage +10%",
         "Kappa 2pc: DEF +12%"
       ],
       "conditionalEffectsExcluded": [
         "Aether 4pc Holy-damage/penetration stacks require repeated Holy hits; Kappa 4pc energy efficiency is first-10-seconds only and disables other Daleth 4pc effects. This build uses Kappa 2pc only."
       ],
-      "defPercent": 12
+      "defPercent": 12,
+      "holyDamage": 10.0
     },
-    "notes": "A0 reference before skills/Combo. Afternoon Waiting L1 gives unconditional DEF +41%; Holy damage +20% is a damage bonus, not a base stat. Its after-Ultimate shield is action-triggered and excluded. Exclude Soul Hue, Combo DEF/Holy damage, and conditional Ultimate penetration. Base Crit Rate is already high. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Afternoon Waiting L1 gives unconditional DEF +41% and Holy damage +20%; both are included. Its after-Ultimate shield is action-triggered and excluded. Exclude Soul Hue, Combo DEF/Holy damage, and conditional Ultimate penetration. Base Crit Rate is already high. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
   "runeMainStats": {
     "slot0": [

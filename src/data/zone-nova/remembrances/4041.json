@@ -1,0 +1,40 @@
+{
+  "id": "4041",
+  "name": "Wrong time of appearance",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "RememFull_4041",
+  "baseStats": {
+    "hp": 6600,
+    "atk": 480,
+    "def": 690
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10521,
+      10522,
+      10523
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 422,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "Defense increased by 48%\nWhen HP is below 50%, the wearer recovers 1% of maximum HP after attacking\nWhen HP is above 50%, damage taken is reduced by 6% and damage dealt is increased by 24%.",
+    "2": "Defense increased by 52%\nWhen HP is below 50%, the wearer recovers 1.2% of maximum HP after attacking\nWhen HP is above 50%, damage taken is reduced by 7% and damage dealt is increased by 28%.",
+    "3": "Defense increased by 56%\nWhen HP is below 50%, the wearer recovers 1.4% of maximum HP after attacking\nWhen HP is above 50%, damage taken is reduced by 8% and damage dealt is increased by 32%.",
+    "4": "Defense increased by 60%\nWhen HP is below 50%, the wearer recovers 1.6% of maximum HP after attacking\nWhen HP is above 50%, damage taken is reduced by 9% and damage dealt is increased by 36%.",
+    "5": "Defense increased by 64%\nWhen HP is below 50%, the wearer recovers 2% of maximum HP after attacking\nWhen HP is above 50%, damage taken is reduced by 10%, and damage dealt is increased by 40%."
+  },
+  "lore": "The sky today was subtly different from its usual clear skies. A colossal Apep… appeared in mid-air with a hint of panic, causing all onlookers to halt in their tracks, their faces filled with bewilderment. She seemed completely unprepared for the daytime ruled by Ra; the blinding sunlight made the goddess of eternal night squint, her massive, curvaceous body shifting uncomfortably, like a shy guest who had inadvertently stumbled into a lively party. Her fair skin shimmered in the sunlight, almost as if sprinkled with glitter, sparkling and radiant, appearing somewhat…overly ornate? The people on the ground looked up at the sky, their faces showing not fear, but rather astonishment and curiosity. Whispers replaced screams; everyone seemed to be witnessing an unexpected, unprecedented miracle. Clearly, this beautiful goddess of the night had probably overslept, or…misread the time? This “appearance” was entirely accidental. In her slightly dazed eyes, bathed in sunlight, did she reveal divine majesty, or... simply the panic of Oh no, I overslept... It's already Ra's time of domination?",
+  "releaseOrder": 15,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-01-26T12:00:00Z",
+  "createdAt": "2026-11-28T12:41:00Z"
+}

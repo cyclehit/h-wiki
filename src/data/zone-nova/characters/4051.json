@@ -1,0 +1,986 @@
+{
+  "id": "4051",
+  "name": "Veronica",
+  "element": "Holy",
+  "faction": "Safir",
+  "role": "Tank",
+  "rarity": "SR",
+  "image": "CharIcon_4051",
+  "baseStats": {
+    "min": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 11048,
+      "atk": 480,
+      "def": 1232,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10411,
+      10412,
+      10413
+    ],
+    "talents": [
+      10651,
+      10652,
+      10653,
+      107306,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10811,
+      10812,
+      10813
+    ],
+    "awakening": [
+      1104051
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 411
+  },
+  "talents": {
+    "basic": {
+      "name": "Holy Shield",
+      "levels": {
+        "1": "Deals holy damage equal to 55% of the user's own defense to the designated enemy unit.",
+        "2": "Deals holy damage equal to 60% of the user's own defense to the designated enemy unit.",
+        "3": "Deals holy damage equal to 65% of the user's own defense to the designated enemy unit.",
+        "4": "Deals holy damage equal to 70% of the user's own defense to the designated enemy unit.",
+        "5": "Deals holy damage equal to 75% of the user's own defense to the designated enemy unit.",
+        "6": "Deals holy damage equal to 80% of the user's own defense to the designated enemy unit.",
+        "7": "Deals holy damage equal to 85% of the user's own defense to the designated enemy unit.",
+        "8": "Deals holy damage equal to 90% of the user's own defense to the designated enemy unit.",
+        "9": "Deals holy damage equal to 95% of the user's own defense to the designated enemy unit.",
+        "10": "Deals holy damage equal to 100% of the user's own defense to the designated enemy unit.",
+        "11": "Deals holy damage equal to 105% of the user's own defense to the designated enemy unit.",
+        "12": "Deals holy damage equal to 110% of the user's own defense to the designated enemy unit.",
+        "13": "Deals holy damage equal to 115% of the user's own defense to the designated enemy unit.",
+        "14": "Deals holy damage equal to 120% of the user's own defense to the designated enemy unit."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Shield of Light",
+      "levels": {
+        "1": "All allies gain a shield equal to Veronica 50% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "2": "All allies gain a shield equal to Veronica 58.3% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "3": "All allies gain a shield equal to Veronica 66.7% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "4": "All allies gain a shield equal to Veronica 75% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "5": "All allies gain a shield equal to Veronica 83.3% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "6": "All allies gain a shield equal to Veronica 91.7% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "7": "All allies gain a shield equal to Veronica 100% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "8": "All allies gain a shield equal to Veronica 108.3% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "9": "All allies gain a shield equal to Veronica 116.7% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "10": "All allies gain a shield equal to Veronica 125% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "11": "All allies gain a shield equal to Veronica 133.3% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "12": "All allies gain a shield equal to Veronica 141.7% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "13": "All allies gain a shield equal to Veronica 150% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds.",
+        "14": "All allies gain a shield equal to Veronica 158.3% defense, and are also granted the [Shield of Light] buff, increasing healing received by 5%, critical hit resistance by 5%, and defense by 10%. Maximum 5 stacks, lasts 10 seconds."
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Divine Body",
+      "levels": {
+        "1": "All allies gain [Divine Body], reducing damage taken by 30%, increasing healing received and shield gain by 25%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 75%.",
+        "2": "All allies gain [Divine Body], reducing damage taken by 32.2%, increasing healing received and shield gain by 27.8%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 83.3%.",
+        "3": "All allies gain [Divine Body], reducing damage taken by 34.4%, increasing healing received and shield gain by 30.6%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 91.7%.",
+        "4": "All allies gain [Divine Body], reducing damage taken by 36.7%, increasing healing received and shield gain by 33.3%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 100%.",
+        "5": "All allies gain [Divine Body], reducing damage taken by 38.9%, increasing healing received and shield gain by 36.1%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 108.3%.",
+        "6": "All allies gain [Divine Body], reducing damage taken by 41.1%, increasing healing received and shield gain by 38.9%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 116.7%.",
+        "7": "All allies gain [Divine Body], reducing damage taken by 43.3%, increasing healing received and shield gain by 41.7%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 125%.",
+        "8": "All allies gain [Divine Body], reducing damage taken by 45.6%, increasing healing received and shield gain by 44.4%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 133.3%.",
+        "9": "All allies gain [Divine Body], reducing damage taken by 47.8%, increasing healing received and shield gain by 47.2%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 141.7%.",
+        "10": "All allies gain [Divine Body], reducing damage taken by 50%, increasing healing received and shield gain by 50%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 150%.",
+        "11": "All allies gain [Divine Body], reducing damage taken by 52.2%, increasing healing received and shield gain by 52.8%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 158.3%.",
+        "12": "All allies gain [Divine Body], reducing damage taken by 54.4%, increasing healing received and shield gain by 55.6%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 166.7%.",
+        "13": "All allies gain [Divine Body], reducing damage taken by 56.7%, increasing healing received and shield gain by 58.3%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 175%.",
+        "14": "All allies gain [Divine Body], reducing damage taken by 58.9%, increasing healing received and shield gain by 61.1%, lasting 8 seconds. During this effect, they gain a shield every second equal to Veronica's defense 183.3%."
+      },
+      "energyCost": 2.0,
+      "cooldown": 4.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "bright",
+      "levels": {
+        "1": "Each skill use grants 1 stack of [Light], increasing the user's defense by 7.5%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "2": "Each skill use grants 1 stack of [Light], increasing the user's defense by 8.1%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "3": "Each skill use grants 1 stack of [Light], increasing the user's defense by 8.6%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "4": "Each skill use grants 1 stack of [Light], increasing the user's defense by 9.2%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "5": "Each skill use grants 1 stack of [Light], increasing the user's defense by 9.7%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "6": "Each skill use grants 1 stack of [Light], increasing the user's defense by 10.3%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "7": "Each skill use grants 1 stack of [Light], increasing the user's defense by 10.8%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "8": "Each skill use grants 1 stack of [Light], increasing the user's defense by 11.4%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "9": "Each skill use grants 1 stack of [Light], increasing the user's defense by 11.9%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "10": "Each skill use grants 1 stack of [Light], increasing the user's defense by 12.5%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "11": "Each skill use grants 1 stack of [Light], increasing the user's defense by 13.1%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "12": "Each skill use grants 1 stack of [Light], increasing the user's defense by 13.6%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "13": "Each skill use grants 1 stack of [Light], increasing the user's defense by 14.2%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%.",
+        "14": "Each skill use grants 1 stack of [Light], increasing the user's defense by 14.7%, up to a maximum of 8 stacks, lasting until the end of the battle. If any allied unit has a shield when attacked, that unit's defense against that attack is increased by 50%."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "2": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "3": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "4": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "5": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "6": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "7": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "8": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "9": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "10": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "11": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "12": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "13": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times.",
+        "14": "Triggers when the team includes 2 [Safir] characters or 2 [Holy] characters:\nDefense increased by 15%, health increased by 15%, and healing received increased by 25%. At the start of battle, every 500 defense reduces damage taken by the entire team by 2%, up to a maximum of 10 times. At the start of battle, every 500 defense increases healing received by the entire team by 2%, up to a maximum of 10 times."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Defense increased by 25%, and the first ultimate skill used upon entering the battlefield does not consume energy. Gain 4 stacks of [Light] upon entering the battlefield."
+    },
+    {
+      "level": 2,
+      "description": "Increases maximum HP by 25% and defense by 40%. Upon entering the arena, all allies gain the Goddess's Love buff. When receiving a fatal wound, all allies gain the Tenacity effect for 3 seconds. The Goddess's Love effect can only be triggered once. Tenacity: HP cannot fall below 1 point."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Defense increased by 50%, health increased by 20%. For the first 5 seconds upon entering the battlefield, critical hit resistance is increased by 100%."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "Our entire team's all resistances increased by 15%."
+    }
+  ],
+  "remembranceId": "4051",
+  "lore": "File Number 4051: Veronica, Grand Master of the Knights Templar, Church of Holy Light. Veronica is one of the most representative warriors under the Church of Holy Light, currently serving as the Grand Master of the Knights Templar, commanding the Church's most elite armed forces to guard the Sanctuary. She is renowned for her exceptional defensive capabilities, near-imperfect battlefield judgment, and unwavering faith, earning her the titles of Sword of Holy Light and Shield of the Church. To the outside world, she always presents herself with an upright, solemn, and unassailable demeanor, and is considered by believers to be one of those closest to divine will.",
+  "guide": "4051",
+  "releaseOrder": 31,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-05-11T12:00:00Z",
+  "createdAt": "2026-11-28T12:57:00Z"
+}

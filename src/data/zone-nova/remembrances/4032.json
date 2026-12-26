@@ -1,0 +1,40 @@
+{
+  "id": "4032",
+  "name": "Gentle Morning Command",
+  "role": "Healer",
+  "rarity": "SR",
+  "image": "RememFull_4032",
+  "baseStats": {
+    "hp": 6000,
+    "atk": 600,
+    "def": 600
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10571,
+      10572,
+      10573
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 427,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "ATK increases by 20%\nAfter an ally is healed, the wearer gains [Military Order] (up to 50 stacks) for 6s.\nFor every 10 stacks of [Military Order], all allies' healing received additionally increases by 10%, and damage taken is reduced by 2%.\nWhen the wearer casts their Ultimate, consume all [Military Order]. Every 10 stacks increase all allies' ATK by 3% for 6s.",
+    "2": "ATK increases by 23%\nAfter an ally is healed, the wearer gains [Military Order] (up to 50 stacks) for 6s.\nFor every 10 stacks of [Military Order], all allies' healing received additionally increases by 11.5%, and damage taken is reduced by 2.3%.\nWhen the wearer casts their Ultimate, consume all [Military Order]. Every 10 stacks increase all allies' ATK by 3.5% for 6s.",
+    "3": "ATK increases by 26.5%\nAfter an ally is healed, the wearer gains [Military Order] (up to 50 stacks) for 6s.\nFor every 10 stacks of [Military Order], all allies' healing received additionally increases by 13.5%, and damage taken is reduced by 2.6%.\nWhen the wearer casts their Ultimate, consume all [Military Order]. Every 10 stacks increase all allies' ATK by 4% for 6s.",
+    "4": "ATK increases by 30%\nAfter an ally is healed, the wearer gains [Military Order] (up to 50 stacks) for 6s.\nFor every 10 stacks of [Military Order], all allies' healing received additionally increases by 15%, and damage taken is reduced by 3%.\nWhen the wearer casts their Ultimate, consume all [Military Order]. Every 10 stacks increase all allies' ATK by 4.5% for 6s.",
+    "5": "ATK increases by 33.5%\nAfter an ally is healed, the wearer gains [Military Order] (up to 50 stacks) for 6s.\nFor every 10 stacks of [Military Order], all allies' healing received additionally increases by 16.5%, and damage taken is reduced by 3.3%.\nWhen the wearer casts their Ultimate, consume all [Military Order]. Every 10 stacks increase all allies' ATK by 5% for 6s."
+  },
+  "lore": "Morning light streamed through the gaps in the curtains, slanting across the bed. Looking up, you saw Jill kneeling before you, leaning slightly down to look at you. Strands of her hair cascaded over her shoulders, framing her smiling face with captivating beauty. Her expression was much gentler than when she inspected the troops, yet her eyes still held that familiar, undeniable pressure. She gazed at you silently, as if enjoying your unguarded state upon waking, a sweet, almost dangerous smile playing on her lips. You almost mistook it for a rare, lazy morning, until she tilted her head slightly, squinted her eyes, and spoke in a gentle, almost coquettish tone. Still want to stay in bed? she asked, smiling, her voice soft and sweet, but utterly uncompromising. Time to get up and train. In that instant, you finally understood: this beautiful officer lying on the bed, no matter how sweet her expression or how suggestive her posture, was, at heart, still the same devilish drill instructor who wouldn't let anyone let their guard down.",
+  "releaseOrder": 28,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-04-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:54:00Z"
+}

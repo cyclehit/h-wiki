@@ -33,11 +33,18 @@
   ],
   "recommendedStats": {
     "hp": 26544,
-    "atk": 2972,
+    "atk": 2973,
     "def": 1761,
     "energyRecovery": 0.25,
     "critRate": 93.6,
-    "critDamage": 50
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -45,13 +52,30 @@
       "atk": 1200,
       "def": 1200,
       "energyRecovery": 0.25,
-      "critRate": 16.8,
-      "critDamage": 50
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.45,
-      "atk": 1.5933333333333333,
-      "def": 1.12
+      "hpPercent": 45.0,
+      "atkPercent": 59.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 16.8,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -167,7 +191,7 @@
       "defPercent": 12,
       "critRate": 6
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + total percentage bonuses), then add flat rune stats. Character skill and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Beth [Crit]. Beth is used for its 2-piece Crit Rate; its conditional 4-piece Crit Damage does not improve the healing threshold. Kappa's 4-piece provides team Energy gain efficiency for the opening 10 seconds and disables other 4-piece Daleth effects. Crit Rate supports Lavinia's healing conversion and ATK helps her team buff; Healing Bonus is secondary. The reference has 93.6% Crit Rate before combo, enough for all six thresholds; the combo’s +7.5% is excluded.",
+    "notes": "A0 reference. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Flat stats are not multiplied. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Percentage bonuses include rune mains/substats, permanent set stats and the selected remembrance's unconditional level-1 stat bonuses; no character skill bonuses are included. Crit Rate and Crit Damage bonuses are added directly. Reference build: 4-piece Kappa [Energy] + 2-piece Beth [Crit]. Beth is used for its 2-piece Crit Rate; its conditional 4-piece Crit Damage does not improve the healing threshold. Kappa's 4-piece provides team Energy gain efficiency for the opening 10 seconds and disables other 4-piece Daleth effects. Crit Rate supports Lavinia's healing conversion and ATK helps her team buff; Healing Bonus is secondary. The reference has 93.6% Crit Rate before combo, enough for all six thresholds; the combo’s +7.5% is excluded.",
     "runeSetsUsed": [
       {
         "set": "Kappa [Energy]",

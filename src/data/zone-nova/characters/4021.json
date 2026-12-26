@@ -1,0 +1,986 @@
+{
+  "id": "4021",
+  "name": "Thor",
+  "element": "Holy",
+  "faction": "Asa",
+  "role": "Tank",
+  "rarity": "SR",
+  "image": "CharIcon_4021",
+  "baseStats": {
+    "min": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 10520,
+      "atk": 696,
+      "def": 1004,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        },
+        {
+          "id": 107405,
+          "name": "Mother's Hovercharm",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 9.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107305,
+          "name": "Holy Grail Teardrop",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10411,
+      10412,
+      10413
+    ],
+    "talents": [
+      10651,
+      10652,
+      10653,
+      107305,
+      107401,
+      107405
+    ],
+    "training": [
+      10804,
+      10811,
+      10812,
+      10813
+    ],
+    "awakening": [
+      1104021
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 411
+  },
+  "talents": {
+    "basic": {
+      "name": "Justice Crush",
+      "levels": {
+        "1": "Deals 55% defense power as Holy damage to the targeted enemy unit.",
+        "2": "Deals 60% defense power as Holy damage to the targeted enemy unit.",
+        "3": "Deals 65% defense power as Holy damage to the targeted enemy unit.",
+        "4": "Deals 70% defense power as Holy damage to the targeted enemy unit.",
+        "5": "Deals 75% defense power as Holy damage to the targeted enemy unit.",
+        "6": "Deals 80% defense power as Holy damage to the targeted enemy unit.",
+        "7": "Deals 85% defense power as Holy damage to the targeted enemy unit.",
+        "8": "Deals 90% defense power as Holy damage to the targeted enemy unit.",
+        "9": "Deals 95% defense power as Holy damage to the targeted enemy unit.",
+        "10": "Deals 100% defense power as Holy damage to the targeted enemy unit.",
+        "11": "Deals 105% defense power as Holy damage to the targeted enemy unit.",
+        "12": "Deals 110% defense power as Holy damage to the targeted enemy unit.",
+        "13": "Deals 115% defense power as Holy damage to the targeted enemy unit.",
+        "14": "Deals 120% defense power as Holy damage to the targeted enemy unit."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Divine Judgment Echo",
+      "levels": {
+        "1": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 27.5% defense power and reducing their damage taken by 5.5%. Linked allies gain an additional 5.5% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "2": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 30% defense power and reducing their damage taken by 6%. Linked allies gain an additional 6% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "3": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 32.5% defense power and reducing their damage taken by 6.5%. Linked allies gain an additional 6.5% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "4": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 35% defense power and reducing their damage taken by 7%. Linked allies gain an additional 7% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "5": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 37.5% defense power and reducing their damage taken by 7.5%. Linked allies gain an additional 7.5% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "6": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 40% defense power and reducing their damage taken by 8%. Linked allies gain an additional 8% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "7": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 42.5% defense power and reducing their damage taken by 8.5%. Linked allies gain an additional 8.5% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "8": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 45% defense power and reducing their damage taken by 9%. Linked allies gain an additional 9% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "9": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 47.5% defense power and reducing their damage taken by 9.5%. Linked allies gain an additional 9.5% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "10": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 50% defense power and reducing their damage taken by 10%. Linked allies gain an additional 10% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "11": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 52.5% defense power and reducing their damage taken by 10.5%. Linked allies gain an additional 10.5% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "12": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 55% defense power and reducing their damage taken by 11%. Linked allies gain an additional 11% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "13": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 57.5% defense power and reducing their damage taken by 11.5%. Linked allies gain an additional 11.5% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment].",
+        "14": "Raise the hammer to absorb lightning power, granting all allied characters a shield equal to 60% defense power and reducing their damage taken by 12%. Linked allies gain an additional 12% damage reduction.\nThor’s next three normal attacks after casting a skill can apply [Divine Judgment]."
+      },
+      "cooldown": 10.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Hammer of Divine Punishment",
+      "levels": {
+        "1": "Leap onto the target, charging for 1 second before dealing 55% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 110% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 11% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 11% for 10 seconds.",
+        "2": "Leap onto the target, charging for 1 second before dealing 60% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 120% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 12% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 12% for 10 seconds.",
+        "3": "Leap onto the target, charging for 1 second before dealing 65% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 130% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 13% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 13% for 10 seconds.",
+        "4": "Leap onto the target, charging for 1 second before dealing 70% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 140% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 14% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 14% for 10 seconds.",
+        "5": "Leap onto the target, charging for 1 second before dealing 75% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 150% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 15% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 15% for 10 seconds.",
+        "6": "Leap onto the target, charging for 1 second before dealing 80% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 160% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 16% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 16% for 10 seconds.",
+        "7": "Leap onto the target, charging for 1 second before dealing 85% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 170% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 17% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 17% for 10 seconds.",
+        "8": "Leap onto the target, charging for 1 second before dealing 90% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 180% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 18% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 18% for 10 seconds.",
+        "9": "Leap onto the target, charging for 1 second before dealing 95% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 190% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 19% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 19% for 10 seconds.",
+        "10": "Leap onto the target, charging for 1 second before dealing 100% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 200% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 20% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 20% for 10 seconds.",
+        "11": "Leap onto the target, charging for 1 second before dealing 105% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 210% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 21% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 21% for 10 seconds.",
+        "12": "Leap onto the target, charging for 1 second before dealing 110% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 220% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 22% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 22% for 10 seconds.",
+        "13": "Leap onto the target, charging for 1 second before dealing 115% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 230% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 23% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 23% for 10 seconds.",
+        "14": "Leap onto the target, charging for 1 second before dealing 120% defense power as Holy damage to the current target and [interrupting] their casting skill.\n[Enhanced Ultimate Skill]: Leap onto the target, charging for 1 second before dealing 240% defense power as Holy damage to the target and enemies within a 5-meter radius, [interrupting] their casting skill and increasing their damage taken by 24% for 10 seconds.\nAfter Thor casts an ultimate skill, all allied characters’ damage taken is reduced by 24% for 10 seconds."
+      },
+      "energyCost": 2.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Thunder Hub Light Trail",
+      "levels": {
+        "1": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 8.8% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "2": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 9.6% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "3": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 10.4% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "4": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 11.2% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "5": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 12% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "6": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 12.8% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "7": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 13.6% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "8": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 14.4% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "9": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 15.2% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "10": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 16% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "11": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 16.8% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "12": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 17.6% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "13": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 18.4% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP.",
+        "14": "Upon entering battle, immediately gain a shield equal to 30% of max HP and link with the allied unit with the lowest defense.\nWhen self or linked allies take damage, Thor gains 1 stack of [Thunder Hub], with each character triggering at most once per second.\nWhen [Thunder Hub] reaches 10 stacks, [Enhanced Ultimate Skill] can be cast, and [Thunder Hub] no longer stacks when the enhanced ultimate is available.\nDealing damage with an ultimate skill can apply [Divine Judgment].\n[Divine Judgment]: Deals 19.2% defense power as Holy damage every 3 seconds, up to 5 stacks.\nShields can stack up to 30% of the character’s max HP."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107405,
+              "name": "Mother's Hovercharm",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Asa] characters or 2 [Holy] characters:\nSelf Defense increases by 15%\nAt battle start, every 500 Defense reduces team damage taken by 1.5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Immediately gain 10 stacks of [Thunder Hub] upon entering battle.\nLink with the two allied units with the lowest defense."
+    },
+    {
+      "level": 2,
+      "description": "Linked allied units gain 30% increased attack power.\nAfter casting an enhanced ultimate skill, grant all allied characters a shield equal to 10% of defense every 2 seconds for 10 seconds."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Defense increases by 45%."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "All resistances increase by 15%, with an additional 15% holy resistance.\nTargets hit by Thor’s ultimate skill gain 1 stack of [Divine Judgment] per second for the next 5 seconds."
+    }
+  ],
+  "remembranceId": "4021",
+  "lore": "According to ancient texts from the Rodis region, Thor was said to have perished alongside Odin and other gods during [Ragnarök]. However, the current image of this ruler starkly contradicts historical records, raising suspicions that their identity is also borrowing the name of the Aesir gods to justify their motives for invasion.",
+  "guide": "4021",
+  "releaseOrder": 8,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-12-08T12:00:00Z",
+  "createdAt": "2026-11-28T12:34:00Z"
+}

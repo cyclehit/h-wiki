@@ -1,0 +1,986 @@
+{
+  "id": "4018",
+  "name": "Aphrodite",
+  "element": "Holy",
+  "faction": "Otis",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "CharIcon_4018",
+  "baseStats": {
+    "min": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 8033,
+      "atk": 1305,
+      "def": 530,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 3
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107304,
+          "name": "Scarab Stone",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10421,
+      10422,
+      10423
+    ],
+    "talents": [
+      10651,
+      10652,
+      10653,
+      107304,
+      107401,
+      107402
+    ],
+    "training": [
+      10804,
+      10821,
+      10822,
+      10823
+    ],
+    "awakening": [
+      1104018
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 412
+  },
+  "talents": {
+    "basic": {
+      "name": "Fist of the Love Goddess",
+      "levels": {
+        "1": "Deals 55% Attack as Holy damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Holy damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Holy damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Holy damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Holy damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Holy damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Holy damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Holy damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Holy damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Holy damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Holy damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Holy damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Holy damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Holy damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Enchanting Rush Punch",
+      "levels": {
+        "1": "Deals 374% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 32%",
+        "2": "Deals 408% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 34%",
+        "3": "Deals 442% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 36%",
+        "4": "Deals 476% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 38%",
+        "5": "Deals 510% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 40%",
+        "6": "Deals 544% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 42%",
+        "7": "Deals 578% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 44%",
+        "8": "Deals 612% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 46%",
+        "9": "Deals 646% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 48%",
+        "10": "Deals 680% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 50%",
+        "11": "Deals 714% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 52%",
+        "12": "Deals 748% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 54%",
+        "13": "Deals 782% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 56%",
+        "14": "Deals 816% Attack as Holy damage to the targeted enemy unit And increases self Attack Speed by 58%"
+      },
+      "cooldown": 8.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Waltz of Love and Beauty",
+      "levels": {
+        "1": "Deals 825% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 990% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "2": "Deals 900% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1080% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "3": "Deals 975% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1170% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "4": "Deals 1050% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1260% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "5": "Deals 1125% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1350% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "6": "Deals 1200% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1440% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "7": "Deals 1275% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1530% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "8": "Deals 1350% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1620% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "9": "Deals 1425% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1710% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "10": "Deals 1500% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1800% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "11": "Deals 1575% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1890% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "12": "Deals 1650% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 1980% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "13": "Deals 1725% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 2070% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage",
+        "14": "Deals 1800% Attack as Holy damage to the targeted enemy unit\nEvery 10 Normal Attacks enables one [Enhanced ULT]\n[Enhanced ULT]: Deals 2160% Attack as Holy damage to the targeted enemy unit, with the final hit restoring 2 energy\nDamage is considered Normal Attack damage"
+      },
+      "energyCost": 8.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Beautiful Killing Intent",
+      "levels": {
+        "1": "When HP is above 50%, Critical Rate increases by 22% when dealing damage\nWhen HP is below 50%, Defense increases by 44% when taking damage",
+        "2": "When HP is above 50%, Critical Rate increases by 24% when dealing damage\nWhen HP is below 50%, Defense increases by 48% when taking damage",
+        "3": "When HP is above 50%, Critical Rate increases by 26% when dealing damage\nWhen HP is below 50%, Defense increases by 52% when taking damage",
+        "4": "When HP is above 50%, Critical Rate increases by 28% when dealing damage\nWhen HP is below 50%, Defense increases by 56% when taking damage",
+        "5": "When HP is above 50%, Critical Rate increases by 30% when dealing damage\nWhen HP is below 50%, Defense increases by 60% when taking damage",
+        "6": "When HP is above 50%, Critical Rate increases by 32% when dealing damage\nWhen HP is below 50%, Defense increases by 64% when taking damage",
+        "7": "When HP is above 50%, Critical Rate increases by 34% when dealing damage\nWhen HP is below 50%, Defense increases by 68% when taking damage",
+        "8": "When HP is above 50%, Critical Rate increases by 36% when dealing damage\nWhen HP is below 50%, Defense increases by 72% when taking damage",
+        "9": "When HP is above 50%, Critical Rate increases by 38% when dealing damage\nWhen HP is below 50%, Defense increases by 76% when taking damage",
+        "10": "When HP is above 50%, Critical Rate increases by 40% when dealing damage\nWhen HP is below 50%, Defense increases by 80% when taking damage",
+        "11": "When HP is above 50%, Critical Rate increases by 42% when dealing damage\nWhen HP is below 50%, Defense increases by 84% when taking damage",
+        "12": "When HP is above 50%, Critical Rate increases by 44% when dealing damage\nWhen HP is below 50%, Defense increases by 88% when taking damage",
+        "13": "When HP is above 50%, Critical Rate increases by 46% when dealing damage\nWhen HP is below 50%, Defense increases by 92% when taking damage",
+        "14": "When HP is above 50%, Critical Rate increases by 48% when dealing damage\nWhen HP is below 50%, Defense increases by 96% when taking damage"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10651,
+              "name": "Holy Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10652,
+              "name": "Holy Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10653,
+              "name": "Holy Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Otis] characters or 2 [Holy] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Holy damage by 5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Casting a skill accumulates 4 times the normal attack count needed for an [Enhanced ULT]"
+    },
+    {
+      "level": 2,
+      "description": "When casting an ULT or skill, damage taken decreases by 10%"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "Normal attack damage increases by 35%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "[Enhanced ULT] ignores 20% of the target's elemental resistance"
+    }
+  ],
+  "remembranceId": "4018",
+  "lore": "One of the dependents of the [Mother], Otis [Federation] diplomat, and a subordinate who became the immigration ambassador of the [Federation] together with Apollo. Because of his appearance, she was dubbed the Beautiful God of Love. Aphrodite was originally the darling of the gods. She was an idol-like heartthrob in the [Federation]. Everyone rushed to see her appearance. The gods also used her image to win over the public. This made Aphrodite accustomed to becoming a [vase]-like character. She only followed others to do things without her own principles. Gradually, she She began to covet the preferential treatment given to her by others, as if as long as someone meets her needs, she can use her to do various things. However, the silly Aphrodite does not know how deadly and dangerous she is... [Hello everyone ~ Welcome to Otis [Federation] ~ I am Aphrodite ~ I am the goddess of love and beauty~]",
+  "guide": "4018",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:25:00Z"
+}

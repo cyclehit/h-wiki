@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 31643,
+    "hp": 31644,
     "atk": 1492,
-    "def": 5730,
+    "def": 5731,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 1380,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.593939393939394,
-      "atk": 1.45,
-      "def": 1.4550724637681158
+      "hpPercent": 59.4,
+      "atkPercent": 45.0,
+      "defPercent": 45.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -183,7 +207,7 @@
       ],
       "defPercent": 24
     },
-    "notes": "A0 reference. For HP/ATK/DEF, calculate (character minimum + chosen remembrance base) × (max/min + unconditional remembrance, rune-main, substat and set percentages), then add flat rune stats. Character skill and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. The combo caps at 3,000 starting DEF. Thunder Hub is hit- and link-dependent; A1 supplies 10 stacks at entry, but its awakening bonus is excluded from this A0 calculation. Divine Judgment is periodic damage; do not assume extra DoT bonuses without confirming its damage type."
+    "notes": "A0 reference. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat. Conditional stacks, shields and temporary combat effects are excluded. The combo caps at 3,000 starting DEF. Thunder Hub is hit- and link-dependent; A1 supplies 10 stacks at entry, but its awakening bonus is excluded from this A0 calculation. Divine Judgment is periodic damage; do not assume extra DoT bonuses without confirming its damage type."
   },
   "runeMainStats": {
     "slot0": [

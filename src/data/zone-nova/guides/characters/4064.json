@@ -31,11 +31,18 @@
   ],
   "recommendedStats": {
     "hp": 41904,
-    "atk": 2943,
+    "atk": 2944,
     "def": 1962,
     "energyRecovery": 0.25,
-    "critRate": 0,
-    "critDamage": 50
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 0.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -44,12 +51,29 @@
       "def": 1200,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.674,
-      "atk": 1.5933333333333333,
-      "def": 1.12
+      "hpPercent": 67.4,
+      "atkPercent": 59.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -173,7 +197,7 @@
         "twoPieceEffect": "HP increases by 8%"
       }
     ],
-    "notes": "Reference build: Nutrition Studies (4036) with 4pc Iota [Vulnerability] + 2pc Zane [HP]. For HP, ATK, and DEF, calculation follows (character minimum + remembrance base) * (character maximum / minimum + equipment percentages / 100) + equipment flats. Base values: HP 12,000, ATK 1,200, DEF 1,200. Equipment HP% totals 156.8% (24% remembrance + 8% Zane 2pc + 96% mains + 28.8% substats), resulting in 12,000 * (1.674 + 1.568) + 3,000 = 41,904 HP. Equipment ATK% totals 77.6% (12% team ATK from remembrance + 8% Iota 2pc + 57.6% substats), resulting in 12,000 * (956/600 + 0.776) + 100 = 2,943.2 -> 2,943 ATK. Equipment DEF% totals 43.2% (substats), resulting in 1,200 * (1.12 + 0.432) + 100 = 1,962.4 -> 1,962 DEF. Character skill buffs, temporary effects, and combo passive bonuses are excluded from recommendedStats. Yua's pre-combo HP of 41,904 guarantees four complete 9,000-HP increments (28% Ultimate damage reduction); reaching the fifth increment (35% cap at 45,000 HP) is conditional on whether her combo's 30% Max HP bonus is applied prior to counting thresholds.",
+    "notes": "Reference build: Nutrition Studies (4036) with 4pc Iota [Vulnerability] + 2pc Zane [HP]. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. Base values: HP 12,000, ATK 1,200, DEF 1,200. Equipment HP% totals 156.8% (24% remembrance + 8% Zane 2pc + 96% mains + 28.8% substats), resulting in 12,000 * (1.674 + 1.568) + 3,000 = 41,904 HP. Equipment ATK% totals 77.6% (12% team ATK from remembrance + 8% Iota 2pc + 57.6% substats), resulting in 1,200 * (1 + 0.594 + 0.776) + 100 = 2,944 ATK. Equipment DEF% totals 43.2% (substats), resulting in 1,200 * (1.12 + 0.432) + 100 = 1,962.4 -> 1,962 DEF. Character skill buffs, temporary effects, and combo passive bonuses are excluded from recommendedStats. Yua's pre-combo HP of 41,904 guarantees four complete 9,000-HP increments (28% Ultimate damage reduction); reaching the fifth increment (35% cap at 45,000 HP) is conditional on whether her combo's 30% Max HP bonus is applied prior to counting thresholds.",
     "runeSetBonuses": {
       "atkPercent": 8,
       "hpPercent": 8

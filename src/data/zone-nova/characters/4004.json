@@ -1,0 +1,986 @@
+{
+  "id": "4004",
+  "name": "Cynia",
+  "element": "Frost",
+  "faction": "Safir",
+  "role": "Attacker",
+  "rarity": "SR",
+  "image": "CharIcon_4004",
+  "baseStats": {
+    "min": {
+      "hp": 5040,
+      "atk": 780,
+      "def": 474,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 8033,
+      "atk": 1305,
+      "def": 530,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 3
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        },
+        {
+          "id": 107402,
+          "name": "Tech Core",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 9,
+          "name": "DEF Rate",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107302,
+          "name": "High-Precision Chip",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10431,
+      10432,
+      10433
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107302,
+      107401,
+      107402
+    ],
+    "training": [
+      10804,
+      10831,
+      10832,
+      10833
+    ],
+    "awakening": [
+      1104004
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 413
+  },
+  "talents": {
+    "basic": {
+      "name": "Heavy Hammer Strike",
+      "levels": {
+        "1": "Deals 55% Attack as Frost damage to the targeted enemy unit",
+        "2": "Deals 60% Attack as Frost damage to the targeted enemy unit",
+        "3": "Deals 65% Attack as Frost damage to the targeted enemy unit",
+        "4": "Deals 70% Attack as Frost damage to the targeted enemy unit",
+        "5": "Deals 75% Attack as Frost damage to the targeted enemy unit",
+        "6": "Deals 80% Attack as Frost damage to the targeted enemy unit",
+        "7": "Deals 85% Attack as Frost damage to the targeted enemy unit",
+        "8": "Deals 90% Attack as Frost damage to the targeted enemy unit",
+        "9": "Deals 95% Attack as Frost damage to the targeted enemy unit",
+        "10": "Deals 100% Attack as Frost damage to the targeted enemy unit",
+        "11": "Deals 105% Attack as Frost damage to the targeted enemy unit",
+        "12": "Deals 110% Attack as Frost damage to the targeted enemy unit",
+        "13": "Deals 115% Attack as Frost damage to the targeted enemy unit",
+        "14": "Deals 120% Attack as Frost damage to the targeted enemy unit"
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Cold Steel Combo",
+      "levels": {
+        "1": "Deals 220% Attack as Frost damage to the targeted enemy unit",
+        "2": "Deals 240% Attack as Frost damage to the targeted enemy unit",
+        "3": "Deals 260% Attack as Frost damage to the targeted enemy unit",
+        "4": "Deals 280% Attack as Frost damage to the targeted enemy unit",
+        "5": "Deals 300% Attack as Frost damage to the targeted enemy unit",
+        "6": "Deals 320% Attack as Frost damage to the targeted enemy unit",
+        "7": "Deals 340% Attack as Frost damage to the targeted enemy unit",
+        "8": "Deals 360% Attack as Frost damage to the targeted enemy unit",
+        "9": "Deals 380% Attack as Frost damage to the targeted enemy unit",
+        "10": "Deals 400% Attack as Frost damage to the targeted enemy unit",
+        "11": "Deals 420% Attack as Frost damage to the targeted enemy unit",
+        "12": "Deals 440% Attack as Frost damage to the targeted enemy unit",
+        "13": "Deals 460% Attack as Frost damage to the targeted enemy unit",
+        "14": "Deals 480% Attack as Frost damage to the targeted enemy unit"
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Fist of Godslaying",
+      "levels": {
+        "1": "Dashes to the target, dealing 275% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 385% Attack as Frost damage",
+        "2": "Dashes to the target, dealing 300% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 420% Attack as Frost damage",
+        "3": "Dashes to the target, dealing 325% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 455% Attack as Frost damage",
+        "4": "Dashes to the target, dealing 350% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 490% Attack as Frost damage",
+        "5": "Dashes to the target, dealing 375% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 525% Attack as Frost damage",
+        "6": "Dashes to the target, dealing 400% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 560% Attack as Frost damage",
+        "7": "Dashes to the target, dealing 425% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 595% Attack as Frost damage",
+        "8": "Dashes to the target, dealing 450% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 630% Attack as Frost damage",
+        "9": "Dashes to the target, dealing 475% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 665% Attack as Frost damage",
+        "10": "Dashes to the target, dealing 500% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 700% Attack as Frost damage",
+        "11": "Dashes to the target, dealing 525% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 735% Attack as Frost damage",
+        "12": "Dashes to the target, dealing 550% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 770% Attack as Frost damage",
+        "13": "Dashes to the target, dealing 575% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 805% Attack as Frost damage",
+        "14": "Dashes to the target, dealing 600% Attack as Frost damage\n[Enhanced ULT]: Gains 100% Critical Rate, dashes to the target, dealing 840% Attack as Frost damage"
+      },
+      "energyCost": 3.0,
+      "cooldown": 1.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Light Art Support Frame",
+      "levels": {
+        "1": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 16.5% Attack as Frost damage And gains one [Enhanced ULT]",
+        "2": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 18% Attack as Frost damage And gains one [Enhanced ULT]",
+        "3": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 19.5% Attack as Frost damage And gains one [Enhanced ULT]",
+        "4": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 21% Attack as Frost damage And gains one [Enhanced ULT]",
+        "5": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 22.5% Attack as Frost damage And gains one [Enhanced ULT]",
+        "6": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 24% Attack as Frost damage And gains one [Enhanced ULT]",
+        "7": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 25.5% Attack as Frost damage And gains one [Enhanced ULT]",
+        "8": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 27% Attack as Frost damage And gains one [Enhanced ULT]",
+        "9": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 28.5% Attack as Frost damage And gains one [Enhanced ULT]",
+        "10": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 30% Attack as Frost damage And gains one [Enhanced ULT]",
+        "11": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 31.5% Attack as Frost damage And gains one [Enhanced ULT]",
+        "12": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 33% Attack as Frost damage And gains one [Enhanced ULT]",
+        "13": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 34.5% Attack as Frost damage And gains one [Enhanced ULT]",
+        "14": "After killing an enemy, enters [Focus] state for 10 seconds, all attacks deal an additional 36% Attack as Frost damage And gains one [Enhanced ULT]"
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107402,
+              "name": "Tech Core",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "2": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "3": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "4": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "5": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "6": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "7": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "8": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "9": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "10": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "11": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "12": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "13": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times",
+        "14": "Triggers when the team includes 2 [Safir] characters or 2 [Frost] characters:\nSelf Attack increases by 10%\nAt battle start, every 500 Attack increases self Critical Damage by 7.5%, up to 6 times"
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Start with one [Enhanced ULT]"
+    },
+    {
+      "level": 2,
+      "description": "In [Focus] state, attack speed increases by 50%"
+    },
+    {
+      "level": 3,
+      "description": "[Skill] and [Normal Attack] level and level cap +4"
+    },
+    {
+      "level": 4,
+      "description": "Frost damage increases by 30%"
+    },
+    {
+      "level": 5,
+      "description": "[ULT] and [Passive] level and level cap +4"
+    },
+    {
+      "level": 6,
+      "description": "After using a normal ULT, gain one [Enhanced ULT] And ULT damage increases by 30%"
+    }
+  ],
+  "remembranceId": "4004",
+  "lore": "One of the commanders of the Safer military, the person in charge of the Godslayer Project, and one of the top figures in the army. He has personally experienced [Doomsday] and participated in pioneering battles such as [Counterattack], and she is also one of the few survivors with personal abilities. Cynia is dedicated to the survival of her team members and the future of mankind. She has always believed that humans have the ability to defeat the [Forbidden Zone] and the [humanoid] monsters inside. Therefore, she takes every action personally and does not dare to relax in command. Therefore, the team she leads is the strongest and most meritorious group. Although she is the top-ranking officer in the army, Cynia is the least arrogant officer in private. She is even more open-minded and bold, and behaves a bit like an uncle. Although she is approachable and polite, Cynia is completely unruly in her private life. She always hangs out in bars on holidays and ignores daily cleaning. She even wears tight clothes and jackets for several days without feeling strange. Without the reminder and [help] from her roommate Clara, Cynia may become even worse\n\n[In order to be able to open up a way home! Come on, everyone! 】",
+  "guide": "4004",
+  "releaseOrder": 1,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:27:00Z"
+}

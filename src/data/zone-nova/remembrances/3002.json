@@ -1,0 +1,40 @@
+{
+  "id": "3002",
+  "name": "Realm of Solitude",
+  "role": "Healer",
+  "rarity": "R",
+  "image": "RememFull_3002",
+  "baseStats": {
+    "hp": 5000,
+    "atk": 500,
+    "def": 500
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10571,
+      10572,
+      10573
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 327,
+    "experienceRarity": 3
+  },
+  "passive": {
+    "1": "Healing increases by 14%, when healing a target with less than 50% max HP, their damage taken decreases by 4% for 10 seconds",
+    "2": "Healing increases by 18%, when healing a target with less than 50% max HP, their damage taken decreases by 5% for 10 seconds",
+    "3": "Healing increases by 22%, when healing a target with less than 50% max HP, their damage taken decreases by 6% for 10 seconds",
+    "4": "Healing increases by 26%, when healing a target with less than 50% max HP, their damage taken decreases by 7% for 10 seconds",
+    "5": "Healing increases by 30%, when healing a target with less than 50% max HP, their damage taken decreases by 8% for 10 seconds"
+  },
+  "lore": "In the stillness of the witching hour, Clara loves to slip into a stunning swimsuit and swim alone in her private pool, savoring a tranquil escape from responsibilities and burdens... “Achoo!!! Ugh~ I shouldn't have jumped into the water on such a chilly day!”",
+  "releaseOrder": 0,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2026-10-20T12:00:00Z",
+  "createdAt": "2026-11-28T12:01:00Z"
+}

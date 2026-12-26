@@ -1,0 +1,986 @@
+{
+  "id": "4029",
+  "name": "Keller",
+  "element": "Frost",
+  "faction": "Monochrome Realm",
+  "role": "Warrior",
+  "rarity": "SR",
+  "image": "CharIcon_4029",
+  "baseStats": {
+    "min": {
+      "hp": 6600,
+      "atk": 480,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    },
+    "max": {
+      "hp": 9570,
+      "atk": 803,
+      "def": 690,
+      "energyRecovery": 0.25,
+      "critRate": 10.8,
+      "critDamage": 62,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "holyDamage": 0,
+      "chaosDamage": 0,
+      "healingBonus": 0
+    }
+  },
+  "passiveTree": [
+    {
+      "id": 6,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 10.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 10.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 7,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 15.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 15.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 8,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 20.0
+        },
+        {
+          "id": 6,
+          "name": "HP Rate",
+          "unit": "%",
+          "value": 20.0
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        },
+        {
+          "id": 107403,
+          "name": "Empress Mask",
+          "quantity": 1
+        },
+        {
+          "id": 107401,
+          "name": "The Original Aether",
+          "quantity": 1
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 9,
+      "prerequisiteId": 6,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 2.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 5000
+    },
+    {
+      "id": 10,
+      "prerequisiteId": null,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [],
+      "gold": 2500
+    },
+    {
+      "id": 11,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 3.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 12,
+      "prerequisiteId": 9,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 1
+        }
+      ],
+      "gold": 10000
+    },
+    {
+      "id": 13,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 3
+        }
+      ],
+      "gold": 20000
+    },
+    {
+      "id": 14,
+      "prerequisiteId": 10,
+      "modifiers": [
+        {
+          "id": 15,
+          "name": "Crit Damage",
+          "unit": "%",
+          "value": 7.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 15,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 3.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 16,
+      "prerequisiteId": 7,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 5
+        }
+      ],
+      "gold": 45000
+    },
+    {
+      "id": 17,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 8,
+          "name": "ATK Rate",
+          "unit": "%",
+          "value": 6.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    },
+    {
+      "id": 18,
+      "prerequisiteId": 8,
+      "modifiers": [
+        {
+          "id": 14,
+          "name": "Crit Rate",
+          "unit": "%",
+          "value": 4.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 107306,
+          "name": "Dragon Scale",
+          "quantity": 10
+        }
+      ],
+      "gold": 160000
+    }
+  ],
+  "upgradeMaterials": {
+    "level": [
+      1011,
+      1012,
+      1013
+    ],
+    "rankUp": [
+      10421,
+      10422,
+      10423
+    ],
+    "talents": [
+      10631,
+      10632,
+      10633,
+      107306,
+      107401,
+      107403
+    ],
+    "training": [
+      10804,
+      10821,
+      10822,
+      10823
+    ],
+    "awakening": [
+      1104029
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 412
+  },
+  "talents": {
+    "basic": {
+      "name": "Ice Mang",
+      "levels": {
+        "1": "Deals frost damage equal to 40% attack power to all enemy units.",
+        "2": "Deals frost damage equal to 43.9% attack power to all enemy units.",
+        "3": "Deals frost damage equal to 47.8% attack power to all enemy units.",
+        "4": "Deals frost damage equal to 51.7% attack power to all enemy units.",
+        "5": "Deals frost damage equal to 55.6% attack power to all enemy units.",
+        "6": "Deals frost damage equal to 59.4% attack power to all enemy units.",
+        "7": "Deals frost damage equal to 63.3% attack power to all enemy units.",
+        "8": "Deals frost damage equal to 67.2% attack power to all enemy units.",
+        "9": "Deals frost damage equal to 71.1% attack power to all enemy units.",
+        "10": "Deals frost damage equal to 75% attack power to all enemy units.",
+        "11": "Deals frost damage equal to 78.9% attack power to all enemy units.",
+        "12": "Deals frost damage equal to 82.8% attack power to all enemy units.",
+        "13": "Deals frost damage equal to 86.7% attack power to all enemy units.",
+        "14": "Deals frost damage equal to 90.6% attack power to all enemy units."
+      },
+      "cooldown": 2.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "auto": {
+      "name": "Glacier Dance",
+      "levels": {
+        "1": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 15%, and normal attack cooldown is reduced by 5%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 5% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "2": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 16.1%, and normal attack cooldown is reduced by 5.6%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 5.6% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "3": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 17.2%, and normal attack cooldown is reduced by 6.1%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 6.1% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "4": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 18.3%, and normal attack cooldown is reduced by 6.7%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 6.7% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "5": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 19.4%, and normal attack cooldown is reduced by 7.2%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 7.2% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "6": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 20.6%, and normal attack cooldown is reduced by 7.8%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 7.8% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "7": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 21.7%, and normal attack cooldown is reduced by 8.3%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 8.3% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "8": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 22.8%, and normal attack cooldown is reduced by 8.9%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 8.9% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "9": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 23.9%, and normal attack cooldown is reduced by 9.4%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 9.4% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "10": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 25%, and normal attack cooldown is reduced by 10%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 10% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "11": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 26.1%, and normal attack cooldown is reduced by 10.6%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 10.6% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "12": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 27.2%, and normal attack cooldown is reduced by 11.1%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 11.1% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "13": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 28.3%, and normal attack cooldown is reduced by 11.7%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 11.7% of the user's attack power. This additional damage is treated as normal attack damage.",
+        "14": "Grants the user the [Dance of the Glacier] buff. While possessing [Dance of the Glacier], normal attack damage is increased by 29.4%, and normal attack cooldown is reduced by 12.2%. [Dance of the Glacier] can stack up to 5 times and lasts for 8 seconds. When [Dance of the Glacier] reaches 5 stacks and deals normal attack damage to an enemy, it will additionally deal frost damage equal to 12.2% of the user's attack power. This additional damage is treated as normal attack damage."
+      },
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": "Ice Age",
+      "levels": {
+        "1": "Deals frost damage equal to 700% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 30%, attack power by 100%, defense by 200%, and resistance to all attributes by 30% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 30% attack power will be dealt as normal attack damage.",
+        "2": "Deals frost damage equal to 777.8% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 33.3%, attack power by 105.6%, defense by 211.1%, and resistance to all attributes by 32.2% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 31.7% attack power will be dealt as normal attack damage.",
+        "3": "Deals frost damage equal to 855.6% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 36.7%, attack power by 111.1%, defense by 222.2%, and resistance to all attributes by 34.4% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 33.3% attack power will be dealt as normal attack damage.",
+        "4": "Deals frost damage equal to 933.3% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 40%, attack power by 116.7%, defense by 233.3%, and resistance to all attributes by 36.7% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 35% attack power will be dealt as normal attack damage.",
+        "5": "Deals frost damage equal to 1011.1% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 43.3%, attack power by 122.2%, defense by 244.4%, and resistance to all attributes by 38.9% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 36.7% attack power will be dealt as normal attack damage.",
+        "6": "Deals frost damage equal to 1088.9% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 46.7%, attack power by 127.8%, defense by 255.6%, and resistance to all attributes by 41.1% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 38.3% attack power will be dealt as normal attack damage.",
+        "7": "Deals frost damage equal to 1166.7% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 50%, attack power by 133.3%, defense by 266.7%, and resistance to all attributes by 43.3% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 40% attack power will be dealt as normal attack damage.",
+        "8": "Deals frost damage equal to 1244.4% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 53.3%, attack power by 138.9%, defense by 277.8%, and resistance to all attributes by 45.6% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 41.7% attack power will be dealt as normal attack damage.",
+        "9": "Deals frost damage equal to 1322.2% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 56.7%, attack power by 144.4%, defense by 288.9%, and resistance to all attributes by 47.8% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 43.3% attack power will be dealt as normal attack damage.",
+        "10": "Deals frost damage equal to 1400% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 60%, attack power by 150%, defense by 300%, and resistance to all attributes by 50% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 45% attack power will be dealt as normal attack damage.",
+        "11": "Deals frost damage equal to 1477.8% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 63.3%, attack power by 155.6%, defense by 311.1%, and resistance to all attributes by 52.2% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 46.7% attack power will be dealt as normal attack damage.",
+        "12": "Deals frost damage equal to 1555.6% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 66.7%, attack power by 161.1%, defense by 322.2%, and resistance to all attributes by 54.4% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 48.3% attack power will be dealt as normal attack damage.",
+        "13": "Deals frost damage equal to 1633.3% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 70%, attack power by 166.7%, defense by 333.3%, and resistance to all attributes by 56.7% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 50% attack power will be dealt as normal attack damage.",
+        "14": "Deals frost damage equal to 1711.1% attack power to all enemies and increase their skill cooldown by 40% for 8 seconds. Enters the [Ice Giant] state, increasing MaxHP by 73.3%, attack power by 172.2%, defense by 344.4%, and resistance to all attributes by 58.9% for 8 seconds. When performing a normal attack while in the [Ice Giant] ultimate skill state, an additional frost damage equal to 51.7% attack power will be dealt as normal attack damage."
+      },
+      "energyCost": 4.0,
+      "cooldown": 5.0,
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": "Cold Moon Flowing Light",
+      "levels": {
+        "1": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 3% and healing received 2%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 4% for 10 seconds, up to 10 stacks.",
+        "2": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 3.3% and healing received 2.2%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 4.4% for 10 seconds, up to 10 stacks.",
+        "3": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 3.7% and healing received 2.4%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 4.9% for 10 seconds, up to 10 stacks.",
+        "4": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 4% and healing received 2.7%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 5.3% for 10 seconds, up to 10 stacks.",
+        "5": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 4.3% and healing received 2.9%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 5.8% for 10 seconds, up to 10 stacks.",
+        "6": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 4.7% and healing received 3.1%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 6.2% for 10 seconds, up to 10 stacks.",
+        "7": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 5% and healing received 3.3%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 6.7% for 10 seconds, up to 10 stacks.",
+        "8": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 5.3% and healing received 3.6%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 7.1% for 10 seconds, up to 10 stacks.",
+        "9": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 5.7% and healing received 3.8%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 7.6% for 10 seconds, up to 10 stacks.",
+        "10": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 6% and healing received 4%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 8% for 10 seconds, up to 10 stacks.",
+        "11": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 6.3% and healing received 4.2%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 8.4% for 10 seconds, up to 10 stacks.",
+        "12": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 6.7% and healing received 4.4%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 8.9% for 10 seconds, up to 10 stacks.",
+        "13": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 7% and healing received 4.7%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 9.3% for 10 seconds, up to 10 stacks.",
+        "14": "Each time a normal attack hits an enemy, apply [Frostfang], reducing the enemy's shield gain 7.3% and healing received 4.9%, up to 15 stacks. Each time a normal attack hits an enemy, apply [Shatter], reducing their defense 9.8% for 10 seconds, up to 10 stacks."
+      },
+      "upgradeCosts": [
+        {
+          "level": 2,
+          "currency": 2500,
+          "materials": []
+        },
+        {
+          "level": 3,
+          "currency": 5000,
+          "materials": [
+            {
+              "id": 10631,
+              "name": "Frost Aether",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "currency": 10000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "currency": 20000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "currency": 30000,
+          "materials": [
+            {
+              "id": 10632,
+              "name": "Frost Aetherstone",
+              "quantity": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "currency": 45000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "currency": 80000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 5
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "currency": 160000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 8
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "currency": 300000,
+          "materials": [
+            {
+              "id": 10633,
+              "name": "Frost Aether Lany.",
+              "quantity": 14
+            },
+            {
+              "id": 107403,
+              "name": "Empress Mask",
+              "quantity": 1
+            },
+            {
+              "id": 107401,
+              "name": "The Original Aether",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "combo": {
+      "name": null,
+      "levels": {
+        "1": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "2": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "3": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "4": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "5": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "6": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "7": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "8": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "9": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "10": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "11": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "12": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "13": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times.",
+        "14": "Triggers when the team includes 2 [Monochrome Realm] characters or 2 [Frost] characters:\nIncreases own attack power by 20% and critical hit rate by 10%. At the start of battle, every 500 attack power increases the entire team's critical hit damage by 7.5%, up to 8 times. At the start of battle, every 15% critical hit rate increases own critical hit damage by 12%, up to 5 times."
+      }
+    }
+  },
+  "awakenings": [
+    {
+      "level": 1,
+      "description": "Critical hit rate increased by 15%, first ultimate skill used upon entering the arena does not consume energy.Gains 1 stack of [Ice Power] after using a skill, increasing normal attack damage by 12.5%, up to a maximum of 5 stacks."
+    },
+    {
+      "level": 2,
+      "description": "Upon entering the arena, you immediately gain 3 stacks of [Dance of the Glacier], increasing critical hit damage by 30%. When [Dance of the Glacier] reaches 5 stacks, your basic attack damage is increased by 50%."
+    },
+    {
+      "level": 3,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 4,
+      "description": "Increases frost damage by 50%. When health drops to 35% or below, instantly restores 75% of maximum health. Can trigger once per battle."
+    },
+    {
+      "level": 5,
+      "description": "[Normal Attack], [Skill], [ULT] and [Passive] level and level cap +2"
+    },
+    {
+      "level": 6,
+      "description": "All damage penetrates 20% of frost resistance."
+    }
+  ],
+  "remembranceId": "4029",
+  "lore": "File Number 4029: [Grand Marshal of the Black Empire Army!!!] [Commander] Keller\nKeller was originally just an ordinary girl in the refugee camp on the outer wall of the [United], with an unknown origin and no background corresponding to myths or legends. The [White Alliance] still cannot find out how she obtained the [Doros Variant], only that before that, she was just a young, immature, but unusually bold brat, who didn't seem like someone who would be chosen by some great being.",
+  "guide": "4029",
+  "releaseOrder": 29,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-04-27T12:00:00Z",
+  "createdAt": "2026-11-28T12:55:00Z"
+}

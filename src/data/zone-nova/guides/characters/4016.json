@@ -32,12 +32,19 @@
     }
   ],
   "recommendedStats": {
-    "hp": 24804,
-    "atk": 4008,
-    "def": 1160,
+    "hp": 24806,
+    "atk": 4009,
+    "def": 1162,
     "energyRecovery": 0.25,
     "critRate": 52.8,
-    "critDamage": 50
+    "critDamage": 50.0,
+    "penetrationRate": 0.0,
+    "stormDamage": 42.0,
+    "blazeDamage": 0.0,
+    "frostDamage": 0.0,
+    "chaosDamage": 0.0,
+    "holyDamage": 0.0,
+    "healingBonus": 0.0
   },
   "recommendedStatsCalc": {
     "baseCharacterPlusRemembrance": {
@@ -46,12 +53,29 @@
       "def": 948,
       "energyRecovery": 0.25,
       "critRate": 0,
-      "critDamage": 50
+      "critDamage": 50,
+      "penetrationRate": 0,
+      "stormDamage": 0,
+      "blazeDamage": 0,
+      "frostDamage": 0,
+      "chaosDamage": 0,
+      "holyDamage": 0,
+      "healingBonus": 0
     },
     "talentMultipliers": {
-      "hp": 1.5938492063492065,
-      "atk": 1.6730769230769231,
-      "def": 1.1181434599156117
+      "hpPercent": 59.4,
+      "atkPercent": 67.4,
+      "defPercent": 12.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "penetrationRate": 0.0,
+      "stormDamage": 0.0,
+      "blazeDamage": 0.0,
+      "frostDamage": 0.0,
+      "chaosDamage": 0.0,
+      "holyDamage": 0.0,
+      "healingBonus": 0.0
     },
     "runeMainsUsed": {
       "slot0": {
@@ -176,15 +200,16 @@
     ],
     "runeSetBonuses": {
       "sources": [
-        "Anemos 2pc: Storm damage +10% (not a base stat)",
+        "Anemos 2pc: Storm damage +10%",
         "Alpha 2pc: ATK +8%"
       ],
       "conditionalEffectsExcluded": [
         "Anemos 4pc Storm-damage/DEF-reduction stacks require repeated Storm skill hits; Alpha 4pc Normal Attack damage is not included."
       ],
-      "atkPercent": 8
+      "atkPercent": 8,
+      "stormDamage": 10.0
     },
-    "notes": "A0 reference before skills/Combo. Do not count her HP-costing Ultimate or below-50% Passive in recommendedStats. The World Seems to Stand Still L1 contributes unconditional ATK +24%; its below-50% all-damage bonus is conditional. HP also matters to the Combo threshold and survival; this reference has 24,804 starting HP (all 6 steps), trading some damage substats for HP and survival. Calculate HP/ATK/DEF as base × (max/min + equipment percentages) + flat rune stats; character skills and Combo are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
+    "notes": "A0 reference before skills/Combo. Do not count her HP-costing Ultimate or below-50% Passive in recommendedStats. The World Seems to Stand Still L1 contributes unconditional ATK +24%; its below-50% all-damage bonus is conditional. HP also matters to the Combo threshold and survival; this reference has 24,806 starting HP (all 6 steps), trading some damage substats for HP and survival. For HP/ATK/DEF, use (character minimum + remembrance base) × (1 + (talent-tree and equipment percentages)/100) + equipment flats. Character skills and combo effects are excluded. The optimistic reference uses two distinct +2 substats per rune; neither repeats its rune’s main stat."
   },
   "runeMainStats": {
     "slot0": [

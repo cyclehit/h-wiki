@@ -1,0 +1,40 @@
+{
+  "id": "4061",
+  "name": "Let's play with Suzuka",
+  "role": "Destroyer",
+  "rarity": "SR",
+  "image": "RememFull_4061",
+  "baseStats": {
+    "hp": 5040,
+    "atk": 780,
+    "def": 474
+  },
+  "upgradeMaterials": {
+    "level": [
+      1021,
+      1022,
+      1023
+    ],
+    "rankUp": [
+      10541,
+      10542,
+      10543
+    ]
+  },
+  "upgradeCost": {
+    "ascensionGroup": 424,
+    "experienceRarity": 4
+  },
+  "passive": {
+    "1": "The wearer's ATK increases by 30% and all damage dealt increases by 12%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 12% Defense Penetration.",
+    "2": "The wearer's ATK increases by 35% and all damage dealt increases by 14%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 15% Defense Penetration.",
+    "3": "The wearer's ATK increases by 40% and all damage dealt increases by 16%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 18% Defense Penetration.",
+    "4": "The wearer's ATK increases by 50% and all damage dealt increases by 18%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 21% Defense Penetration.",
+    "5": "The wearer's ATK increases by 60% and all damage dealt increases by 24%.\nWhen attacking an enemy with a debuff or control effect, that attack gains 24% Defense Penetration."
+  },
+  "lore": "The afternoon sun slanted in, warming the rush tatami mats with a hay-like scent. Dust motes floated slowly in the beams of light, and time seemed to stand still in the room. Then a soft chuckle broke the silence, and your gaze followed the sound, becoming fixed on her. Suzuka Gozen lay in the center of the room. Her thin, soft clothes, loosened from her recent light sleep, revealed a patch of warm, full white skin, rising and falling gently with her breath; beneath her skirt, her legs stretched out defenselessly, shimmering like porcelain in the soft light filtered through the paper door. She let out a soft, half-awake nasal sound, as if only now noticing your movement. Her eyelids lifted slightly, and her clear, affectionate eyes fell upon you. Oh...My lady, you've finally come? She smiled, a hint of reproach in her voice. You're always so busy, you're practically running around like a headless chicken. Today...you'd better make it up to me. Her tone was soft and gentle, almost like a coquettish plea, yet her words carried an undeniable air of dominance. Whatever you want to do, Suzuka will do it for you; or...if you want to do something for Suzuka, that's fine too. The important matters you had planned to discuss before entering, the complex thoughts weighing on your mind, all vanished the moment she looked up at you with a smile. This was supposed to be just a routine visit, but from the moment your gaze locked onto hers, there was no turning back.",
+  "releaseOrder": 41,
+  "isEvent": false,
+  "expectedSteamReleaseDate": "2027-07-20T12:00:00Z",
+  "createdAt": "2026-11-28T13:07:00Z"
+}
