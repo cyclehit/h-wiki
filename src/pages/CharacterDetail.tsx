@@ -15,7 +15,7 @@ const UpgradeMaterials = lazy(() => import('../components/UpgradeMaterials'))
 const talentOrder = ['ultimate', 'auto', 'passive', 'combo', 'basic']
 
 function formatStat(value: number, suffix = '') {
-  return `${value.toLocaleString()}${suffix}`
+  return `${value.toLocaleString(undefined, { maximumFractionDigits: 2 })}${suffix}`
 }
 
 function talentDescription(levels: Record<string, string>, level: number) {
@@ -33,7 +33,7 @@ function talentDescription(levels: Record<string, string>, level: number) {
     valueIndex += 1
     if (endValue === undefined) return value
     const scaled = startValue + (endValue - startValue) * ((level - 1) / 13)
-    return Number.isInteger(scaled) ? String(scaled) : scaled.toFixed(1)
+    return String(Number(scaled.toFixed(2)))
   })
 }
 
@@ -112,7 +112,7 @@ export default function CharacterDetail() {
               [t('common.hp'), formatStat(char.baseStats.max.hp)],
               [t('common.atk'), formatStat(char.baseStats.max.atk)],
               [t('common.def'), formatStat(char.baseStats.max.def)],
-              [t('common.energyRecovery'), formatStat(char.baseStats.max.energyRecovery)],
+              [t('common.energyRecovery'), formatStat(char.baseStats.max.energyRecovery, '/s')],
               [t('common.critRate'), formatStat(char.baseStats.max.critRate, '%')],
               [t('common.critDamage'), formatStat(char.baseStats.max.critDamage, '%')],
               ].map(([label, value]) => <div className="stat" key={String(label)}><span>{label}</span><strong>{value}</strong></div>)}
@@ -162,8 +162,8 @@ export default function CharacterDetail() {
                   <h3>{talent.name ?? t(`character.talentTypes.${key}.label`)}</h3>
                   {(talent.cooldown !== undefined || talent.energyCost !== undefined) && (
                     <div className="talent-meta">
-                      {talent.cooldown !== undefined && <span>{t('character.cooldown')}: {talent.cooldown}</span>}
-                      {talent.energyCost !== undefined && <span>{t('character.energyCost')}: {talent.energyCost}</span>}
+                      {talent.cooldown !== undefined && <span>{t('character.cooldown')}: {formatStat(talent.cooldown)}</span>}
+                      {talent.energyCost !== undefined && <span>{t('character.energyCost')}: {formatStat(talent.energyCost)}</span>}
                     </div>
                   )}
                   <div className="talent-description">

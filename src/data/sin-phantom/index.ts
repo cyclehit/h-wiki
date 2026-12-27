@@ -1,11 +1,11 @@
 import charactersData from './characters.json'
 import remembrancesData from './remembrances.json'
+import tierListData from './tier-list.json'
 import type {
   Character,
   CharacterListItem,
   Remembrance,
   RemembranceListItem,
-  Role,
   TierList,
   UpcomingCharacter,
 } from '../../types'
@@ -29,14 +29,4 @@ export const upcomingCharacters: UpcomingCharacter[] = []
 export const loadCharacter = (id: string) => loadDetail<Character>(characterFiles, 'characters', id)
 export const loadRemembrance = (id: string) => loadDetail<Remembrance>(remembranceFiles, 'remembrances', id)
 
-const roles = [...new Set([
-  ...characters.map(({ role }) => role),
-  ...remembrances.map(({ role }) => role),
-])] as Role[]
-const emptyRanks = () => ({ UR: [], S: [], A: [], B: [], C: [] })
-
-export const tierList: TierList = {
-  pvp: roles.map((role) => ({ role, ranks: emptyRanks() })),
-  pve: roles.map((role) => ({ role, ranks: emptyRanks() })),
-  remembrances: roles.map((role) => ({ role, ranks: emptyRanks() })),
-}
+export const tierList = tierListData as TierList
