@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { Navigate, Outlet, Route, Routes, useParams } from 'react-router-dom'
+import { Navigate, Outlet, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import Layout from './components/Layout'
-import AgeWarning from './pages/AgeWarning'
+import AgeGate from './components/AgeGate'
 import Home from './pages/Home'
 import Contribute from './pages/Contribute'
 import ZoneNova from './pages/ZoneNova'
@@ -25,6 +25,7 @@ function ValidGameRoute() {
 }
 
 export default function App() {
+  const location = useLocation()
   const [ageAccepted, setAgeAccepted] = useState(
     () => localStorage.getItem(ageAcceptedStorageKey) === 'true',
   )
@@ -38,7 +39,8 @@ export default function App() {
     return (
       <>
         <PageTitle ageAccepted={false} />
-        <AgeWarning
+        <AgeGate
+          pathname={location.pathname}
           onAccept={acceptAgeWarning}
           onDecline={() => window.location.assign('about:blank')}
         />
