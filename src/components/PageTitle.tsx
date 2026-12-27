@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { gameIds, games } from '../data/games'
+import { getSeoPage } from '../utils/seo'
 
 interface PageTitleProps {
   ageAccepted: boolean
@@ -16,6 +17,28 @@ export default function PageTitle({ ageAccepted }: PageTitleProps) {
   const { t, i18n } = useTranslation()
 
   useEffect(() => {
+    const seoPage = getSeoPage(location.pathname)
+    if (seoPage) {
+      document.title = seoPage.title
+      let description = document.querySelector<HTMLMetaElement>('meta[name="description"]')
+      if (!description) {
+        description = document.createElement('meta')
+        description.name = 'description'
+        document.head.append(description)
+      }
+      description.content = seoPage.description
+      let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+      if (!canonical) {
+        canonical = document.createElement('link')
+        canonical.rel = 'canonical'
+        document.head.append(canonical)
+      }
+      canonical.href = seoPage.url
+      return
+    }
+
+    document.querySelector('meta[name="description"]')?.remove()
+    document.querySelector('link[rel="canonical"]')?.remove()
     if (!ageAccepted) {
       document.title = `${t('ageGate.title')} - ${t('brand')}`
       return
