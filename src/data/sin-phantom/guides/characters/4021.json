@@ -1,0 +1,254 @@
+{
+  "characterId": "4021",
+  "name": "Aroya",
+  "playstyle": "Fire Tank supporting Fire damage while sustaining herself. DEF scales all three basic hits, Ultimate, Sealburst and Scorch Mark; Skill and Ultimate grant self shields based on Max HP. While shielded, a direct enemy attack triggers Sealburst at most once per 4 seconds: it damages nearby enemies, restores HP based on damage dealt and applies Scorch Mark. Each Mark increases Fire damage taken and deals Fire DoT every 2 seconds for 8 seconds; it stacks up to four times and reapplication refreshes duration. Ultimate also increases Fire damage taken in 4m. Her own Skill, Ultimate and A1 shields share a 40%-Max-HP cap; allied shields do not count toward that limit. A1 supplies an opening shield, A2 adds shield-conditional mitigation, and A6 adds separate all-enemy damage. Reference: An Afternoon Spent Mid-Read L1, 4pc Immovable King + 2pc Savage Bloodline. Shield access, direct hits, target range and shared energy are conditional.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "4m Fire damage rises from 60% to 120% DEF, target Fire damage taken from 25% to 50% for 8 seconds, and self shield from 10% to 20% Max HP; the cast costs 3 shared energy."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Own DEF rises from 20% to 40%; Sealburst damage rises from 30% to 60% DEF, and each Scorch Mark's Fire damage taken from 5% to 10% and DoT tick from 17% to 30% DEF. Triggers and stacks remain conditional."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Self shield rises from 8% to 12% Max HP, supporting shield-dependent Sealburst; it shares the documented 40% cap with her other specified self shields."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Each of three Fire hits rises from 20% to 40% DEF; the third also hits enemies within 2m of the target. It does not improve shielding or Scorch Mark."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 42241,
+    "atk": 1028,
+    "def": 5017,
+    "energyRecovery": 0.25,
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 17000,
+      "atk": 775,
+      "def": 1406,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 40.8,
+      "atkPercent": 20.0,
+      "defPercent": 40.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "HP Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "DEF Rate",
+        "value": 46.0
+      },
+      "slot5": {
+        "stat": "DEF Rate",
+        "value": 46.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "DEF Rate",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 3,
+          "stat": "HP",
+          "upgrades": 2,
+          "value": 870.0
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15.0
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "DEF",
+          "upgrades": 2,
+          "value": 15.0
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4021",
+      "source": "An Afternoon Spent Mid-Read passive level 1",
+      "defPercent": 48,
+      "excludedConditionalEffect": "Stored Ink requires a shield and qualifying direct hits; its damage-taken effect is conditional and temporary."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Immovable King",
+        "pieces": 4,
+        "twoPieceEffect": "Defense increases by 12%",
+        "fourPieceEffect": "After being attacked, own Defense increases by 6%, stacking up to 2 times for 8 seconds"
+      },
+      {
+        "set": "Savage Bloodline",
+        "pieces": 2,
+        "twoPieceEffect": "HP increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "defPercent": 12,
+      "hpPercent": 8,
+      "conditionalEffectsExcluded": "Immovable King's 4pc DEF stacks require being attacked and last 8 seconds."
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Uses maximum attribute-tree nodes, six maximum-level legendary mains and two distinct +2 substats per slot; other substats are omitted. Skills, awakenings, shields and conditional or temporary effects are excluded. Percentages apply to character plus remembrance bases before equipment flats."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "DEF Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "DEF Rate",
+      "HP Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "DEF Rate",
+    "HP Rate",
+    "DEF",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Very Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  },
+  "generatedAt": "2026-12-27T02:00:51Z",
+  "version": 1
+}

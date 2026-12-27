@@ -1,0 +1,1668 @@
+[
+  {
+    "remembranceId": "2007",
+    "remembranceName": "Form of Heaven and Earth",
+    "remembranceRole": "Healer",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "characterRole": "Healer",
+        "score": 0.69,
+        "reason": "L1 grants 19% healing done but has only 4040 HP / 390 ATK / 402 DEF base; a budget option with lower base stats than the SR choices. Vivian's heals scale with ATK; her Ultimate reaches the team, but shared energy limits its use."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "characterRole": "Healer",
+        "score": 0.69,
+        "reason": "L1 grants 19% healing done but has only 4040 HP / 390 ATK / 402 DEF base; a budget option with lower base stats than the SR choices. Cao's revival is limited and Zombie prevents Ultimate use, so Zombie-only effects are not guaranteed."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "characterRole": "Healer",
+        "score": 0.69,
+        "reason": "L1 grants 19% healing done but has only 4040 HP / 390 ATK / 402 DEF base; a budget option with lower base stats than the SR choices. Verena's ATK-based Ultimate can heal the team; the below-40% passive heal is conditional."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "characterRole": "Healer",
+        "score": 0.69,
+        "reason": "L1 grants 19% healing done but has only 4040 HP / 390 ATK / 402 DEF base; a budget option with lower base stats than the SR choices. Zhoga's heals and Frost scale with ATK; Snow Omen healing needs allied DoT damage."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "characterRole": "Healer",
+        "score": 0.69,
+        "reason": "L1 grants 19% healing done but has only 4040 HP / 390 ATK / 402 DEF base; a budget option with lower base stats than the SR choices. Xie's core healing, shields and damage scale with Max HP; Skill- and Ultimate-specific Spirit Essence effects belong to her own remembrance."
+      }
+    ]
+  },
+  {
+    "remembranceId": "5005",
+    "remembranceName": "Data Maniac",
+    "remembranceRole": "Healer",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "characterRole": "Healer",
+        "score": 0.79,
+        "reason": "L1 grants 19% healing done and 7% extra healing below 50% HP; its 5780 HP / 565 ATK / 578 DEF base is below the main SR choices and the extra healing is conditional. Vivian's heals scale with ATK; her Ultimate reaches the team, but shared energy limits its use."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "characterRole": "Healer",
+        "score": 0.79,
+        "reason": "L1 grants 19% healing done and 7% extra healing below 50% HP; its 5780 HP / 565 ATK / 578 DEF base is below the main SR choices and the extra healing is conditional. Cao's revival is limited and Zombie prevents Ultimate use, so Zombie-only effects are not guaranteed."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "characterRole": "Healer",
+        "score": 0.79,
+        "reason": "L1 grants 19% healing done and 7% extra healing below 50% HP; its 5780 HP / 565 ATK / 578 DEF base is below the main SR choices and the extra healing is conditional. Verena's ATK-based Ultimate can heal the team; the below-40% passive heal is conditional."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "characterRole": "Healer",
+        "score": 0.79,
+        "reason": "L1 grants 19% healing done and 7% extra healing below 50% HP; its 5780 HP / 565 ATK / 578 DEF base is below the main SR choices and the extra healing is conditional. Zhoga's heals and Frost scale with ATK; Snow Omen healing needs allied DoT damage."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "characterRole": "Healer",
+        "score": 0.79,
+        "reason": "L1 grants 19% healing done and 7% extra healing below 50% HP; its 5780 HP / 565 ATK / 578 DEF base is below the main SR choices and the extra healing is conditional. Xie's core healing, shields and damage scale with Max HP; Skill- and Ultimate-specific Spirit Essence effects belong to her own remembrance."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3001",
+    "remembranceName": "Afternoon Witch's Tea Party",
+    "remembranceRole": "Healer",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "characterRole": "Healer",
+        "score": 0.73,
+        "reason": "L1 grants 15% healing done and another 5% to targets below 50% HP; its 5060 HP / 495 ATK / 505 DEF base is below the main SR choices, and the extra healing is conditional. Vivian's heals scale with ATK; her Ultimate reaches the team, but shared energy limits its use."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "characterRole": "Healer",
+        "score": 0.73,
+        "reason": "L1 grants 15% healing done and another 5% to targets below 50% HP; its 5060 HP / 495 ATK / 505 DEF base is below the main SR choices, and the extra healing is conditional. Cao's revival is limited and Zombie prevents Ultimate use, so Zombie-only effects are not guaranteed."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "characterRole": "Healer",
+        "score": 0.73,
+        "reason": "L1 grants 15% healing done and another 5% to targets below 50% HP; its 5060 HP / 495 ATK / 505 DEF base is below the main SR choices, and the extra healing is conditional. Verena's ATK-based Ultimate can heal the team; the below-40% passive heal is conditional."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "characterRole": "Healer",
+        "score": 0.73,
+        "reason": "L1 grants 15% healing done and another 5% to targets below 50% HP; its 5060 HP / 495 ATK / 505 DEF base is below the main SR choices, and the extra healing is conditional. Zhoga's heals and Frost scale with ATK; Snow Omen healing needs allied DoT damage."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "characterRole": "Healer",
+        "score": 0.73,
+        "reason": "L1 grants 15% healing done and another 5% to targets below 50% HP; its 5060 HP / 495 ATK / 505 DEF base is below the main SR choices, and the extra healing is conditional. Xie's core healing, shields and damage scale with Max HP; Skill- and Ultimate-specific Spirit Essence effects belong to her own remembrance."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4004",
+    "remembranceName": "Corpse Artist's Leisurely Afternoon",
+    "remembranceRole": "Healer",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "characterRole": "Healer",
+        "score": 0.89,
+        "reason": "L1 grants 23% healing done with 6060 HP / 595 ATK / 606 DEF base; its 13% damage buff for 8 seconds requires healing an ally in Zombie revival state. Vivian's heals scale with ATK; her Ultimate reaches the team, but shared energy limits its use."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "characterRole": "Healer",
+        "score": 0.89,
+        "reason": "L1 grants 23% healing done with 6060 HP / 595 ATK / 606 DEF base; its 13% damage buff for 8 seconds requires healing an ally in Zombie revival state. Cao can create Zombie through her limited revival, but the revived ally loses Ultimate access. Cao's revival is limited and Zombie prevents Ultimate use, so Zombie-only effects are not guaranteed."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "characterRole": "Healer",
+        "score": 0.89,
+        "reason": "L1 grants 23% healing done with 6060 HP / 595 ATK / 606 DEF base; its 13% damage buff for 8 seconds requires healing an ally in Zombie revival state. Verena's ATK-based Ultimate can heal the team; the below-40% passive heal is conditional."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "characterRole": "Healer",
+        "score": 0.89,
+        "reason": "L1 grants 23% healing done with 6060 HP / 595 ATK / 606 DEF base; its 13% damage buff for 8 seconds requires healing an ally in Zombie revival state. Zhoga's heals and Frost scale with ATK; Snow Omen healing needs allied DoT damage."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "characterRole": "Healer",
+        "score": 0.85,
+        "reason": "L1 grants 23% healing done with 6060 HP / 595 ATK / 606 DEF base; its 13% damage buff for 8 seconds requires healing an ally in Zombie revival state. Xie's core healing, shields and damage scale with Max HP; Skill- and Ultimate-specific Spirit Essence effects belong to her own remembrance."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4009",
+    "remembranceName": "The Villa's Unhurried Rhythm",
+    "remembranceRole": "Healer",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "characterRole": "Healer",
+        "score": 0.93,
+        "reason": "L1 grants 23% healing with 6060 HP / 595 ATK / 606 DEF base; healing a target below 50% additionally increases that heal by 30% and reduces target damage taken by 6% for 6 seconds. The extra effects are conditional and do not stack. Vivian's heals scale with ATK; her Ultimate reaches the team, but shared energy limits its use."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "characterRole": "Healer",
+        "score": 0.93,
+        "reason": "L1 grants 23% healing with 6060 HP / 595 ATK / 606 DEF base; healing a target below 50% additionally increases that heal by 30% and reduces target damage taken by 6% for 6 seconds. The extra effects are conditional and do not stack. Cao's revival is limited and Zombie prevents Ultimate use, so Zombie-only effects are not guaranteed."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "characterRole": "Healer",
+        "score": 0.93,
+        "reason": "L1 grants 23% healing with 6060 HP / 595 ATK / 606 DEF base; healing a target below 50% additionally increases that heal by 30% and reduces target damage taken by 6% for 6 seconds. The extra effects are conditional and do not stack. Verena's ATK-based Ultimate can heal the team; the below-40% passive heal is conditional."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "characterRole": "Healer",
+        "score": 0.93,
+        "reason": "L1 grants 23% healing with 6060 HP / 595 ATK / 606 DEF base; healing a target below 50% additionally increases that heal by 30% and reduces target damage taken by 6% for 6 seconds. The extra effects are conditional and do not stack. Zhoga's heals and Frost scale with ATK; Snow Omen healing needs allied DoT damage."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "characterRole": "Healer",
+        "score": 0.89,
+        "reason": "L1 grants 23% healing with 6060 HP / 595 ATK / 606 DEF base; healing a target below 50% additionally increases that heal by 30% and reduces target damage taken by 6% for 6 seconds. The extra effects are conditional and do not stack. Xie's core healing, shields and damage scale with Max HP; Skill- and Ultimate-specific Spirit Essence effects belong to her own remembrance."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4014",
+    "remembranceName": "Go! Hayatemaru!",
+    "remembranceRole": "Healer",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "characterRole": "Healer",
+        "score": 0.99,
+        "reason": "L1 grants 12% ATK and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; after healing a target it grants that unit 10% damage dealt and 5% damage reduction for 6 seconds. Activation requires healing. Vivian's heals scale with ATK; her Ultimate reaches the team, but shared energy limits its use."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "characterRole": "Healer",
+        "score": 0.99,
+        "reason": "L1 grants 12% ATK and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; after healing a target it grants that unit 10% damage dealt and 5% damage reduction for 6 seconds. Activation requires healing. Cao's revival is limited and Zombie prevents Ultimate use, so Zombie-only effects are not guaranteed."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "characterRole": "Healer",
+        "score": 0.99,
+        "reason": "L1 grants 12% ATK and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; after healing a target it grants that unit 10% damage dealt and 5% damage reduction for 6 seconds. Activation requires healing. Verena's ATK-based Ultimate can heal the team; the below-40% passive heal is conditional."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "characterRole": "Healer",
+        "score": 0.99,
+        "reason": "L1 grants 12% ATK and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; after healing a target it grants that unit 10% damage dealt and 5% damage reduction for 6 seconds. Activation requires healing. Zhoga's heals and Frost scale with ATK; Snow Omen healing needs allied DoT damage."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "characterRole": "Healer",
+        "score": 0.93,
+        "reason": "L1 grants 12% ATK and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; after healing a target it grants that unit 10% damage dealt and 5% damage reduction for 6 seconds. Activation requires healing. Its ATK bonus does not scale Xie's documented HP-based kit; the target buffs are still useful after healing. Xie's core healing, shields and damage scale with Max HP; Skill- and Ultimate-specific Spirit Essence effects belong to her own remembrance."
+      }
+    ]
+  },
+  {
+    "remembranceId": "50002",
+    "remembranceName": "Human World Stay Permit",
+    "remembranceRole": "Healer",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "characterRole": "Healer",
+        "score": 0.85,
+        "reason": "L1 grants 23% Max HP and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; its Spirit Essence and healing-received effects name Xie's Soulmending, Spiritburst and Everlasting Light, so do not assume those triggers for other healers. Vivian's heals scale with ATK; her Ultimate reaches the team, but shared energy limits its use."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "characterRole": "Healer",
+        "score": 0.85,
+        "reason": "L1 grants 23% Max HP and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; its Spirit Essence and healing-received effects name Xie's Soulmending, Spiritburst and Everlasting Light, so do not assume those triggers for other healers. Cao's revival is limited and Zombie prevents Ultimate use, so Zombie-only effects are not guaranteed."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "characterRole": "Healer",
+        "score": 0.85,
+        "reason": "L1 grants 23% Max HP and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; its Spirit Essence and healing-received effects name Xie's Soulmending, Spiritburst and Everlasting Light, so do not assume those triggers for other healers. Verena's ATK-based Ultimate can heal the team; the below-40% passive heal is conditional."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "characterRole": "Healer",
+        "score": 0.85,
+        "reason": "L1 grants 23% Max HP and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; its Spirit Essence and healing-received effects name Xie's Soulmending, Spiritburst and Everlasting Light, so do not assume those triggers for other healers. Zhoga's heals and Frost scale with ATK; Snow Omen healing needs allied DoT damage."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "characterRole": "Healer",
+        "score": 0.99,
+        "reason": "L1 grants 23% Max HP and 12% healing done with 6060 HP / 595 ATK / 606 DEF base; its Spirit Essence and healing-received effects name Xie's Soulmending, Spiritburst and Everlasting Light, so do not assume those triggers for other healers. Xie can trigger the named effects: Spirit Essence after either Skill and on Ultimate, plus team healing received after Ultimate. Xie's core healing, shields and damage scale with Max HP; Skill- and Ultimate-specific Spirit Essence effects belong to her own remembrance."
+      }
+    ]
+  },
+  {
+    "remembranceId": "2004",
+    "remembranceName": "The Outline Cast Off",
+    "remembranceRole": "Destroyer",
+    "synergies": [
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "characterRole": "Destroyer",
+        "score": 0.73,
+        "reason": "15% ATK at L1 supports all her ATK-scaled attacks, but its 525 base ATK and defensive bases are lower than the SR choices. A budget fallback."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "characterRole": "Destroyer",
+        "score": 0.72,
+        "reason": "15% ATK at L1 supports both direct damage and Burn, but its 525 base ATK and defensive bases are lower than the SR choices. A budget fallback."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "characterRole": "Destroyer",
+        "score": 0.69,
+        "reason": "15% ATK at L1 supports her ATK-scaled damage, but its 525 base ATK and defensive bases are lower than the SR choices. A budget fallback."
+      }
+    ]
+  },
+  {
+    "remembranceId": "5003",
+    "remembranceName": "A Morning Without Armor",
+    "remembranceRole": "Destroyer",
+    "synergies": [
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "characterRole": "Destroyer",
+        "score": 0.82,
+        "reason": "735 base ATK and 17% ATK benefit all attacks; its 8% Ultimate damage requires at least two enemies. The Aftertaste of Chicago Rain has higher base stats and also boosts Skill when its condition is met."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "characterRole": "Destroyer",
+        "score": 0.8,
+        "reason": "735 base ATK and 17% ATK benefit direct damage and Burn; its 8% Ultimate damage requires at least two enemies. The Aftertaste of Chicago Rain has higher bases and also boosts Skill when its condition is met."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "characterRole": "Destroyer",
+        "score": 0.78,
+        "reason": "735 base ATK and 17% ATK benefit Fan's attacks; 8% Ultimate damage requires at least two enemies. The Aftertaste of Chicago Rain has higher bases and also boosts Skill when its condition is met."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3002",
+    "remembranceName": "Sugar Fix Before Night Falls",
+    "remembranceRole": "Destroyer",
+    "synergies": [
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "characterRole": "Destroyer",
+        "score": 0.89,
+        "reason": "Her R remembrance supplies 645 base ATK, 13% ATK, and unconditional 9% Skill and Ultimate damage at L1. It improves both casts but has lower bases than the SR choices."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "characterRole": "Destroyer",
+        "score": 0.87,
+        "reason": "645 base ATK, 13% ATK, and unconditional 9% Skill and Ultimate damage at L1 help direct damage. Its unconditional cast bonus does not explicitly boost Burn and its bases are lower than the SR choices."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "characterRole": "Destroyer",
+        "score": 0.82,
+        "reason": "645 base ATK, 13% ATK, and unconditional 9% Skill and Ultimate damage at L1 help Fan's casts. Its lower bases and lack of Seal synergy make it a budget alternative to her signature."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4005",
+    "remembranceName": "The Aftertaste of Chicago Rain",
+    "remembranceRole": "Destroyer",
+    "synergies": [
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "characterRole": "Destroyer",
+        "score": 0.93,
+        "reason": "775 base ATK and 21% ATK at L1 benefit all attacks; 11% Skill and Ultimate damage requires at least two living enemies. Compare Time Beyond Work's 23% ATK and higher HP and DEF bases."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "characterRole": "Destroyer",
+        "score": 0.95,
+        "reason": "Her SR remembrance gives 775 base ATK and 21% ATK; 11% Skill and Ultimate damage requires at least two living enemies and does not explicitly boost Burn. Time Beyond Work instead offers 23% unconditional ATK with higher HP and DEF bases."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "characterRole": "Destroyer",
+        "score": 0.91,
+        "reason": "775 base ATK and 21% ATK at L1 benefit her attacks; 11% Skill and Ultimate damage requires at least two living enemies. Her signature has the same base ATK, higher HP and DEF, 23% ATK and named-ability effects."
+      }
+    ]
+  },
+  {
+    "remembranceId": "50001",
+    "remembranceName": "Time Beyond Work",
+    "remembranceRole": "Destroyer",
+    "synergies": [
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "characterRole": "Destroyer",
+        "score": 0.96,
+        "reason": "775 base ATK, 6060 HP, 606 DEF and 23% ATK at L1 are useful without conditions. The named Soulbinding Edict and Return to the Nether effects belong to Fan's kit and are not activated by Nini; compare the conditional Skill and Ultimate bonuses on The Aftertaste of Chicago Rain."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "characterRole": "Destroyer",
+        "score": 0.96,
+        "reason": "775 base ATK, 6060 HP, 606 DEF and 23% ATK at L1 support direct damage and Burn. Named Soulbinding Edict and Return to the Nether effects belong to Fan's kit, not Roxy's; compare the conditional cast bonuses on The Aftertaste of Chicago Rain in multi-enemy fights."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "characterRole": "Destroyer",
+        "score": 0.99,
+        "reason": "Her signature gives 775 base ATK, 6060 HP, 606 DEF and 23% ATK at L1. After Soulbinding Edict, Edict in Force lasts until Return to the Nether ends: it grants 10% Dark RES ignore and 20% Crit Damage, adds one Seal per Normal Attack or Skill hit, and grants that Return cast 100% Critical Chance at 10 Soul. Soul and the alternating casts must be built; no uptime is assumed."
+      }
+    ]
+  },
+  {
+    "remembranceId": "2003",
+    "remembranceName": "A Garden of Glass Hues",
+    "remembranceRole": "Striker",
+    "synergies": [
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "characterRole": "Striker",
+        "score": 0.67,
+        "reason": "L1: 15% ATK; base 3380 HP / 515 ATK / 320 DEF. A simple permanent ATK budget choice, but with substantially lower base ATK."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "characterRole": "Striker",
+        "score": 0.68,
+        "reason": "L1: 15% ATK; base 3380 HP / 515 ATK / 320 DEF. Permanent ATK supports all her attacks, but the base ATK is low."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "characterRole": "Striker",
+        "score": 0.66,
+        "reason": "L1: 15% ATK; base 3380 HP / 515 ATK / 320 DEF. Permanent ATK helps all her ATK-scaled attacks, but the base ATK is low."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "characterRole": "Striker",
+        "score": 0.65,
+        "reason": "L1: 15% ATK; base 3380 HP / 515 ATK / 320 DEF. Permanent ATK supports Resonance and direct damage, but the base ATK is low."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "characterRole": "Striker",
+        "score": 0.67,
+        "reason": "L1: 15% ATK; base 3380 HP / 515 ATK / 320 DEF. Permanent ATK improves her attacks, but the base ATK is low."
+      }
+    ]
+  },
+  {
+    "remembranceId": "5001",
+    "remembranceName": "Fragility Reflected in the Window",
+    "remembranceRole": "Striker",
+    "synergies": [
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "characterRole": "Striker",
+        "score": 0.84,
+        "reason": "L1: 17% ATK and 7% damage against enemies at or above 50% HP; base 4880 HP / 735 ATK / 462 DEF. ATK and the conditional bonus support direct damage and Scorch; the HP threshold is not guaranteed."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "characterRole": "Striker",
+        "score": 0.86,
+        "reason": "L1: 17% ATK and 7% damage against enemies at or above 50% HP; base 4880 HP / 735 ATK / 462 DEF. Permanent ATK benefits all attacks and the extra damage requires the enemy to have at least 50% HP."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "characterRole": "Striker",
+        "score": 0.83,
+        "reason": "L1: 17% ATK and 7% damage against enemies at or above 50% HP; base 4880 HP / 735 ATK / 462 DEF. Permanent ATK benefits her attacks; the extra damage requires the enemy to have at least 50% HP."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "characterRole": "Striker",
+        "score": 0.82,
+        "reason": "L1: 17% ATK and 7% damage against enemies at or above 50% HP; base 4880 HP / 735 ATK / 462 DEF. ATK supports her kit; the extra damage depends on the target having at least 50% HP."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "characterRole": "Striker",
+        "score": 0.87,
+        "reason": "L1: 17% ATK and 7% damage against enemies at or above 50% HP; base 4880 HP / 735 ATK / 462 DEF. Permanent ATK is useful and the extra damage is limited to enemies at or above 50% HP."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3003",
+    "remembranceName": "Practical Lesson in Harmonizing",
+    "remembranceRole": "Striker",
+    "synergies": [
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "characterRole": "Striker",
+        "score": 0.89,
+        "reason": "L1: 13% ATK and 9% damage against Scorch targets; base 4240 HP / 655 ATK / 390 DEF. Scorch is part of her own kit, making the target condition relevant; compare its lower base ATK with SR alternatives."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "characterRole": "Striker",
+        "score": 0.7,
+        "reason": "L1: 13% ATK and 9% damage against Scorch targets; base 4240 HP / 655 ATK / 390 DEF. Permanent ATK is useful; Scorch requires a suitable ally and the base ATK is lower than SR choices."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "characterRole": "Striker",
+        "score": 0.68,
+        "reason": "L1: 13% ATK and 9% damage against Scorch targets; base 4240 HP / 655 ATK / 390 DEF. Permanent ATK helps, but Scorch must be supplied by an ally; her A4 Karmic Fire is not Scorch."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "characterRole": "Striker",
+        "score": 0.72,
+        "reason": "L1: 13% ATK and 9% damage against Scorch targets; base 4240 HP / 655 ATK / 390 DEF. ATK supports Resonance, but the Scorch condition requires an ally: Resonance is not Scorch."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "characterRole": "Striker",
+        "score": 0.69,
+        "reason": "L1: 13% ATK and 9% damage against Scorch targets; base 4240 HP / 655 ATK / 390 DEF. Permanent ATK helps, but its Scorch condition needs an ally and its base ATK is lower than SR choices."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3008",
+    "remembranceName": "Searching Beneath the Lights",
+    "remembranceRole": "Striker",
+    "synergies": [
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "characterRole": "Striker",
+        "score": 0.73,
+        "reason": "L1: 15% Critical Damage and 9% Ultimate DMG; base 4220 HP / 660 ATK / 388 DEF. Critical Damage supports qualifying critical hits and Ultimate DMG supports the direct Ultimate; do not assume Scorch can crit or benefits from Ultimate DMG."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "characterRole": "Striker",
+        "score": 0.83,
+        "reason": "L1: 15% Critical Damage and 9% Ultimate DMG; base 4220 HP / 660 ATK / 388 DEF. Light Hunt increases Crit Rate, complementing Critical Damage; Ultimate DMG benefits the direct Ultimate."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "characterRole": "Striker",
+        "score": 0.74,
+        "reason": "L1: 15% Critical Damage and 9% Ultimate DMG; base 4220 HP / 660 ATK / 388 DEF. Critical Damage benefits True Light and other critical hits. The Ultimate is labeled Follow-up, so the separate Ultimate DMG bonus is not assumed to apply."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "characterRole": "Striker",
+        "score": 0.64,
+        "reason": "L1: 15% Critical Damage and 9% Ultimate DMG; base 4220 HP / 660 ATK / 388 DEF. Critical Damage and Ultimate DMG can support qualifying direct hits; do not assume DoT or Catalysis can critically hit or are Ultimate damage."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "characterRole": "Striker",
+        "score": 0.84,
+        "reason": "L1: 15% Critical Damage and 9% Ultimate DMG; base 4220 HP / 660 ATK / 388 DEF. Critical Damage supports her critical-hit kit; Ultimate DMG applies to the explicitly Ultimate-classified hits."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4002",
+    "remembranceName": "Quiet Afternoon",
+    "remembranceRole": "Striker",
+    "synergies": [
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "characterRole": "Striker",
+        "score": 0.42,
+        "reason": "L1: 23% Follow-up damage plus 13% while in Vowbreaker; base 5100 HP / 775 ATK / 480 DEF. The high base ATK helps, but her A0 kit has no documented Follow-up or Vowbreaker."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "characterRole": "Striker",
+        "score": 0.4,
+        "reason": "L1: 23% Follow-up damage plus 13% while in Vowbreaker; base 5100 HP / 775 ATK / 480 DEF. High base ATK helps, but Nyara has no documented Follow-up or Vowbreaker."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "characterRole": "Striker",
+        "score": 0.98,
+        "reason": "L1: 23% Follow-up damage plus 13% while in Vowbreaker; base 5100 HP / 775 ATK / 480 DEF. Both Follow-up bonuses match Skill, Ultimate and True Light; the additional 13% requires Vowbreaker. Her normal attack is not explicitly Follow-up."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "characterRole": "Striker",
+        "score": 0.4,
+        "reason": "L1: 23% Follow-up damage plus 13% while in Vowbreaker; base 5100 HP / 775 ATK / 480 DEF. High base ATK helps Resonance, but Ruka has no documented Follow-up or Vowbreaker."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "characterRole": "Striker",
+        "score": 0.4,
+        "reason": "L1: 23% Follow-up damage plus 13% while in Vowbreaker; base 5100 HP / 775 ATK / 480 DEF. High base ATK helps, but her kit does not document Follow-up or Vowbreaker; A6 is Ultimate damage."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4011",
+    "remembranceName": "A Hint of Sweetness in a Narrow Tub",
+    "remembranceRole": "Striker",
+    "synergies": [
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "characterRole": "Striker",
+        "score": 0.8,
+        "reason": "L1: 23% DoT damage and 75% additional Catalysis damage when triggering it; base 5100 HP / 775 ATK / 480 DEF. DoT bonus benefits Scorch and the high base ATK is useful; Meira has no documented DoT Catalysis, so the second effect does not apply."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "characterRole": "Striker",
+        "score": 0.39,
+        "reason": "L1: 23% DoT damage and 75% additional Catalysis damage when triggering it; base 5100 HP / 775 ATK / 480 DEF. High base ATK helps, but Nyara has no documented DoT or DoT Catalysis."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "characterRole": "Striker",
+        "score": 0.4,
+        "reason": "L1: 23% DoT damage and 75% additional Catalysis damage when triggering it; base 5100 HP / 775 ATK / 480 DEF. A0 has no documented DoT or Catalysis; A4 Karmic Fire can benefit from DoT damage, but does not itself provide Catalysis."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "characterRole": "Striker",
+        "score": 0.98,
+        "reason": "L1: 23% DoT damage and 75% additional Catalysis damage when triggering it; base 5100 HP / 775 ATK / 480 DEF. DoT damage and the Catalysis-specific bonus directly match her kit. Catalysis needs existing DoT; its outcome depends on the target's effects, not guaranteed maximum stacks."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "characterRole": "Striker",
+        "score": 0.39,
+        "reason": "L1: 23% DoT damage and 75% additional Catalysis damage when triggering it; base 5100 HP / 775 ATK / 480 DEF. High base ATK helps, but her kit has no documented DoT or Catalysis."
+      }
+    ]
+  },
+  {
+    "remembranceId": "50004",
+    "remembranceName": "A Purr from the Past",
+    "remembranceRole": "Striker",
+    "synergies": [
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "characterRole": "Striker",
+        "score": 0.97,
+        "reason": "L1: 23% ATK; critical Normal Attack or Skill hits build up to eight 6% Critical Damage stacks for 8 seconds. Ultimate consumes them for 3% Ultimate damage per stack for 5 seconds and, if at least one was consumed, 48% Critical Damage for 5 seconds; base 4800 HP / 850 ATK / 600 DEF. Highest listed base ATK and permanent ATK benefit both direct attacks and Scorch. Critical-hit stacks and their consumption are conditional; do not assume they improve DoT."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "characterRole": "Striker",
+        "score": 0.97,
+        "reason": "L1: 23% ATK; critical Normal Attack or Skill hits build up to eight 6% Critical Damage stacks for 8 seconds. Ultimate consumes them for 3% Ultimate damage per stack for 5 seconds and, if at least one was consumed, 48% Critical Damage for 5 seconds; base 4800 HP / 850 ATK / 600 DEF. High base ATK and 23% permanent ATK benefit her attacks. Light Hunt helps enable critical Normal Attack or Skill stacks, although their timing and the consumed-stack bonuses are conditional."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "characterRole": "Striker",
+        "score": 0.91,
+        "reason": "L1: 23% ATK; critical Normal Attack or Skill hits build up to eight 6% Critical Damage stacks for 8 seconds. Ultimate consumes them for 3% Ultimate damage per stack for 5 seconds and, if at least one was consumed, 48% Critical Damage for 5 seconds; base 4800 HP / 850 ATK / 600 DEF. High base ATK and permanent ATK support her attacks; Hidden Edge needs critical Normal Attacks or Skills. Do not assume its Ultimate DMG bonus applies to her Follow-up-classified Ultimate."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "characterRole": "Striker",
+        "score": 0.9,
+        "reason": "L1: 23% ATK; critical Normal Attack or Skill hits build up to eight 6% Critical Damage stacks for 8 seconds. Ultimate consumes them for 3% Ultimate damage per stack for 5 seconds and, if at least one was consumed, 48% Critical Damage for 5 seconds; base 4800 HP / 850 ATK / 600 DEF. Its high base and permanent ATK support Resonance, and critical Normal Attacks or Skills can build Hidden Edge. Do not assume the Critical Damage or Ultimate bonus improves DoT Catalysis."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "characterRole": "Striker",
+        "score": 0.98,
+        "reason": "L1: 23% ATK; critical Normal Attack or Skill hits build up to eight 6% Critical Damage stacks for 8 seconds. Ultimate consumes them for 3% Ultimate damage per stack for 5 seconds and, if at least one was consumed, 48% Critical Damage for 5 seconds; base 4800 HP / 850 ATK / 600 DEF. High base ATK and 23% permanent ATK fit her kit. Critical Normal Attack or Skill hits build Hidden Edge; consuming stacks grants conditional Ultimate and Critical Damage bonuses, without assuming trigger order."
+      }
+    ]
+  },
+  {
+    "remembranceId": "2001",
+    "remembranceName": "The Unopened Endgame",
+    "remembranceRole": "Tank",
+    "synergies": [
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "characterRole": "Tank",
+        "score": 0.6,
+        "reason": "23% DEF helps survival but its 4,380 HP and 455 DEF bases are low; her shields instead scale with Max HP."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "characterRole": "Tank",
+        "score": 0.6,
+        "reason": "23% DEF helps her shield and survival, but the 4,380 HP / 455 DEF bases are low."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "characterRole": "Tank",
+        "score": 0.6,
+        "reason": "23% DEF benefits her DEF-scaled attacks and survival, but 4,380 HP / 455 DEF bases are low."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "characterRole": "Tank",
+        "score": 0.6,
+        "reason": "23% DEF aids survival and reflected damage, but 4,380 HP / 455 DEF bases make it a budget fallback for her HP thresholds."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "characterRole": "Tank",
+        "score": 0.6,
+        "reason": "23% DEF improves her DEF-scaled damage, but 4,380 HP / 455 DEF bases are low for her HP shields and survival."
+      }
+    ]
+  },
+  {
+    "remembranceId": "5004",
+    "remembranceName": "A Little Warmth in a Paper Bowl",
+    "remembranceRole": "Tank",
+    "synergies": [
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "characterRole": "Tank",
+        "score": 0.72,
+        "reason": "19% DEF and 6,380 HP / 665 DEF support survival; the additional 7% damage reduction only applies below 50% HP."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "characterRole": "Tank",
+        "score": 0.72,
+        "reason": "19% DEF and 6,380 HP / 665 DEF help her shield; 7% damage reduction requires HP below 50%."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "characterRole": "Tank",
+        "score": 0.7,
+        "reason": "19% DEF and 6,380 HP / 665 DEF help her DEF attacks; the extra 7% reduction requires HP below 50%."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "characterRole": "Tank",
+        "score": 0.7,
+        "reason": "19% DEF and 6,380 HP / 665 DEF help survival; the extra 7% reduction is conditional on HP below 50%."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "characterRole": "Tank",
+        "score": 0.72,
+        "reason": "19% DEF supports her damage and 6,380 HP / 665 DEF aid survival; 7% extra reduction requires HP below 50%."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3004",
+    "remembranceName": "Miscalculation of Absolute Rationality",
+    "remembranceRole": "Tank",
+    "synergies": [
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "characterRole": "Tank",
+        "score": 0.82,
+        "reason": "Her own L1 remembrance gives 15% DEF and 9% shield effectiveness, directly relevant to both self shields; its 5,560 HP and 580 DEF bases are below the stronger SR alternatives."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "characterRole": "Tank",
+        "score": 0.82,
+        "reason": "15% DEF and 9% shield effectiveness both suit her self shield, but 5,560 HP / 580 DEF bases trail higher-rarity choices."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "characterRole": "Tank",
+        "score": 0.69,
+        "reason": "15% DEF benefits her attacks, but 9% shield effectiveness has no documented self-shield in her kit; 5,560 HP / 580 DEF bases are modest."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "characterRole": "Tank",
+        "score": 0.69,
+        "reason": "15% DEF aids reflection and survival; shield effectiveness needs a shield, which her own kit does not provide, and 5,560 HP / 580 DEF bases are modest."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "characterRole": "Tank",
+        "score": 0.82,
+        "reason": "15% DEF and 9% shield effectiveness benefit her DEF damage and self shields, but 5,560 HP / 580 DEF bases are below stronger SR options."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4003",
+    "remembranceName": "Sweet Reward from a Devoted Puppy",
+    "remembranceRole": "Tank",
+    "synergies": [
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "characterRole": "Tank",
+        "score": 0.69,
+        "reason": "23% DEF and 6,660 HP / 696 DEF bases help survival; the Monstrous Strength and Fortitude bonuses have no documented trigger in Seris's kit."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "characterRole": "Tank",
+        "score": 0.91,
+        "reason": "Her L1 signature offers 23% DEF and, at five respective stacks, 11% Ultimate damage and 9% shield effectiveness for that cast. Its 6,660 HP base is below several SR alternatives."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "characterRole": "Tank",
+        "score": 0.72,
+        "reason": "23% DEF and 6,660 HP / 696 DEF help her attacks and survival; the named Monstrous Strength and Fortitude effects do not come from her kit."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "characterRole": "Tank",
+        "score": 0.72,
+        "reason": "23% DEF and 6,660 HP / 696 DEF support survival; her kit does not provide the named Monstrous Strength or Fortitude effects."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "characterRole": "Tank",
+        "score": 0.69,
+        "reason": "23% DEF and 6,660 HP / 696 DEF help her damage and survival; she does not have the named Monstrous Strength or Fortitude states."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4007",
+    "remembranceName": "A Cold Approach",
+    "remembranceRole": "Tank",
+    "synergies": [
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "characterRole": "Tank",
+        "score": 0.89,
+        "reason": "8,000 HP / 696 DEF, 23% DEF and 4% damage reduction are useful; extra reduction depends on debuff stacks on each attacker, which Seris does not apply herself."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "characterRole": "Tank",
+        "score": 0.89,
+        "reason": "8,000 HP / 696 DEF, 23% DEF and 4% damage reduction help her tank; extra reduction requires debuff stacks on the attacker, so it is conditional."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "characterRole": "Tank",
+        "score": 0.93,
+        "reason": "Her L1 signature provides 8,000 HP / 696 DEF, 23% DEF and 4% damage reduction; extra reduction depends on debuff stacks on the attacker, not merely any negative status."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "characterRole": "Tank",
+        "score": 0.88,
+        "reason": "8,000 HP / 696 DEF, 23% DEF and 4% reduction support her; further reduction depends on debuff stacks on the attacker."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "characterRole": "Tank",
+        "score": 0.89,
+        "reason": "8,000 HP / 696 DEF, 23% DEF and 4% damage reduction help her; extra reduction depends on debuff stacks on the attacker, and Scorch Mark is documented as DoT."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4012",
+    "remembranceName": "The Ink Tragedy",
+    "remembranceRole": "Tank",
+    "synergies": [
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "characterRole": "Tank",
+        "score": 0.97,
+        "reason": "8,000 HP / 656 DEF and 48% DEF support her HP-scaled shields and survival; its 10% damage reduction requires HP above 50%."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "characterRole": "Tank",
+        "score": 0.97,
+        "reason": "8,000 HP / 656 DEF and 48% DEF help the HP/DEF shield and survival; its 10% damage reduction only applies above 50% HP."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "characterRole": "Tank",
+        "score": 0.97,
+        "reason": "8,000 HP / 656 DEF and 48% DEF support DEF-scaled damage and survival; the 10% damage reduction only applies above 50% HP."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "characterRole": "Tank",
+        "score": 0.97,
+        "reason": "Her L1 signature supplies 8,000 HP / 656 DEF and 48% DEF; 10% damage reduction is conditional on HP above 50%, including after recovery."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "characterRole": "Tank",
+        "score": 0.93,
+        "reason": "8,000 HP / 656 DEF and 48% DEF support her DEF-scaled kit; 10% damage reduction applies only above 50% HP."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4021",
+    "remembranceName": "An Afternoon Spent Mid-Read",
+    "remembranceRole": "Tank",
+    "synergies": [
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "characterRole": "Tank",
+        "score": 0.9,
+        "reason": "8,000 HP / 656 DEF and 48% DEF are strong. Her shields enable Stored Ink on direct hits, but four stacks and nearby enemies are needed for its temporary damage-taken effect."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "characterRole": "Tank",
+        "score": 0.9,
+        "reason": "8,000 HP / 656 DEF and 48% DEF help the shield. While shielded, four qualifying direct hits can trigger a nearby damage-taken increase; timing and targets are conditional."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "characterRole": "Tank",
+        "score": 0.82,
+        "reason": "8,000 HP / 656 DEF and 48% DEF support her DEF damage; the Stored Ink effect additionally requires a shield, including one supplied by an ally, and qualifying direct hits."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "characterRole": "Tank",
+        "score": 0.82,
+        "reason": "8,000 HP / 656 DEF and 48% DEF are useful, but Stored Ink requires a shield from an ally and qualifying direct hits; Roka has no documented self shield."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "characterRole": "Tank",
+        "score": 0.97,
+        "reason": "Her L1 signature gives 8,000 HP / 656 DEF and 48% DEF. While shielded, four qualifying direct hits build Stored Ink for a nearby 10% damage-taken increase for 6 seconds; its shared cooldowns and range matter."
+      }
+    ]
+  },
+  {
+    "remembranceId": "2005",
+    "remembranceName": "A Moment's Sleep",
+    "remembranceRole": "Support",
+    "synergies": [
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "characterRole": "Support",
+        "score": 0.8,
+        "reason": "L1 gives allies 9% damage without a stated trigger, but its 4020 HP / 395 ATK / 405 DEF bases are lower than SR alternatives for Kalavinka's ATK-scaled damage and survival."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "characterRole": "Support",
+        "score": 0.75,
+        "reason": "L1 gives allies 9% damage without a stated trigger, but 4020 HP / 395 ATK / 405 DEF bases are lower than SR options, including the ATK relevant to Yuan's passive conversion."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "characterRole": "Support",
+        "score": 0.76,
+        "reason": "L1 grants allies 9% damage without a stated trigger, but its 4020 HP / 395 ATK / 405 DEF bases are lower than SR options; less ATK also lowers Kira's entry transfer."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "characterRole": "Support",
+        "score": 0.78,
+        "reason": "L1 grants allies 9% damage without a stated trigger, but its 4020 HP / 395 ATK / 405 DEF bases are lower than SR options; lower ATK affects Lillian's entry-ATK-based team buffs."
+      }
+    ]
+  },
+  {
+    "remembranceId": "5006",
+    "remembranceName": "Dawn Bound by Ties",
+    "remembranceRole": "Support",
+    "synergies": [
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "characterRole": "Support",
+        "score": 0.75,
+        "reason": "L1 provides 7% team damage without a stated trigger and 5780 HP / 565 ATK / 578 DEF bases. Compare the larger 9% team bonus but lower bases of A Moment's Sleep."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "characterRole": "Support",
+        "score": 0.73,
+        "reason": "L1 gives the team 7% damage without a stated trigger, with 5780 HP / 565 ATK / 578 DEF bases; A Moment's Sleep provides 9% but lower bases."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "characterRole": "Support",
+        "score": 0.71,
+        "reason": "L1 grants 7% team damage without a stated trigger and has 5780 HP / 565 ATK / 578 DEF bases; compare the 9% team damage of lower-base A Moment's Sleep."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "characterRole": "Support",
+        "score": 0.75,
+        "reason": "L1 grants 7% team damage without a stated trigger and has 5780 HP / 565 ATK / 578 DEF bases. A Moment's Sleep gives 9% but has lower bases."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3005",
+    "remembranceName": "Jinlianza's Private Dream",
+    "remembranceRole": "Support",
+    "synergies": [
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "characterRole": "Support",
+        "score": 0.86,
+        "reason": "L1 grants 15% Follow-up damage and a further 9% while in Melody of the Sun Wheel, fitting Flowing Light; its 5060 HP / 495 ATK / 505 DEF bases are lower than SR alternatives, and the extra bonus requires Ultimate state."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "characterRole": "Support",
+        "score": 0.22,
+        "reason": "L1 increases Follow-up damage and adds more during Melody of the Sun Wheel, neither documented for Yuan; its 5060 HP / 495 ATK / 505 DEF bases are also lower than SR options."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "characterRole": "Support",
+        "score": 0.23,
+        "reason": "L1 improves the wearer's Follow-up damage and adds more in Melody of the Sun Wheel, neither documented for Kira; its 5060 HP / 495 ATK / 505 DEF bases are also below SR options."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "characterRole": "Support",
+        "score": 0.32,
+        "reason": "L1 boosts Follow-up damage and more during Melody of the Sun Wheel, neither documented for Lillian. Its 5060 HP / 495 ATK / 505 DEF bases are below SR alternatives."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4006",
+    "remembranceName": "What Lies Beneath the Sunglasses",
+    "remembranceRole": "Support",
+    "synergies": [
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "characterRole": "Support",
+        "score": 0.08,
+        "reason": "L1 gives 21% ATK, but after Skill it increases the Skill target's damage for 8 seconds. Kalavinka's Skill targets an enemy, so the documented effect can benefit that enemy rather than the team."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "characterRole": "Support",
+        "score": 0.94,
+        "reason": "L1 grants 21% ATK, relevant to Yuan's conversion, and the Skill target gains 13% damage for 8 seconds after a cast. Her Skill targets an ally, but its base-ATK selection need not match her passive's ATK selection."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "characterRole": "Support",
+        "score": 0.9,
+        "reason": "L1 grants 21% ATK for Kira's entry transfer and gives the Skill target 13% damage for 8 seconds after casting. Fixed Tempo selects another highest-Base-ATK ally; compare the signature's team Ensemble effect."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "characterRole": "Support",
+        "score": 0.25,
+        "reason": "L1 grants 21% ATK, but also gives the Skill target 13% damage after a cast. Lillian's Skill attacks its target, so that bonus can favor an enemy rather than the team; do not assume an allied target."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4013",
+    "remembranceName": "Backstage Preparations",
+    "remembranceRole": "Support",
+    "synergies": [
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "characterRole": "Support",
+        "score": 0.2,
+        "reason": "L1 effects require applying Fixed Tempo or Ensemble, neither documented in Kalavinka's kit; its 6060 HP / 595 ATK / 606 DEF bases remain useful."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "characterRole": "Support",
+        "score": 0.32,
+        "reason": "L1 bonuses require Fixed Tempo or Ensemble, neither documented in Yuan's kit. Its 6060 HP / 595 ATK / 606 DEF bases remain useful."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "characterRole": "Support",
+        "score": 0.92,
+        "reason": "L1 adds 13% Skill damage to each Fixed Tempo recipient and 7% damage to Ensemble recipients for 12 seconds. Both bonuses require applying their named states; their value depends on the recipient's damage sources and Ultimate access."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "characterRole": "Support",
+        "score": 0.46,
+        "reason": "L1 requires Fixed Tempo or Ensemble, neither documented for Lillian. Its 6060 HP / 595 ATK / 606 DEF bases still support her entry ATK."
+      }
+    ]
+  },
+  {
+    "remembranceId": "50003",
+    "remembranceName": "Tangled Afternoon",
+    "remembranceRole": "Support",
+    "synergies": [
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "characterRole": "Support",
+        "score": 0.96,
+        "reason": "L1 gives 775 base ATK and 21% ATK for her damage; normal-attack hits build team damage stacks for 5 seconds, but full stacks and uptime are not guaranteed. Its DEF reduction requires Burst State, not documented for Kalavinka."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "characterRole": "Support",
+        "score": 0.92,
+        "reason": "L1 has 775 base ATK and adds 21% ATK, relevant to her entry conversion; Normal Attack hits can build team damage for 5 seconds. Full stacks are not guaranteed and the DEF reduction requires Burst State, not documented for Yuan."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "characterRole": "Support",
+        "score": 0.86,
+        "reason": "L1 has 775 base ATK and 21% ATK, helping her entry transfer, and normal-attack hits grant team damage stacks for 5 seconds. Full stacks and uptime are not guaranteed; the DEF reduction requires Burst State, absent from Kira's documented kit."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "characterRole": "Support",
+        "score": 0.98,
+        "reason": "L1 has 775 base ATK and adds 21% ATK, benefiting her entry-ATK-scaled team buffs. Normal Attack hits add team damage stacks; during Burst State, those hits also reduce the target's DEF. Both effects require hits and full stacks or uptime are not guaranteed."
+      }
+    ]
+  },
+  {
+    "remembranceId": "2006",
+    "remembranceName": "Fresh Cookies and Afternoon Tea",
+    "remembranceRole": "Disruptor",
+    "synergies": [
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "characterRole": "Disruptor",
+        "score": 0.47,
+        "reason": "L1 gives 15% damage against enemies with a debuff, but only 405 base ATK and no unconditional bonus; the debuff condition is not equivalent to any negative status or DoT. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse is DoT; its classification as an attribute debuff is not established."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "characterRole": "Disruptor",
+        "score": 0.46,
+        "reason": "L1 gives 15% damage against enemies with a debuff, but only 405 base ATK and no unconditional bonus; the debuff condition is not equivalent to any negative status or DoT. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison is DoT; do not assume it satisfies an attribute-debuff-only condition."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "characterRole": "Disruptor",
+        "score": 0.57,
+        "reason": "L1 gives 15% damage against enemies with a debuff, but only 405 base ATK and no unconditional bonus; the debuff condition is not equivalent to any negative status or DoT. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Corrosion reduces healing received; whether it qualifies for a debuff-only condition is not established."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "characterRole": "Disruptor",
+        "score": 0.48,
+        "reason": "L1 gives 15% damage against enemies with a debuff, but only 405 base ATK and no unconditional bonus; the debuff condition is not equivalent to any negative status or DoT. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. Calamity Pact is explicitly a special state; do not assume it meets a debuff-only condition or the exact Negative Status equipment condition. Skill cooldown increase and Calamity Pact should not automatically be classified as attribute debuffs."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "characterRole": "Disruptor",
+        "score": 0.54,
+        "reason": "L1 gives 15% damage against enemies with a debuff, but only 405 base ATK and no unconditional bonus; the debuff condition is not equivalent to any negative status or DoT. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Soul Trace and Abyssal Mark increase damage taken; whether they satisfy a debuff-only condition is not established."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3006",
+    "remembranceName": "Observing a Delinquent Girl",
+    "remembranceRole": "Disruptor",
+    "synergies": [
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "characterRole": "Disruptor",
+        "score": 0.78,
+        "reason": "L1 gives 15% DoT damage and 7% damage when attacking a debuffed target; its 505 base ATK is lower than SR alternatives. DoT alone does not establish the debuff condition. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse is DoT; its classification as an attribute debuff is not established. Curse makes the unconditional DoT bonus relevant, but not necessarily the debuff-only damage bonus."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "characterRole": "Disruptor",
+        "score": 0.78,
+        "reason": "L1 gives 15% DoT damage and 7% damage when attacking a debuffed target; its 505 base ATK is lower than SR alternatives. DoT alone does not establish the debuff condition. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison is DoT; do not assume it satisfies an attribute-debuff-only condition."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "characterRole": "Disruptor",
+        "score": 0.44,
+        "reason": "L1 gives 15% DoT damage and 7% damage when attacking a debuffed target; its 505 base ATK is lower than SR alternatives. DoT alone does not establish the debuff condition. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Corrosion reduces healing received; whether it qualifies for a debuff-only condition is not established."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "characterRole": "Disruptor",
+        "score": 0.45,
+        "reason": "L1 gives 15% DoT damage and 7% damage when attacking a debuffed target; its 505 base ATK is lower than SR alternatives. DoT alone does not establish the debuff condition. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. Calamity Pact is explicitly a special state; do not assume it meets a debuff-only condition or the exact Negative Status equipment condition."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "characterRole": "Disruptor",
+        "score": 0.43,
+        "reason": "L1 gives 15% DoT damage and 7% damage when attacking a debuffed target; its 505 base ATK is lower than SR alternatives. DoT alone does not establish the debuff condition. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Soul Trace and Abyssal Mark increase damage taken; whether they satisfy a debuff-only condition is not established."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4008",
+    "remembranceName": "Cross-Industry Business Panic",
+    "remembranceRole": "Disruptor",
+    "synergies": [
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "characterRole": "Disruptor",
+        "score": 0.82,
+        "reason": "L1 gives 19% ATK and 595 base ATK. Attacking a target with Corpse Poison increases that target's DoT taken by 9% for 6 seconds; the named poison must be present. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse is DoT; its classification as an attribute debuff is not established. Leina does not apply the named Corpse Poison; that team-facing effect needs another source."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "characterRole": "Disruptor",
+        "score": 0.95,
+        "reason": "L1 gives 19% ATK and 595 base ATK. Attacking a target with Corpse Poison increases that target's DoT taken by 9% for 6 seconds; the named poison must be present. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison is DoT; do not assume it satisfies an attribute-debuff-only condition. Her Skill and Ultimate apply Corpse Poison, but the first hit's effect ordering is unspecified; compare higher-base-ATK Afternoon Gaze."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "characterRole": "Disruptor",
+        "score": 0.73,
+        "reason": "L1 gives 19% ATK and 595 base ATK. Attacking a target with Corpse Poison increases that target's DoT taken by 9% for 6 seconds; the named poison must be present. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Corrosion reduces healing received; whether it qualifies for a debuff-only condition is not established."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "characterRole": "Disruptor",
+        "score": 0.82,
+        "reason": "L1 gives 19% ATK and 595 base ATK. Attacking a target with Corpse Poison increases that target's DoT taken by 9% for 6 seconds; the named poison must be present. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. Calamity Pact is explicitly a special state; do not assume it meets a debuff-only condition or the exact Negative Status equipment condition."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "characterRole": "Disruptor",
+        "score": 0.77,
+        "reason": "L1 gives 19% ATK and 595 base ATK. Attacking a target with Corpse Poison increases that target's DoT taken by 9% for 6 seconds; the named poison must be present. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Soul Trace and Abyssal Mark increase damage taken; whether they satisfy a debuff-only condition is not established."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4010",
+    "remembranceName": "Working Late into the Night",
+    "remembranceRole": "Disruptor",
+    "synergies": [
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "characterRole": "Disruptor",
+        "score": 0.51,
+        "reason": "L1 gives 23% Follow-up damage and another 13% against a target with at least four Silver Corrosion stacks; it has 775 base ATK. The second bonus requires the named state. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse is DoT; its classification as an attribute debuff is not established."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "characterRole": "Disruptor",
+        "score": 0.54,
+        "reason": "L1 gives 23% Follow-up damage and another 13% against a target with at least four Silver Corrosion stacks; it has 775 base ATK. The second bonus requires the named state. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison is DoT; do not assume it satisfies an attribute-debuff-only condition."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "characterRole": "Disruptor",
+        "score": 0.95,
+        "reason": "L1 gives 23% Follow-up damage and another 13% against a target with at least four Silver Corrosion stacks; it has 775 base ATK. The second bonus requires the named state. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Corrosion reduces healing received; whether it qualifies for a debuff-only condition is not established. Sylvia supplies Silver Corrosion and Follow-up damage, although four target stacks and the 13% bonus are not immediate guarantees."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "characterRole": "Disruptor",
+        "score": 0.64,
+        "reason": "L1 gives 23% Follow-up damage and another 13% against a target with at least four Silver Corrosion stacks; it has 775 base ATK. The second bonus requires the named state. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. Calamity Pact is explicitly a special state; do not assume it meets a debuff-only condition or the exact Negative Status equipment condition."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "characterRole": "Disruptor",
+        "score": 0.92,
+        "reason": "L1 gives 23% Follow-up damage and another 13% against a target with at least four Silver Corrosion stacks; it has 775 base ATK. The second bonus requires the named state. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Soul Trace and Abyssal Mark increase damage taken; whether they satisfy a debuff-only condition is not established. Ling Si uses Follow-up damage but does not apply the named Silver Corrosion; the additional 13% needs another source."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4015",
+    "remembranceName": "Afternoon Gaze",
+    "remembranceRole": "Disruptor",
+    "synergies": [
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "characterRole": "Disruptor",
+        "score": 0.94,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Attacking a target already affected by Negative Status or DoT reduces its all-element RES by 2% per stack, up to five for 10 seconds; application order and uptime matter. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse is DoT; its classification as an attribute debuff is not established. Curse makes the DoT condition relevant once present; a hit applying it is not guaranteed to benefit."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "characterRole": "Disruptor",
+        "score": 0.93,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Attacking a target already affected by Negative Status or DoT reduces its all-element RES by 2% per stack, up to five for 10 seconds; application order and uptime matter. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison is DoT; do not assume it satisfies an attribute-debuff-only condition. Corpse Poison can satisfy the DoT condition once present; compare its higher base ATK and conditional team resistance reduction against the signature's DoT-taken effect."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "characterRole": "Disruptor",
+        "score": 0.89,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Attacking a target already affected by Negative Status or DoT reduces its all-element RES by 2% per stack, up to five for 10 seconds; application order and uptime matter. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Corrosion reduces healing received; whether it qualifies for a debuff-only condition is not established."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "characterRole": "Disruptor",
+        "score": 0.96,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Attacking a target already affected by Negative Status or DoT reduces its all-element RES by 2% per stack, up to five for 10 seconds; application order and uptime matter. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. Calamity Pact is explicitly a special state; do not assume it meets a debuff-only condition or the exact Negative Status equipment condition. Her Pact is explicitly a special state; verify whether the target qualifies before assuming the resistance reduction."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "characterRole": "Disruptor",
+        "score": 0.9,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Attacking a target already affected by Negative Status or DoT reduces its all-element RES by 2% per stack, up to five for 10 seconds; application order and uptime matter. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Soul Trace and Abyssal Mark increase damage taken; whether they satisfy a debuff-only condition is not established. Whether Abyssal Mark or Soul Trace satisfies Negative Status is not established; otherwise another qualifying effect is needed."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4022",
+    "remembranceName": "Dust and Sneezes",
+    "remembranceRole": "Disruptor",
+    "synergies": [
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "characterRole": "Disruptor",
+        "score": 0.87,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Follow-up damage applies 10% Ice RES reduction for 6 seconds; Ice damage increases target Follow-up damage taken by 15% for 3 seconds. These effects do not stack and refresh on reapplication. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse is DoT; its classification as an attribute debuff is not established. Leina has no documented Ice or Follow-up damage, so only its base stats and unconditional ATK are relevant without additional mechanics."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "characterRole": "Disruptor",
+        "score": 0.83,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Follow-up damage applies 10% Ice RES reduction for 6 seconds; Ice damage increases target Follow-up damage taken by 15% for 3 seconds. These effects do not stack and refresh on reapplication. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison is DoT; do not assume it satisfies an attribute-debuff-only condition. Blue Lament has no documented Ice or Follow-up damage; its high base ATK and unconditional ATK remain useful."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "characterRole": "Disruptor",
+        "score": 0.93,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Follow-up damage applies 10% Ice RES reduction for 6 seconds; Ice damage increases target Follow-up damage taken by 15% for 3 seconds. These effects do not stack and refresh on reapplication. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Corrosion reduces healing received; whether it qualifies for a debuff-only condition is not established. Her Silver Bullets can apply the Follow-up-triggered Ice RES reduction, but she has no documented Ice damage to apply the other effect herself."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "characterRole": "Disruptor",
+        "score": 0.9,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Follow-up damage applies 10% Ice RES reduction for 6 seconds; Ice damage increases target Follow-up damage taken by 15% for 3 seconds. These effects do not stack and refresh on reapplication. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. Calamity Pact is explicitly a special state; do not assume it meets a debuff-only condition or the exact Negative Status equipment condition. Her documented kit does not trigger either conditional effect; its high base ATK remains useful."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "characterRole": "Disruptor",
+        "score": 0.98,
+        "reason": "L1 gives 19% ATK and 775 base ATK. Follow-up damage applies 10% Ice RES reduction for 6 seconds; Ice damage increases target Follow-up damage taken by 15% for 3 seconds. These effects do not stack and refresh on reapplication. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Soul Trace and Abyssal Mark increase damage taken; whether they satisfy a debuff-only condition is not established. Her Ice Follow-up attacks can trigger both effects. The 15% Follow-up vulnerability alone is below the Skill's 20% threshold, which is checked before damage."
+      }
+    ]
+  },
+  {
+    "remembranceId": "5007",
+    "remembranceName": "A Sunlit Prelude to Adventure",
+    "remembranceRole": "Disruptor",
+    "synergies": [
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "characterRole": "Disruptor",
+        "score": 0.8,
+        "reason": "L1 gives 14% DoT damage and 7% damage to targets with a debuff or DoT, with 565 base ATK; the latter bonus needs a qualifying target. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse is DoT; its classification as an attribute debuff is not established. Curse supports both the unconditional DoT bonus and the DoT-target condition once present."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "characterRole": "Disruptor",
+        "score": 0.81,
+        "reason": "L1 gives 14% DoT damage and 7% damage to targets with a debuff or DoT, with 565 base ATK; the latter bonus needs a qualifying target. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison is DoT; do not assume it satisfies an attribute-debuff-only condition. Corpse Poison supports both the unconditional DoT bonus and the DoT-target condition once present."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "characterRole": "Disruptor",
+        "score": 0.54,
+        "reason": "L1 gives 14% DoT damage and 7% damage to targets with a debuff or DoT, with 565 base ATK; the latter bonus needs a qualifying target. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Corrosion reduces healing received; whether it qualifies for a debuff-only condition is not established."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "characterRole": "Disruptor",
+        "score": 0.51,
+        "reason": "L1 gives 14% DoT damage and 7% damage to targets with a debuff or DoT, with 565 base ATK; the latter bonus needs a qualifying target. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. Calamity Pact is explicitly a special state; do not assume it meets a debuff-only condition or the exact Negative Status equipment condition."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "characterRole": "Disruptor",
+        "score": 0.52,
+        "reason": "L1 gives 14% DoT damage and 7% damage to targets with a debuff or DoT, with 565 base ATK; the latter bonus needs a qualifying target. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Soul Trace and Abyssal Mark increase damage taken; whether they satisfy a debuff-only condition is not established."
+      }
+    ]
+  },
+  {
+    "remembranceId": "2002",
+    "remembranceName": "The Final Missing Piece",
+    "remembranceRole": "Fighter",
+    "synergies": [
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "characterRole": "Fighter",
+        "score": 0.65,
+        "reason": "L1 gives 9% ATK and 11% DEF, but base 4020 HP/395 ATK/405 DEF is lower than the SR Fighter options. A budget choice for ATK-scaled damage and survival."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "characterRole": "Fighter",
+        "score": 0.65,
+        "reason": "L1 gives 9% ATK and 11% DEF, with 4020 HP/395 ATK/405 DEF bases. A budget personal-damage and survival option, with lower bases than SR alternatives."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "characterRole": "Fighter",
+        "score": 0.67,
+        "reason": "L1 gives 11% DEF and 9% ATK, but only 4020 HP/395 ATK/405 DEF bases. It is a budget DEF option; ATK does not scale her documented damage."
+      }
+    ]
+  },
+  {
+    "remembranceId": "5002",
+    "remembranceName": "The Warmth of Everyday Life",
+    "remembranceRole": "Fighter",
+    "synergies": [
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "characterRole": "Fighter",
+        "score": 0.79,
+        "reason": "L1 gives 12% ATK and DEF with 5780 HP/565 ATK/578 DEF bases. A balanced alternative, with smaller bonuses and bases than A vending machine in the night."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "characterRole": "Fighter",
+        "score": 0.8,
+        "reason": "L1 provides 12% ATK and DEF with 5780 HP/565 ATK/578 DEF bases. It supports personal damage and survival, but not the fixed Skill or Ultimate percentages."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "characterRole": "Fighter",
+        "score": 0.84,
+        "reason": "L1 provides 12% DEF and 12% ATK with 5780 HP/565 ATK/578 DEF bases. DEF supports damage and survival; ATK does not scale her documented damage."
+      }
+    ]
+  },
+  {
+    "remembranceId": "3007",
+    "remembranceName": "A Questionable 'Perfect Tonic'",
+    "remembranceRole": "Fighter",
+    "synergies": [
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "characterRole": "Fighter",
+        "score": 0.68,
+        "reason": "L1 gives 13% Max HP and 7% damage reduction below 50% HP; its 5040 HP/500 ATK/496 DEF bases are lower than the SR options. Defensive rather than ATK-focused."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "characterRole": "Fighter",
+        "score": 0.67,
+        "reason": "L1 gives 13% Max HP and 7% damage reduction below 50% HP, with 5040 HP/500 ATK/496 DEF bases. Survival can help her stay near allies but does not scale her buffs."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "characterRole": "Fighter",
+        "score": 0.74,
+        "reason": "L1 gives 13% Max HP and 7% damage reduction below 50%, with 5040 HP/500 ATK/496 DEF bases. This favors survival rather than her DEF-scaled damage."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4001",
+    "remembranceName": "Another Side of the Capable Secretary",
+    "remembranceRole": "Fighter",
+    "synergies": [
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "characterRole": "Fighter",
+        "score": 0.96,
+        "reason": "L1 gives 21% ATK, plus 11% personal damage above 50% HP or 9% damage reduction below 50%; bases are 6060 HP/595 ATK/606 DEF. Threshold bonuses are conditional."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "characterRole": "Fighter",
+        "score": 0.97,
+        "reason": "L1 grants 21% ATK, conditional 11% damage above 50% HP and 9% damage reduction below 50%, with 6060 HP/595 ATK/606 DEF bases. These effects do not increase fixed team-buff percentages."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "characterRole": "Fighter",
+        "score": 0.81,
+        "reason": "L1 has 6060 HP/595 ATK/606 DEF bases; 21% ATK does not scale her documented attacks. The 11% damage above 50% HP and 9% reduction below 50% are conditional."
+      }
+    ]
+  },
+  {
+    "remembranceId": "4016",
+    "remembranceName": "A vending machine in the night",
+    "remembranceRole": "Fighter",
+    "synergies": [
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "characterRole": "Fighter",
+        "score": 0.94,
+        "reason": "L1 gives 20% ATK, 20% DEF and 17% Normal Attack speed with 6060 HP/595 ATK/606 DEF bases. Faster Normal Attacks may help A generation; exact attack and stack rates are not established."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "characterRole": "Fighter",
+        "score": 0.92,
+        "reason": "L1 grants 20% ATK, 20% DEF and 17% Normal Attack speed with 6060 HP/595 ATK/606 DEF bases. It trades conditional personal damage for unconditional DEF and speed; team buffs remain fixed."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "characterRole": "Fighter",
+        "score": 0.98,
+        "reason": "L1 provides 20% DEF, 20% ATK and 17% Normal Attack speed with 6060 HP/595 ATK/606 DEF bases. DEF scales her documented damage; speed can help Heat generation, but its exact cycle is not established."
+      }
+    ]
+  }
+]

@@ -468,7 +468,7 @@
             },
             {
               "id": 10,
-              "name": "Move Speed",
+              "name": "Energy Regen",
               "unit": "%",
               "valuesByLevel": [
                 1.2,
@@ -1009,7 +1009,7 @@
             },
             {
               "id": 10,
-              "name": "Move Speed",
+              "name": "Energy Regen",
               "unit": "%",
               "valuesByLevel": [
                 3.0,
@@ -1616,7 +1616,7 @@
             },
             {
               "id": 10,
-              "name": "Move Speed",
+              "name": "Energy Regen",
               "unit": "%",
               "valuesByLevel": [
                 4.5,

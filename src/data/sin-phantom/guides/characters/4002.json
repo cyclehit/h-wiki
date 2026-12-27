@@ -1,0 +1,254 @@
+{
+  "characterId": "4002",
+  "name": "Mokuren Mitsumune",
+  "playstyle": "Light ATK Striker using Follow-up Attacks and Delusion. Normal Attack or Skill grants 2 Delusion, and another ally's Follow-up grants 1; at 10 or more, the next attack consumes 10 for guaranteed-critical True Light. Skill hits the target and enemies within 2 meters. Ultimate costs 3 shared energy, grants 10 Delusion, interrupts one enemy in front and grants Vowbreaker for 12 seconds. A4 adds Karmic Fire DoT while in Vowbreaker; A6 reduces the required and consumed Delusion to 8, but its '150/250%' True Light notation is ambiguous. The order of simultaneous Ultimate effects is not established. Reference: Quiet Afternoon L1, 4pc Mirrored Karma + 2pc Pojun Edict.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Guaranteed-critical True Light rises from 100% to 200% ATK; its frequency depends on Delusion generation and attacks."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Follow-up damage rises from 200% to 400% ATK and Vowbreaker Critical Damage from 15% to 25% for 12 seconds. Its 10 Delusion are fixed and shared energy limits use."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Follow-up damage rises from 110% to 220% ATK to the target and nearby enemies; the fixed Delusion gain does not improve with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Direct Light damage rises from 55% to 100% ATK; the normal attack is not described as Follow-up and its Delusion gain is fixed."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 13600,
+    "atk": 3420,
+    "def": 1285,
+    "energyRecovery": 0.25,
+    "critRate": 33.8,
+    "critDamage": 195.0,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 45.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 57.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10700,
+      "atk": 1595,
+      "def": 1180,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 0.0,
+      "atkPercent": 22.8,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 20.0,
+      "critDamage": 30.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 14.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 14.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "Crit Damage",
+        "value": 46.0
+      },
+      "slot4": {
+        "stat": "Light Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4002",
+      "source": "Quiet Afternoon passive level 1",
+      "pursueAttackTypeDamage": 23,
+      "excludedConditionalEffect": "The additional 13% Follow-up damage requires Vowbreaker."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Mirrored Karma",
+        "pieces": 4,
+        "twoPieceEffect": "Follow-up Attack DMG increases by 20%",
+        "fourPieceEffect": "After dealing Follow-up Attack DMG, own Critical Rate increases by 9% and Critical Damage increases by 18% for 8 seconds"
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "pursueAttackTypeDamage": 20,
+      "atkPercent": 8,
+      "conditionalEffectsExcluded": "Temporary 4-piece effects require their documented trigger and are excluded."
+    },
+    "notes": "Optimistic A0 pre-battle reference, not a minimum or measured combat stat. Includes maximum attribute-tree nodes, six maximum-level legendary mains and two distinct +2 substats per slot; other substats are omitted. Skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Damage",
+      "Crit Rate",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Light Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Damage",
+    "ATK Rate",
+    "Crit Rate",
+    "ATK"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  },
+  "generatedAt": "2026-12-27T01:42:16Z",
+  "version": 1
+}

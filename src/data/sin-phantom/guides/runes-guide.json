@@ -1,0 +1,1490 @@
+[
+  {
+    "runeSetId": "101",
+    "runeSetName": "Dew of Rebirth",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.9,
+        "reason": "2pc grants 10% Healing Bonus; 4pc boosts healing by 8% and reduces damage taken by 5% for 8 seconds when healing an ally below 50% HP. The threshold is conditional; compare the team energy utility of 4pc Endless Tide. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.9,
+        "reason": "2pc grants 10% Healing Bonus; 4pc boosts healing by 8% and reduces damage taken by 5% for 8 seconds when healing an ally below 50% HP. The threshold is conditional; compare the team energy utility of 4pc Endless Tide. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.9,
+        "reason": "2pc grants 10% Healing Bonus; 4pc boosts healing by 8% and reduces damage taken by 5% for 8 seconds when healing an ally below 50% HP. The threshold is conditional; compare the team energy utility of 4pc Endless Tide. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.86,
+        "reason": "2pc grants 10% Healing Bonus; 4pc boosts healing by 8% and reduces damage taken by 5% for 8 seconds when healing an ally below 50% HP. The threshold is conditional; compare the team energy utility of 4pc Endless Tide. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.94,
+        "reason": "2pc grants 10% Healing Bonus; 4pc boosts healing by 8% and reduces damage taken by 5% for 8 seconds when healing an ally below 50% HP. The threshold is conditional; compare the team energy utility of 4pc Endless Tide. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.18,
+        "reason": "2pc Healing Bonus does not scale Nini's documented attacks; 4pc needs healing an ally below 50% HP, which her kit does not provide. It gives up offensive sets."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.18,
+        "reason": "2pc Healing Bonus does not scale Roxy's documented damage; 4pc needs healing an ally below 50% HP, which her kit does not provide. It gives up offensive sets."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.18,
+        "reason": "2pc Healing Bonus does not scale Fan's documented damage; 4pc needs healing an ally below 50% HP, which her kit does not provide. It gives up offensive sets."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.18,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for increased healing and temporary damage reduction. Meira has no documented healing."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.18,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for increased healing and temporary damage reduction. Nyara has no documented healing."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.18,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for increased healing and temporary damage reduction. Mokuren has no documented healing."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.18,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for increased healing and temporary damage reduction. Ruka has no documented healing."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.18,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for increased healing and temporary damage reduction. Vanessa has no documented healing."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.18,
+        "reason": "She has no documented healing; Healing Bonus does not establish a shield bonus and the 4pc needs healing an ally below 50% HP."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.18,
+        "reason": "Akane has no documented healing; Healing Bonus does not establish a shield bonus and 4pc requires healing an ally below 50% HP."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.36,
+        "reason": "She restores her own HP with Skill, but the data does not establish whether Healing Bonus affects that recovery or whether self-healing qualifies for the 4pc ally trigger; do not assume either."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.32,
+        "reason": "Her one-time passive restores her own HP, but Healing Bonus interaction and self eligibility for 4pc's low-HP ally-heal trigger are not established."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.22,
+        "reason": "Sealburst restores HP based on damage dealt, but Healing Bonus is not established to affect this effect, nor is self recovery established to trigger 4pc ally healing."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.13,
+        "reason": "The 2pc Healing Bonus and 4pc low-HP healing effect do not match Kalavinka's documented kit, which has no healing."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.1,
+        "reason": "2pc Healing Bonus and 4pc low-HP healing effects have no documented healing trigger in Yuan's kit."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.12,
+        "reason": "The 2-piece Healing Bonus and 4-piece low-HP healing trigger do not match Kira's documented kit, which has no healing."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.1,
+        "reason": "2pc Healing Bonus and 4pc low-HP healing effects have no documented healing trigger in Lillian's kit."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.15,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for its extra healing and temporary damage reduction. This competes with offensive and team-energy sets. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.36,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for its extra healing and temporary damage reduction. This competes with offensive and team-energy sets. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Her enhanced Ultimate can heal an ally, but reaching its 20-stack condition and the below-50% threshold is not guaranteed."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.15,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for its extra healing and temporary damage reduction. This competes with offensive and team-energy sets. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.15,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for its extra healing and temporary damage reduction. This competes with offensive and team-energy sets. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.15,
+        "reason": "2pc grants 10% Healing Bonus; 4pc requires healing an ally below 50% HP for its extra healing and temporary damage reduction. This competes with offensive and team-energy sets. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.1,
+        "reason": "2pc Healing Bonus has no documented A0 healing to improve; the 4pc trigger requires healing an ally below 50% HP."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.09,
+        "reason": "2pc Healing Bonus has no documented healing to improve; 4pc requires healing an ally below 50% HP."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.1,
+        "reason": "2pc Healing Bonus has no documented A0 healing to improve, and 4pc requires healing an ally below 50% HP. Her nearby healing requires A4."
+      }
+    ]
+  },
+  {
+    "runeSetId": "102",
+    "runeSetName": "Pojun Edict",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.94,
+        "reason": "2pc grants 8% ATK; 4pc increases the wearer's damage by 10% for 8 seconds after Ultimate, not team damage or healing. Compare 4pc Endless Tide and the opportunity cost of the other 2pc. ATK strengthens this healer's ATK-scaled healing. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.94,
+        "reason": "2pc grants 8% ATK; 4pc increases the wearer's damage by 10% for 8 seconds after Ultimate, not team damage or healing. Compare 4pc Endless Tide and the opportunity cost of the other 2pc. ATK strengthens this healer's ATK-scaled healing. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.94,
+        "reason": "2pc grants 8% ATK; 4pc increases the wearer's damage by 10% for 8 seconds after Ultimate, not team damage or healing. Compare 4pc Endless Tide and the opportunity cost of the other 2pc. ATK strengthens this healer's ATK-scaled healing. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.94,
+        "reason": "2pc grants 8% ATK; 4pc increases the wearer's damage by 10% for 8 seconds after Ultimate, not team damage or healing. Compare 4pc Endless Tide and the opportunity cost of the other 2pc. ATK strengthens this healer's ATK-scaled healing. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.51,
+        "reason": "2pc grants 8% ATK; 4pc increases the wearer's damage by 10% for 8 seconds after Ultimate, not team damage or healing. Compare 4pc Endless Tide and the opportunity cost of the other 2pc. ATK does not scale Xie's documented healing, shields or attacks. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.95,
+        "reason": "2pc gives 8% ATK for her Wind attacks. 4pc gives 10% own damage for 8 seconds after Ultimate; shared energy and activation timing matter. Compare its four slots with 2pc energy utility."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.94,
+        "reason": "2pc gives 8% ATK for her direct attacks and Burn. 4pc gives 10% own damage for 8 seconds after Ultimate; shared energy and activation order matter. Compare 4pc Bone for team DoT."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.96,
+        "reason": "2pc gives 8% ATK for her attacks and conditional additional Dark hits. 4pc grants 10% own damage for 8 seconds after Ultimate; activation order and alternating Ultimate forms matter. Compare 4pc Endless Tide's team utility."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.86,
+        "reason": "2pc grants 8% ATK; 4pc grants 10% personal damage for 8 seconds after Ultimate. Both effects support her ATK-scaled direct damage and Scorch, but the 4pc window depends on Ultimate use."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.93,
+        "reason": "2pc grants 8% ATK; 4pc grants 10% personal damage for 8 seconds after Ultimate. ATK benefits her attacks, and the 4pc damage window follows an Ultimate; shared energy limits casting."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.87,
+        "reason": "2pc grants 8% ATK; 4pc grants 10% personal damage for 8 seconds after Ultimate. ATK benefits her attacks; 4pc personal damage requires an Ultimate and competes with Mirrored Karma."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.86,
+        "reason": "2pc grants 8% ATK; 4pc grants 10% personal damage for 8 seconds after Ultimate. ATK supports her direct attacks and Resonance; the 4pc personal damage requires an Ultimate."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.94,
+        "reason": "2pc grants 8% ATK; 4pc grants 10% personal damage for 8 seconds after Ultimate. ATK benefits her kit; 4pc personal damage needs an Ultimate, and the triggering hit's benefit is not established."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.36,
+        "reason": "ATK helps her basic attack, but neither self-shield scales with it; the post-Ultimate 4pc damage bonus is secondary to survival or team energy."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.48,
+        "reason": "8% ATK improves her ATK-scaled attacks; 4pc increases her own damage after Ultimate, but neither effect improves her HP/DEF shield."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.34,
+        "reason": "8% ATK helps only her ATK-scaled basic; 4pc personal damage after Ultimate can affect attacks, but DEF and survival are more relevant to her main kit."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.29,
+        "reason": "ATK improves only her basic; 4pc personal damage after Ultimate is less relevant than HP, DEF or team energy for this protector."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.32,
+        "reason": "Her documented attacks scale with DEF rather than ATK; 4pc boosts personal damage after Ultimate, but its 2pc ATK is poorly matched."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.76,
+        "reason": "2pc grants 8% ATK for her ATK-scaled attacks; 4pc adds personal damage for 8 seconds after Ultimate. Compare Mirrored Karma's Follow-up and critical effects."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.62,
+        "reason": "2pc adds 8% ATK, relevant to her entry ATK conversion. The 4pc post-Ultimate damage bonus affects Yuan personally rather than directly enhancing her team buffs."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.61,
+        "reason": "2pc grants 8% ATK, benefiting her entry ATK transfer; the 4pc post-Ultimate personal damage does not improve her team buffs. Compare 4pc Endless Tide for team energy."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.83,
+        "reason": "2pc grants 8% ATK, supporting her ATK-scaled attacks and entry-ATK-based team critical buffs. 4pc grants personal damage after Ultimate; compare the team energy utility of 4pc Endless Tide."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.85,
+        "reason": "2pc gives 8% ATK; 4pc gives the wearer 10% damage for 8 seconds after an Ultimate. The four-piece effect is temporary and uses shared energy. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.86,
+        "reason": "2pc gives 8% ATK; 4pc gives the wearer 10% damage for 8 seconds after an Ultimate. The four-piece effect is temporary and uses shared energy. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.88,
+        "reason": "2pc gives 8% ATK; 4pc gives the wearer 10% damage for 8 seconds after an Ultimate. The four-piece effect is temporary and uses shared energy. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.94,
+        "reason": "2pc gives 8% ATK; 4pc gives the wearer 10% damage for 8 seconds after an Ultimate. The four-piece effect is temporary and uses shared energy. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.86,
+        "reason": "2pc gives 8% ATK; 4pc gives the wearer 10% damage for 8 seconds after an Ultimate. The four-piece effect is temporary and uses shared energy. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.91,
+        "reason": "2pc ATK supports her ATK-scaled attacks. After Ultimate, 4pc increases her own damage for 8 seconds; it needs the cast and does not improve team damage directly."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.86,
+        "reason": "2pc ATK improves her own ATK-scaled attacks, not fixed Vulnerable or Overclock percentages. After Ultimate, 4pc boosts only her personal damage for 8 seconds."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.72,
+        "reason": "2pc ATK does not scale her documented DEF-based damage. 4pc grants 10% personal damage after Ultimate for 8 seconds, but costs four slots and requires the cast."
+      }
+    ]
+  },
+  {
+    "runeSetId": "103",
+    "runeSetName": "Immovable King",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.51,
+        "reason": "2pc grants 12% DEF; 4pc grants short DEF stacks after the wearer is attacked. It improves personal durability rather than the healing scaling in this kit; triggering and uptime depend on incoming hits. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.51,
+        "reason": "2pc grants 12% DEF; 4pc grants short DEF stacks after the wearer is attacked. It improves personal durability rather than the healing scaling in this kit; triggering and uptime depend on incoming hits. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.51,
+        "reason": "2pc grants 12% DEF; 4pc grants short DEF stacks after the wearer is attacked. It improves personal durability rather than the healing scaling in this kit; triggering and uptime depend on incoming hits. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.51,
+        "reason": "2pc grants 12% DEF; 4pc grants short DEF stacks after the wearer is attacked. It improves personal durability rather than the healing scaling in this kit; triggering and uptime depend on incoming hits. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.58,
+        "reason": "2pc grants 12% DEF; 4pc grants short DEF stacks after the wearer is attacked. It improves personal durability rather than the healing scaling in this kit; triggering and uptime depend on incoming hits. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.45,
+        "reason": "2pc gives 12% DEF for survival; 4pc adds DEF after Nini is attacked, up to two stacks for 8 seconds. Neither scales her documented damage, and the four slots compete with Pojun."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.46,
+        "reason": "2pc gives 12% DEF for survival; 4pc adds DEF after Roxy is attacked, up to two stacks for 8 seconds. Neither scales her documented damage, and the four slots compete with Pojun or Bone."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.46,
+        "reason": "2pc gives 12% DEF for survival; 4pc adds DEF after Fan is attacked, up to two stacks for 8 seconds. Her documented damage scales with ATK, and the four slots compete with Pojun."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.3,
+        "reason": "2pc grants 12% DEF; 4pc grants 6% DEF per stack after being attacked, up to two for 8 seconds. DEF can improve survival but does not scale her damage; the 4pc requires being attacked."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.3,
+        "reason": "2pc grants 12% DEF; 4pc grants 6% DEF per stack after being attacked, up to two for 8 seconds. DEF supports survival but does not scale her attacks; the 4pc requires being attacked."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.3,
+        "reason": "2pc grants 12% DEF; 4pc grants 6% DEF per stack after being attacked, up to two for 8 seconds. DEF can help survival but does not scale her attacks; the 4pc needs her to be attacked."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.3,
+        "reason": "2pc grants 12% DEF; 4pc grants 6% DEF per stack after being attacked, up to two for 8 seconds. DEF supports survival but not her ATK-scaled kit; the 4pc requires being attacked."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.3,
+        "reason": "2pc grants 12% DEF; 4pc grants 6% DEF per stack after being attacked, up to two for 8 seconds. DEF helps survival but does not scale her ATK-based attacks; 4pc requires being attacked."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.96,
+        "reason": "12% DEF helps survival; 4pc adds DEF after being attacked, up to two 6% stacks for 8 seconds. Her shields scale with HP, not DEF."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.96,
+        "reason": "12% DEF supports survival and the DEF component of her shield; 4pc adds up to two 6% DEF stacks after being attacked for 8 seconds."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.96,
+        "reason": "12% DEF improves Skill and Ultimate damage and survival; 4pc grants up to two 6% DEF stacks after attacks for 8 seconds."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.96,
+        "reason": "12% DEF supports survival and reflected damage; 4pc adds up to two 6% DEF stacks after being attacked for 8 seconds."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.96,
+        "reason": "12% DEF improves her attacks, Sealburst and Scorch Mark as well as survival; 4pc adds up to two 6% DEF stacks after being attacked."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.47,
+        "reason": "2pc DEF and conditional 4pc DEF stacks offer survival, but do not improve her Vulnerable or Follow-up damage."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.46,
+        "reason": "2pc DEF and conditional 4pc DEF stacks can improve survival but do not increase Yuan's ATK conversion or buffs."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.46,
+        "reason": "2pc DEF and conditional 4pc DEF stacks can improve Kira's survival, but do not increase her ATK transfer or support effects."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.45,
+        "reason": "2pc DEF and conditional 4pc DEF stacks can improve survival, but do not increase her entry-ATK-scaled support effects."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.33,
+        "reason": "2pc gives 12% DEF; 4pc adds DEF stacks only after being attacked. It is a survival option rather than offensive or team amplification. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.34,
+        "reason": "2pc gives 12% DEF; 4pc adds DEF stacks only after being attacked. It is a survival option rather than offensive or team amplification. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.34,
+        "reason": "2pc gives 12% DEF; 4pc adds DEF stacks only after being attacked. It is a survival option rather than offensive or team amplification. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.34,
+        "reason": "2pc gives 12% DEF; 4pc adds DEF stacks only after being attacked. It is a survival option rather than offensive or team amplification. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.34,
+        "reason": "2pc gives 12% DEF; 4pc adds DEF stacks only after being attacked. It is a survival option rather than offensive or team amplification. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.76,
+        "reason": "2pc DEF supports survival; 4pc grants additional DEF after incoming attacks, up to two stacks. Compare this defensive option with personal damage or team energy."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.73,
+        "reason": "2pc DEF can help Ling survive near enemies and allies; 4pc DEF stacks require incoming attacks and do not increase her fixed support percentages."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.96,
+        "reason": "2pc DEF supports her damage and survival; 4pc adds DEF after being attacked, stacking twice for 8 seconds. Those stacks are conditional, not pre-battle stats."
+      }
+    ]
+  },
+  {
+    "runeSetId": "104",
+    "runeSetName": "Savage Bloodline",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.58,
+        "reason": "2pc grants 8% HP; 4pc grants personal damage and damage reduction after triggering below 50% HP. Its emergency effect is conditional and competes with team-support sets. HP improves survival but does not scale this healer's documented healing. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.58,
+        "reason": "2pc grants 8% HP; 4pc grants personal damage and damage reduction after triggering below 50% HP. Its emergency effect is conditional and competes with team-support sets. HP improves survival but does not scale this healer's documented healing. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.58,
+        "reason": "2pc grants 8% HP; 4pc grants personal damage and damage reduction after triggering below 50% HP. Its emergency effect is conditional and competes with team-support sets. HP improves survival but does not scale this healer's documented healing. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.58,
+        "reason": "2pc grants 8% HP; 4pc grants personal damage and damage reduction after triggering below 50% HP. Its emergency effect is conditional and competes with team-support sets. HP improves survival but does not scale this healer's documented healing. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.82,
+        "reason": "2pc grants 8% HP; 4pc grants personal damage and damage reduction after triggering below 50% HP. Its emergency effect is conditional and competes with team-support sets. Xie's kit scales with Max HP. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.55,
+        "reason": "2pc gives 8% HP for survival; 4pc grants damage and damage reduction after triggering below 50% HP. This emergency condition is not assured and competes with offensive sets."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.55,
+        "reason": "2pc gives 8% HP for survival; 4pc grants damage and damage reduction after triggering below 50% HP. This emergency condition is not assured and competes with offensive sets."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.55,
+        "reason": "2pc gives 8% HP for survival; 4pc grants damage and damage reduction after triggering below 50% HP. This emergency condition is not assured and competes with offensive sets."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.45,
+        "reason": "2pc grants 8% HP; 4pc triggers 8% damage and 5% damage reduction for 8 seconds below 50% HP. HP can help survival; the damage bonus requires her HP to fall below 50%."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.45,
+        "reason": "2pc grants 8% HP; 4pc triggers 8% damage and 5% damage reduction for 8 seconds below 50% HP. HP can help survival; the 4pc only activates below 50% HP."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.44,
+        "reason": "2pc grants 8% HP; 4pc triggers 8% damage and 5% damage reduction for 8 seconds below 50% HP. HP can help survival; the 4pc requires her HP below 50%."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.44,
+        "reason": "2pc grants 8% HP; 4pc triggers 8% damage and 5% damage reduction for 8 seconds below 50% HP. HP can help survival; the 4pc needs her HP below 50%."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.45,
+        "reason": "2pc grants 8% HP; 4pc triggers 8% damage and 5% damage reduction for 8 seconds below 50% HP. HP can improve survival, while the 4pc requires HP below 50%."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.88,
+        "reason": "8% HP improves both self shields and their 30%-HP cap; 4pc damage reduction requires falling below 50% HP."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.88,
+        "reason": "8% HP improves her shield's HP component and 30%-HP cap; 4pc reduction requires HP below 50%."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.88,
+        "reason": "8% HP improves survival and Skill's Max-HP recovery; 4pc reduction applies only after falling below 50% HP."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.9,
+        "reason": "8% HP helps survival and pre-battle thresholds for Passive's battle-entry HP; 4pc reduction requires HP below 50%."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.88,
+        "reason": "8% HP improves both self shields and their shared 40%-HP limit; 4pc damage reduction requires HP below 50%."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.51,
+        "reason": "2pc HP supports survival; 4pc personal damage and damage reduction require her HP below 50%. Neither improves Vulnerable directly."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.5,
+        "reason": "2pc HP helps survival; 4pc damage reduction and personal damage require her HP to fall below 50%."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.5,
+        "reason": "2pc HP helps keep Kira alive; 4pc damage reduction requires her HP below 50%, while its damage bonus is personal."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.48,
+        "reason": "2pc HP helps survival; 4pc personal damage and damage reduction require her HP below 50%. It does not improve the entry-ATK-scaled buffs."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.39,
+        "reason": "2pc gives 8% HP; 4pc requires HP below 50% for temporary damage and damage reduction. It trades offensive consistency for survival. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.42,
+        "reason": "2pc gives 8% HP; 4pc requires HP below 50% for temporary damage and damage reduction. It trades offensive consistency for survival. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.42,
+        "reason": "2pc gives 8% HP; 4pc requires HP below 50% for temporary damage and damage reduction. It trades offensive consistency for survival. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.43,
+        "reason": "2pc gives 8% HP; 4pc requires HP below 50% for temporary damage and damage reduction. It trades offensive consistency for survival. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.42,
+        "reason": "2pc gives 8% HP; 4pc requires HP below 50% for temporary damage and damage reduction. It trades offensive consistency for survival. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.7,
+        "reason": "2pc HP supports survival. The 4pc damage and mitigation need HP below 50%, making them unreliable when healthy and potentially risky to activate."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.69,
+        "reason": "2pc HP supports survival; 4pc personal damage and mitigation require below 50% HP, where her above-50% passive damage bonus is unavailable."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.75,
+        "reason": "2pc HP supports survival, while 4pc damage and mitigation require her HP below 50%. HP does not scale her documented A0 damage."
+      }
+    ]
+  },
+  {
+    "runeSetId": "105",
+    "runeSetName": "Endless Tide",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.98,
+        "reason": "2pc increases energy gain efficiency by 10%; after Ultimate, 4pc increases all allies' energy gain efficiency by 12% for 10 seconds, without stacking. This is not a flat Energy Recovery bonus; shared energy and activation timing matter. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.98,
+        "reason": "2pc increases energy gain efficiency by 10%; after Ultimate, 4pc increases all allies' energy gain efficiency by 12% for 10 seconds, without stacking. This is not a flat Energy Recovery bonus; shared energy and activation timing matter. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.98,
+        "reason": "2pc increases energy gain efficiency by 10%; after Ultimate, 4pc increases all allies' energy gain efficiency by 12% for 10 seconds, without stacking. This is not a flat Energy Recovery bonus; shared energy and activation timing matter. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.98,
+        "reason": "2pc increases energy gain efficiency by 10%; after Ultimate, 4pc increases all allies' energy gain efficiency by 12% for 10 seconds, without stacking. This is not a flat Energy Recovery bonus; shared energy and activation timing matter. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.98,
+        "reason": "2pc increases energy gain efficiency by 10%; after Ultimate, 4pc increases all allies' energy gain efficiency by 12% for 10 seconds, without stacking. This is not a flat Energy Recovery bonus; shared energy and activation timing matter. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.84,
+        "reason": "2pc grants 10% energy gain efficiency. After Ultimate, 4pc grants allies 12% for 10 seconds, non-stacking; compare team utility with 4pc Pojun's personal damage. Efficiency is not a flat Energy Recovery value."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.83,
+        "reason": "2pc grants 10% energy gain efficiency. After Ultimate, 4pc grants allies 12% for 10 seconds, non-stacking; compare team utility with 4pc Pojun or Bone. Efficiency is not a flat Energy Recovery value."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.84,
+        "reason": "2pc grants 10% energy gain efficiency. After Ultimate, 4pc grants allies 12% for 10 seconds, non-stacking; compare team utility with 4pc Pojun's personal damage. Efficiency is not a flat Energy Recovery value."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.72,
+        "reason": "2pc grants 10% energy gain efficiency; 4pc grants allies 12% after Ultimate for 10 seconds, without stacking. Team energy utility competes with personal damage sets and needs an Ultimate; do not equate efficiency to Energy Recovery."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.73,
+        "reason": "2pc grants 10% energy gain efficiency; 4pc grants allies 12% after Ultimate for 10 seconds, without stacking. Energy efficiency can help team resource access; the non-stacking 4pc requires Nyara's Ultimate and sacrifices personal damage."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.7,
+        "reason": "2pc grants 10% energy gain efficiency; 4pc grants allies 12% after Ultimate for 10 seconds, without stacking. Team energy efficiency requires casting Ultimate for the 4pc and trades away personal damage."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.71,
+        "reason": "2pc grants 10% energy gain efficiency; 4pc grants allies 12% after Ultimate for 10 seconds, without stacking. The 4pc can support team energy after her Ultimate, but sacrifices personal DoT or ATK bonuses."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.72,
+        "reason": "2pc grants 10% energy gain efficiency; 4pc grants allies 12% after Ultimate for 10 seconds, without stacking. Energy efficiency can support team resources; 4pc requires her Ultimate and gives up personal damage."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.87,
+        "reason": "2pc increases energy gain efficiency; after her 3-energy Ultimate, 4pc boosts allies' efficiency for 10 seconds without stacking. This trades personal DEF for team utility."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.87,
+        "reason": "2pc improves energy gain efficiency; her 3-energy Ultimate can trigger the non-stacking 4pc team efficiency effect for 10 seconds, at the cost of personal defense."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.87,
+        "reason": "Her 3-energy Ultimate can trigger non-stacking 4pc allied energy gain efficiency for 10 seconds; 2pc increases energy gain efficiency, not flat recovery."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.89,
+        "reason": "Her 3-energy Ultimate triggers 4pc allies' energy gain efficiency for 10 seconds without stacking; it competes with defensive 4pc bonuses."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.87,
+        "reason": "Her 3-energy Ultimate can trigger non-stacking 4pc allied energy efficiency for 10 seconds; this trades defense or DoT utility for team energy."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.83,
+        "reason": "2pc grants 10% energy gain efficiency and 4pc grants allies 12% for 10 seconds after Ultimate, without stacking. Her Ultimate costs 3 shared energy; the team benefit competes with personal Follow-up sets."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.89,
+        "reason": "2pc grants 10% energy gain efficiency; casting Ultimate gives allies 12% for 10 seconds through 4pc, without stacking. The 3-energy Ultimate still uses shared energy."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.91,
+        "reason": "2pc grants 10% energy gain efficiency; after Ultimate, 4pc grants allies 12% for 10 seconds without stacking. Kira's Ensemble also supports energy, but casting requires shared energy and no uptime is guaranteed."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.9,
+        "reason": "2pc grants 10% energy gain efficiency and 4pc grants allies 12% for 10 seconds after an Ultimate cast without stacking. Shared energy and her 16-second Ultimate cooldown limit use; A3's entry effect is not explicitly a cast."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.74,
+        "reason": "2pc gives 10% energy gain efficiency; 4pc gives all allies 12% for 10 seconds after the wearer's Ultimate, and does not stack with itself. This is not flat Energy Recovery. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.75,
+        "reason": "2pc gives 10% energy gain efficiency; 4pc gives all allies 12% for 10 seconds after the wearer's Ultimate, and does not stack with itself. This is not flat Energy Recovery. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.76,
+        "reason": "2pc gives 10% energy gain efficiency; 4pc gives all allies 12% for 10 seconds after the wearer's Ultimate, and does not stack with itself. This is not flat Energy Recovery. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.91,
+        "reason": "2pc gives 10% energy gain efficiency; 4pc gives all allies 12% for 10 seconds after the wearer's Ultimate, and does not stack with itself. This is not flat Energy Recovery. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing. A four-piece team-energy alternative competes with Pojun's personal damage and does not stack with another Endless Tide effect."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.8,
+        "reason": "2pc gives 10% energy gain efficiency; 4pc gives all allies 12% for 10 seconds after the wearer's Ultimate, and does not stack with itself. This is not flat Energy Recovery. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.82,
+        "reason": "2pc energy gain efficiency is useful to the shared-energy economy; 4pc gives allies non-stacking efficiency for 10 seconds after her Ultimate, subject to cast access."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.94,
+        "reason": "2pc provides energy gain efficiency; after her Ultimate, 4pc grants allies 12% efficiency for 10 seconds and does not stack. Casts consume shared energy and depend on access."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.88,
+        "reason": "2pc energy gain efficiency can help shared-energy access; after Ultimate, 4pc grants non-stacking team efficiency for 10 seconds, competing with DEF-oriented pieces."
+      }
+    ]
+  },
+  {
+    "runeSetId": "106",
+    "runeSetName": "Bone-Eroding Venom",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.43,
+        "reason": "2pc increases DoT damage by 20%; 4pc increases the target's DoT taken by 8% for 8 seconds after DoT damage, without stacking. The 4pc requires the wearer to deal DoT; a DoT-focused team makes it more attractive than a general-support set. This kit has no documented DoT source. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.43,
+        "reason": "2pc increases DoT damage by 20%; 4pc increases the target's DoT taken by 8% for 8 seconds after DoT damage, without stacking. The 4pc requires the wearer to deal DoT; a DoT-focused team makes it more attractive than a general-support set. This kit has no documented DoT source. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.43,
+        "reason": "2pc increases DoT damage by 20%; 4pc increases the target's DoT taken by 8% for 8 seconds after DoT damage, without stacking. The 4pc requires the wearer to deal DoT; a DoT-focused team makes it more attractive than a general-support set. This kit has no documented DoT source. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.9,
+        "reason": "2pc increases DoT damage by 20%; 4pc increases the target's DoT taken by 8% for 8 seconds after DoT damage, without stacking. The 4pc requires the wearer to deal DoT; a DoT-focused team makes it more attractive than a general-support set. Zhoga's Frost is explicitly DoT. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.32,
+        "reason": "2pc increases DoT damage by 20%; 4pc increases the target's DoT taken by 8% for 8 seconds after DoT damage, without stacking. The 4pc requires the wearer to deal DoT; a DoT-focused team makes it more attractive than a general-support set. This kit has no documented DoT source. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.26,
+        "reason": "2pc boosts DoT and 4pc increases DoT taken after the wearer deals DoT. Nini's documented kit has no DoT, so neither effect is triggered by her kit; use Pojun instead."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.91,
+        "reason": "2pc increases DoT by 20%, benefiting Burn. After Roxy deals DoT, 4pc increases the target's DoT taken by 8% for 8 seconds, non-stacking, which can also benefit allied DoT on that target. Trigger and uptime are conditional; compare 4pc Pojun for personal damage."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.25,
+        "reason": "2pc boosts DoT and 4pc increases DoT taken after the wearer deals DoT. Edict Seal and Soul are special states, and her documented kit has no DoT to trigger the set."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.93,
+        "reason": "2pc grants 20% DoT damage; 4pc increases target DoT taken by 8% for 8 seconds after dealing DoT, without stacking. Her own Scorch can trigger the 4pc target effect; it benefits DoT on that target, subject to its duration and non-stacking rule."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.2,
+        "reason": "2pc grants 20% DoT damage; 4pc increases target DoT taken by 8% for 8 seconds after dealing DoT, without stacking. Her A0 kit does not document DoT."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.33,
+        "reason": "2pc grants 20% DoT damage; 4pc increases target DoT taken by 8% for 8 seconds after dealing DoT, without stacking. A0 has no DoT; A4 adds Karmic Fire while Vowbreaker is active, making the set conditional on that investment and state."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.95,
+        "reason": "2pc grants 20% DoT damage; 4pc increases target DoT taken by 8% for 8 seconds after dealing DoT, without stacking. Resonance can trigger the 4pc increase to DoT taken on its target; it cannot stack with another copy and its duration is conditional."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.2,
+        "reason": "2pc grants 20% DoT damage; 4pc increases target DoT taken by 8% for 8 seconds after dealing DoT, without stacking. Her A0 kit does not document DoT."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.12,
+        "reason": "She has no documented DoT, so neither the 2pc DoT bonus nor the 4pc post-DoT target effect has an established trigger."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.12,
+        "reason": "Akane has no documented DoT, so the 2pc and post-DoT 4pc do not support her kit."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.12,
+        "reason": "Her documented negative statuses are not described as DoT; neither the DoT bonus nor the 4pc post-DoT effect is established."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.12,
+        "reason": "Roka has no documented DoT; neither 2pc DoT damage nor the 4pc post-DoT effect is supported."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.81,
+        "reason": "Scorch Mark is a DEF-scaled Fire DoT, so 2pc improves it and its ticks can trigger 4pc target DoT vulnerability for 8 seconds; this does not increase direct Fire damage and does not stack."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.14,
+        "reason": "Her documented attacks include Follow-up damage and Vulnerable, not Damage over Time; neither the DoT bonus nor DoT trigger is established."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.09,
+        "reason": "Yuan has no documented Damage over Time, so neither the 2pc bonus nor the 4pc trigger fits her kit."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.1,
+        "reason": "Kira has no documented Damage over Time, so neither the 2pc DoT bonus nor the 4pc DoT trigger fits her kit."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.09,
+        "reason": "Lillian has no documented Damage over Time, so neither the 2pc bonus nor the 4pc trigger fits her kit."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.96,
+        "reason": "2pc gives 20% DoT damage; 4pc increases the target's DoT taken by 8% for 8 seconds after the wearer deals DoT, and cannot stack with itself. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing. Curse supplies the trigger; compare 4pc Pojun for personal damage or another ally carrying the non-stacking set."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.97,
+        "reason": "2pc gives 20% DoT damage; 4pc increases the target's DoT taken by 8% for 8 seconds after the wearer deals DoT, and cannot stack with itself. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate. Corpse Poison supplies the trigger; the four-piece target effect can support allied DoTs, but another wearer's effect does not stack."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.12,
+        "reason": "2pc gives 20% DoT damage; 4pc increases the target's DoT taken by 8% for 8 seconds after the wearer deals DoT, and cannot stack with itself. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.12,
+        "reason": "2pc gives 20% DoT damage; 4pc increases the target's DoT taken by 8% for 8 seconds after the wearer deals DoT, and cannot stack with itself. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.12,
+        "reason": "2pc gives 20% DoT damage; 4pc increases the target's DoT taken by 8% for 8 seconds after the wearer deals DoT, and cannot stack with itself. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.12,
+        "reason": "2pc boosts DoT, and 4pc requires her to deal DoT. Neither is documented in Lucira's kit; multi-hit attacks are not automatically DoT."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.11,
+        "reason": "2pc boosts DoT, and 4pc needs the wearer to deal DoT. Neither effect is supported by Ling's documented kit."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.12,
+        "reason": "2pc improves DoT and 4pc requires the wearer to deal DoT. Cauldron Guard's additional Wind damage is not documented as DoT."
+      }
+    ]
+  },
+  {
+    "runeSetId": "107",
+    "runeSetName": "Mirrored Karma",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.32,
+        "reason": "2pc increases Follow-up Attack damage by 20%; 4pc grants the wearer Crit Rate and Crit Damage for 8 seconds after Follow-up damage. It requires the wearer to deal Follow-up damage and does not directly improve healing. This kit has no documented Follow-up Attack. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.32,
+        "reason": "2pc increases Follow-up Attack damage by 20%; 4pc grants the wearer Crit Rate and Crit Damage for 8 seconds after Follow-up damage. It requires the wearer to deal Follow-up damage and does not directly improve healing. This kit has no documented Follow-up Attack. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.32,
+        "reason": "2pc increases Follow-up Attack damage by 20%; 4pc grants the wearer Crit Rate and Crit Damage for 8 seconds after Follow-up damage. It requires the wearer to deal Follow-up damage and does not directly improve healing. This kit has no documented Follow-up Attack. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.43,
+        "reason": "2pc increases Follow-up Attack damage by 20%; 4pc grants the wearer Crit Rate and Crit Damage for 8 seconds after Follow-up damage. It requires the wearer to deal Follow-up damage and does not directly improve healing. This kit has no documented Follow-up Attack. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.43,
+        "reason": "2pc increases Follow-up Attack damage by 20%; 4pc grants the wearer Crit Rate and Crit Damage for 8 seconds after Follow-up damage. It requires the wearer to deal Follow-up damage and does not directly improve healing. Xie's Follow-up is only described at A6 after consuming at least 20 Spirit Essence. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.23,
+        "reason": "2pc boosts Follow-up Attack damage; 4pc needs Follow-up Attack damage to grant Crit Rate and Crit Damage. Her enhanced Normal Attack is not documented as a Follow-up Attack."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.23,
+        "reason": "2pc boosts Follow-up Attack damage; 4pc needs Follow-up Attack damage to grant Crit Rate and Crit Damage. Neither Roxy's Burn nor her multiple Normal Attack hits are documented as Follow-up Attacks."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.22,
+        "reason": "2pc boosts Follow-up Attack damage; 4pc needs Follow-up Attack damage to grant Crit Rate and Crit Damage. Her Soul-triggered additional hit is not identified as a Follow-up Attack."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.21,
+        "reason": "2pc grants 20% Follow-up damage; 4pc grants 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Her exported A0 attacks and Scorch are not described as Follow-up Attacks."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.22,
+        "reason": "2pc grants 20% Follow-up damage; 4pc grants 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Her A0 kit does not document Follow-up damage."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.96,
+        "reason": "2pc grants 20% Follow-up damage; 4pc grants 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Skill, Ultimate and True Light are Follow-ups. The 4pc critical buffs require dealing Follow-up damage; True Light already critically hits."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.21,
+        "reason": "2pc grants 20% Follow-up damage; 4pc grants 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Her kit does not identify her normal hits, DoT or Catalysis as Follow-up."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.22,
+        "reason": "2pc grants 20% Follow-up damage; 4pc grants 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Even A6 Pursuing Edict is classified as Ultimate damage, not Follow-up."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.14,
+        "reason": "She has no documented Follow-up Attack; neither the 2pc damage bonus nor the 4pc Follow-up trigger supports her shields."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.14,
+        "reason": "Akane has no documented Follow-up Attack to benefit from the 2pc or trigger the 4pc."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.14,
+        "reason": "Her kit does not identify a Follow-up Attack; 2pc and the 4pc trigger are unsupported."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.14,
+        "reason": "Reflected Precept Light is not explicitly classified as a Follow-up Attack; do not assume it activates this set."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.14,
+        "reason": "Sealburst and the A6 extra hit are not explicitly Follow-up Attacks; the 2pc and 4pc trigger are not established."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.94,
+        "reason": "2pc boosts Flowing Light's documented Follow-up damage by 20%; 4pc grants personal Crit Rate and Crit Damage for 8 seconds after dealing Follow-up damage. Phantom Dream setup and the next attack are required."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.08,
+        "reason": "Yuan has no documented Follow-up Attack, so neither the 2pc bonus nor the 4pc trigger fits her kit."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.09,
+        "reason": "Kira has no documented Follow-up Attack, so neither the 2pc bonus nor the 4pc Follow-up trigger fits her kit."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.08,
+        "reason": "Lillian's multi-hit Normal Attack and Skill are not classified as Follow-up Attacks; neither the 2pc bonus nor 4pc trigger is established."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.12,
+        "reason": "2pc gives 20% Follow-up damage; 4pc gives the wearer 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.13,
+        "reason": "2pc gives 20% Follow-up damage; 4pc gives the wearer 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.97,
+        "reason": "2pc gives 20% Follow-up damage; 4pc gives the wearer 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing. Silver Bullets supply the trigger; the critical buff begins after qualifying damage, not necessarily before the triggering hit."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.11,
+        "reason": "2pc gives 20% Follow-up damage; 4pc gives the wearer 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.96,
+        "reason": "2pc gives 20% Follow-up damage; 4pc gives the wearer 9% Crit Rate and 18% Crit Damage for 8 seconds after dealing Follow-up damage. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits. Enhanced Normal Attack, Skill and Talisman hits are explicitly Follow-up damage; the critical buff is conditional on a qualifying hit."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.14,
+        "reason": "2pc boosts Follow-up damage and 4pc needs her to deal it. Her multi-hit Skill and Ultimate are not classified as Follow-up."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.13,
+        "reason": "2pc boosts Follow-up damage and 4pc requires dealing it. Ling's Normal Attack and Skill are not classified as Follow-up."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.14,
+        "reason": "2pc improves Follow-up and 4pc requires dealing it. Cauldron Guard and Cauldron Strike are not explicitly classified as Follow-up."
+      }
+    ]
+  },
+  {
+    "runeSetId": "108",
+    "runeSetName": "Calamity-Averting Pivot",
+    "synergies": [
+      {
+        "characterId": "3001",
+        "characterName": "Vivian",
+        "score": 0.82,
+        "reason": "2pc grants 10% Healing Bonus; 4pc reduces existing allied DoT duration every 10 seconds within its positional range and grants conditional healing received and DoT damage reduction. Its full effect depends on enemy DoT and positioning; compare more general 4pc support. Vivian's ATK-scaled heals benefit from ATK; Ultimate's shared energy competes with other allies."
+      },
+      {
+        "characterId": "4004",
+        "characterName": "Cao Yanshi",
+        "score": 0.82,
+        "reason": "2pc grants 10% Healing Bonus; 4pc reduces existing allied DoT duration every 10 seconds within its positional range and grants conditional healing received and DoT damage reduction. Its full effect depends on enemy DoT and positioning; compare more general 4pc support. Cao's ATK-based healing and revival benefit from ATK; Zombie requires an ally to be revived first."
+      },
+      {
+        "characterId": "4009",
+        "characterName": "Verena",
+        "score": 0.82,
+        "reason": "2pc grants 10% Healing Bonus; 4pc reduces existing allied DoT duration every 10 seconds within its positional range and grants conditional healing received and DoT damage reduction. Its full effect depends on enemy DoT and positioning; compare more general 4pc support. Verena's team and targeted healing scale with ATK, and her Ultimate grants damage reduction."
+      },
+      {
+        "characterId": "4014",
+        "characterName": "Zhoga Lhamo",
+        "score": 0.82,
+        "reason": "2pc grants 10% Healing Bonus; 4pc reduces existing allied DoT duration every 10 seconds within its positional range and grants conditional healing received and DoT damage reduction. Its full effect depends on enemy DoT and positioning; compare more general 4pc support. Zhoga applies Frost DoT and supports allied DoT; its ticks and the timing of Snowfield remain conditional."
+      },
+      {
+        "characterId": "5002",
+        "characterName": "Xie Jingshu",
+        "score": 0.9,
+        "reason": "2pc grants 10% Healing Bonus; 4pc reduces existing allied DoT duration every 10 seconds within its positional range and grants conditional healing received and DoT damage reduction. Its full effect depends on enemy DoT and positioning; compare more general 4pc support. Xie's healing, shields and personal damage scale with Max HP; her Follow-up Attack requires A6 and at least 20 Essence consumed."
+      },
+      {
+        "characterId": "3002",
+        "characterName": "Nini",
+        "score": 0.31,
+        "reason": "2pc Healing Bonus does not scale Nini's damage. The 4pc's timed DoT-duration reduction specifies a Healer wearer; its conditional ally protection does not improve her damage and is a poor use of four slots."
+      },
+      {
+        "characterId": "4005",
+        "characterName": "Roxy Valentine",
+        "score": 0.3,
+        "reason": "2pc Healing Bonus does not scale Roxy's damage. The 4pc's timed DoT-duration reduction specifies a Healer wearer; its conditional ally protection does not improve her damage and is a poor use of four slots."
+      },
+      {
+        "characterId": "5001",
+        "characterName": "Fan Hongxiao",
+        "score": 0.3,
+        "reason": "2pc Healing Bonus does not scale Fan's damage. The 4pc's timed DoT-duration reduction specifies a Healer wearer; its conditional ally protection does not improve her damage and is a poor use of four slots."
+      },
+      {
+        "characterId": "3003",
+        "characterName": "Meira",
+        "score": 0.16,
+        "reason": "2pc grants 10% Healing Bonus; its 4pc requires a Healer wearer and has positional and DoT conditions. Meira is not a Healer and has no documented healing."
+      },
+      {
+        "characterId": "3008",
+        "characterName": "Nyara",
+        "score": 0.16,
+        "reason": "2pc grants 10% Healing Bonus; its 4pc requires a Healer wearer and has positional and DoT conditions. Nyara is not a Healer and has no documented healing."
+      },
+      {
+        "characterId": "4002",
+        "characterName": "Mokuren Mitsumune",
+        "score": 0.16,
+        "reason": "2pc grants 10% Healing Bonus; its 4pc requires a Healer wearer and has positional and DoT conditions. Mokuren is not a Healer and has no documented healing."
+      },
+      {
+        "characterId": "4011",
+        "characterName": "Ruka Soyogi",
+        "score": 0.16,
+        "reason": "2pc grants 10% Healing Bonus; its 4pc requires a Healer wearer and has positional and DoT conditions. Ruka is not a Healer and has no documented healing."
+      },
+      {
+        "characterId": "5004",
+        "characterName": "Vanessa",
+        "score": 0.16,
+        "reason": "2pc grants 10% Healing Bonus; its 4pc requires a Healer wearer and has positional and DoT conditions. Vanessa is not a Healer and has no documented healing."
+      },
+      {
+        "characterId": "3004",
+        "characterName": "Seris",
+        "score": 0.16,
+        "reason": "2pc healing does not establish a shield benefit. The DoT-duration effect explicitly requires a Healer wearer; its remaining conditional ally effect is not reliable default protection for Seris."
+      },
+      {
+        "characterId": "4003",
+        "characterName": "Asano Akane",
+        "score": 0.16,
+        "reason": "Healing Bonus is not a documented shield bonus. The DoT-duration effect requires a Healer wearer; the other conditional effect is not reliable default protection."
+      },
+      {
+        "characterId": "4007",
+        "characterName": "Cool Breeze",
+        "score": 0.16,
+        "reason": "The 2pc healing benefit to her self recovery is unverified. The DoT-duration effect explicitly requires a Healer wearer; remaining ally effects are conditional."
+      },
+      {
+        "characterId": "4012",
+        "characterName": "Roka Zuikoin",
+        "score": 0.16,
+        "reason": "Healing Bonus interaction with her one-time recovery is unverified. The DoT-duration effect requires a Healer wearer; the remaining conditional ally effect is not default protection."
+      },
+      {
+        "characterId": "4021",
+        "characterName": "Aroya",
+        "score": 0.16,
+        "reason": "Healing Bonus is not established to improve Sealburst's damage-based recovery. The DoT-duration effect requires a Healer wearer; other ally effects remain conditional."
+      },
+      {
+        "characterId": "3005",
+        "characterName": "Kalavinka",
+        "score": 0.12,
+        "reason": "2pc Healing Bonus has no documented use in Kalavinka's kit. The 4pc explicitly restricts DoT-duration reduction to a Healer; the scope of that restriction for its other DoT-related effects is unclear."
+      },
+      {
+        "characterId": "4006",
+        "characterName": "Yuan Jade",
+        "score": 0.11,
+        "reason": "2pc Healing Bonus has no documented use in Yuan's kit. The 4pc explicitly restricts DoT-duration reduction to a Healer; the scope of that restriction for its other DoT-related effects is unclear."
+      },
+      {
+        "characterId": "4013",
+        "characterName": "Kira",
+        "score": 0.11,
+        "reason": "2pc Healing Bonus has no documented use in Kira's kit. The 4pc explicitly restricts its DoT-duration reduction to a Healer; the scope of that restriction for its other DoT-related effects is unclear."
+      },
+      {
+        "characterId": "5003",
+        "characterName": "Lillian",
+        "score": 0.11,
+        "reason": "2pc Healing Bonus has no documented use in Lillian's kit. The 4pc explicitly restricts DoT-duration reduction to a Healer; the scope of that restriction for its other DoT-related effects is unclear."
+      },
+      {
+        "characterId": "3006",
+        "characterName": "Leina",
+        "score": 0.11,
+        "reason": "2pc gives 10% Healing Bonus. The 4pc DoT-duration reduction specifies a Healer; the scope of that restriction for its other effects is unclear. Leina applies single-target Curse DoT and has no documented Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4008",
+        "characterName": "Blue Lament",
+        "score": 0.14,
+        "reason": "2pc gives 10% Healing Bonus. The 4pc DoT-duration reduction specifies a Healer; the scope of that restriction for its other effects is unclear. Blue Lament applies Corpse Poison and amplifies DoT; her ally heal requires the enhanced Ultimate."
+      },
+      {
+        "characterId": "4010",
+        "characterName": "Sylvia Cross",
+        "score": 0.11,
+        "reason": "2pc gives 10% Healing Bonus. The 4pc DoT-duration reduction specifies a Healer; the scope of that restriction for its other effects is unclear. Sylvia's Silver Bullets are explicitly Follow-up damage; she has no documented DoT or healing."
+      },
+      {
+        "characterId": "4015",
+        "characterName": "Yip Tsz Ning",
+        "score": 0.1,
+        "reason": "2pc gives 10% Healing Bonus. The 4pc DoT-duration reduction specifies a Healer; the scope of that restriction for its other effects is unclear. Yip provides Fire vulnerability and area damage, but has no documented DoT, Follow-up Attack or healing."
+      },
+      {
+        "characterId": "4022",
+        "characterName": "Ling Si",
+        "score": 0.11,
+        "reason": "2pc gives 10% Healing Bonus. The 4pc DoT-duration reduction specifies a Healer; the scope of that restriction for its other effects is unclear. Ling Si deals Ice Follow-up damage with enhanced attacks, Skill and Talisman-fueled Ultimate hits."
+      },
+      {
+        "characterId": "3007",
+        "characterName": "Lucira",
+        "score": 0.16,
+        "reason": "2pc Healing Bonus has no documented A0 healing; 4pc's DoT-duration reduction requires a Healer and the scope of its remaining restriction is unclear."
+      },
+      {
+        "characterId": "4001",
+        "characterName": "Ling",
+        "score": 0.15,
+        "reason": "2pc Healing Bonus has no documented healing to improve; 4pc's DoT-duration reduction requires a Healer and the scope of its remaining restriction is unclear."
+      },
+      {
+        "characterId": "4016",
+        "characterName": "Ching Li",
+        "score": 0.16,
+        "reason": "2pc Healing Bonus has no documented A0 healing to improve; 4pc DoT-duration reduction requires a Healer, and the scope of the other clauses is unclear. Healing arrives at A4."
+      }
+    ]
+  }
+]

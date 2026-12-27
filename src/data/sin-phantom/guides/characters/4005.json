@@ -1,0 +1,256 @@
+{
+  "characterId": "4005",
+  "name": "Roxy Valentine",
+  "playstyle": "ATK-scaling Fire damage dealer combining direct damage and Burn. Skill hits the target and enemies within 2 meters and applies two Burn stacks; the exported wording does not clarify whether every enemy in the area receives them. Ultimate hits the target and nearby enemies with five barrages totaling the listed damage, applies three stacks to the target, costs 3 shared energy and has a 12-second cooldown. Burn lasts 10 seconds, ticks every 2 seconds and stacks to five. Passive increases Roxy's damage when she attacks Burn-affected targets; neither stack uptime nor whether a first hit benefits is established. A2 strengthens her DoT and A6 lets Ultimate ignore 35% Fire resistance. Reference: Time Beyond Work L1, 4 Pojun Edict + 2 Bone-Eroding Venom; 4 Bone offers conditional team DoT amplification.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Against Burn-affected targets, her damage bonus rises from 6% to 12%; Burn rises from 2.5% to 4% ATK per tick per stack. Both require the documented conditions."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Area damage rises from 70% to 130% ATK on an 8-second cooldown. The two Burn stacks do not increase with level; area coverage matters."
+    },
+    {
+      "skill": "basic",
+      "priority": 3,
+      "reason": "The four hits total 55% to 100% ATK against the frontmost target every 2 seconds. It can gain importance in single-target fights."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 4,
+      "reason": "Area damage rises from 80% to 160% ATK in total; three Burn stacks are unchanged. Its 12-second cooldown and shared 3-energy cost limit use, though area burst may justify higher priority."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 14974,
+    "atk": 3926,
+    "def": 1466,
+    "energyRecovery": 0.25,
+    "critRate": 41.4,
+    "critDamage": 77.6,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 45.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 14.0,
+    "ultimateAttackTypeDamage": 10.8,
+    "dotAttackTypeDamage": 20.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11700,
+      "atk": 1530,
+      "def": 1361,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 3.2,
+      "atkPercent": 20.0,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 14.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 14.0,
+      "ultimateAttackTypeDamage": 10.8,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "Fire Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "50001",
+      "source": "Time Beyond Work passive level 1",
+      "atkPercent": 23,
+      "excludedConditionalEffect": "The named Soulbinding Edict and Return to the Nether effects are not in this character's kit."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Pojun Edict",
+        "pieces": 4,
+        "twoPieceEffect": "Attack increases by 8%",
+        "fourPieceEffect": "After casting an Ultimate, own damage dealt increases by 10% for 8 seconds"
+      },
+      {
+        "set": "Bone-Eroding Venom",
+        "pieces": 2,
+        "twoPieceEffect": "Damage over Time increases by 20%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "dotAttackTypeDamage": 20,
+      "conditionalEffectsExcluded": "Pojun Edict 4pc requires casting Ultimate and lasts 8 seconds."
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Six maximum-level legendary mains and two distinct +2 substats per slot are used; other substats are omitted. Attribute-tree nodes are included; character skills, awakenings and temporary or conditional equipment effects are excluded. Crit stats are for direct attacks; Burn critical behavior is not established."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Crit Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Fire Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Rate",
+    "Crit Damage",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Very Good",
+    "A6": "Good"
+  },
+  "generatedAt": "2026-12-27T01:26:06Z",
+  "version": 1
+}

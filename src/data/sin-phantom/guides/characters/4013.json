@@ -1,0 +1,258 @@
+{
+  "characterId": "4013",
+  "name": "Kira",
+  "generatedAt": "2026-12-27T02:22:39Z",
+  "version": 1,
+  "playstyle": "Ice support who channels Fixed Tempo to the other ally with the highest Base ATK, reducing Skill cooldown and increasing damage, while her 5-energy Ultimate grants Ensemble to all allies for 12 seconds. On entry, her passive grants another highest-Base-ATK ally ATK based on Kira's ATK and grants Rhythm to the highest-Base-ATK ally; only the ATK-transfer clause explicitly excludes Kira. Rhythm ends when Kira falls and cannot retrigger that battle; the transfer's end condition is not specified. Shared energy and cast timing prevent assuming permanent Ensemble. A1 adds elemental RES penetration to Ensemble; A2 reduces Ultimate cost to 3; A4 grants Fixed Tempo at entry. A6 improves Rhythm's Ultimate cooldown reduction and Ultimate damage. Reference: Backstage Preparations L1, 4 Endless Tide + 2 Pojun Edict; prioritize ATK and survival, with Energy Regen as a slot 6 alternative.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Level 1 to 10 raises team Energy Recovery Efficiency from 14% to 25%, all-element RES Penetration from 7.5% to 15%, and damage from 15% to 30%; its 5-energy cost competes for shared energy."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Fixed Tempo improves the eligible ally's Skill cooldown reduction and damage from 14% to 25% each for 12 seconds; Skill cooldown remains 12 seconds."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "The entry ATK transfer rises from 8% to 15% of Kira's ATK and Rhythm's Ultimate cooldown reduction from 7.5% to 15%. Only the transfer explicitly excludes Kira as recipient; Rhythm ends if she falls."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target Ice damage rises from 55% to 100% ATK without increasing her support effects."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 24890,
+    "atk": 3633,
+    "def": 1881,
+    "energyRecovery": 0.275,
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12340,
+      "atk": 1285,
+      "def": 1276,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 22.4,
+      "atkPercent": 39.2,
+      "defPercent": 39.2,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4013",
+      "source": "Backstage Preparations passive level 1",
+      "excludedConditionalEffect": "The Fixed Tempo and Ensemble bonuses require applying their respective states."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Endless Tide",
+        "pieces": 4,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%",
+        "fourPieceEffect": "After casting an Ultimate, all allies' Energy gain efficiency increases by 12% for 10 seconds. This effect cannot stack."
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8.0,
+      "note": "Endless Tide's 2-piece energy gain efficiency increases the wearer's Energy Recovery multiplicatively.",
+      "conditionalEffectsExcluded": "The 4-piece allied energy gain efficiency requires casting Ultimate, lasts 10 seconds, and does not stack.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle example with Backstage Preparations L1, six maximum-level legendary rune mains, and two distinct +2 substats per slot; other substats are omitted. Attribute-tree nodes are included; skills, awakenings and conditional effects are excluded. ATK is not the transfer itself, and the passive does not specify whether subsequent ATK changes alter the entry transfer. Endless Tide's 2-piece energy gain efficiency increases the wearer's Energy Recovery multiplicatively."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Very Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Very Good",
+    "A6": "Good"
+  }
+}

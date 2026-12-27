@@ -1,0 +1,257 @@
+{
+  "characterId": "5001",
+  "name": "Fan Hongxiao",
+  "playstyle": "ATK-scaling Dark damage dealer who builds Edict Seal on enemies and Soul on herself. Skill hits enemies near its target four times, then hits all enemies with a sword wave; it applies Seals after hits, reduces damage taken while casting and prevents Ultimate use during that cast. Ultimate alternates: Soulbinding Edict hits one target and then applies eight Seals; Return to the Nether first applies a Seal to all enemies, scales with each target's stacks and consumes them after damage. Each cast costs 3 shared energy; its 9-second cooldown begins after casting ends. Skill or Ultimate hits grant one Soul per cast, while defeating a sealed enemy grants two; at five Soul, Normal Attack, Skill and Ultimate damage instances add a DEF-ignoring Dark hit. Seals and Soul are special states, not debuffs, and are removed on their bearer's death. A1 adds conditional target damage taken, A4 raises Ultimate and Passive levels, and A6 changes Soul and Seal generation and caps. Reference: Time Beyond Work L1, 4 Pojun Edict + 2 Endless Tide.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Form I rises from 325% to 650% ATK; Form II's base rises from 125% to 250% and its per-Seal scaling from 15% to 30% ATK. Threshold bonuses and stack application are fixed; use depends on alternating forms and shared energy."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "At five or more Soul, each qualifying damage instance's additional Dark hit rises from 30% to 60% ATK. Soul's 1.2% DEF Penetration Rate per stack and the five-stack threshold do not level."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Each of four nearby-target slashes rises from 25% to 50% ATK and the all-enemy wave from 75% to 150%. The 3.5% per-Seal damage increase, stack application and cast protection are unchanged."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Normal Attack rises from 55% to 100% ATK and its damage increase per target Seal from 2% to 4%; the one Seal applied after the hit is unchanged."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 19865,
+    "atk": 4148,
+    "def": 1727,
+    "energyRecovery": 0.275,
+    "critRate": 82.5,
+    "critDamage": 77.6,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 41.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13860,
+      "atk": 1635,
+      "def": 1356,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 22.4,
+      "atkPercent": 39.2,
+      "defPercent": 19.6,
+      "energyRecovery": 0.0,
+      "critRate": 25.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 10.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 23.0
+      },
+      "slot4": {
+        "stat": "Dark Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "50001",
+      "source": "Time Beyond Work passive level 1",
+      "atkPercent": 23,
+      "excludedConditionalEffect": "Edict in Force requires Soulbinding Edict and ends after Return to the Nether; its effects and 10-Soul Critical Chance are conditional."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Pojun Edict",
+        "pieces": 4,
+        "twoPieceEffect": "Attack increases by 8%",
+        "fourPieceEffect": "After casting an Ultimate, own damage dealt increases by 10% for 8 seconds"
+      },
+      {
+        "set": "Endless Tide",
+        "pieces": 2,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "note": "Endless Tide 2pc gives 10% energy gain efficiency, applied multiplicatively to Energy Recovery.",
+      "conditionalEffectsExcluded": "Pojun Edict 4pc requires casting Ultimate and lasts 8 seconds.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Six maximum-level legendary mains and two distinct +2 substats per slot are used; other substats are omitted. Attribute-tree nodes are included; character skills, awakenings and temporary or conditional equipment effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus. Energy Regen is an alternative main, not equipped in this reference."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Dark Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Very Good",
+    "A1": "Very Good",
+    "A2": "Very Good",
+    "A3": "Good",
+    "A4": "Very Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  },
+  "generatedAt": "2026-12-27T01:26:06Z",
+  "version": 1
+}

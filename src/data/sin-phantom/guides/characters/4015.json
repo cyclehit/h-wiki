@@ -1,0 +1,256 @@
+{
+  "characterId": "4015",
+  "name": "Yip Tsz Ning",
+  "playstyle": "Fire area damage and Fire-team support. Skill increases the target and nearby enemies' Skill cooldown for 8 seconds; Ultimate applies non-removable Calamity Pact, increasing Fire damage taken until battle ends. Defeating marked enemies grants up to two team Fire damage stacks; this is not guaranteed against a lone surviving boss. Cursed Flame triggers from an attack while Curse Charge is held, increasing area Fire damage taken for 10 seconds. A1 adds Ultimate cooldown and energy-recovery-efficiency disruption; A2 adds Skill Stun. Ultimate costs 3 shared energy. Reference: Afternoon Gaze L1, 4pc Pojun Edict + 2pc Endless Tide; 4pc Endless Tide is an alternative team-energy build. A6 can chain explosions from defeated Pact targets; it depends on marked enemies dying near other enemies.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Area damage rises from 150% to 300% ATK and Calamity Pact Fire damage taken from 15% to 30%; the kill-triggered team bonus remains 10% per stack."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Cursed Flame area damage rises from 75% to 150% ATK and Fire damage taken from 10% to 20%; Curse Charge timing is unchanged."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Area damage rises from 110% to 220% ATK; Skill cooldown increase remains 25% for 8 seconds."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target Fire damage rises from 55% to 100% ATK; it does not improve Calamity Pact or Curse Charge."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 23179,
+    "atk": 4112,
+    "def": 1534,
+    "energyRecovery": 0.275,
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 50.6,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11380,
+      "atk": 1490,
+      "def": 1195,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 22.4,
+      "atkPercent": 39.2,
+      "defPercent": 19.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 19.6,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "Fire Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4015",
+      "source": "Afternoon Gaze passive level 1",
+      "atkPercent": 19,
+      "excludedConditionalEffect": "Resistance reduction requires attacking a target with Negative Status or DoT."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Pojun Edict",
+        "pieces": 4,
+        "twoPieceEffect": "Attack increases by 8%",
+        "fourPieceEffect": "After casting an Ultimate, own damage dealt increases by 10% for 8 seconds"
+      },
+      {
+        "set": "Endless Tide",
+        "pieces": 2,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "conditionalEffectsExcluded": "Temporary four-piece effects require their documented triggers and are excluded.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Includes maximum attribute-tree nodes, six maximum-level legendary mains and two distinct +2 substats per slot; other substats are omitted. Skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Crit Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Fire Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "ATK",
+    "Crit Rate",
+    "Crit Damage",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Very Good",
+    "A1": "Good",
+    "A2": "Very Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Very Good",
+    "A6": "Good"
+  },
+  "generatedAt": "2026-12-27T02:36:27Z",
+  "version": 1
+}

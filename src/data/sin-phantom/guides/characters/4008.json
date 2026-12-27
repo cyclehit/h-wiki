@@ -1,0 +1,256 @@
+{
+  "characterId": "4008",
+  "name": "Blue Lament",
+  "playstyle": "Dark DoT Disruptor and team DoT amplifier. Skill hits the two enemies with lowest HP percentage and applies two Corpse Poison stacks; Ultimate applies one stack and Corrosion to all enemies, increasing their DoT taken. Poison ticks every 2 seconds for 12 seconds, up to 6 stacks. DoT damage to a poisoned enemy gives Corpse Art; at 20 stacks she can consume them for an enhanced Ultimate, adding enemy ATK/DEF reduction and a lowest-HP ally heal. The heal's Max HP owner and stack timing are unspecified. Ultimate costs 3 shared energy. A4's 2.5/4% wording is ambiguous, and passive level 10 is 4% while level 14 is 3.8% in the export; its A4 rating is conservative. Reference: Cross-Industry Business Panic L1, 4pc Bone-Eroding Venom + 2pc Pojun Edict. A1 increases her own DoT; A2 adds one poison stack per Skill target and A6 adds one to Ultimate. A5's rating is provisional because the exported passive levels are inconsistent.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Corrosion rises from 12% to 25% DoT taken for 12 seconds; enhanced Ultimate ATK and DEF reductions rise from 15% to 25%. Enhancement requires 20 Corpse Art stacks."
+    },
+    {
+      "skill": "passive",
+      "priority": 2,
+      "reason": "Corpse Poison rises from 2.5% to 4% ATK per stack per tick at levels 1 to 10; the 20-stack Corpse Art requirement and poison cap remain fixed. Exported levels above 10 are inconsistent."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Dark damage rises from 75% to 150% ATK against up to two lowest-HP-percentage enemies; the two poison stacks do not increase with level."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Frontmost-target damage rises from 55% to 100% ATK; it does not apply poison in the documented A0 kit."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 23920,
+    "atk": 3038,
+    "def": 1339,
+    "energyRecovery": 0.25,
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "damage": 10.8,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 45.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 34.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 13220,
+      "atk": 1185,
+      "def": 1196,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 3.2,
+      "atkPercent": 16.8,
+      "defPercent": 3.2,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 10.8,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 14.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 14.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "Dark Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4008",
+      "source": "Cross-Industry Business Panic passive level 1",
+      "atkPercent": 19,
+      "excludedConditionalEffect": "The target DoT-taken increase requires attacking a target with Corpse Poison."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Bone-Eroding Venom",
+        "pieces": 4,
+        "twoPieceEffect": "Damage over Time increases by 20%",
+        "fourPieceEffect": "After dealing Damage over Time, the target's Damage over Time taken increases by 8% for 8 seconds. This effect cannot stack."
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "dotAttackTypeDamage": 20,
+      "atkPercent": 8,
+      "conditionalEffectsExcluded": "Temporary four-piece effects require their documented triggers and are excluded."
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Includes maximum attribute-tree nodes, six maximum-level legendary mains and two distinct +2 substats per slot; other substats are omitted. Skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus. Critical substats are an optional investment in direct attacks; DoT critical hits are not established."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Crit Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Dark Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "ATK",
+    "Crit Rate",
+    "Crit Damage",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Regular",
+    "A5": "Good",
+    "A6": "Good"
+  },
+  "generatedAt": "2026-12-27T02:36:27Z",
+  "version": 1
+}

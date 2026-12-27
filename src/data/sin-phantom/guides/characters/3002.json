@@ -1,0 +1,257 @@
+{
+  "characterId": "3002",
+  "name": "Nini",
+  "playstyle": "ATK-scaling Wind damage dealer. Her Normal Attack and 8-second Skill hit one target; her 3-energy Ultimate hits the selected enemy and enemies within 3 meters, with an 8-second cooldown. Every four Normal Attacks, the next is enhanced and adds Wind damage. At A2 the enhanced attack is guaranteed to critically hit; at A4 Skill reduces hit targets' ATK by 6% for 6 seconds, and at A6 Ultimate reduces hit targets' DEF by 12% for 6 seconds. Ultimate competes for shared energy; area value depends on enemy positions. Reference: Time Beyond Work L1, 4 Pojun Edict + 2 Endless Tide.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Wind area damage rises from 100% to 200% ATK; its 8-second cooldown does not guarantee access to the shared 3 energy."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Single-target damage rises from 90% to 180% ATK every 8 seconds; its A4 ATK reduction does not scale with skill level."
+    },
+    {
+      "skill": "basic",
+      "priority": 3,
+      "reason": "Single-target damage rises from 55% to 100% ATK on the 2-second Normal Attack, also progressing the passive's attack count."
+    },
+    {
+      "skill": "passive",
+      "priority": 4,
+      "reason": "The extra damage on the attack after four Normal Attacks rises from 80% to 120% ATK; the attack-count requirement is unchanged."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 14809,
+    "atk": 3015,
+    "def": 1226,
+    "energyRecovery": 0.275,
+    "critRate": 57.5,
+    "critDamage": 77.6,
+    "damage": 0.0,
+    "windDamage": 43.8,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 12.8,
+    "ultimateAttackTypeDamage": 9.6,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11540,
+      "atk": 1290,
+      "def": 1121,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 3.2,
+      "atkPercent": 17.6,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 12.8,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 12.8,
+      "ultimateAttackTypeDamage": 9.6,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 23.0
+      },
+      "slot4": {
+        "stat": "Wind Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "50001",
+      "source": "Time Beyond Work passive level 1",
+      "atkPercent": 23,
+      "excludedConditionalEffect": "The named Soulbinding Edict and Return to the Nether effects are not in this character's kit."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Pojun Edict",
+        "pieces": 4,
+        "twoPieceEffect": "Attack increases by 8%",
+        "fourPieceEffect": "After casting an Ultimate, own damage dealt increases by 10% for 8 seconds"
+      },
+      {
+        "set": "Endless Tide",
+        "pieces": 2,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "note": "Endless Tide 2pc gives 10% energy gain efficiency, applied multiplicatively to Energy Recovery.",
+      "conditionalEffectsExcluded": "Pojun Edict 4pc requires casting Ultimate and lasts 8 seconds.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Six maximum-level legendary mains and two distinct +2 substats per slot are used; other substats are omitted. Attribute-tree nodes are included; character skills, awakenings and temporary or conditional equipment effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus. Energy Regen is an alternative main, not equipped in this reference."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "ATK Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Wind Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Rate",
+    "Crit Damage",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Regular",
+    "A5": "Good",
+    "A6": "Very Good"
+  },
+  "generatedAt": "2026-12-27T01:26:06Z",
+  "version": 1
+}

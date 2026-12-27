@@ -1,0 +1,256 @@
+{
+  "characterId": "4014",
+  "name": "Zhoga Lhamo",
+  "generatedAt": "2026-12-27T00:57:38Z",
+  "version": 1,
+  "playstyle": "ATK-scaling Ice healer and DoT support. Skill damages nearby enemies, applies Frost and heals the ally with the lowest HP percentage. Ultimate heals the team and creates a 6-second Snowfield that applies Frost and increases enemy DoT taken. Allied DoT damage builds Snow Omen; gaining stacks at 10 or more consumes 10 for a team heal, at most once per 6 seconds. Snow Omen accumulation depends on actual DoT hits. The exported passive names Drolgaram when describing Frost applications; the Skill and Ultimate explicitly describe their own Frost application. A2's wording does not establish whether its 35% replaces or adds to the base Snowfield value. Reference: Go! Hayatemaru! L1, 4pc Endless Tide + 2pc Pojun Edict. Shared energy and DoT uptime are not guaranteed.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Team healing rises from 25% ATK + 800 to 50% ATK + 2000; Snowfield's DoT-taken increase rises from 25% to 50% for 6 seconds."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Lowest-HP-percentage healing rises from 55% ATK + 500 to 90% ATK + 1500, and area damage from 75% to 150% ATK; four Frost stacks remain fixed."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Conditional Snow Omen team healing rises from 10% to 20% ATK + 1000; Frost rises from 4% to 8% ATK + 100 per tick. The trigger and 6-second limit remain."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target Ice damage rises from 55% to 100% ATK without improving healing or Frost application."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 22595,
+    "atk": 3583,
+    "def": 1722,
+    "energyRecovery": 0.275,
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 34.4,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12340,
+      "atk": 1215,
+      "def": 1321,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 22.4,
+      "atkPercent": 33.6,
+      "defPercent": 22.4,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 22.4,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4014",
+      "source": "Go! Hayatemaru! passive level 1",
+      "healingBonus": 12,
+      "atkPercent": 12,
+      "excludedConditionalEffect": "Damage dealt and damage reduction after healing require the healing trigger."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Endless Tide",
+        "pieces": 4,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%",
+        "fourPieceEffect": "After casting an Ultimate, all allies' Energy gain efficiency increases by 12% for 10 seconds. This effect cannot stack."
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "note": "Endless Tide 2pc gives 10% energy gain efficiency, applied multiplicatively to Energy Recovery.",
+      "conditionalEffectsExcluded": "Endless Tide's team energy gain efficiency requires casting Ultimate and lasts 10 seconds.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Six maximum-level legendary mains and two distinct +2 substats per slot are used; unlisted substats are omitted. Attribute-tree nodes are included; character skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

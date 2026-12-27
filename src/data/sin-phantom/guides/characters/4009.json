@@ -1,0 +1,256 @@
+{
+  "characterId": "4009",
+  "name": "Verena",
+  "generatedAt": "2026-12-27T00:57:38Z",
+  "version": 1,
+  "playstyle": "ATK-scaling Fire healer with targeted recovery, a team heal and conditional emergency healing. Skill heals the lowest-HP-percentage ally after dealing damage; Ultimate heals the team and reduces damage taken for 8 seconds. Passive grants team Healing Bonus on entry and triggers a heal when an ally falls below 40% HP, with an 18-second cooldown. The exported passive and awakenings refer to Manqing while the character record is named Verena; this guide treats the text as belonging to this record without assuming an additional character interaction. Reference: Go! Hayatemaru! L1, 4pc Endless Tide + 2pc Pojun Edict; energy and emergency-heal uptime are not guaranteed.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Team healing rises from 55% ATK + 200 to 75% ATK + 400, and team damage reduction from 5% to 10% for 8 seconds."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "The lowest-HP-percentage heal after damage rises from 85% ATK + 200 to 135% ATK + 350; Fire damage rises from 100% to 150% ATK."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "Team Healing Bonus rises from 12% to 18%, and the below-40% emergency heal from 90% to 140% ATK; the 18-second cooldown stays fixed."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target Fire damage rises from 55% to 100% ATK without improving healing."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 22212,
+    "atk": 3496,
+    "def": 1642,
+    "energyRecovery": 0.275,
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 13.6,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 34.4,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 12100,
+      "atk": 1245,
+      "def": 1256,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 22.4,
+      "atkPercent": 20.0,
+      "defPercent": 22.4,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 13.6,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 22.4,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4014",
+      "source": "Go! Hayatemaru! passive level 1",
+      "healingBonus": 12,
+      "atkPercent": 12,
+      "excludedConditionalEffect": "Damage dealt and damage reduction after healing require the healing trigger."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Endless Tide",
+        "pieces": 4,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%",
+        "fourPieceEffect": "After casting an Ultimate, all allies' Energy gain efficiency increases by 12% for 10 seconds. This effect cannot stack."
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "note": "Endless Tide 2pc gives 10% energy gain efficiency, applied multiplicatively to Energy Recovery.",
+      "conditionalEffectsExcluded": "Endless Tide's team energy gain efficiency requires casting Ultimate and lasts 10 seconds.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Six maximum-level legendary mains and two distinct +2 substats per slot are used; unlisted substats are omitted. Attribute-tree nodes are included; character skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Healing Bonus"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "ATK",
+    "HP Rate",
+    "DEF Rate"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  }
+}

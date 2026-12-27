@@ -1,0 +1,256 @@
+{
+  "characterId": "4010",
+  "name": "Sylvia Cross",
+  "playstyle": "Light Follow-up Disruptor. Sylvia begins with four Silver Bullets; a Basic Attack with a bullet consumes one to deal Follow-up damage and apply Silver Corrosion, reducing healing received and increasing Follow-up damage taken on that target for 6 seconds, up to four stacks at A0. Skill reloads and other allies' Follow-up Attacks load bullets. Her 3-energy Ultimate reloads and grants Overtime to herself and the highest-ATK ally for 12 seconds; Sylvia reloads after every attack during Overtime. A6 raises the Corrosion cap and adds DEF reduction. Reference: Working Late into the Night L1, 4pc Mirrored Karma + 2pc Pojun Edict. A4 gives Sylvia 25% Light RES ignore when she attacks a target with Silver Corrosion; A6's DEF reduction requires those stacks.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Silver Bullet Follow-up damage rises from 30% to 50% ATK; the 5% healing reduction and 5% Follow-up damage taken per Corrosion stack remain fixed."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Basic Attack SPD for Sylvia and the highest-ATK ally rises from 15% to 30% for 12 seconds; reload behavior is unchanged and shared energy is required."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Damage rises from 130% to 260% ATK; the full reload stays fixed. A1 separately reduces its cooldown from 12 to 8 seconds."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "The listed total Light damage rises from 55% to 100% ATK; Silver Bullet damage scales with passive level instead."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 14280,
+    "atk": 3160,
+    "def": 1300,
+    "energyRecovery": 0.25,
+    "critRate": 60.7,
+    "critDamage": 77.6,
+    "damage": 27.6,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 45.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 79.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11380,
+      "atk": 1490,
+      "def": 1195,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 0.0,
+      "atkPercent": 20.0,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 3.2,
+      "critDamage": 0.0,
+      "damage": 27.6,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 14.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 36.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 23.0
+      },
+      "slot4": {
+        "stat": "Light Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4010",
+      "source": "Working Late into the Night passive level 1",
+      "pursueAttackTypeDamage": 23,
+      "excludedConditionalEffect": "The additional 13% Follow-up damage requires at least four Silver Corrosion stacks on the target."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Mirrored Karma",
+        "pieces": 4,
+        "twoPieceEffect": "Follow-up Attack DMG increases by 20%",
+        "fourPieceEffect": "After dealing Follow-up Attack DMG, own Critical Rate increases by 9% and Critical Damage increases by 18% for 8 seconds"
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "pursueAttackTypeDamage": 20,
+      "atkPercent": 8,
+      "conditionalEffectsExcluded": "Temporary four-piece effects require their documented triggers and are excluded."
+    },
+    "notes": "Optimistic A0 pre-battle equipment reference, not a minimum or measured combat stat. Includes maximum attribute-tree nodes, six maximum-level legendary mains and two distinct +2 substats per slot; other substats are omitted. Skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "ATK Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Light Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "Crit Rate",
+    "Crit Damage",
+    "HP Rate",
+    "ATK",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Regular",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  },
+  "generatedAt": "2026-12-27T02:36:27Z",
+  "version": 1
+}

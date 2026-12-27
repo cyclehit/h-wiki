@@ -1,0 +1,254 @@
+{
+  "characterId": "4011",
+  "name": "Ruka Soyogi",
+  "playstyle": "Fire DoT Striker who applies Resonance and triggers DoT Catalysis on the target. Each Resonance stack deals Fire DoT every 2 seconds for 8 seconds, up to 10; Skill applies two stacks before 250% Catalysis, whereas Ultimate triggers 550% Catalysis before its direct damage. Catalysis causes existing target DoTs to tick without consuming, refreshing or rescheduling them. Normal Attack hits four times for its stated total, not four times that total. A1 raises the Skill and Ultimate Catalysis ratios; A6 adds a separate 300% Ultimate Catalysis. Ultimate costs 3 shared energy. Reference: A Hint of Sweetness in a Narrow Tub L1, 4pc Bone-Eroding Venom + 2pc Pojun Edict.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Resonance rises from 8% to 16% ATK per tick and Ruka's DoT bonus from 5% to 10%. Catalysis benefits from the existing DoTs' single-tick damage; stacks and duration are conditional."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Direct damage rises from 130% to 260% ATK across five hits; the 550% Catalysis ratio does not increase with skill level. It needs existing target DoT and shared energy."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Direct damage rises from 75% to 150% ATK; two Resonance stacks and the 250% Catalysis ratio are fixed across levels."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Four-hit total damage rises from 55% to 100% ATK, not per hit; the passive's Resonance application pattern does not change with this skill's level."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 14888,
+    "atk": 4030,
+    "def": 1917,
+    "energyRecovery": 0.25,
+    "critRate": 20.7,
+    "critDamage": 50.0,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 31.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 43.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11100,
+      "atk": 1535,
+      "def": 1180,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 8.0,
+      "atkPercent": 39.2,
+      "defPercent": 53.6,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "Fire Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4011",
+      "source": "A Hint of Sweetness in a Narrow Tub passive level 1",
+      "dotAttackTypeDamage": 23,
+      "excludedConditionalEffect": "The additional 75% Catalysis damage requires triggering DoT Catalysis."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Bone-Eroding Venom",
+        "pieces": 4,
+        "twoPieceEffect": "Damage over Time increases by 20%",
+        "fourPieceEffect": "After dealing Damage over Time, the target's Damage over Time taken increases by 8% for 8 seconds. This effect cannot stack."
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "dotAttackTypeDamage": 20,
+      "atkPercent": 8,
+      "conditionalEffectsExcluded": "Temporary 4-piece effects require their documented trigger and are excluded."
+    },
+    "notes": "Optimistic A0 pre-battle reference, not a minimum or measured combat stat. Includes maximum attribute-tree nodes, six maximum-level legendary mains and two distinct +2 substats per slot; other substats are omitted. Skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "Crit Rate",
+      "Crit Damage"
+    ],
+    "slot4": [
+      "Fire Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "ATK",
+    "Crit Rate",
+    "Crit Damage"
+  ],
+  "investmentNotes": {
+    "A0": "Very Good",
+    "A1": "Very Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Very Good"
+  },
+  "generatedAt": "2026-12-27T01:42:16Z",
+  "version": 1
+}

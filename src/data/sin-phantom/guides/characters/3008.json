@@ -1,0 +1,255 @@
+{
+  "characterId": "3008",
+  "name": "Nyara",
+  "playstyle": "Single-target Light Striker scaling with ATK. Each attack grants Light Hunt: up to 15 stacks, each increasing her own Crit Rate. Stacking takes time and is not a pre-battle stat; A1 starts with five stacks and A6 adds 45% Critical Damage at 15 stacks. Skill and the 3-energy Ultimate deal direct damage. Reference: A Purr from the Past L1, 4pc Pojun Edict + 2pc Endless Tide; Pojun's 4pc bonus needs an Ultimate and Hidden Edge needs critical Normal Attacks or Skills.",
+  "skillPriority": [
+    {
+      "skill": "passive",
+      "priority": 1,
+      "reason": "Crit Rate per Light Hunt stack rises from 1% to 2%, up to 15 stacks; the benefit depends on attacks made and available Crit Rate."
+    },
+    {
+      "skill": "ultimate",
+      "priority": 2,
+      "reason": "Single-target damage rises from 150% to 300% ATK; each use competes for shared energy."
+    },
+    {
+      "skill": "auto",
+      "priority": 3,
+      "reason": "Single-target damage rises from 90% to 180% ATK; the cooldown remains 8 seconds."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Single-target damage rises from 55% to 100% ATK; it also builds Light Hunt, but its stack gain does not increase with level."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 13080,
+    "atk": 3112,
+    "def": 1165,
+    "energyRecovery": 0.275,
+    "critRate": 54.2,
+    "critDamage": 136.4,
+    "damage": 0.0,
+    "windDamage": 0.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 43.8,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 10180,
+      "atk": 1390,
+      "def": 1060,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 0.0,
+      "atkPercent": 17.6,
+      "defPercent": 0.0,
+      "energyRecovery": 0.0,
+      "critRate": 12.8,
+      "critDamage": 12.8,
+      "damage": 0.0,
+      "windDamage": 0.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 12.8,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "Crit Damage",
+        "value": 46.0
+      },
+      "slot4": {
+        "stat": "Light Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "50004",
+      "source": "A Purr from the Past passive level 1",
+      "atkPercent": 23,
+      "excludedConditionalEffect": "Hidden Edge and its Critical Damage and Ultimate bonuses require critical hits or stack consumption."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Pojun Edict",
+        "pieces": 4,
+        "twoPieceEffect": "Attack increases by 8%",
+        "fourPieceEffect": "After casting an Ultimate, own damage dealt increases by 10% for 8 seconds"
+      },
+      {
+        "set": "Endless Tide",
+        "pieces": 2,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "conditionalEffectsExcluded": "Temporary 4-piece effects require their documented trigger and are excluded.",
+      "note": "Endless Tide's 2-piece energy gain efficiency increases the wearer's Energy Recovery multiplicatively.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle reference, not a minimum or measured combat stat. Includes maximum attribute-tree nodes, six maximum-level legendary mains and two distinct +2 substats per slot; other substats are omitted. Skills, awakenings and conditional or temporary effects are excluded. Energy gain efficiency is a percentage modifier to Energy Recovery, not a flat bonus."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Damage",
+      "Crit Rate",
+      "ATK Rate"
+    ],
+    "slot4": [
+      "Light Damage",
+      "ATK Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "ATK"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Good",
+    "A2": "Good",
+    "A3": "Regular",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Good"
+  },
+  "generatedAt": "2026-12-27T01:42:16Z",
+  "version": 1
+}

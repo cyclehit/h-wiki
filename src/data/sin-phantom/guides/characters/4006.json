@@ -1,0 +1,259 @@
+{
+  "characterId": "4006",
+  "name": "Yuan Jade",
+  "generatedAt": "2026-12-27T02:22:39Z",
+  "version": 1,
+  "playstyle": "Wind support who grants Dark Force to the allied unit with the highest base ATK, increasing ATK for 12 seconds, and uses a 3-energy Ultimate to increase all allies' damage for 12 seconds. On entry, her passive converts a portion of her own ATK to the highest-ATK ally other than herself. The Skill uses base ATK and does not explicitly exclude Yuan, while the passive says ATK and excludes her; the descriptions do not establish that both select the same ally or explain the conversion's snapshot and cost. A1 adds self ATK and references its transfer; A2 names Hidden Force rather than the Skill's Dark Force, so its interaction is unconfirmed. A4 grants elemental RES penetration during Ultimate; A6 grants allied Normal Attack speed during Ultimate. Reference: What Lies Beneath the Sunglasses L1, 4 Endless Tide + 2 Pojun Edict; shared energy and timing limit Ultimate use.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Level 1 to 10 raises the damage bonus for all allies from 20% to 35% for 12 seconds; access to its 3-energy cost is shared with the team."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Dark Force's ATK bonus rises from 18% to 33% for 12 seconds on the ally selected by highest base ATK; the description does not explicitly exclude Yuan."
+    },
+    {
+      "skill": "passive",
+      "priority": 3,
+      "reason": "The entry conversion rises from 16% to 25% of Yuan's ATK for the highest-ATK ally other than herself; its description uses ATK rather than base ATK and does not explain conversion timing or costs."
+    },
+    {
+      "skill": "basic",
+      "priority": 4,
+      "reason": "Wind damage to the frontmost enemy rises from 55% to 100% ATK, without increasing the team buffs."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 23072,
+    "atk": 3602,
+    "def": 1422,
+    "energyRecovery": 0.275,
+    "critRate": 0.0,
+    "critDamage": 50.0,
+    "damage": 0.0,
+    "windDamage": 14.0,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 10.8,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11880,
+      "atk": 1265,
+      "def": 1276,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 14.0,
+      "atkPercent": 20.0,
+      "defPercent": 3.2,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 14.0,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 10.8,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot4": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 3,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 4,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 5,
+          "stat": "ATK",
+          "upgrades": 2,
+          "value": 30.0
+        },
+        {
+          "slot": 5,
+          "stat": "HP Rate",
+          "upgrades": 2,
+          "value": 9.3
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4006",
+      "source": "What Lies Beneath the Sunglasses passive level 1",
+      "atkPercent": 21,
+      "excludedConditionalEffect": "The Skill target's damage bonus requires a Skill cast and lasts 8 seconds."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Endless Tide",
+        "pieces": 4,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%",
+        "fourPieceEffect": "After casting an Ultimate, all allies' Energy gain efficiency increases by 12% for 10 seconds. This effect cannot stack."
+      },
+      {
+        "set": "Pojun Edict",
+        "pieces": 2,
+        "twoPieceEffect": "Attack increases by 8%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8.0,
+      "note": "Endless Tide's 2-piece energy gain efficiency increases the wearer's Energy Recovery multiplicatively.",
+      "conditionalEffectsExcluded": "The 4-piece allied energy gain efficiency requires casting Ultimate, lasts 10 seconds, and does not stack.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle example with What Lies Beneath the Sunglasses L1, six maximum-level legendary mains, and two distinct +2 substats per slot; other substats are omitted. Attribute-tree nodes are included; skills, awakenings and conditional effects are excluded. ATK conversion occurs after entering battle and is not included in this pre-battle reference. The data do not establish how conversion affects Yuan's own ATK or responds to later changes. Endless Tide's 2-piece energy gain efficiency increases the wearer's Energy Recovery multiplicatively."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot4": [
+      "ATK Rate",
+      "HP Rate",
+      "DEF Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen",
+      "HP Rate",
+      "DEF Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK",
+    "HP"
+  ],
+  "investmentNotes": {
+    "A0": "Good",
+    "A1": "Very Good",
+    "A2": "Regular",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Very Good",
+    "A6": "Good"
+  }
+}

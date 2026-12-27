@@ -1,0 +1,259 @@
+{
+  "characterId": "3007",
+  "name": "Lucira",
+  "playstyle": "Wind ATK Fighter with personal damage and conditional self-protection. Skill's three hits and Ultimate's eight hits use the stated total multiplier, not that multiplier per hit. Ultimate costs 3 shared energy and hits enemies within 2 meters, reducing her damage taken only during the attack. Each attack grants passive stack A; at 10 it is consumed for 8 seconds of mitigation. The export does not say whether each multi-hit strike grants a stack. A1 strengthens that conditional mitigation; A2 gives ATK and DEF, A3 raises Skill and Normal Attack levels, A4 adds 8% target DEF reduction for 8 seconds on Skill, A5 raises Ultimate and passive levels, and A6 gives 15% self damage reduction for 5 seconds after Ultimate. For PvP, account for the initially empty shared energy pool and close-range exposure; in PvE, target count and survival matter. No uninterrupted rotation or full mitigation uptime is guaranteed. Reference: Another Side of the Capable Secretary L1, 4pc Pojun Edict + 2pc Endless Tide.",
+  "skillPriority": [
+    {
+      "skill": "ultimate",
+      "priority": 1,
+      "reason": "Total damage rises from 100% to 200% ATK across eight hits and self damage reduction during the attack rises from 15% to 30%. Its area and shared energy access affect value."
+    },
+    {
+      "skill": "auto",
+      "priority": 2,
+      "reason": "Total damage rises from 90% to 180% ATK across three hits; the 8-second Skill does not cost shared energy. A4 adds target DEF reduction, but that is not a level-up effect."
+    },
+    {
+      "skill": "basic",
+      "priority": 3,
+      "reason": "Single-target damage rises from 55% to 100% ATK on a 2-second cooldown. Actual attack frequency and interruption affect its contribution."
+    },
+    {
+      "skill": "passive",
+      "priority": 4,
+      "reason": "Self damage reduction rises from 8% to 15% for 8 seconds after consuming 10 A stacks. Leveling does not change the stack requirement; prioritize earlier if survival is limiting."
+    }
+  ],
+  "recommendedStats": {
+    "hp": 16612,
+    "atk": 2433,
+    "def": 1483,
+    "energyRecovery": 0.275,
+    "critRate": 50.6,
+    "critDamage": 91.4,
+    "damage": 0.0,
+    "windDamage": 43.8,
+    "fireDamage": 0.0,
+    "iceDamage": 0.0,
+    "lightDamage": 0.0,
+    "darkDamage": 0.0,
+    "healingBonus": 0.0,
+    "skillAttackTypeDamage": 0.0,
+    "ultimateAttackTypeDamage": 0.0,
+    "dotAttackTypeDamage": 0.0,
+    "pursueAttackTypeDamage": 0.0
+  },
+  "recommendedStatsCalc": {
+    "baseCharacterPlusRemembrance": {
+      "hp": 11660,
+      "atk": 1105,
+      "def": 1141,
+      "energyRecovery": 0.25,
+      "critRate": 0,
+      "critDamage": 50,
+      "damage": 0,
+      "windDamage": 0,
+      "fireDamage": 0,
+      "iceDamage": 0,
+      "lightDamage": 0,
+      "darkDamage": 0,
+      "healingBonus": 0,
+      "skillAttackTypeDamage": 0,
+      "ultimateAttackTypeDamage": 0,
+      "dotAttackTypeDamage": 0,
+      "pursueAttackTypeDamage": 0
+    },
+    "talentMultipliers": {
+      "hpPercent": 17.6,
+      "atkPercent": 4.8,
+      "defPercent": 20.8,
+      "energyRecovery": 0.0,
+      "critRate": 0.0,
+      "critDamage": 0.0,
+      "damage": 0.0,
+      "windDamage": 12.8,
+      "fireDamage": 0.0,
+      "iceDamage": 0.0,
+      "lightDamage": 0.0,
+      "darkDamage": 0.0,
+      "healingBonus": 0.0,
+      "skillAttackTypeDamage": 0.0,
+      "ultimateAttackTypeDamage": 0.0,
+      "dotAttackTypeDamage": 0.0,
+      "pursueAttackTypeDamage": 0.0
+    },
+    "runeMainsUsed": {
+      "slot0": {
+        "stat": "HP",
+        "value": 2900
+      },
+      "slot1": {
+        "stat": "ATK",
+        "value": 98
+      },
+      "slot2": {
+        "stat": "DEF",
+        "value": 105
+      },
+      "slot3": {
+        "stat": "Crit Rate",
+        "value": 23.0
+      },
+      "slot4": {
+        "stat": "Wind Damage",
+        "value": 31.0
+      },
+      "slot5": {
+        "stat": "ATK Rate",
+        "value": 31.0
+      }
+    },
+    "runeSubstatsUsed": {
+      "slots": [
+        {
+          "slot": 0,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 0,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 1,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 1,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 2,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 2,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 3,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 3,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        },
+        {
+          "slot": 4,
+          "stat": "ATK Rate",
+          "upgrades": 2,
+          "value": 9.3
+        },
+        {
+          "slot": 4,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Rate",
+          "upgrades": 2,
+          "value": 6.9
+        },
+        {
+          "slot": 5,
+          "stat": "Crit Damage",
+          "upgrades": 2,
+          "value": 13.8
+        }
+      ]
+    },
+    "remembrancePassiveNonSituational": {
+      "remembranceId": "4001",
+      "source": "Another Side of the Capable Secretary passive level 1",
+      "atkPercent": 21,
+      "excludedConditionalEffect": "Above-50%-HP damage and below-50%-HP mitigation are conditional."
+    },
+    "runeSetsUsed": [
+      {
+        "set": "Pojun Edict",
+        "pieces": 4,
+        "twoPieceEffect": "Attack increases by 8%",
+        "fourPieceEffect": "After casting an Ultimate, own damage dealt increases by 10% for 8 seconds"
+      },
+      {
+        "set": "Endless Tide",
+        "pieces": 2,
+        "twoPieceEffect": "Energy gain efficiency increases by 10%"
+      }
+    ],
+    "runeSetBonuses": {
+      "atkPercent": 8,
+      "conditionalEffectsExcluded": "Temporary 4-piece effects require their documented trigger and are excluded.",
+      "energyRecoveryPercent": 10
+    },
+    "notes": "Optimistic A0 pre-battle example with maximum tree nodes, legendary mains and two distinct +2 substats per rune; not a minimum or a measured combat stat. Excludes skills, awakenings, HP-conditional remembrance effects and temporary rune effects. Endless Tide's 2-piece energy gain efficiency increases the wearer's Energy Recovery multiplicatively."
+  },
+  "runeMainStats": {
+    "slot0": [
+      "HP"
+    ],
+    "slot1": [
+      "ATK"
+    ],
+    "slot2": [
+      "DEF"
+    ],
+    "slot3": [
+      "Crit Rate",
+      "Crit Damage",
+      "ATK Rate",
+      "HP Rate"
+    ],
+    "slot4": [
+      "Wind Damage",
+      "ATK Rate",
+      "HP Rate"
+    ],
+    "slot5": [
+      "ATK Rate",
+      "Energy Regen",
+      "HP Rate"
+    ]
+  },
+  "runeSubStatsPriority": [
+    "Crit Rate",
+    "Crit Damage",
+    "ATK Rate",
+    "HP Rate",
+    "DEF Rate",
+    "ATK"
+  ],
+  "investmentNotes": {
+    "A0": "Regular",
+    "A1": "Regular",
+    "A2": "Good",
+    "A3": "Good",
+    "A4": "Good",
+    "A5": "Good",
+    "A6": "Regular"
+  },
+  "generatedAt": "2026-12-27T02:50:28Z",
+  "version": 1
+}
