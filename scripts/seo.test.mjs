@@ -1,11 +1,29 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { runInNewContext } from 'node:vm'
 
 const read = (path) => readFileSync(path, 'utf8')
 const json = (path) => JSON.parse(read(path))
 const escapeHtml = (text) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#x27;')
+
+test('prerendered age gate is hidden before React only for accepted visitors', () => {
+  const html = read('dist/index.html')
+  const head = html.split('</head>')[0]
+  const script = head.match(/<script>([\s\S]*?)<\/script>/)?.[1]
+  assert.ok(script, 'early age-check script missing from head')
+  assert.match(head, /html\.age-accepted #root\s*\{\s*display:\s*none/)
+
+  for (const [storedValue, expected] of [['true', true], ['false', false], [null, false]]) {
+    let hidden = false
+    runInNewContext(script, {
+      localStorage: { getItem: (key) => key === 'h-wiki-age-18-accepted' ? storedValue : null },
+      document: { documentElement: { classList: { add: (name) => { hidden = name === 'age-accepted' } } } },
+    })
+    assert.equal(hidden, expected, `Unexpected result for ${storedValue}`)
+  }
+})
 
 for (const [id, name] of [['zone-nova', 'Zone Nova'], ['sin-phantom', 'Sin Phantom']]) {
   test(`${name} tier list is prerendered without images using current rankings`, () => {
