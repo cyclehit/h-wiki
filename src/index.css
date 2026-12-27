@@ -318,6 +318,7 @@ button { cursor: pointer; }
 .rankings-page .tier-tabs button, .tier-maker-page .tier-tabs button { display:flex; align-items:center; justify-content:center; gap:7px; }
 .rankings-page .tier-tabs button:not(.active):hover, .tier-maker-page .tier-tabs button:not(.active):hover { color:#fff; background:rgba(255,255,255,.05); }
 .rankings-page .tier-tabs button:focus-visible, .tier-maker-page .tier-tabs button:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+.tier-disclaimer { margin:0 0 20px; padding:12px 16px; border:1px solid rgba(244,201,93,.25); border-radius:9px; color:var(--muted); font-size:13px; line-height:1.55; }
 .rankings-page .tier-role, .tier-maker-page .maker-tier-role { border-radius:12px; background:linear-gradient(145deg,#19141e,var(--panel)); }
 .rankings-page .tier-role-title { padding:14px 18px; background:rgba(255,255,255,.025); font-size:18px; }
 .rankings-page .tier-role-title img { width:32px; height:32px; }

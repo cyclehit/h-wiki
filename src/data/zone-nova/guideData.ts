@@ -2,7 +2,12 @@ import runeData from './runes.json'
 import runeGuideData from './guides/runes-guide.json'
 import remembranceGuideData from './guides/remembrances-guide.json'
 import { remembrances } from './index'
+import sinPhantomRuneData from '../sin-phantom/runes.json'
+import sinPhantomRuneGuideData from '../sin-phantom/guides/runes-guide.json'
+import sinPhantomRemembranceGuideData from '../sin-phantom/guides/remembrances-guide.json'
+import { remembrances as sinPhantomRemembrances } from '../sin-phantom'
 import { getTalentStats } from './guideStats'
+import type { GameId } from '../games'
 import type { BaseStatValues, Character, CharacterGuide, RemembranceListItem } from '../../types'
 
 interface RuneSet {
@@ -27,21 +32,38 @@ const OTHER_RECOMMENDATION_LIMIT = 4
 const TOTAL_RUNE_RECOMMENDATION_LIMIT = 5
 const HIGH_SYNERGY_THRESHOLD = 0.80
 const OTHER_RECOMMENDATION_THRESHOLD = 0.65
-const characterGuideFiles = import.meta.glob('./guides/characters/*.json', {
-  eager: true,
-  import: 'default',
-})
-const runeSets = runeData.sets as RuneSet[]
-const runeSetGuides = runeGuideData as RuneSetGuideEntry[]
-const remembranceGuides = remembranceGuideData as RemembranceGuideEntry[]
-const runeSetsById = new Map(runeSets.map((runeSet) => [runeSet.id, runeSet]))
-const remembrancesById = new Map(remembrances.map((remembrance) => [remembrance.id, remembrance]))
-const characterGuides = new Map<string, CharacterGuide>(
-  Object.entries(characterGuideFiles).map(([path, data]) => [
-    path.match(/\/([^/]+)\.json$/)?.[1] ?? '',
-    data as CharacterGuide,
-  ]),
-)
+function createGuideData(
+  files: Record<string, unknown>,
+  runeSets: RuneSet[],
+  runeSetGuides: RuneSetGuideEntry[],
+  remembranceGuides: RemembranceGuideEntry[],
+  gameRemembrances: RemembranceListItem[],
+) {
+  return {
+    runeSets,
+    runeSetGuides,
+    remembranceGuides,
+    runeSetsById: new Map(runeSets.map((runeSet) => [runeSet.id, runeSet])),
+    remembrancesById: new Map(gameRemembrances.map((remembrance) => [remembrance.id, remembrance])),
+    characterGuides: new Map<string, CharacterGuide>(
+      Object.entries(files).map(([path, data]) => [
+        path.match(/\/([^/]+)\.json$/)?.[1] ?? '',
+        data as CharacterGuide,
+      ]),
+    ),
+  }
+}
+
+const guideData = {
+  'zone-nova': createGuideData(
+    import.meta.glob('./guides/characters/*.json', { eager: true, import: 'default' }),
+    runeData.sets, runeGuideData, remembranceGuideData, remembrances,
+  ),
+  'sin-phantom': createGuideData(
+    import.meta.glob('../sin-phantom/guides/characters/*.json', { eager: true, import: 'default' }),
+    sinPhantomRuneData.sets, sinPhantomRuneGuideData, sinPhantomRemembranceGuideData, sinPhantomRemembrances,
+  ),
+}
 
 export interface RuneSetRecommendation {
   runeSet: RuneSet
@@ -103,7 +125,8 @@ export function groupRecommendations<T extends { score: number }>(
   }
 }
 
-function getRuneSetRecommendations(characterId: string) {
+function getRuneSetRecommendations(characterId: string, gameId: GameId) {
+  const { runeSetGuides, runeSetsById } = guideData[gameId]
   const recommendations = runeSetGuides.flatMap((entry) => {
     const synergy = entry.synergies.find((item) => item.characterId === characterId)
     if (!synergy) return []
@@ -116,7 +139,8 @@ function getRuneSetRecommendations(characterId: string) {
   return groupRecommendations(recommendations, TOTAL_RUNE_RECOMMENDATION_LIMIT)
 }
 
-function getRemembranceRecommendations(character: Character) {
+function getRemembranceRecommendations(character: Character, gameId: GameId) {
+  const { remembranceGuides, remembrancesById } = guideData[gameId]
   const recommendations = remembranceGuides.flatMap((entry) => {
     const synergy = entry.synergies.find((item) => item.characterId === character.id)
     if (!synergy) return []
@@ -130,7 +154,8 @@ function getRemembranceRecommendations(character: Character) {
   return groupRecommendations(recommendations)
 }
 
-export function getCharacterGuideDisplayData(character: Character): CharacterGuideDisplayData | null {
+export function getCharacterGuideDisplayData(character: Character, gameId: GameId): CharacterGuideDisplayData | null {
+  const { characterGuides } = guideData[gameId]
   const guide = characterGuides.get(character.guide)
   if (!guide) return null
 
@@ -149,8 +174,8 @@ export function getCharacterGuideDisplayData(character: Character): CharacterGui
       rating: guide.investmentNotes[`A${awakening.level}`],
       description: awakening.description,
     })),
-    runeSets: getRuneSetRecommendations(character.id),
-    remembrances: getRemembranceRecommendations(character),
+    runeSets: getRuneSetRecommendations(character.id, gameId),
+    remembrances: getRemembranceRecommendations(character, gameId),
   }
 }
 
@@ -166,9 +191,10 @@ function isNumber(value: unknown): value is number {
   return typeof value === 'number' && Number.isFinite(value)
 }
 
-export function getReferenceCalculation(value: unknown) {
+export function getReferenceCalculation(value: unknown, gameId: GameId) {
   if (!isRecord(value)) return null
 
+  const { runeSets, runeSetsById } = guideData[gameId]
   const issues: string[] = []
   const base: Partial<BaseStatValues> = {}
   const rawBase = isRecord(value.baseCharacterPlusRemembrance) ? value.baseCharacterPlusRemembrance : {}
@@ -177,7 +203,7 @@ export function getReferenceCalculation(value: unknown) {
     else if (['hp', 'atk', 'def'].includes(key) || rawBase[key] !== undefined) issues.push('starting stats')
   }
 
-  const { stats: talentMultipliers, invalid: invalidTalentStats } = getTalentStats(value.talentMultipliers)
+  const { stats: talentMultipliers, invalid: invalidTalentStats } = getTalentStats(value.talentMultipliers, gameId)
   if (invalidTalentStats) issues.push('talent multipliers')
 
   const remembrance = isRecord(value.remembrancePassiveNonSituational) && isText(value.remembrancePassiveNonSituational.source)

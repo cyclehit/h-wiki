@@ -41,6 +41,7 @@ export default function TierList() {
         </div>
         <span className="tier-page-emblem" aria-hidden="true"><Trophy size={30} /></span>
       </header>
+      <p className="tier-disclaimer" role="note">{t('tierList.disclaimer')}</p>
       <div className="tier-tabs" role="tablist" aria-label={t('game.tier')}>
         {(Object.keys(tierList) as Category[]).map((item) => {
           const Icon = categoryIcons[item]

@@ -12,7 +12,7 @@ import {
   formatRecommendedStat,
   formatTalentStat,
   getRecommendedStatLabels,
-  talentAdditionalStatLabels,
+  getTalentAdditionalStatLabels,
   talentCoreStatLabels,
 } from '../data/zone-nova/guideStats'
 import type { Character } from '../types'
@@ -138,7 +138,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
   const infoDialog = useRef<HTMLDialogElement>(null)
   const backdropPointerDown = useRef(false)
   const infoTitleId = useId()
-  const displayData = game.hasGuides ? getCharacterGuideDisplayData(character) : null
+  const displayData = useMemo(() => getCharacterGuideDisplayData(character, game.id), [character, game.id])
   if (!displayData) {
     return (
       <>
@@ -149,9 +149,9 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
   }
 
   const { guide } = displayData
-  const calc = getReferenceCalculation(guide.recommendedStatsCalc)
+  const calc = getReferenceCalculation(guide.recommendedStatsCalc, game.id)
   const additionalTalentStats = calc
-    ? talentAdditionalStatLabels.filter(([, key]) => {
+    ? getTalentAdditionalStatLabels(game.id).filter(([, key]) => {
       const value = calc.talentMultipliers[key]
       return value !== undefined && value !== 0
     })
@@ -163,14 +163,6 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
     },
     { title: 'Others', recommendations: displayData.runeSets.other },
   ]
-  const remembranceGroups = [
-    {
-      title: displayData.remembrances.highSynergyIsFallback ? 'High synergy · best available' : 'High synergy',
-      recommendations: displayData.remembrances.highSynergy,
-    },
-    { title: 'Others', recommendations: displayData.remembrances.other },
-  ]
-
   const openInfoDialog = () => {
     const dialog = infoDialog.current
     if (dialog) {
@@ -277,8 +269,8 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             </section>
             <section>
               <h4>Beyond the targets</h4>
-              <p>Keep your stats balanced as you improve, or prioritize an unmet combo passive threshold. Reaching its maximum effect may require much higher stats.</p>
-              <p>Other builds are possible, such as DPS Bors. The guide focuses on a common recommended build, not the only viable one.</p>
+              <p>Keep your stats balanced as you improve{game.hasComboPassives && ', or prioritize an unmet combo passive threshold. Reaching its maximum effect may require much higher stats'}.</p>
+              <p>Other builds are possible{game.id === 'zone-nova' && ', such as DPS Bors'}. The guide focuses on a common recommended build, not the only viable one.</p>
             </section>
             {calc ? (
               <details className="guide-info-details">
@@ -319,7 +311,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
           </div>
         </div>
         <div className="guide-stat-grid">
-          {getRecommendedStatLabels(guide.recommendedStats).map(([label, key]) => (
+          {getRecommendedStatLabels(guide.recommendedStats, game.id).map(([label, key]) => (
             <div className="guide-stat" key={key}>
               <span>{label}</span>
               <strong>{guide.recommendedStats[key] === undefined ? 'Not available' : formatRecommendedStat(guide.recommendedStats[key], key)}</strong>
@@ -422,11 +414,7 @@ export default function CharacterGuide({ character, noGuideText, contributeText 
             <p>Options compatible with this character's role.</p>
           </div>
         </div>
-        <RemembranceRecommendations groups={{
-          highSynergy: remembranceGroups[0].recommendations,
-          other: remembranceGroups[1].recommendations,
-          highSynergyIsFallback: displayData.remembrances.highSynergyIsFallback,
-        }} />
+        <RemembranceRecommendations groups={displayData.remembrances} />
       </section>
 
       <section className="guide-section">
