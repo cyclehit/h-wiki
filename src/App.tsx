@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useLayoutEffect, useState } from 'react'
 import { Navigate, Outlet, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import Layout from './components/Layout'
 import AgeGate from './components/AgeGate'
@@ -29,6 +29,10 @@ export default function App() {
   const [ageAccepted, setAgeAccepted] = useState(
     () => localStorage.getItem(ageAcceptedStorageKey) === 'true',
   )
+
+  useLayoutEffect(() => {
+    document.documentElement.classList.remove('age-accepted')
+  }, [])
 
   const acceptAgeWarning = () => {
     localStorage.setItem(ageAcceptedStorageKey, 'true')
