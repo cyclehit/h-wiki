@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { gameIds, games } from '../data/games'
-import { getSeoPage } from '../utils/seo'
+import { getSeoMetaTags, getSeoPage, getSeoStructuredData } from '../utils/seo'
 
 interface PageTitleProps {
   ageAccepted: boolean
@@ -34,11 +34,35 @@ export default function PageTitle({ ageAccepted }: PageTitleProps) {
         document.head.append(canonical)
       }
       canonical.href = seoPage.url
+
+      for (const { attribute, key, content } of getSeoMetaTags(seoPage)) {
+        let meta = document.querySelector<HTMLMetaElement>(`meta[${attribute}="${key}"]`)
+        if (!meta) {
+          meta = document.createElement('meta')
+          meta.setAttribute(attribute, key)
+          document.head.append(meta)
+        }
+        meta.content = content
+      }
+      const structuredData = getSeoStructuredData(seoPage)
+      let script = document.querySelector<HTMLScriptElement>('script[type="application/ld+json"][data-seo]')
+      if (structuredData) {
+        if (!script) {
+          script = document.createElement('script')
+          script.type = 'application/ld+json'
+          script.dataset.seo = ''
+          document.head.append(script)
+        }
+        script.textContent = JSON.stringify(structuredData).replaceAll('<', '\\u003c')
+      } else {
+        script?.remove()
+      }
       return
     }
 
     document.querySelector('meta[name="description"]')?.remove()
     document.querySelector('link[rel="canonical"]')?.remove()
+    document.querySelectorAll('meta[property^="og:"], meta[name^="twitter:"], script[type="application/ld+json"][data-seo]').forEach((element) => element.remove())
     if (!ageAccepted) {
       document.title = `${t('ageGate.title')} - ${t('brand')}`
       return

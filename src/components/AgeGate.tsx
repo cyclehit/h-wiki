@@ -56,7 +56,7 @@ function CharactersText({ gameId }: { gameId: GameId }) {
       <ul>
         {game.characters.map((character) => (
           <li key={character.id}>
-            {character.name} – {character.role} · {character.element} · {character.rarity} · {character.faction}
+            <a href={`/h-wiki/${gameId}/characters/${encodeURIComponent(character.id)}/`}>{character.name}</a> – {character.role} · {character.element} · {character.rarity} · {character.faction}
           </li>
         ))}
       </ul>
@@ -70,7 +70,13 @@ export default function AgeGate({ pathname, onAccept, onDecline }: AgeGateProps)
   return (
     <>
       <main className="age-gate-preview">
-        {page?.gameId && page.type === 'tier-list' ? <TierListText gameId={page.gameId} /> : page?.gameId && page.type === 'characters' ? <CharactersText gameId={page.gameId} /> : (
+        {page?.gameId && page.type === 'tier-list' ? <TierListText gameId={page.gameId} /> : page?.gameId && page.type === 'characters' ? <CharactersText gameId={page.gameId} /> : page?.character ? (
+          <>
+            <h1>{page.character.name} – {games[page.gameId].name}</h1>
+            <p>{page.character.role} · {page.character.element} · {page.character.rarity} · {page.character.faction}</p>
+            <a href={`/h-wiki/${page.gameId}/characters/`}>{games[page.gameId].name} Characters</a>
+          </>
+        ) : (
           <>
             <h1>H Wiki</h1>
             <p>{en.home.subtitle}</p>
