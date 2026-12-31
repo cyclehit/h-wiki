@@ -12,10 +12,14 @@ const server = await createServer({
 try {
   await server.ssrLoadModule('/src/i18n/index.ts')
   const { default: AgeGate } = await server.ssrLoadModule('/src/components/AgeGate.tsx')
-  const { gameIds } = await server.ssrLoadModule('/src/data/games.ts')
-  const { getSeoPage } = await server.ssrLoadModule('/src/utils/seo.ts')
+  const { gameIds, games } = await server.ssrLoadModule('/src/data/games.ts')
+  const { getSeoPage, getSeoMetaTags, getSeoStructuredData } = await server.ssrLoadModule('/src/utils/seo.ts')
   const template = await readFile('dist/index.html', 'utf8')
-  const paths = ['/', ...gameIds.flatMap((id) => [`/${id}/tier-list/`, `/${id}/characters/`])]
+  const paths = ['/', ...gameIds.flatMap((id) => [
+    `/${id}/tier-list/`,
+    `/${id}/characters/`,
+    ...games[id].characters.map((character) => `/${id}/characters/${encodeURIComponent(character.id)}/`),
+  ])]
   const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')
     .replaceAll('<', '&lt;').replaceAll('>', '&gt;')
   const urls = []
@@ -32,7 +36,14 @@ try {
       onAccept: () => {},
       onDecline: () => {},
     }))
-    const head = `<title>${escapeHtml(page.title)}</title>\n    <meta name="description" content="${escapeHtml(page.description)}" />\n    <link rel="canonical" href="${escapeHtml(page.url)}" />`
+    const structuredData = getSeoStructuredData(page)
+    const head = [
+      `<title>${escapeHtml(page.title)}</title>`,
+      `<meta name="description" content="${escapeHtml(page.description)}" />`,
+      `<link rel="canonical" href="${escapeHtml(page.url)}" />`,
+      ...getSeoMetaTags(page).map(({ attribute, key, content }) => `<meta ${attribute}="${key}" content="${escapeHtml(content)}" />`),
+      ...(structuredData ? [`<script type="application/ld+json" data-seo>${JSON.stringify(structuredData).replaceAll('<', '\\u003c')}</script>`] : []),
+    ].join('\n    ')
     const html = template
       .replace('<title>H Wiki</title>', head)
       .replace('<div id="root"></div>', `<div id="root">${content}</div>`)
